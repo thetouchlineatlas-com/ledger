@@ -7,6 +7,958 @@
     "records": [
         {
             "record": {
+                "away": "getafe",
+                "batch_id": "2026-11-29T0014Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-11-29T00:14:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0118",
+                "home": "espanyol",
+                "inputs": {
+                    "elo_away": 1391.8,
+                    "elo_home": 1374.9,
+                    "lambda_away": 0.755194,
+                    "lambda_home": 1.115866,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-11-29T20:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.4365,
+                        0.319833,
+                        0.243667
+                    ],
+                    "p_elo": [
+                        0.402186,
+                        0.284145,
+                        0.31367
+                    ],
+                    "p_market": [
+                        0.492236,
+                        0.288437,
+                        0.219328
+                    ],
+                    "p_stat": [
+                        0.425888,
+                        0.300241,
+                        0.273871
+                    ],
+                    "retained_mass": 0.999999999981,
+                    "rho": -0.023505,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-11-30T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-29T20:08:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3555,
+                    "draw_risk": true,
+                    "over_2_5": 0.2932,
+                    "p": [
+                        0.4259,
+                        0.3002,
+                        0.2739
+                    ],
+                    "p_display": [
+                        42.6,
+                        30,
+                        27.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1647,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1474,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1273,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1246,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0935,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.28,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Getafe have lost all 6 away league games, scoring 0 and conceding 14, and arrive after a 0-3 loss to Atlético and a midweek Conference League defeat.",
+                                "Espanyol have had 10 rest days against Getafe's 4, and Getafe have a Copa del Rey tie 3 days later, so rotation is plausible.",
+                                "Espanyol miss defender Riedel (suspended, 7 starts) and Urko González (out), with Exposito doubtful on one source, while Getafe lose Djené (suspended) and Boselli plus four other players out."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.3,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Getafe are missing several regulars including Djené and Christantus Uche, while Espanyol's main doubt is Edu Exposito, a regular starter involved in 7% of their league goals; Getafe's absences look more damaging to an already goal-shy side.",
+                                "Espanyol have had 10 rest days and only one match in the last 14 days, whereas Getafe played a UEFA Conference League match four days ago and have had just 4 rest days.",
+                                "Getafe are in the relegation zone on goal difference and need points urgently, but their away record of 0 points and 0 goals scored in 6 away games makes that need hard to convert."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.92,
+                            "m_home": 0.94,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.3,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Espanyol have ten days of rest compared to just four for Getafe, who travelled for a midweek European match and face a cup tie three days after this fixture.",
+                                "Espanyol are missing suspended regular-starting defender Clemens Riedel and have regular midfielder Edu Exposito listed as doubtful by one source, while Getafe lack suspended Djené and four injured players confirmed by two sources.",
+                                "Getafe have lost all six of their league away games without scoring a single goal, which severely limits their threat even against an Espanyol side sitting just three points above them in 18th."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.28,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Getafe have only four rest days after a Conference League defeat, versus Espanyol's 10 days, which favours the home side's intensity.",
+                                "Espanyol are without regular-starting defender Clemens Riedel, while Edu Exposito is doubtful from one source, slightly reducing midfield continuity.",
+                                "Getafe have lost all six league away matches and scored no away league goals, making a low-scoring Espanyol win the likeliest outcome."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.27,
+                                "home": 0.54
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Getafe have 0 points and 0 goals from 6 away league games, so even with Espanyol's modest home record a low-scoring home win is the clearer path.",
+                                "Getafe are in the relegation zone level with 17th, while Espanyol are only 3 points above it, so Getafe need the points more.",
+                                "Confirmed absence of regular starter Clemens Riedel trims Espanyol's defence; Edu Exposito is only a single-source doubtful and is not treated as out."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4378,
+                        0.3017,
+                        0.2605
+                    ],
+                    "p_adj": [
+                        0.423789,
+                        0.304756,
+                        0.271455
+                    ],
+                    "p_llm": [
+                        0.494249,
+                        0.286925,
+                        0.218827
+                    ],
+                    "p_shadow": [
+                        0.437844,
+                        0.301666,
+                        0.260489
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "espanyol-vs-getafe-2026-11-30"
+            },
+            "sha256": "bfa92cc6ddef564f5c2896ddf057b6fd2a49eada53ff1e8172c3c3b21e40640b",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0118-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "rc-celta-fortuna",
+                "batch_id": "2026-11-29T0014Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2026-11-29T00:14:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0033",
+                "home": "real-oviedo",
+                "inputs": {
+                    "elo_away": 1116.6,
+                    "elo_home": 1146.6,
+                    "lambda_away": 0.966078,
+                    "lambda_home": 1.956525,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-11-29T20:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.603334,
+                        0.217369,
+                        0.179297
+                    ],
+                    "p_elo": [
+                        0.451836,
+                        0.278993,
+                        0.26917
+                    ],
+                    "p_market": [
+                        0.640584,
+                        0.210126,
+                        0.149291
+                    ],
+                    "p_stat": [
+                        0.533568,
+                        0.246858,
+                        0.219574
+                    ],
+                    "retained_mass": 0.99999999996,
+                    "rho": -0.01216,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-11-30T19:30:00Z",
+                "late": false,
+                "locked_at": "2026-11-29T20:08:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5439,
+                    "draw_risk": false,
+                    "over_2_5": 0.5447,
+                    "p": [
+                        0.5336,
+                        0.2468,
+                        0.2196
+                    ],
+                    "p_display": [
+                        53.4,
+                        24.7,
+                        21.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1168,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.092,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0911,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.088,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0625,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.26,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Oviedo are missing several players, including regular starters Reina (3 goals), Sáenz (2) and Calvo, plus suspended defender Jiménez, all from one source each; this trims their attack and weakens the defence.",
+                                "Celta Fortuna are in the relegation zone on 14 points, while Oviedo are 7 points clear but 6 off the play-offs, so the visitors need points more.",
+                                "Oviedo have lost 3 of their last 4 league games, but Celta Fortuna have won only 1 of 7 away games and conceded 13 goals, so the home side are still favoured."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Real Oviedo are missing four regular starters: Alberto Reina (3 goals, 15% of team total), Pablo Sáenz (2 goals, 10%), Dani Calvo (11 starts) and David Jiménez (7 starts), which weakens their midfield, attack and defence.",
+                                "RC Celta Fortuna are in the relegation zone on goal difference and need points urgently, while Oviedo are 7 points clear of danger and 6 off the play-offs, so the away side may be more desperate.",
+                                "Oviedo have lost their last two league games, including a 0-3 defeat at Córdoba, but Celta Fortuna have won only once away all season and lost five of seven on the road."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.98,
+                            "m_home": 0.91,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.27,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source reports Real Oviedo are without regular starters Alberto Reina, Pablo Sáenz and Dani Calvo alongside suspended defender David Jiménez, leaving 30% of their league goals on the sidelines.",
+                                "RC Celta Fortuna have an immediate need for points as they sit 19th in the relegation zone on goal difference, while Real Oviedo are seven points clear of the drop.",
+                                "Real Oviedo remain favourites despite consecutive defeats because RC Celta Fortuna have lost five of their seven away league matches and conceded 13 goals on the road."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.87,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.31,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Oviedo are missing regular starters Reina and Sáenz, who account for 5 of their 20 league goals, plus regular defender Calvo; all absence reports are from one source.",
+                                "Celta Fortuna are in the relegation zone on goal difference, so even an away point has added value in a tight survival fight.",
+                                "Celta Fortuna's 1-1-5 away record, with 13 conceded in seven trips, still limits their chance of converting Oviedo's absences into an away win."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.31,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Oviedo are without regular starters Reina (15% of their league goals) and Sáenz (10%), plus first-choice defenders Calvo and Jiménez, all from one source only, which trims their chance of controlling the game.",
+                                "Celta Fortuna are in the drop zone on goal difference, level with 18th, so they need the points more than Oviedo, who are 7 clear of relegation and 6 off the play-offs.",
+                                "Celta have taken just one win from seven away league games (6 goals, 13 conceded), so even a weakened Oviedo side should still be hard to beat at Tartiere."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5031,
+                        0.2606,
+                        0.2364
+                    ],
+                    "p_adj": [
+                        0.513966,
+                        0.255455,
+                        0.230579
+                    ],
+                    "p_llm": [
+                        0.459449,
+                        0.280746,
+                        0.259804
+                    ],
+                    "p_shadow": [
+                        0.50305,
+                        0.260574,
+                        0.236375
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "real-oviedo-vs-rc-celta-fortuna-2026-11-30"
+            },
+            "sha256": "ce1fa279ab745212865133d17690ebbcd245093052e5af2ea8cd65886dc45088",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0033-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "ac-milan",
+                "batch_id": "2026-11-29T1406Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-11-29T14:06:01Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0037",
+                "home": "cagliari",
+                "inputs": {
+                    "elo_away": 1628.1,
+                    "elo_home": 1347.4,
+                    "lambda_away": 1.67039,
+                    "lambda_home": 0.950391,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-11-29T20:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.21307,
+                        0.244945,
+                        0.541985
+                    ],
+                    "p_elo": [
+                        0.164711,
+                        0.248673,
+                        0.586616
+                    ],
+                    "p_market": [
+                        0.19061,
+                        0.247129,
+                        0.562261
+                    ],
+                    "p_stat": [
+                        0.184404,
+                        0.244661,
+                        0.570936
+                    ],
+                    "retained_mass": 0.999999999963,
+                    "rho": -0.008391,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-11-30T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-29T20:08:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4977,
+                    "draw_risk": false,
+                    "over_2_5": 0.4887,
+                    "p": [
+                        0.1844,
+                        0.2447,
+                        0.5709
+                    ],
+                    "p_display": [
+                        18.4,
+                        24.5,
+                        57.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.127,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1163,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1069,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1016,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0736,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.94,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.26,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Milan are missing regular starters Modrić and Chukwueze plus several squad players, each from one source only, which trims their attack a little; Cagliari lose regular midfielder Winks (two sources).",
+                                "Cagliari have had 9 rest days against Milan's 4, and Milan play Olympiacos in Europe before this trip, so fatigue could narrow the quality gap.",
+                                "Milan score 28 goals in 12 games and are unbeaten away (3W 3D), while Cagliari have lost 5 of their last 6 in all competitions and scored 3 goals in 5 home games."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.93,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.22,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "AC Milan are missing regular starters Luka Modrić and Samuel Chukwueze, plus rotation defender Davide Bartesaghi, which slightly weakens their midfield creativity and wide threat.",
+                                "Cagliari are without regular midfielder Harry Winks, a key starter in 8 of 12 league games, reducing their ability to control midfield at home.",
+                                "Cagliari have lost 5 of their last 6 league matches and scored only 3 goals in 5 home games, while AC Milan are unbeaten away in Serie A this season."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.95,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.25,
+                                "home": 0.21
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Cagliari have a confirmed absence in regular starting midfielder Harry Winks (8 starts), while AC Milan have regular starters Luka Modrić (9 starts, 2 assists) and Samuel Chukwueze (6 starts, 2 assists) listed out by only one source.",
+                                "Cagliari have had nine rest days compared to just four for AC Milan, who played an away Europa League match at Olympiacos on Thursday.",
+                                "AC Milan are unbeaten in six Serie A away games (3W 3D) and have won three consecutive matches across all competitions, whereas Cagliari have lost five of their last six."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.91,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.55,
+                                "draw": 0.25,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Milan are missing regular starters Modrić (9 league starts) and Chukwueze (6 starts, 2 assists), though all of their listed absences are supported by one source.",
+                                "Cagliari have had nine rest days versus Milan's four after a Europa League away match, giving the hosts a freshness advantage.",
+                                "Milan's unbeaten 3W-3D-0L away league record and 10 away goals still make them the stronger side despite the absences."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 0.93,
+                            "m_home": 0.97,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.51,
+                                "draw": 0.27,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Cagliari lose regular midfielder Winks (8 of 12 starts, two sources); Milan’s list includes regulars Modrić (9 starts, 2 assists) and Chukwueze (6 starts, 2 assists) plus other squad players, but those Milan absences are one source only, so",
+                                "Milan have only 4 rest days after the 26 November European match and two games in 14 days, while Cagliari have 9 days’ rest and one match in that window.",
+                                "Milan are unbeaten away (3 wins, 3 draws) and Cagliari have scored just 3 goals in 5 home games, so the quality gap points to a narrow away win rather than a home upset."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.1931,
+                        0.2512,
+                        0.5557
+                    ],
+                    "p_adj": [
+                        0.187853,
+                        0.251252,
+                        0.560895
+                    ],
+                    "p_llm": [
+                        0.21495,
+                        0.250497,
+                        0.534553
+                    ],
+                    "p_shadow": [
+                        0.19306,
+                        0.251199,
+                        0.555742
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "cagliari-vs-ac-milan-2026-11-30"
+            },
+            "sha256": "c90f6fd07a61f086b17b2a9f5cc7f0f22da384b0e4b115f766820eca6da5b960",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0037-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "us-avellino",
+                "batch_id": "2026-11-29T0014Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-11-29T00:14:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0030",
+                "home": "catanzaro",
+                "inputs": {
+                    "elo_away": 1173.9,
+                    "elo_home": 1206.1,
+                    "lambda_away": 1.2039,
+                    "lambda_home": 1.647244,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-11-29T20:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.465755,
+                        0.266388,
+                        0.267857
+                    ],
+                    "p_elo": [
+                        0.454255,
+                        0.278656,
+                        0.267089
+                    ],
+                    "p_market": [
+                        0.374509,
+                        0.280837,
+                        0.344655
+                    ],
+                    "p_stat": [
+                        0.463413,
+                        0.270832,
+                        0.265755
+                    ],
+                    "retained_mass": 0.99999999997,
+                    "rho": -0.100469,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-11-30T19:30:00Z",
+                "late": false,
+                "locked_at": "2026-11-29T20:08:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5777,
+                    "draw_risk": false,
+                    "over_2_5": 0.541,
+                    "p": [
+                        0.4634,
+                        0.2708,
+                        0.2658
+                    ],
+                    "p_display": [
+                        46.3,
+                        27.1,
+                        26.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1282,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0939,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0832,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.078,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0704,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.31,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Avellino are 4th with a 21-12 goal record and have won their last two (4-1, 1-0), while Catanzaro, 17th, have conceded 25 in 13, so the away side is rated slightly above the hosts.",
+                                "Avellino list five absences from one source, but none is a regular starter (Di Maggio and Favilli are doubtful, with 1 goal and 3 assists between them), so the effect is small; Catanzaro list none, though that is also one source.",
+                                "Catanzaro sit level on points with the relegation places and need the points more, while Avellino are 3 points clear of 9th in the play-off places."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.3,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Avellino are missing only squad players: Šimić (3 starts), Iannarilli (0 starts), Fila (1 start), with Di Maggio (6 starts, 1 goal) and Favilli (3 starts, 3 assists) doubtful, so their core XI is largely intact.",
+                                "Catanzaro are level on points with the top relegation place and need the points more urgently, while Avellino are 3 points clear of 9th in the promotion play-off race.",
+                                "Catanzaro have won the last two home meetings with Avellino, including a 3-0 in May 2026, suggesting this fixture is more competitive than the table gap implies."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.32,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides have immediate pressure for points, with Catanzaro level on points with the relegation zone (18th) while US Avellino are protecting their play-off spot just 5 points off automatic promotion.",
+                                "Team news relies on only one source, listing no absences for Catanzaro and minor rotation issues for US Avellino, where midfielder Luca Di Maggio (6 starts) and creative forward Andrea Favilli (3 assists) are doubtful.",
+                                "Despite sitting 10 points apart in the table, both clubs enter on back-to-back wins, making Catanzaro a much tougher prospect than their 17th-place standing suggests against an Avellino side that has drawn half of its six away games."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.31,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Avellino have several single-source injury reports, with Di Maggio and Favilli doubtful; Favilli's three assists could slightly reduce their attacking output if absent.",
+                                "Catanzaro are level with the relegation-place side and need home points, while Avellino are protecting a three-point play-off cushion.",
+                                "Both sides arrive after consecutive wins, but Avellino's recent run includes three wins and one draw in their last four matches."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.33,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Catanzaro are level on points with the top relegation place after 13 games, while Avellino sit in the play-off places, 3 points clear of 9th and 5 off automatic promotion, so the visitors can afford a point more than the hosts.",
+                                "Avellino are unbeaten in five of six away league games (2W 3D, 6 goals conceded), whereas Catanzaro have already let in 11 in five home league matches, which points to a tight away-controlled game rather than a home win.",
+                                "Avellino’s listed absences are all from one source and none is a regular starter (Di Maggio has 6 of 13 starts and is only doubtful); Catanzaro’s one source lists no absences, which does not confirm a full squad, so expected goals are left "
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "2/5",
+                    "ai_combined": [
+                        0.4378,
+                        0.2812,
+                        0.2811
+                    ],
+                    "p_adj": [
+                        0.466181,
+                        0.271084,
+                        0.262735
+                    ],
+                    "p_llm": [
+                        0.329212,
+                        0.314721,
+                        0.356068
+                    ],
+                    "p_shadow": [
+                        0.43776,
+                        0.281168,
+                        0.281072
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "catanzaro-vs-us-avellino-2026-11-30"
+            },
+            "sha256": "27070567e63d4ec501b26a1cb558e21e62d449666af8cbb722a517e95ae08538",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0030-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "fc-nordsjaelland",
                 "batch_id": "2026-11-29T0014Z-model-predict",
                 "competition": "danish-superliga",
@@ -3334,8 +4286,12 @@
             "sha256": "3d6e9e7d004505655e910515d9d2ea186a4f5eb799a5c8ad5b4b605bec27f1fb",
             "commit": "3964292cd8f6aac8326a4e6fa4a89ac98f7a765e",
             "file": "https://thetouchlineatlas.com/ledger/be-2627-0017-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-1",
+                "correct": false,
+                "rps": 0.5414
+            }
         },
         {
             "record": {
@@ -3810,8 +4766,12 @@
             "sha256": "b3329621c719f9c437cb688976b6732722bec11d4f1b42252983e5d3c23d0c72",
             "commit": "3964292cd8f6aac8326a4e6fa4a89ac98f7a765e",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0116-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-2",
+                "correct": true,
+                "rps": 0.2378
+            }
         },
         {
             "record": {
@@ -4048,8 +5008,12 @@
             "sha256": "cc78a9bde04a5753c6a4baaa4212bfcda47e21f1665bcc5a435bf133b95e0d3b",
             "commit": "3964292cd8f6aac8326a4e6fa4a89ac98f7a765e",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0095-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "4-1",
+                "correct": true,
+                "rps": 0.1297
+            }
         },
         {
             "record": {
@@ -4286,8 +5250,12 @@
             "sha256": "1b5183a6e5101bce8599d879df2c95cb8c9d7d6b87581865c09fe69f6f613cda",
             "commit": "3964292cd8f6aac8326a4e6fa4a89ac98f7a765e",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0031-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-3",
+                "correct": false,
+                "rps": 0.2752
+            }
         },
         {
             "record": {
