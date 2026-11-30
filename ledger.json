@@ -7,6 +7,466 @@
     "records": [
         {
             "record": {
+                "away": "fc-koln",
+                "batch_id": "2026-11-28T1705Z-model-predict",
+                "competition": "dfb-pokal",
+                "cutoff_utc": "2026-11-28T17:05:56Z",
+                "data_status": "limited_context",
+                "fixture_id": "dp-2627-0001",
+                "home": "holstein-kiel",
+                "inputs": {
+                    "elo_away": 1352.2,
+                    "elo_home": 1200.4,
+                    "lambda_away": 1.649327,
+                    "lambda_home": 0.569708,
+                    "last_result_used": "2026-11-28",
+                    "p_dc": [
+                        0.124684,
+                        0.23752,
+                        0.637797
+                    ],
+                    "p_elo": [
+                        0.085775,
+                        0.198253,
+                        0.715972
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.124684,
+                        0.23752,
+                        0.637797
+                    ],
+                    "retained_mass": 0.99999999997,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.3,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T17:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T17:08:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3508,
+                    "draw_risk": false,
+                    "over_2_5": 0.3824,
+                    "p": [
+                        0.1247,
+                        0.2375,
+                        0.6378
+                    ],
+                    "p_display": [
+                        12.5,
+                        23.7,
+                        63.8
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1793,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1479,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1087,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1021,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0842,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.26,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Away sides have won 65% of this season's Pokal ties after 90 minutes (49% over recent seasons), and Köln, a Bundesliga side, is the higher-level club here.",
+                                "Kiel sit 17th in the 2. Bundesliga with 14 goals in 13 games, while Köln scored 5-0 in their last match, though Köln have no away win in the league (0W 2D 3L).",
+                                "Both sides have 3 rest days and a league match 4 days later, so rotation is possible, and no absences are listed for either side, so no team news adjustment is made."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.27,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "DFB-Pokal ties involving covered clubs have skewed away this season (65% away wins after 90 minutes), and even the longer 2021-22 to last season sample is 49% away, so a Bundesliga side away to a 2. Bundesliga side starts with a structural ",
+                                "Köln's recent away league form is poor (0W 2D 3L, 4-9 goals), but they just won 5-0 in the cup and drew at Bayern, while Kiel have lost three of their last five and sit 17th in the 2. Bundesliga.",
+                                "No absences are listed for either side, so there is no clear team-news adjustment; the forecast rests mainly on the division gap and cup base rates."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.51,
+                                "draw": 0.24,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Sitting 17th in the 2. Bundesliga relegation zone, Holstein Kiel have pressing league survival concerns compared to mid-table Bundesliga side 1. FC Köln.",
+                                "Despite the division gap, Holstein Kiel have lost only one of seven home league matches and held TSG Hoffenheim to a 90-minute draw in the last cup round, while 1. FC Köln are winless away in the top flight.",
+                                "No absences are listed for either club, though missing team news for this cup tie does not mean everyone is fit."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.25,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "This Round-of-16 knockout tie gives Kiel’s home resilience a route to keep the match level, while Köln retain the higher-division edge.",
+                                "Kiel have won their past two home matches 3-0, whereas Köln are winless in five Bundesliga away games this season.",
+                                "DFB-Pokal ties have produced more away wins than home wins after 90 minutes, supporting Köln as favourites despite a meaningful draw chance."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.28,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "form",
+                                "base_rate",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Köln have won none of five Bundesliga away games, while Kiel have lost only once in seven home league matches, so the division gap is narrower in this setting.",
+                                "Covered DFB-Pokal ties this season have finished as away wins 65% of the time after 90 minutes, so the Bundesliga visitors remain favourites.",
+                                "Kiel are 17th in the 2. Bundesliga and play in the league four days later, so they need league points more than mid-table Köln, but both are still alive in a round-of-16 tie."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.1466,
+                        0.2447,
+                        0.6087
+                    ],
+                    "p_adj": [
+                        0.124683,
+                        0.23752,
+                        0.637796
+                    ],
+                    "p_llm": [
+                        0.264051,
+                        0.259934,
+                        0.476015
+                    ],
+                    "p_shadow": [
+                        0.146593,
+                        0.244715,
+                        0.608692
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "holstein-kiel-vs-fc-koln-2026-12-01"
+            },
+            "sha256": "db270e473789de8085db42e160cd8dff8ece07dd53ed0bcba5ed1c4a1e0f74fb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dp-2627-0001-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "dynamo-dresden",
+                "batch_id": "2026-11-28T2008Z-model-predict",
+                "competition": "dfb-pokal",
+                "cutoff_utc": "2026-11-28T20:08:07Z",
+                "data_status": "limited_context",
+                "fixture_id": "dp-2627-0002",
+                "home": "vfb-stuttgart",
+                "inputs": {
+                    "elo_away": 1220.6,
+                    "elo_home": 1584.5,
+                    "lambda_away": 0.367484,
+                    "lambda_home": 1.988294,
+                    "last_result_used": "2026-11-28",
+                    "p_dc": [
+                        0.763805,
+                        0.177832,
+                        0.058362
+                    ],
+                    "p_elo": [
+                        0.843392,
+                        0.126814,
+                        0.029794
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.763805,
+                        0.177832,
+                        0.058362
+                    ],
+                    "retained_mass": 0.999999999949,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.3,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T17:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T17:08:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.2654,
+                    "draw_risk": false,
+                    "over_2_5": 0.4187,
+                    "p": [
+                        0.7638,
+                        0.1778,
+                        0.0584
+                    ],
+                    "p_display": [
+                        76.4,
+                        17.8,
+                        5.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1885,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1874,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1242,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0948,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0693,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.19,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Pokal ties this season have favoured away sides (65% away wins after 90 minutes), but that is a small sample and this tie is a top-flight home side against a mid-table second-tier side.",
+                                "Stuttgart played 3 matches in 14 days including a Champions League trip to Inter, and both sides have 3 rest days, so fatigue gives Dresden a little help. Dresden also play 3 days later at Bielefeld, so they may rotate.",
+                                "Dresden have no away win in the 2. Bundesliga this season (0W 3D 4L, 9-18), so they will find it hard to keep Stuttgart out at the MHPArena. No absences are listed for either side, but the team news comes from a single source and may be inc"
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.2,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "DFB-Pokal ties involving at least one covered club have ended level after 90 minutes only 15% of the time this season, so a decisive home result is more likely than the league base rates suggest.",
+                                "Dynamo Dresden have not won away in the 2. Bundesliga this season (0W 3D 4L) and have conceded 18 goals in 7 away games, which points to Stuttgart controlling a home cup tie.",
+                                "Stuttgart are a Bundesliga side hosting a 2. Bundesliga opponent in the Pokal round of 16, so they have both the stronger squad and a clear incentive to progress at home."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Stuttgart are a Bundesliga side playing at home against a mid-table 2. Bundesliga team that is winless in seven league away games this season, conceding 18 goals.",
+                                "Both teams enter on three days of rest, though Stuttgart have played a third match in the past 14 days due to Champions League duties while Dresden face a shorter three-day turnaround to their next league game.",
+                                "No absences are listed for either club in this competition, so no squad adjustments are applied."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.23,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "This knockout tie rewards a 90-minute advantage, and Bundesliga side Stuttgart have home field against second-tier Dresden.",
+                                "Dresden arrive after two wins and a draw, but their 0-3-4 away league record and 18 goals conceded in seven trips make an away upset less likely.",
+                                "DFB-Pokal ties still produce many away wins, but the longer-term 31% home-win and 20% draw rates support allowing for a competitive home victory rather than certainty."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "This season's cup split (home win 21%, away win 65%) is skewed by lower-league hosts; here a Bundesliga side is at home against a 2. Bundesliga side, so those away-win rates do not describe this tie.",
+                                "Dresden are winless away in the league (0W 3D 4L, 9-18 in 7), so an upset on the road is less likely even if Stuttgart have been mixed.",
+                                "Both have only 3 rest days; Dresden's next league match is in 3 days after 2 games in 14 days, a tighter turnaround than Stuttgart's match in 5 days."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.7444,
+                        0.1837,
+                        0.0719
+                    ],
+                    "p_adj": [
+                        0.763805,
+                        0.177833,
+                        0.058363
+                    ],
+                    "p_llm": [
+                        0.64189,
+                        0.200076,
+                        0.158034
+                    ],
+                    "p_shadow": [
+                        0.744396,
+                        0.183727,
+                        0.071876
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "vfb-stuttgart-vs-dynamo-dresden-2026-12-01"
+            },
+            "sha256": "49c612feee69bf852187f98f0a7a5bafd63a67fa3d741ebeb11e71187bcd2bfb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dp-2627-0002-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "famalicao",
                 "batch_id": "2026-11-28T2305Z-model-predict",
                 "competition": "primeira-liga",
