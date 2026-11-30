@@ -7,6 +7,916 @@
     "records": [
         {
             "record": {
+                "away": "las-palmas",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0001",
+                "home": "albacete",
+                "inputs": {
+                    "elo_away": 1264.5,
+                    "elo_home": 1225,
+                    "lambda_away": 1.252788,
+                    "lambda_home": 1.212963,
+                    "last_result_used": "2026-11-29",
+                    "p_dc": [
+                        0.352745,
+                        0.275417,
+                        0.371839
+                    ],
+                    "p_elo": [
+                        0.362879,
+                        0.285688,
+                        0.351433
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.35972,
+                        0.27652,
+                        0.363761
+                    ],
+                    "retained_mass": 0.999999999861,
+                    "rho": -0.012539,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T19:08:56Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5038,
+                    "draw_risk": false,
+                    "over_2_5": 0.447,
+                    "p": [
+                        0.3597,
+                        0.2765,
+                        0.3638
+                    ],
+                    "p_display": [
+                        36,
+                        27.6,
+                        36.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1312,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1034,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1025,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0869,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0798,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.29,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Copa del Rey base rates lean heavily to the away side (61% since 2021-22), but that mostly reflects top-flight visitors against lower-division hosts, whereas both clubs here are in La Liga 2.",
+                                "Albacete come in with four wins in five, including 4-0 against Tenerife, while Las Palmas (8th, 26 points) beat Andorra 4-1, so the 10-point gap to 17th-placed Albacete is partly offset by the home venue.",
+                                "No absences are listed for either side, but empty lists do not confirm everyone is fit, so no adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Copa del Rey ties involving at least one covered club have ended level after 90 minutes only 20-22% of the time, with away sides winning 61-75%, so a Las Palmas win is the most likely single outcome.",
+                                "Albacete have won five of their last six, including a 4-0 home win over Tenerife, but Las Palmas have also won four of five and beat Sporting Gijón 2-0 away, so the visitors' stronger league position carries more weight.",
+                                "Las Palmas sit 8th and are chasing promotion, while Albacete are 17th and closer to the relegation zone, which may make the cup a lower priority for the home side."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.28,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Unlike most early Copa del Rey ties that skew heavily toward away wins due to division mismatches, both clubs compete in La Liga 2, though Las Palmas sit 10 points higher in the table.",
+                                "Both sides enter this cup tie in strong recent form, with Albacete winning six of their last seven games and Las Palmas winning five of their last seven inside 90 minutes.",
+                                "No absences are listed for either club in this cup fixture, so no team news adjustments are applied rather than guessing at cup rotation."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.29,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "form",
+                                "base_rate",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Albacete have won six of their past seven matches, including a 4-0 league win over Tenerife, while Las Palmas arrive on a three-match winning run.",
+                                "Copa del Rey ties have produced draws after 90 minutes in roughly one in five matches over recent seasons, making a level result plausible in this knockout setting.",
+                                "Both teams had three rest days and only two matches in the previous 14 days, so neither has a notable scheduling disadvantage."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.29,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Both sides are La Liga 2 clubs, so this is not the usual cup mismatch that produces the season’s 3% home-win and 75% away-win rates.",
+                                "Albacete have won five of their last seven matches and Las Palmas five of their last six, so recent results favour a competitive game rather than a one-sided result.",
+                                "Albacete are 17th on 16 points while Las Palmas are 8th on 26, giving the home side more incentive to treat the knockout tie as a chance to change a poor league season."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3524,
+                        0.2786,
+                        0.369
+                    ],
+                    "p_adj": [
+                        0.35972,
+                        0.27652,
+                        0.36376
+                    ],
+                    "p_llm": [
+                        0.323865,
+                        0.286203,
+                        0.389932
+                    ],
+                    "p_shadow": [
+                        0.352412,
+                        0.278562,
+                        0.369026
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "albacete-vs-las-palmas-2026-12-01"
+            },
+            "sha256": "5818fb2170aecf5092a0ef90e2a849e56ef30655e6f910e826c1558c0bddb749",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0001-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "girona",
+                "batch_id": "2026-11-28T1812Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T18:12:29Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0016",
+                "home": "huesca",
+                "inputs": {
+                    "elo_away": 1183.8,
+                    "elo_home": 904.5,
+                    "lambda_away": 1.595294,
+                    "lambda_home": 0.713715,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "huesca",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.165597,
+                        0.249068,
+                        0.585334
+                    ],
+                    "p_elo": [
+                        0.165597,
+                        0.249068,
+                        0.585334
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.165597,
+                        0.249068,
+                        0.585334
+                    ],
+                    "retained_mass": 0.99999999981,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "huesca"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T18:30:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T19:08:56Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4067,
+                    "draw_risk": false,
+                    "over_2_5": 0.4063,
+                    "p": [
+                        0.1656,
+                        0.2491,
+                        0.5853
+                    ],
+                    "p_display": [
+                        16.6,
+                        24.9,
+                        58.5
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1585,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1264,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1131,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0994,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0902,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "huesca-vs-girona-2026-12-01"
+            },
+            "sha256": "c7b019e225d6ee230e6a7d93f1a599eda4f45ac77a7144bd11ff74d85cbf78f0",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0016-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "fc-andorra",
+                "batch_id": "2026-11-28T1508Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T15:08:16Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0019",
+                "home": "ponferradina",
+                "inputs": {
+                    "elo_away": 1153,
+                    "elo_home": 904.5,
+                    "lambda_away": 1.531014,
+                    "lambda_home": 0.767798,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "ponferradina",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.187406,
+                        0.257928,
+                        0.554666
+                    ],
+                    "p_elo": [
+                        0.187406,
+                        0.257928,
+                        0.554666
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.187406,
+                        0.257928,
+                        0.554666
+                    ],
+                    "retained_mass": 0.999999999891,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "ponferradina"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T19:08:56Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.42,
+                    "draw_risk": false,
+                    "over_2_5": 0.4037,
+                    "p": [
+                        0.1874,
+                        0.2579,
+                        0.5547
+                    ],
+                    "p_display": [
+                        18.7,
+                        25.8,
+                        55.5
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1537,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.118,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1177,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1004,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0903,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "ponferradina-vs-fc-andorra-2026-12-01"
+            },
+            "sha256": "45df59687d844efb3fbbf1c386481441d240aacaddf4fa9ac4e22e9a156d8335",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0019-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "excelsior",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "knvb-beker",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "kb-2627-0005",
+                "home": "willem-ii",
+                "inputs": {
+                    "elo_away": 1329.5,
+                    "elo_home": 1202.7,
+                    "lambda_away": 1.799148,
+                    "lambda_home": 1.199158,
+                    "last_result_used": "2026-11-29",
+                    "p_dc": [
+                        0.247205,
+                        0.245302,
+                        0.507493
+                    ],
+                    "p_elo": [
+                        0.276726,
+                        0.280144,
+                        0.44313
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.256068,
+                        0.256699,
+                        0.487233
+                    ],
+                    "retained_mass": 0.999999999893,
+                    "rho": -0.064324,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T19:08:56Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5931,
+                    "draw_risk": false,
+                    "over_2_5": 0.5718,
+                    "p": [
+                        0.2561,
+                        0.2567,
+                        0.4872
+                    ],
+                    "p_display": [
+                        25.6,
+                        25.7,
+                        48.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1198,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0929,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0795,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0775,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0668,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.24,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Willem II are 18th with 4 points and a 13-43 goal record, including 0 wins and 4 losses in 6 league home games, while Excelsior are 10th and just beat Feyenoord away.",
+                                "No absences are listed for either side, but that comes from limited data and does not confirm everyone is fit, so both adjustments stay at 1.0.",
+                                "KNVB Beker ties have ended in an away win 44% of the time after 90 minutes since 2021-22, and 18% reached extra time or penalties this season, so a draw is a real chance."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.24,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "form",
+                                "base_rate",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Willem II are winless at home in the league this season (0W 2D 4L, 5-17 goals) and have lost 10 of 14 Eredivisie games, while Excelsior have won 3 of 7 away league matches and just won at Feyenoord.",
+                                "KNVB Beker ties this season have produced 82% away wins after 90 minutes, and the longer-term cup rate is 44% away wins, so a cup upset by the lower-division side is less likely than league position alone suggests.",
+                                "No absences are listed for either side, so both can field their regular line-ups; the gap in the match is driven by form and league level rather than missing players."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.53,
+                                "draw": 0.22,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Winless in 14 Eredivisie matches and conceding 17 goals across six home games, Willem II face a tough task against an Excelsior side that has won three of seven league away fixtures and arrives on a two-game winning streak.",
+                                "Seated bottom of the Eredivisie with just four points and facing Feyenoord in four days, Willem II have much greater league survival concerns than tenth-placed Excelsior in this Second Round cup tie.",
+                                "No absences are listed for either club in this cup competition, so no squad adjustments are applied rather than guessing at potential cup rotation."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.56,
+                                "draw": 0.24,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Excelsior arrive on consecutive league wins, including 3-2 at Feyenoord, while Willem II have won only their cup tie in their last ten matches.",
+                                "Willem II's four points from 14 league matches leave them under severe relegation pressure, whereas Excelsior are six points better off in mid-table.",
+                                "The longer KNVB Beker sample has produced away wins in 44% of ties after 90 minutes, slightly more often than home wins (39%)."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.25,
+                                "home": 0.21
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Willem II are 18th with 4 points and no league wins, so this is a relegation side hosting 10th-placed Excelsior (17 points), not an even cup meeting.",
+                                "Willem II have failed to win any of six home league games and scored only five there, while Excelsior have taken points in five of seven away games, which points to an away edge over 90 minutes.",
+                                "In 190 covered KNVB Beker ties from 2021-22 to last season, away wins (44%) outnumbered home wins (39%) after 90 minutes, with draws at 16%; this season’s 11-match sample is too small to trust."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.2537,
+                        0.2531,
+                        0.4932
+                    ],
+                    "p_adj": [
+                        0.256068,
+                        0.256699,
+                        0.487233
+                    ],
+                    "p_llm": [
+                        0.244237,
+                        0.238823,
+                        0.516939
+                    ],
+                    "p_shadow": [
+                        0.253731,
+                        0.253093,
+                        0.493177
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "willem-ii-vs-excelsior-2026-12-01"
+            },
+            "sha256": "5f465d87abc20415940c96f9428f7e2ec7ab8560686be9d259aad1852f61d318",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/kb-2627-0005-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "peterborough-united",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0073",
+                "home": "leyton-orient",
+                "inputs": {
+                    "elo_away": 1103.5,
+                    "elo_home": 1190,
+                    "lambda_away": 1.202485,
+                    "lambda_home": 1.780711,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T19:05:59Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.507595,
+                        0.236463,
+                        0.255942
+                    ],
+                    "p_elo": [
+                        0.511474,
+                        0.268421,
+                        0.220105
+                    ],
+                    "p_market": [
+                        0.451106,
+                        0.24636,
+                        0.302534
+                    ],
+                    "p_stat": [
+                        0.514833,
+                        0.250001,
+                        0.235166
+                    ],
+                    "retained_mass": 0.999999999908,
+                    "rho": -0.016404,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T19:08:56Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5863,
+                    "draw_risk": false,
+                    "over_2_5": 0.5691,
+                    "p": [
+                        0.5148,
+                        0.25,
+                        0.2352
+                    ],
+                    "p_display": [
+                        51.5,
+                        25,
+                        23.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1165,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0979,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0896,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0814,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0614,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Peterborough are 22nd, 1 point from safety, so they need points, but Orient at 11th are 10 points clear of the drop and 4 off the play-offs.",
+                                "Orient have won their last two league games 4-1 and 2-1, while Peterborough have lost 8 of 15 and scored only 8 goals in 8 away league games.",
+                                "No absences are listed for either side, but one source could not be read for each team, so team news is incomplete and both adjustments stay at 1.0."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.26,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Peterborough are in the relegation zone, one point from safety, so they need a result, but Leyton Orient are only four points off the play-off places and have more to gain from pushing for a home win.",
+                                "Leyton Orient have won three of their last four league games, scoring 11 goals in that run, while Peterborough have lost four of their last five in all competitions.",
+                                "No confirmed absences are listed for either side, though one source for each club could not be read, so team news is incomplete rather than clearly clean."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides have clear early-season incentives, with Peterborough United in the relegation zone just one point from safety and Leyton Orient four points off the play-off places.",
+                                "Leyton Orient enter with three consecutive league victories and a +9 goal difference, giving them a clear edge over a Peterborough side that has lost six of their last seven games in all competitions.",
+                                "No absences are listed for either club as one source could not be read, so no adjustments are made for missing players."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.26,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Peterborough are one point from safety in the relegation zone, increasing the value of a result, while Orient are four points off the play-offs.",
+                                "Orient have won their last two league matches and scored six goals, whereas Peterborough lost their latest match after a mixed run.",
+                                "No absences are listed for either side, but one team-news source could not be read or matched for each club."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.26,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Peterborough are 22nd and only 1 point from safety, so they need the points more than 11th-placed Orient, who are 4 off the play-offs and 10 clear of the drop.",
+                                "Orient have just won both of their last two league matches, including 2-1 away at Stockport, while Peterborough lost their last league game 1-2 at home to Cambridge.",
+                                "No absences are listed for either side, but one source could not be read or matched for each club, so fitness is not treated as confirmed."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5155,
+                        0.252,
+                        0.2325
+                    ],
+                    "p_adj": [
+                        0.514833,
+                        0.250001,
+                        0.235166
+                    ],
+                    "p_llm": [
+                        0.518061,
+                        0.26,
+                        0.221939
+                    ],
+                    "p_shadow": [
+                        0.515526,
+                        0.251994,
+                        0.232481
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "leyton-orient-vs-peterborough-united-2026-12-01"
+            },
+            "sha256": "147547bded18efa7656c1a35bac0264513d8fd6cd9e62095dc29f95d7d565867",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0073-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "levante",
                 "batch_id": "2026-11-27T2206Z-model-predict",
                 "competition": "copa-del-rey",
@@ -107,7 +1017,7 @@
                 "slug": "antequera-cf-vs-levante-2026-12-01"
             },
             "sha256": "a7dc26890979f4d4322ae7e9a72baf493cc428d2a34f6ad987d46dd9db8e8177",
-            "commit": "pending",
+            "commit": "558d84b9eb9d538c424865dd9339f2fdb123945b",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0007-r1.json",
             "status": "pending",
             "result": null
@@ -214,7 +1124,7 @@
                 "slug": "reus-fc-reddis-vs-racing-santander-2026-12-01"
             },
             "sha256": "d59f6dcb7fb7b4987a48a2819ef384d6701995f4a7f8e844aed6dcdce608c216",
-            "commit": "pending",
+            "commit": "558d84b9eb9d538c424865dd9339f2fdb123945b",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0025-r1.json",
             "status": "pending",
             "result": null
@@ -321,7 +1231,7 @@
                 "slug": "rkc-waalwijk-vs-sc-cambuur-2026-12-01"
             },
             "sha256": "f9fd85e0c94bc7b75769465b68ab7b7b2f3f80d916534e17305686350b500b55",
-            "commit": "pending",
+            "commit": "558d84b9eb9d538c424865dd9339f2fdb123945b",
             "file": "https://thetouchlineatlas.com/ledger/kb-2627-0001-r1.json",
             "status": "pending",
             "result": null
