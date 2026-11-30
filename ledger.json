@@ -7,6 +7,4193 @@
     "records": [
         {
             "record": {
+                "away": "genoa",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "coppa-italia",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "ci-2627-0001",
+                "home": "inter-milan",
+                "inputs": {
+                    "elo_away": 1386.6,
+                    "elo_home": 1778.5,
+                    "lambda_away": 0.810512,
+                    "lambda_home": 2.314242,
+                    "last_result_used": "2026-11-29",
+                    "p_dc": [
+                        0.710035,
+                        0.176665,
+                        0.1133
+                    ],
+                    "p_elo": [
+                        0.764289,
+                        0.173892,
+                        0.061819
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.765098,
+                        0.162034,
+                        0.072868
+                    ],
+                    "retained_mass": 0.999999999936,
+                    "rho": -0.015484,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4937,
+                    "draw_risk": false,
+                    "over_2_5": 0.6154,
+                    "p": [
+                        0.7651,
+                        0.162,
+                        0.0729
+                    ],
+                    "p_display": [
+                        76.5,
+                        16.2,
+                        7.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1268,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1082,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1028,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0978,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0793,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.19,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Inter beat Genoa 4-0 at home three days earlier in Serie A, and this rematch is at the same San Siro ground.",
+                                "Both sides have 3 days rest, but Inter play more often (3 matches in 14 days against 2) and have Frosinone next, so some rotation is possible. No absences are listed for either side, and the team news has no second source.",
+                                "Coppa Italia home sides win about 60-68% after 90 minutes, and Inter's 7 home wins from 7 in Serie A (23-7) put them above that."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "form",
+                                "head_to_head",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Internazionale have won all seven Serie A home games this season, scoring 23 goals, and beat Genoa 4-0 at home just three days ago, so a repeat comfortable home win is the most likely outcome.",
+                                "Internazionale beat Genoa 4-0 in their most recent meeting on 2026-11-28, underlining the gap between the sides.",
+                                "Coppa Italia ties involving at least one covered club have ended in a home win 68% of the time this season, supporting a strong home lean."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "These two sides met at San Siro just three days ago, with Internazionale winning 4-0 to underline a massive gap in quality.",
+                                "Internazionale have won all seven of their home league games while scoring 23 goals, making another comfortable home victory the most likely outcome.",
+                                "No absences are listed for either club in this Coppa Italia Round of 16 tie, though empty lists do not guarantee full fitness."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Inter beat Genoa 4-0 at San Siro three days ago and have won all seven Serie A home matches, scoring 23 goals.",
+                                "Both sides have had three rest days, but Inter's extra European commitments make this their fourth match in 15 days.",
+                                "Coppa Italia ties this season have produced home wins in 68% of matches after 90 minutes."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.09,
+                                "draw": 0.17,
+                                "home": 0.74
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "This is a rematch three days after Internazionale beat Genoa 4-0 on 28 November, so the gap shown in that meeting still frames the cup tie.",
+                                "Both sides have only 3 rest days, and Internazionale have a Serie A match four days later after three games in 14 days, which can take the edge off a full-strength cup performance.",
+                                "Internazionale have won all 7 home league games, scoring 23, while Genoa have 4 away league losses and only 5 away goals, pointing to another home win inside 90 minutes."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.7567,
+                        0.1656,
+                        0.0777
+                    ],
+                    "p_adj": [
+                        0.765098,
+                        0.162034,
+                        0.072868
+                    ],
+                    "p_llm": [
+                        0.720194,
+                        0.179965,
+                        0.099841
+                    ],
+                    "p_shadow": [
+                        0.756674,
+                        0.165641,
+                        0.077685
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "inter-milan-vs-genoa-2026-12-01"
+            },
+            "sha256": "5d4aa8052c24507aa4f006c266352001d52cf30207ddbfa9aafedfb3cf460e72",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ci-2627-0001-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "real-betis",
+                "batch_id": "2026-11-28T1508Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T15:08:16Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0010",
+                "home": "cd-extremadura",
+                "inputs": {
+                    "elo_away": 1555.1,
+                    "elo_home": 858.6,
+                    "lambda_away": 2.467034,
+                    "lambda_home": 0.226123,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "cd-extremadura",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.022218,
+                        0.111018,
+                        0.866764
+                    ],
+                    "p_elo": [
+                        0.022218,
+                        0.111018,
+                        0.866764
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.022218,
+                        0.111018,
+                        0.866764
+                    ],
+                    "retained_mass": 0.999999999826,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "cd-extremadura"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.1852,
+                    "draw_risk": false,
+                    "over_2_5": 0.5047,
+                    "p": [
+                        0.0222,
+                        0.111,
+                        0.8668
+                    ],
+                    "p_display": [
+                        2.2,
+                        11.1,
+                        86.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.2059,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1693,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.1669,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1044,
+                            "score": "0-4"
+                        },
+                        {
+                            "p": 0.0677,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "cd-extremadura-vs-real-betis-2026-12-01"
+            },
+            "sha256": "30d923f6f2adf5161306e6a7b85722361dc0cacc6ba4f4ed273289a7310da1a4",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0010-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "rayo-vallecano",
+                "batch_id": "2026-11-28T1508Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T15:08:16Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0011",
+                "home": "ce-europa",
+                "inputs": {
+                    "elo_away": 1434.7,
+                    "elo_home": 858.6,
+                    "lambda_away": 2.209821,
+                    "lambda_home": 0.321821,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "ce-europa",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.041595,
+                        0.146973,
+                        0.811432
+                    ],
+                    "p_elo": [
+                        0.041595,
+                        0.146973,
+                        0.811432
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.041595,
+                        0.146973,
+                        0.811432
+                    ],
+                    "retained_mass": 0.999999999749,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "ce-europa"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.245,
+                    "draw_risk": false,
+                    "over_2_5": 0.4643,
+                    "p": [
+                        0.0416,
+                        0.147,
+                        0.8114
+                    ],
+                    "p_display": [
+                        4.2,
+                        14.7,
+                        81.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1942,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1757,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.143,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0795,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.079,
+                            "score": "0-4"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "ce-europa-vs-rayo-vallecano-2026-12-01"
+            },
+            "sha256": "529852f96cf9a3ba3a1f05e0c4c97c7ce0650fe62abc00f3db1c2718c5ad121b",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0011-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "elche",
+                "batch_id": "2026-11-28T2008Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T20:08:07Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0014",
+                "home": "fc-cartagena",
+                "inputs": {
+                    "elo_away": 1335.6,
+                    "elo_home": 858.6,
+                    "lambda_away": 2.003546,
+                    "lambda_home": 0.426239,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "fc-cartagena",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.0681,
+                        0.180917,
+                        0.750983
+                    ],
+                    "p_elo": [
+                        0.0681,
+                        0.180917,
+                        0.750983
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.0681,
+                        0.180917,
+                        0.750983
+                    ],
+                    "retained_mass": 0.999999999942,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "fc-cartagena"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3002,
+                    "draw_risk": false,
+                    "over_2_5": 0.4381,
+                    "p": [
+                        0.0681,
+                        0.1809,
+                        0.751
+                    ],
+                    "p_display": [
+                        6.8,
+                        18.1,
+                        75.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1767,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1764,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.118,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.088,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0753,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "fc-cartagena-vs-elche-2026-12-01"
+            },
+            "sha256": "c9644488ac91e0c016e11b8a5e320b5bf6d50d46646601cee1198d95a027a3b8",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0014-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "alaves",
+                "batch_id": "2026-11-28T2205Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T22:05:50Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0015",
+                "home": "gimnastica-torrelavega",
+                "inputs": {
+                    "elo_away": 1414.2,
+                    "elo_home": 858.6,
+                    "lambda_away": 2.166804,
+                    "lambda_home": 0.341394,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "gimnastica-torrelavega",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.046156,
+                        0.153737,
+                        0.800107
+                    ],
+                    "p_elo": [
+                        0.046156,
+                        0.153737,
+                        0.800107
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.046156,
+                        0.153737,
+                        0.800107
+                    ],
+                    "retained_mass": 0.999999999813,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "gimnastica-torrelavega"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.2561,
+                    "draw_risk": false,
+                    "over_2_5": 0.4583,
+                    "p": [
+                        0.0462,
+                        0.1537,
+                        0.8001
+                    ],
+                    "p_display": [
+                        4.6,
+                        15.4,
+                        80
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1911,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1764,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.138,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0814,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0748,
+                            "score": "0-4"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "gimnastica-torrelavega-vs-alaves-2026-12-01"
+            },
+            "sha256": "cd4011846d4d534c5178441cc700432d2edd6d42f661943d8d92c844cb8db28e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0015-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "athletic-club",
+                "batch_id": "2026-11-28T1812Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T18:12:29Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0018",
+                "home": "numancia",
+                "inputs": {
+                    "elo_away": 1482.3,
+                    "elo_home": 858.6,
+                    "lambda_away": 2.310477,
+                    "lambda_home": 0.280226,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "numancia",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.032561,
+                        0.131951,
+                        0.835488
+                    ],
+                    "p_elo": [
+                        0.032561,
+                        0.131951,
+                        0.835488
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.032561,
+                        0.131951,
+                        0.835488
+                    ],
+                    "retained_mass": 0.999999999938,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "numancia"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.2201,
+                    "draw_risk": false,
+                    "over_2_5": 0.4792,
+                    "p": [
+                        0.0326,
+                        0.1319,
+                        0.8355
+                    ],
+                    "p_display": [
+                        3.3,
+                        13.2,
+                        83.5
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.2001,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1732,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1541,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.089,
+                            "score": "0-4"
+                        },
+                        {
+                            "p": 0.0749,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "numancia-vs-athletic-club-2026-12-01"
+            },
+            "sha256": "656762e105205265cae36b8dcda7e24fc768a492dee822baca3718510847fb65",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0018-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "hertha-berlin",
+                "batch_id": "2026-11-28T1705Z-model-predict",
+                "competition": "dfb-pokal",
+                "cutoff_utc": "2026-11-28T17:05:56Z",
+                "data_status": "limited_context",
+                "fixture_id": "dp-2627-0003",
+                "home": "bayern-munich",
+                "inputs": {
+                    "elo_away": 1401.4,
+                    "elo_home": 1842.2,
+                    "lambda_away": 0.310754,
+                    "lambda_home": 2.113205,
+                    "last_result_used": "2026-11-28",
+                    "p_dc": [
+                        0.799531,
+                        0.157008,
+                        0.043461
+                    ],
+                    "p_elo": [
+                        0.874739,
+                        0.105412,
+                        0.019848
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.799531,
+                        0.157008,
+                        0.043461
+                    ],
+                    "retained_mass": 0.999999999871,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.3,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.2348,
+                    "draw_risk": false,
+                    "over_2_5": 0.4365,
+                    "p": [
+                        0.7995,
+                        0.157,
+                        0.0435
+                    ],
+                    "p_display": [
+                        80,
+                        15.7,
+                        4.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1978,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1872,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1393,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0886,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0736,
+                            "score": "4-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.09,
+                                "draw": 0.13,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "form",
+                                "base_rate",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Bayern have drawn three of their last five league and European games, but Hertha's 12 wins in 13 came in the 2. Bundesliga, a level below, so the gap in class still decides this tie.",
+                                "Away wins are common in this season's Pokal at 65%, but those ties mostly involve weaker hosts, and Bayern at home (21-5 goals in 5 league games) is a clear exception.",
+                                "Both sides have 3 days of rest and Bayern play Paderborn 3 days later, so some rotation is possible. No absences are listed for either side, and the team news covers only one source."
+                            ],
+                            "score": "3-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.16,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "DFB-Pokal ties involving covered clubs have produced far more away wins than home wins this season (65% away, 21% home), but that pattern is heavily influenced by lower-league hosts; here the second-tier side is away at the Bundesliga leade",
+                                "Bayern are unbeaten in the Bundesliga and have scored 30 goals in 11 league games, while Hertha's unbeaten 2. Bundesliga run has come against mostly second-tier opposition, so the gap in level should show at the Allianz Arena.",
+                                "As a knockout tie, Hertha have little to lose and Bayern need to avoid a shock exit, but Bayern's squad depth and home strength make a routine home win the most likely outcome."
+                            ],
+                            "score": "3-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.08,
+                                "draw": 0.14,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "As a single-leg DFB-Pokal Round of 16 tie between second-placed Bundesliga side Bayern Munich and 2. Bundesliga leaders Hertha Berlin, the division gap heavily favours the top-flight hosts over 90 minutes.",
+                                "Bayern Munich are winless in their last three matches across all competitions, whereas Hertha Berlin arrive on a six-match winning run, which could keep this cup tie closer than usual.",
+                                "No absences are listed for either club in this cup competition, so no squad adjustments are applied rather than guessing at potential rotation or injuries."
+                            ],
+                            "score": "3-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.18,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Hertha's 12 wins from 13 league matches and 18-5 away record make them more competitive than a typical lower-division cup visitor, but Bayern remain unbeaten and have scored 21 home league goals in five games.",
+                                "Both sides have had three rest days, though Bayern's European schedule has meant three matches in the past 14 days versus Hertha's two.",
+                                "The long-term DFB-Pokal sample has produced more away wins than home wins after 90 minutes, but Bayern's Bundesliga level and Allianz Arena advantage outweigh that broad cup pattern here."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.14,
+                                "draw": 0.18,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is not a typical covered cup tie: Bundesliga side Bayern host 2. Bundesliga leaders, so this season's 65% away-win rate, driven by lower-league hosts, does not apply and a home win is the base case.",
+                                "Bayern have played 3 matches in 14 days and face SC Paderborn in the Bundesliga only 3 days later, which can slightly blunt their intensity compared with Hertha's lighter recent load.",
+                                "No absences are listed for either side, and empty lists do not confirm full fitness, so expected goals are left unadjusted rather than guessed."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.7898,
+                        0.1578,
+                        0.0524
+                    ],
+                    "p_adj": [
+                        0.799532,
+                        0.157008,
+                        0.043461
+                    ],
+                    "p_llm": [
+                        0.734342,
+                        0.157406,
+                        0.108252
+                    ],
+                    "p_shadow": [
+                        0.789761,
+                        0.15783,
+                        0.05241
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "bayern-munich-vs-hertha-berlin-2026-12-01"
+            },
+            "sha256": "7882a2ad47118d9b09702c6f1bf6643ab15ddcf420d83dd01527e13f6b8909ed",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dp-2627-0003-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sv-darmstadt-98",
+                "batch_id": "2026-11-27T2206Z-model-predict",
+                "competition": "dfb-pokal",
+                "cutoff_utc": "2026-11-27T22:06:13Z",
+                "data_status": "limited_context",
+                "fixture_id": "dp-2627-0004",
+                "home": "borussia-monchengladbach",
+                "inputs": {
+                    "elo_away": 1242.9,
+                    "elo_home": 1385.2,
+                    "lambda_away": 0.580411,
+                    "lambda_home": 1.634208,
+                    "last_result_used": "2026-11-27",
+                    "p_dc": [
+                        0.631214,
+                        0.240076,
+                        0.12871
+                    ],
+                    "p_elo": [
+                        0.708645,
+                        0.201675,
+                        0.08968
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.631214,
+                        0.240076,
+                        0.12871
+                    ],
+                    "retained_mass": 0.999999999737,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.3,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3544,
+                    "draw_risk": false,
+                    "over_2_5": 0.3812,
+                    "p": [
+                        0.6312,
+                        0.2401,
+                        0.1287
+                    ],
+                    "p_display": [
+                        63.1,
+                        24,
+                        12.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1784,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1458,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1092,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1036,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0846,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.22,
+                                "home": 0.57
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Gladbach are 18th in the Bundesliga with 5 points, but Darmstadt have lost all 6 away league games (1-17 goals), so the top-flight side's class should still tell at home.",
+                                "Gladbach have a cup run as a way out of a poor league season, while 15th-placed Darmstadt have little to lose, which keeps the underdog dangerous in a one-off tie.",
+                                "No absences are listed for either side, but empty lists do not guarantee full fitness, so no adjustment is made."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.22,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Neither side has any listed absences, so no adjustment is made for missing regular starters.",
+                                "Gladbach have won their last two cup/league home-adjacent fixtures against lower-league opposition (3-2 at Stuttgart, 2-0 v Karlsruhe in the cup), while Darmstadt have lost all six away league games this season, scoring once and conceding 1",
+                                "DFB-Pokal ties involving a covered club have trended heavily toward away wins this season (65%), but Gladbach's Bundesliga status and home cup win over Karlsruhe support a home-leaning forecast."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Although Borussia Mönchengladbach sit bottom of the Bundesliga without a home league win, they hold a top-flight quality advantage over a second-tier Darmstadt side that has lost all six away league games by a combined 1-17.",
+                                "Both clubs face domestic relegation battles—Gladbach 18th in the Bundesliga and Darmstadt 15th in the 2. Bundesliga—which makes this Round of 16 cup tie a crucial chance to build momentum before tough upcoming league fixtures.",
+                                "No confirmed absences are listed for either club in this cup tie, so no adjustments are made to expected goals."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.25,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Darmstadt's six away league defeats, with only one goal scored and 17 conceded, temper their chance despite Gladbach's poor home run.",
+                                "As a Round of 16 knockout tie, both struggling league sides have a direct route to a cup quarter-final, increasing the prospect of a cautious level game after 90 minutes.",
+                                "DFB-Pokal ties have produced draws after 90 minutes in 20% of comparable matches across the previous four seasons."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "What stands out is Darmstadt’s away record: 0 wins from 6 league trips and only 1 goal, so a 2. Bundesliga side that cannot score on the road is a poor bet to win at a Bundesliga ground even though Gladbach are themselves winless at home (0",
+                                "Gladbach are 18th in the Bundesliga on 5 points from 11, so this is a bottom side chasing a cup lift rather than a settled home favourite, which keeps a level 90 minutes more plausible than the division gap alone suggests.",
+                                "No absences are listed for either side, and empty lists do not confirm that everyone is fit, so expected goals are left unadjusted."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6129,
+                        0.2412,
+                        0.1459
+                    ],
+                    "p_adj": [
+                        0.631214,
+                        0.240076,
+                        0.12871
+                    ],
+                    "p_llm": [
+                        0.528202,
+                        0.23808,
+                        0.233718
+                    ],
+                    "p_shadow": [
+                        0.61291,
+                        0.241167,
+                        0.145923
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "borussia-monchengladbach-vs-sv-darmstadt-98-2026-12-01"
+            },
+            "sha256": "63f0ff6a3eeec3a490f79e4d0102a3bb3ca26dfece414c8b696140d46ee63eac",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dp-2627-0004-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "top-oss",
+                "batch_id": "2026-11-28T2008Z-model-predict",
+                "competition": "knvb-beker",
+                "cutoff_utc": "2026-11-28T20:08:07Z",
+                "data_status": "limited_context",
+                "fixture_id": "kb-2627-0006",
+                "home": "go-ahead-eagles",
+                "inputs": {
+                    "elo_away": 1162.3,
+                    "elo_home": 1412.5,
+                    "lambda_away": 0.568364,
+                    "lambda_home": 1.78335,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "top-oss",
+                        "kind": "known",
+                        "label": "Eerste Divisie"
+                    },
+                    "p_dc": [
+                        0.668751,
+                        0.219094,
+                        0.112155
+                    ],
+                    "p_elo": [
+                        0.668751,
+                        0.219094,
+                        0.112155
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.668751,
+                        0.219094,
+                        0.112155
+                    ],
+                    "retained_mass": 0.999999999906,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "top-oss"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3607,
+                    "draw_risk": false,
+                    "over_2_5": 0.4177,
+                    "p": [
+                        0.6688,
+                        0.219,
+                        0.1122
+                    ],
+                    "p_display": [
+                        66.9,
+                        21.9,
+                        11.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1698,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1514,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0965,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0952,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.09,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "go-ahead-eagles-vs-top-oss-2026-12-01"
+            },
+            "sha256": "2e464626209b3b67ca44e56186a3700aac17f9cbd9028ec98fb38cc600e46656",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/kb-2627-0006-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "wycombe-wanderers",
+                "batch_id": "2026-11-28T1705Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-28T17:05:56Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0074",
+                "home": "barnsley",
+                "inputs": {
+                    "elo_away": 1222.9,
+                    "elo_home": 1094.2,
+                    "lambda_away": 1.652064,
+                    "lambda_home": 1.536513,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.356397,
+                        0.237781,
+                        0.405821
+                    ],
+                    "p_elo": [
+                        0.288974,
+                        0.281762,
+                        0.429264
+                    ],
+                    "p_market": [
+                        0.346503,
+                        0.245524,
+                        0.407973
+                    ],
+                    "p_stat": [
+                        0.32139,
+                        0.257793,
+                        0.420816
+                    ],
+                    "retained_mass": 0.999999999958,
+                    "rho": -0.016451,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6408,
+                    "draw_risk": false,
+                    "over_2_5": 0.6114,
+                    "p": [
+                        0.3214,
+                        0.2578,
+                        0.4208
+                    ],
+                    "p_display": [
+                        32.1,
+                        25.8,
+                        42.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1153,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0896,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0725,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.072,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0688,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.29,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Barnsley have lost 8 of their last 10 games in all competitions and conceded 0-3 and 0-2 in the last two league away games, while Wycombe are unbeaten in 3 league games (2 draws, no losses since 21 November).",
+                                "Barnsley are 24th, 5 points from safety, so they need points badly, while Wycombe are 7 points clear of the drop and 7 off the play-offs with less urgency.",
+                                "Only one source lists no absences for either side, so this does not confirm full squads and no adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.3,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Barnsley are bottom, 5 points from safety, so they need a result badly, but that pressure has not translated into home form this season.",
+                                "Barnsley have lost 8 of their last 10 league matches and have only 1 home league win all season, while Wycombe are unbeaten in 4 of their last 5 league games.",
+                                "Wycombe won the most recent league meeting 1-0 at Oakwell in March 2026 and are unbeaten in the last three head-to-head league games."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.34,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Bottom-placed Barnsley urgently need points as they sit in the relegation zone five points from safety, whereas 15th-placed Wycombe are seven points clear of the drop.",
+                                "Barnsley have lost four straight league matches while Wycombe have drawn half of their 16 league games, shifting the balance away from a home win and toward a draw or away victory.",
+                                "One source lists no absences for either side yet, so no line-up adjustments are made rather than guessing at squad availability."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.3,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Barnsley are five points from safety and need a result, but their relegation pressure comes amid an 11-loss start to 16 league matches.",
+                                "Barnsley have lost four straight league matches without scoring in the last two, while Wycombe have drawn three of their past four league games.",
+                                "No absences are listed for either side, but the team-news information is from one source only and does not confirm full availability."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.32,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Barnsley are 24th and 5 points from safety with 30 games left, so they need the points more than Wycombe, who sit 7 points above the drop and 7 off the play-offs.",
+                                "Barnsley's league run is a long losing streak, including 0-3 and 0-2 in their last two, which makes a home win less likely than the league base rate despite Oakwell.",
+                                "One source lists no absences for either side, which does not confirm a fully available squad, so no expected-goals adjustment is applied."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3116,
+                        0.2679,
+                        0.4205
+                    ],
+                    "p_adj": [
+                        0.32139,
+                        0.257794,
+                        0.420816
+                    ],
+                    "p_llm": [
+                        0.273258,
+                        0.310466,
+                        0.416277
+                    ],
+                    "p_shadow": [
+                        0.311568,
+                        0.267937,
+                        0.420496
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "barnsley-vs-wycombe-wanderers-2026-12-01"
+            },
+            "sha256": "408c5ff61fb6def78cdfd343715dd8a32dd73adf12ff2ade59bdbe8a7b1d32df",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0074-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "luton-town",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0075",
+                "home": "blackpool",
+                "inputs": {
+                    "elo_away": 1225.9,
+                    "elo_home": 1148.3,
+                    "lambda_away": 1.509437,
+                    "lambda_home": 1.377082,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.3446,
+                        0.251618,
+                        0.403782
+                    ],
+                    "p_elo": [
+                        0.339226,
+                        0.285454,
+                        0.375321
+                    ],
+                    "p_market": [
+                        0.183371,
+                        0.207692,
+                        0.608937
+                    ],
+                    "p_stat": [
+                        0.342304,
+                        0.266648,
+                        0.391048
+                    ],
+                    "retained_mass": 0.999999999885,
+                    "rho": -0.016404,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5881,
+                    "draw_risk": false,
+                    "over_2_5": 0.5459,
+                    "p": [
+                        0.3423,
+                        0.2667,
+                        0.391
+                    ],
+                    "p_display": [
+                        34.2,
+                        26.7,
+                        39.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1249,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0847,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0797,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0793,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0744,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.27,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Luton are 4th, 4 points off automatic promotion, while Blackpool sit 20th, only 1 point above the relegation zone, so both need the points.",
+                                "Luton are unbeaten in their last 9 games in all competitions, while Blackpool have won once in their last 7 league and cup games, drawing their last two at home and away.",
+                                "Only one source lists no absences for either side, so team news is unconfirmed and no adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.3,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Luton are 4 points off automatic promotion and only 2 points clear of 7th, so they need the points more than Blackpool, who sit 1 point above the relegation zone.",
+                                "Luton are unbeaten in their last 8 matches in all competitions, while Blackpool have won only 1 of their last 6 league games.",
+                                "No absences are listed for either side, but the fact sheet notes this is based on one source and does not confirm fully available squads."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.29,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams have urgent league incentives after 16 games, with Blackpool sitting just one point above the relegation zone while Luton Town are four points off the automatic promotion spots.",
+                                "Luton Town arrive on a nine-match unbeaten run across all competitions, giving them a clear edge over a Blackpool side that is winless in their last five league games.",
+                                "Only one source provides team news for this match and lists no absences for either side yet, so squad availability is not fully confirmed."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.28,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Blackpool are only one point above relegation while Luton are four points off automatic promotion, giving both sides strong but contrasting points pressure.",
+                                "Luton are unbeaten in nine matches in all competitions, whereas Blackpool have taken two points from their last three league games.",
+                                "No absences are listed for either side, but each team-news list comes from one source only and does not confirm full availability."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.3,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Blackpool are only 1 point above the relegation places, while Luton sit in the play-off spots, 4 points off automatic promotion, so both need points but Luton arrive as the far stronger side.",
+                                "Luton have won most of their recent matches and taken 4 of 8 away games, whereas Blackpool’s league run is mostly losses and draws, which points to an away win rather than a home upset.",
+                                "One source lists no absences for either side and does not confirm full squads, so team news does not shift expected goals."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3253,
+                        0.2715,
+                        0.4032
+                    ],
+                    "p_adj": [
+                        0.342304,
+                        0.266648,
+                        0.391048
+                    ],
+                    "p_llm": [
+                        0.261894,
+                        0.288105,
+                        0.450001
+                    ],
+                    "p_shadow": [
+                        0.325285,
+                        0.2715,
+                        0.403215
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "blackpool-vs-luton-town-2026-12-01"
+            },
+            "sha256": "5fc3988168f7564854e08df80269f7452825197e5770ba2cc75f716a32adf8dd",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0075-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "milton-keynes-dons",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0076",
+                "home": "bradford-city",
+                "inputs": {
+                    "elo_away": 1085.5,
+                    "elo_home": 1185.9,
+                    "lambda_away": 1.016782,
+                    "lambda_home": 1.411635,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.458516,
+                        0.272236,
+                        0.269249
+                    ],
+                    "p_elo": [
+                        0.525915,
+                        0.265173,
+                        0.208912
+                    ],
+                    "p_market": [
+                        0.454778,
+                        0.26318,
+                        0.282042
+                    ],
+                    "p_stat": [
+                        0.496822,
+                        0.267663,
+                        0.235516
+                    ],
+                    "retained_mass": 0.999999999964,
+                    "rho": -0.016404,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4828,
+                    "draw_risk": false,
+                    "over_2_5": 0.4405,
+                    "p": [
+                        0.4968,
+                        0.2677,
+                        0.2355
+                    ],
+                    "p_display": [
+                        49.7,
+                        26.8,
+                        23.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1326,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1265,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0968,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0952,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0887,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.29,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Bradford sit 6th, only 1 point clear of 7th, while MK Dons are 4 points off the play-off places, so the hosts need the points slightly more.",
+                                "Only one source lists no absences for either side, which does not confirm full squads, so no team-news adjustment is made.",
+                                "MK Dons have drawn 4 of 7 away league games and Bradford are unbeaten in their last four league games, which points to a tight match."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.31,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Bradford are 6th and only 1 point clear of 7th, so they need the points to protect a promotion play-off place, while MK Dons are 4 points outside the top six and also chasing.",
+                                "Bradford have won 3 of their last 4 league games and are strong at Valley Parade, while MK Dons have drawn their last two and have only 1 away win all season.",
+                                "Bradford are unbeaten in the last four league meetings, winning three of them, including a 2-0 home win in the most recent Valley Parade clash."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.32,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Bradford City sit sixth with only a one-point cushion inside the play-off places, while Milton Keynes Dons can close their four-point gap to sixth with an away victory.",
+                                "Only one source has reported on team news so far with no absences listed for either club, which leaves squad availability unconfirmed.",
+                                "Milton Keynes Dons are unbeaten in their last eight matches across all competitions and have drawn four of their seven away league fixtures, making a close contest likely against a strong home side."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.3,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Bradford are only one point above seventh and need a home result to protect their play-off position, while MK Dons are four points outside the top six.",
+                                "Bradford have taken eight points from their last four league matches and conceded only four goals, supporting a narrow home edge.",
+                                "No absences are listed for either side, but each squad-status list comes from one source only and does not confirm full availability."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.34,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Milton Keynes Dons have only one away league win in seven, with four draws, so their attack is much less productive on the road than their 29 league goals suggest against Bradford's 17-12 defence.",
+                                "Bradford are in the play-off places and only one point clear of 7th, so they need the points more than MK Dons, who are four off the play-offs and ten above relegation.",
+                                "Both sides have an FA Cup tie three days later, and Bradford have already played three matches in the previous 14 days, which trims the case for an open game."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4826,
+                        0.2764,
+                        0.241
+                    ],
+                    "p_adj": [
+                        0.496822,
+                        0.267663,
+                        0.235516
+                    ],
+                    "p_llm": [
+                        0.426239,
+                        0.311796,
+                        0.261965
+                    ],
+                    "p_shadow": [
+                        0.482614,
+                        0.27641,
+                        0.240976
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "bradford-city-vs-milton-keynes-dons-2026-12-01"
+            },
+            "sha256": "48c385ba853ad720dbc045acdfc68d3aa292ee0f7f694afc27580084b34d46f9",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0076-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "wigan-athletic",
+                "batch_id": "2026-11-28T1705Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-28T17:05:56Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0077",
+                "home": "burton-albion",
+                "inputs": {
+                    "elo_away": 1125.5,
+                    "elo_home": 1118,
+                    "lambda_away": 1.028864,
+                    "lambda_home": 1.184267,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.392217,
+                        0.293512,
+                        0.314271
+                    ],
+                    "p_elo": [
+                        0.411971,
+                        0.283404,
+                        0.304625
+                    ],
+                    "p_market": [
+                        0.320904,
+                        0.272059,
+                        0.407038
+                    ],
+                    "p_stat": [
+                        0.403878,
+                        0.287324,
+                        0.308797
+                    ],
+                    "retained_mass": 0.999999999953,
+                    "rho": -0.016451,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4466,
+                    "draw_risk": false,
+                    "over_2_5": 0.3829,
+                    "p": [
+                        0.4039,
+                        0.2873,
+                        0.3088
+                    ],
+                    "p_display": [
+                        40.4,
+                        28.7,
+                        30.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1326,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1311,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1092,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1084,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0813,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.29,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wigan are only 5 points above the relegation zone and Burton 7, so both need points and a cautious, tight game is likely.",
+                                "Wigan are unbeaten in their last five (4W 1D in that run) while Burton have won only one of their last five league games, which narrows the gap that Burton's home advantage would normally create.",
+                                "Only one source lists no absences for either side, which does not confirm full squads, so no team news adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.3,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Wigan arrive in much better form, unbeaten in their last five league games with three wins, while Burton have lost four of their last six league matches, including a 6-2 defeat at MK Dons.",
+                                "Wigan are only five points above the relegation zone and need the points more urgently than Burton, who sit seven points clear of danger.",
+                                "Wigan have won the last two meetings, including a 2-0 win at the Pirelli Stadium last December."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.31,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "One source lists no absences for either Burton Albion or Wigan Athletic yet, so no team news adjustments are made rather than guessing at squad availability.",
+                                "Wigan enter on a seven-match unbeaten run across all competitions, offsetting their poor overall away league record of six losses in eight trips against a Burton side that draws half its home league games.",
+                                "With Wigan sitting 18th just five points above the relegation zone and two points behind 16th-placed Burton, the visitors have a slightly more urgent need for points to stay clear of the bottom four."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.31,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Wigan arrive unbeaten in six matches, but their one win and six defeats from eight league away games still make Burton's home edge meaningful.",
+                                "Wigan are only five points above the relegation zone, so the visitors have a sharper immediate need to avoid defeat.",
+                                "League One's 40% home-win rate this season supports a modest Burton preference at the Pirelli Stadium."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.36,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wigan sit only 5 points above the relegation places after 17 games, so an away point matters more here than in a routine mid-table fixture, while Burton are 7 clear.",
+                                "Burton have drawn 4 of 8 home league games (13-12), and Wigan have won only 1 of 8 away (6-13), so a tight score is more likely than either side’s recent wider results suggest.",
+                                "One source lists no absences for either side, which does not confirm a fully available squad, so expected goals are left unchanged."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4054,
+                        0.2925,
+                        0.3021
+                    ],
+                    "p_adj": [
+                        0.403878,
+                        0.287324,
+                        0.308798
+                    ],
+                    "p_llm": [
+                        0.41032,
+                        0.313631,
+                        0.276049
+                    ],
+                    "p_shadow": [
+                        0.405356,
+                        0.292546,
+                        0.302098
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "burton-albion-vs-wigan-athletic-2026-12-01"
+            },
+            "sha256": "ca67e61d15256d44ae7c44d1e9b92e00a39a240efd4140b40dddcda7718ad9a7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0077-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "leicester-city",
+                "batch_id": "2026-11-28T1705Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-28T17:05:56Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0078",
+                "home": "cambridge-united",
+                "inputs": {
+                    "elo_away": 1093,
+                    "elo_home": 1073.4,
+                    "lambda_away": 1.436505,
+                    "lambda_home": 1.211485,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.3162,
+                        0.263226,
+                        0.420574
+                    ],
+                    "p_elo": [
+                        0.399288,
+                        0.284337,
+                        0.316375
+                    ],
+                    "p_market": [
+                        0.270436,
+                        0.249243,
+                        0.48032
+                    ],
+                    "p_stat": [
+                        0.358156,
+                        0.273916,
+                        0.367927
+                    ],
+                    "retained_mass": 0.99999999995,
+                    "rho": -0.016451,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5406,
+                    "draw_risk": false,
+                    "over_2_5": 0.4891,
+                    "p": [
+                        0.3582,
+                        0.2739,
+                        0.3679
+                    ],
+                    "p_display": [
+                        35.8,
+                        27.4,
+                        36.8
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1303,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0949,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0872,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0845,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0774,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.27,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Leicester are 7th, only 1 point off the play-off places and 6 off automatic promotion, so they need the points slightly more than mid-table Cambridge, who sit 3 points off 6th.",
+                                "Leicester have lost once in their last 10 games in all competitions and are unbeaten away in the league in 7 of 8, while Cambridge have lost 3 of their last 5 league and cup games.",
+                                "Only one source lists no absences for either side, so no team-news adjustment is made and the multipliers stay at 1.0."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.31,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Leicester are 1 point off the play-off places and Cambridge 3 points off, so both have a clear incentive to push for a win, which should keep the match competitive.",
+                                "Cambridge have lost three of their last four league games, including two 0-3 home defeats, while Leicester have won three of their last four league matches.",
+                                "No absences are listed for either side, but the fact sheet notes this is based on one source and does not confirm full availability."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.3,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both clubs are competing closely for the play-off spots, with Leicester sitting one point outside the top six and Cambridge just three points behind, making this a direct contest for promotion contention.",
+                                "Leicester bring superior momentum as they are unbeaten in their last seven matches across all competitions and have lost only once in eight away league games, whereas Cambridge have lost three of their last five league fixtures.",
+                                "One source lists no absences for either squad yet, so no expected-goals adjustments can be made rather than guessing at team news."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.3,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Leicester are one point outside the play-off places, while Cambridge are three points adrift, giving both promotion-chasing sides a strong incentive to avoid defeat.",
+                                "Leicester arrive unbeaten in their last five matches and have conceded only three goals in that spell, supporting a slight away edge.",
+                                "Only one source lists no absences for either side, so full squad availability cannot be assumed and no team-news adjustment is applied."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.33,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Leicester sit one point outside the play-off places and Cambridge three, so this is a direct push for the top six rather than a mid-table meeting, with Leicester needing the points more immediately.",
+                                "Leicester have played three matches in 14 days and face an FA Cup tie in four days, a heavier load than Cambridge, who have two recent games and a week until an EFL Trophy match.",
+                                "Leicester have lost only once in eight away league games and are unbeaten in their last seven in all competitions, while Cambridge have won just three of eight at home and shipped three goals in two of their last four league matches."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3465,
+                        0.2797,
+                        0.3738
+                    ],
+                    "p_adj": [
+                        0.358156,
+                        0.273916,
+                        0.367928
+                    ],
+                    "p_llm": [
+                        0.301977,
+                        0.302072,
+                        0.395951
+                    ],
+                    "p_shadow": [
+                        0.346543,
+                        0.279654,
+                        0.373803
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "cambridge-united-vs-leicester-city-2026-12-01"
+            },
+            "sha256": "edfddbda7a50d4e2b42890ce23896692120410a9b9ae5baf49e96f5b8eaf0fc5",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0078-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "stevenage",
+                "batch_id": "2026-11-29T0014Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-29T00:14:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0079",
+                "home": "huddersfield-town",
+                "inputs": {
+                    "elo_away": 1200.5,
+                    "elo_home": 1240.2,
+                    "lambda_away": 0.912536,
+                    "lambda_home": 1.334342,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.462562,
+                        0.283611,
+                        0.253827
+                    ],
+                    "p_elo": [
+                        0.462143,
+                        0.2775,
+                        0.260357
+                    ],
+                    "p_market": [
+                        0.657284,
+                        0.20829,
+                        0.134425
+                    ],
+                    "p_stat": [
+                        0.465822,
+                        0.279046,
+                        0.255132
+                    ],
+                    "retained_mass": 0.999999999811,
+                    "rho": -0.016419,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4419,
+                    "draw_risk": false,
+                    "over_2_5": 0.3913,
+                    "p": [
+                        0.4658,
+                        0.2791,
+                        0.2551
+                    ],
+                    "p_display": [
+                        46.6,
+                        27.9,
+                        25.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1399,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1288,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1061,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0948,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0948,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.28,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Huddersfield are 2nd, level on points with the leaders and 2 clear of 3rd, so they need the points more than mid-table Stevenage, who sit 11 points off the top two.",
+                                "Huddersfield have 5 rest days against Stevenage's 3, and Stevenage have an FA Cup trip to Exeter in 4 days, which could affect their selection.",
+                                "Stevenage have drawn 0-0 in their last two league games, which points to a low-scoring game, but Huddersfield's 16-8 home goal record gives them the edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Huddersfield are level on points with the leaders and only 2 points clear of 3rd, so they need the win to protect an automatic promotion place.",
+                                "Huddersfield have won 4 of their last 5 league games, while Stevenage have drawn their last two 0-0 and scored only 18 goals in 15 league games.",
+                                "Huddersfield have won 3 of the last 4 league meetings, including both home games in that run."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.27,
+                                "home": 0.54
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Huddersfield Town are level on points with the league leaders and only two points ahead of third place, giving them strong motivation to hold onto their automatic promotion spot.",
+                                "Huddersfield have five rest days and seven days until an EFL Trophy match, whereas Stevenage have just three days of rest after playing three times in 14 days and face an FA Cup tie in four days.",
+                                "One source lists no absences for either squad yet, so no team news adjustments are applied rather than guessing."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.27,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Stevenage have only three rest days and an FA Cup trip four days later, while Huddersfield have had five days' rest and no match for another week.",
+                                "Huddersfield are level with the leaders and only two points clear of third, making home points important for protecting automatic promotion.",
+                                "Huddersfield have won five of their last seven matches excluding cup defeats, whereas Stevenage arrive after consecutive league draws without scoring."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.28,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Huddersfield are level with the leaders and only 2 points clear of 3rd, so a home win matters more for automatic promotion than it does for Stevenage, who are 6 points off the play-offs and 8 above relegation.",
+                                "Stevenage have had only 3 rest days and 3 matches in the last 14 days, with an FA Cup tie in 4 days, while Huddersfield have had 5 rest days and a lighter recent run.",
+                                "One source lists no absences for either side, which does not confirm that either squad is fully available."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4781,
+                        0.2785,
+                        0.2433
+                    ],
+                    "p_adj": [
+                        0.465822,
+                        0.279046,
+                        0.255132
+                    ],
+                    "p_llm": [
+                        0.52615,
+                        0.274185,
+                        0.199665
+                    ],
+                    "p_shadow": [
+                        0.47812,
+                        0.278541,
+                        0.243339
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "huddersfield-town-vs-stevenage-2026-12-01"
+            },
+            "sha256": "5474703ab5b6a020515a10bffcb7df98c486375cf94de537b9de425a27fbbd80",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0079-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "stockport-county",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0080",
+                "home": "mansfield-town",
+                "inputs": {
+                    "elo_away": 1295.5,
+                    "elo_home": 1187.2,
+                    "lambda_away": 1.404859,
+                    "lambda_home": 1.26818,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.336882,
+                        0.263015,
+                        0.400103
+                    ],
+                    "p_elo": [
+                        0.308621,
+                        0.28375,
+                        0.40763
+                    ],
+                    "p_market": [
+                        0.219313,
+                        0.238381,
+                        0.542307
+                    ],
+                    "p_stat": [
+                        0.32223,
+                        0.271849,
+                        0.405921
+                    ],
+                    "retained_mass": 0.999999999958,
+                    "rho": -0.016404,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5465,
+                    "draw_risk": false,
+                    "over_2_5": 0.4969,
+                    "p": [
+                        0.3222,
+                        0.2719,
+                        0.4059
+                    ],
+                    "p_display": [
+                        32.2,
+                        27.2,
+                        40.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1292,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0964,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0877,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0818,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0746,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Stockport lead League One on 32 points, level with 2nd, while Mansfield sit 12 points off the top two and 7 clear of the drop, so the visitors need the points more.",
+                                "Stockport's away record of 13 goals for and 5 against shows a stronger side than Mansfield, whose home goal difference is only +3 from 7 games.",
+                                "Only one source lists no absences for either side, which does not confirm full squads, so both adjustments stay at 1.0."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.3,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Stockport are top and only 2 points clear of 3rd, so they need the points to protect an automatic promotion place, while Mansfield are 7 points off the play-offs and 7 above the drop zone, giving the visitors a sharper incentive.",
+                                "The last four league meetings have been tight, with Mansfield winning the most recent two 2-1 and 1-0, so the hosts have shown they can trouble the leaders.",
+                                "Mansfield are unbeaten in 5 of their last 6 league games at home, while Stockport have lost 2 of their last 4 away league matches, suggesting the gap between the sides is smaller than the table implies."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Stockport County sit first in the table but are level on points with second place and only two points clear of third, giving them urgent pressure to win and stay in the automatic promotion spots compared to mid-table Mansfield Town.",
+                                "Stockport's strong away record of only five goals conceded in eight league trips gives them a clear edge against a Mansfield side winless in their last four league games.",
+                                "One source lists no absences for either club yet, so no team news adjustments are made rather than guessing at squad availability."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.29,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Stockport are level on points with second and only two clear of third, so the leaders have a strong incentive to protect their automatic-promotion position.",
+                                "Stockport's 4-2-2 away league record includes only five goals conceded in eight matches, which makes a Mansfield home win difficult despite the hosts' solid home record.",
+                                "One source lists no absences for either side, so there is no verified personnel adjustment to make."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.31,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Stockport are top, level with 2nd and only 2 points clear of 3rd, so they need the result more to protect automatic promotion than Mansfield, who are 7 off the play-offs and 7 above relegation.",
+                                "This is not a routine leaders' away win: Mansfield won two of the last three league meetings, including 1-2 at home to Stockport and 0-1 away.",
+                                "One source lists no absences for either side, which does not confirm a fully available squad, so neither side's expected goals are adjusted."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3194,
+                        0.2762,
+                        0.4044
+                    ],
+                    "p_adj": [
+                        0.32223,
+                        0.271849,
+                        0.405921
+                    ],
+                    "p_llm": [
+                        0.307961,
+                        0.29423,
+                        0.397808
+                    ],
+                    "p_shadow": [
+                        0.31939,
+                        0.276241,
+                        0.404368
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "mansfield-town-vs-stockport-county-2026-12-01"
+            },
+            "sha256": "8d823327111948ca6b428794b316816ec2f7e0297b883e4ed5056908a59bb6b2",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0080-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "afc-wimbledon",
+                "batch_id": "2026-11-29T0014Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-29T00:14:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0081",
+                "home": "notts-county",
+                "inputs": {
+                    "elo_away": 1060.8,
+                    "elo_home": 1057.6,
+                    "lambda_away": 0.812306,
+                    "lambda_home": 1.283767,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.473361,
+                        0.292908,
+                        0.233731
+                    ],
+                    "p_elo": [
+                        0.416642,
+                        0.283002,
+                        0.300356
+                    ],
+                    "p_market": [
+                        0.577358,
+                        0.242428,
+                        0.180214
+                    ],
+                    "p_stat": [
+                        0.448447,
+                        0.28752,
+                        0.264033
+                    ],
+                    "retained_mass": 0.999999999885,
+                    "rho": -0.016419,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4036,
+                    "draw_risk": false,
+                    "over_2_5": 0.3496,
+                    "p": [
+                        0.4484,
+                        0.2876,
+                        0.264
+                    ],
+                    "p_display": [
+                        44.8,
+                        28.8,
+                        26.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1475,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1279,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1228,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1104,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.096,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.29,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Notts County are only 2 points above the relegation zone while AFC Wimbledon are 6 clear, so the home side needs the points more.",
+                                "AFC Wimbledon have lost 6 of 8 away games and conceded 21 goals on the road, though they won 2-0 against Barnsley last time out.",
+                                "Only one source lists no absences for either side, so no team news adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.31,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Notts County have won three of their last five league games and are unbeaten in their last two, while AFC Wimbledon have lost six of their last eight league matches, including a 4-1 defeat at Leyton Orient.",
+                                "Notts County sit only two points above the relegation zone and need the points more urgently at home, while AFC Wimbledon are six points clear of danger.",
+                                "No absences are listed for either side, but the fact sheet notes this comes from one source and does not confirm full availability."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.29,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Notts County sit only two points above the relegation zone with two games in hand on AFC Wimbledon, giving the hosts an immediate need for points to pull clear of danger.",
+                                "AFC Wimbledon have lost six of their eight away league games while conceding 21 goals, giving Notts County's tighter defence (15 conceded in 14 games) a clear advantage at Meadow Lane.",
+                                "One source lists no absences for either side yet, so no team-news adjustments can be made without guessing."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wimbledon's 1-1-6 away league record, with 21 goals conceded in eight trips, gives Notts County a meaningful home opportunity despite their modest overall home record.",
+                                "Notts County are only two points above the relegation zone, making home points especially valuable in a direct lower-table fixture.",
+                                "Neither side has listed absences, but the available team-news information is from one source only and does not confirm full squads."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.31,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wimbledon have won only 1 of 8 away league games and conceded 21, so this is less an even bottom-half meeting than a home side facing a side that collapses on the road.",
+                                "Notts County sit only 2 points above the relegation zone, so they need the points more than Wimbledon, who are 6 clear of the drop.",
+                                "One source lists no absences for either side yet, which does not confirm full squads, so neither attack is adjusted."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4464,
+                        0.29,
+                        0.2636
+                    ],
+                    "p_adj": [
+                        0.448447,
+                        0.28752,
+                        0.264033
+                    ],
+                    "p_llm": [
+                        0.438102,
+                        0.300136,
+                        0.261762
+                    ],
+                    "p_shadow": [
+                        0.446387,
+                        0.290018,
+                        0.263594
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "notts-county-vs-afc-wimbledon-2026-12-01"
+            },
+            "sha256": "f0dc03c68b0b9ac851a9dfac982f0ce48ce8719e313bf45af31e0b3c12b2e4be",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0081-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sheffield-wednesday",
+                "batch_id": "2026-11-28T1705Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-28T17:05:56Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0082",
+                "home": "oxford-united",
+                "inputs": {
+                    "elo_away": 1091.7,
+                    "elo_home": 1128.9,
+                    "lambda_away": 1.227194,
+                    "lambda_home": 1.627108,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 14,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.465215,
+                        0.248258,
+                        0.286527
+                    ],
+                    "p_elo": [
+                        0.459458,
+                        0.277903,
+                        0.262639
+                    ],
+                    "p_market": [
+                        0.439018,
+                        0.254373,
+                        0.306609
+                    ],
+                    "p_stat": [
+                        0.46611,
+                        0.261,
+                        0.27289
+                    ],
+                    "retained_mass": 0.999999999747,
+                    "rho": -0.016451,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5729,
+                    "draw_risk": false,
+                    "over_2_5": 0.5394,
+                    "p": [
+                        0.4661,
+                        0.261,
+                        0.2729
+                    ],
+                    "p_display": [
+                        46.6,
+                        26.1,
+                        27.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1229,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0937,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.092,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0764,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0672,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.28,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Oxford are 3rd and only 2 points off the automatic places, while Sheffield Wednesday are 5th and just 1 point clear of 7th, so both need the points.",
+                                "Oxford are unbeaten at home in the league (5W 3D 0L, 15-7), while Wednesday arrive after a 1-4 home loss to Reading and have won only once away in their last five.",
+                                "One source lists no absences for either side, which does not confirm full squads, so no adjustment is applied."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.29,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Oxford are 2 points off automatic promotion and 4 clear of 7th, while Sheffield Wednesday are only 1 point clear of 7th, so the home side has more margin but both need points in the promotion race.",
+                                "Oxford are unbeaten at home in the league this season (5W 3D) and have won 4 of their last 5 league games, while Sheffield Wednesday have lost 3 of their last 4 away league games.",
+                                "Oxford have won 2 and drawn 2 of the last 4 league meetings, including a 3-2 home win in January 2022."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams are directly competing in the promotion play-off places, with 3rd-placed Oxford United sitting two points off the automatic promotion spots with two games in hand on 5th-placed Sheffield Wednesday.",
+                                "Oxford United are unbeaten in eight home league games this season (5W 3D 0L) and have lost just once in 15 league matches overall, giving them a clear edge over a visiting side coming off a 4-1 defeat.",
+                                "One source lists no absences for either club yet, so expected goal adjustments remain neutral rather than guessing at squad availability."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Oxford are unbeaten in eight league matches and remain unbeaten at home (5 wins, 3 draws), while Wednesday lost 1-4 at Reading last time out.",
+                                "Both are in the promotion race, but fifth-placed Wednesday are only one point above seventh and therefore have little margin for another league defeat.",
+                                "Oxford are unbeaten in the last four league meetings with Wednesday, winning the two previous Kassam Stadium encounters."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.28,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wednesday are only 1 point clear of 7th, so a defeat would push them out of the play-off places, while Oxford are 4 clear with two games in hand and 2 points off automatic promotion.",
+                                "Oxford are unbeaten at home (5 wins, 3 draws, 15-7) and have lost only once in the league, while Wednesday come in after a 1-4 defeat to Reading.",
+                                "One source lists no absences for either side, which does not confirm that either squad is fully available."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4663,
+                        0.2659,
+                        0.2678
+                    ],
+                    "p_adj": [
+                        0.46611,
+                        0.261,
+                        0.27289
+                    ],
+                    "p_llm": [
+                        0.466007,
+                        0.285963,
+                        0.24803
+                    ],
+                    "p_shadow": [
+                        0.466263,
+                        0.265911,
+                        0.267826
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "oxford-united-vs-sheffield-wednesday-2026-12-01"
+            },
+            "sha256": "8b105dbd0254767192f1dfe3cc5d1b3ab85b4224a82f2e98261bddced2268c97",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0082-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "bromley",
+                "batch_id": "2026-11-29T0014Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-29T00:14:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0083",
+                "home": "plymouth-argyle",
+                "inputs": {
+                    "elo_away": 992.7,
+                    "elo_home": 1177,
+                    "lambda_away": 0.889208,
+                    "lambda_home": 2.618545,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.742256,
+                        0.154826,
+                        0.102918
+                    ],
+                    "p_elo": [
+                        0.609308,
+                        0.241335,
+                        0.149357
+                    ],
+                    "p_market": [
+                        0.671297,
+                        0.191876,
+                        0.136826
+                    ],
+                    "p_stat": [
+                        0.68732,
+                        0.191343,
+                        0.121337
+                    ],
+                    "retained_mass": 0.99999999994,
+                    "rho": -0.016419,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5605,
+                    "draw_risk": false,
+                    "over_2_5": 0.6631,
+                    "p": [
+                        0.6873,
+                        0.1914,
+                        0.1213
+                    ],
+                    "p_display": [
+                        68.7,
+                        19.2,
+                        12.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.0951,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0877,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0846,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.083,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0738,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Bromley are 23rd, 1 point from safety, while Plymouth are 10th and 3 points off the play-offs, so both have reasons to push for the win.",
+                                "Bromley have lost 7 of their last 10 in all competitions and conceded 37 league goals, while Plymouth are unbeaten in only 2 of their last 5 league games.",
+                                "Only one source lists no absences for either side, so no adjustment is made and availability is not confirmed."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Bromley are 23rd and in the relegation zone, 1 point from safety, so they need points badly, but Plymouth are 3 points off the play-off places and also have a clear incentive to win at home.",
+                                "Bromley have lost 4 of their last 5 league matches and were beaten 0-3 at home by Burton Albion last time out, while Plymouth's recent league form has been mixed but includes a 4-0 FA Cup win and a 2-1 EFL Trophy win at Home Park.",
+                                "No absences are listed for either side, but the fact sheet notes this is based on one source and does not confirm full availability, so team news is not a clear differentiator here."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.25,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams have urgent objectives, with Plymouth Argyle sitting three points off the play-off places and 23rd-placed Bromley just one point from safety.",
+                                "Bromley have conceded 37 goals in 16 league games including 19 in eight away fixtures, giving Plymouth Argyle a clear opportunity to improve a modest home record of eight goals scored.",
+                                "Team news comes from only one source that lists no absences for either club yet, so full squad availability cannot be confirmed."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.27,
+                                "home": 0.54
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Bromley are one point from safety and need a result, while Plymouth are only three points outside the play-offs.",
+                                "Bromley have taken one point from their last two league matches and conceded four goals, whereas Plymouth drew at Wigan after two difficult league defeats.",
+                                "League One's home-win rate is 40% this season, and Bromley's five defeats in eight away league games tilt this below-average home attack toward Plymouth."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.28,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Bromley sit 23rd and only 1 point from safety, so they need a result more than mid-table Plymouth, who are 3 points off the play-offs but 11 clear of the drop.",
+                                "Plymouth have taken just 3 wins and scored only 8 goals in 8 home league games, so the gap to a side that has lost 5 of 8 away and conceded 19 is less likely to become a high-scoring home win.",
+                                "One source lists no absences for either side, which does not confirm a fully available squad, so expected goals are left unadjusted."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6567,
+                        0.2067,
+                        0.1366
+                    ],
+                    "p_adj": [
+                        0.68732,
+                        0.191343,
+                        0.121337
+                    ],
+                    "p_llm": [
+                        0.522196,
+                        0.268239,
+                        0.209565
+                    ],
+                    "p_shadow": [
+                        0.656719,
+                        0.206652,
+                        0.136629
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "plymouth-argyle-vs-bromley-2026-12-01"
+            },
+            "sha256": "a463087447b4f0997bbdf0800b7ceafc3e7a56d7fb352c0af4381553587a4332",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0083-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "doncaster-rovers",
+                "batch_id": "2026-11-28T1705Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-11-28T17:05:56Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0084",
+                "home": "reading",
+                "inputs": {
+                    "elo_away": 1079.6,
+                    "elo_home": 1219.2,
+                    "lambda_away": 1.02518,
+                    "lambda_home": 1.926244,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 16,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.582107,
+                        0.222501,
+                        0.195393
+                    ],
+                    "p_elo": [
+                        0.565853,
+                        0.254831,
+                        0.179316
+                    ],
+                    "p_market": [
+                        0.63083,
+                        0.205948,
+                        0.163222
+                    ],
+                    "p_stat": [
+                        0.580535,
+                        0.235489,
+                        0.183977
+                    ],
+                    "retained_mass": 0.999999999718,
+                    "rho": -0.016451,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5526,
+                    "draw_risk": false,
+                    "over_2_5": 0.5617,
+                    "p": [
+                        0.5805,
+                        0.2355,
+                        0.184
+                    ],
+                    "p_display": [
+                        58.1,
+                        23.5,
+                        18.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.111,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0991,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0987,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0967,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0636,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.25,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Reading sit 2 points off the play-off places, while Doncaster are in the relegation zone, 1 point from safety, so both sides have a lot to play for.",
+                                "Reading are strong at home (5W 1D 2L, 17-8) and Doncaster have won just 1 of 8 away league games, conceding 18.",
+                                "Only one source lists no absences for either side, so team news is unconfirmed and no adjustment is made."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Reading are 2 points off the play-off places and need the points to keep pressure on the top six, while Doncaster are in the relegation zone and 1 point from safety, so both have clear incentives but Reading have far more quality margin.",
+                                "Reading have won 5 of 8 home league games and just won 4-1 at Sheffield Wednesday, whereas Doncaster have lost 5 of 8 away league games and conceded 18 away goals.",
+                                "No absences are listed for either side, but the fact sheet notes this is based on one source and does not confirm full availability, so no team-news adjustment is applied."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.25,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides have clear early-December incentives, with Reading sitting just 2 points outside the promotion play-off places and 21st-placed Doncaster Rovers needing 1 point to escape the relegation zone.",
+                                "Reading's strong home output of 17 goals in 8 league wins/draws/losses (5W 1D 2L) gives them a clear attacking edge over a Doncaster Rovers side that has conceded 18 goals across 8 away games (1W 2D 5L).",
+                                "Only one source lists no absences for either squad so far, meaning full availability is not confirmed and no expected goals adjustments are applied."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.24,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Doncaster are in the relegation zone and one point from safety, while Reading are only two points outside the play-offs, giving both sides a clear need for points.",
+                                "Reading’s 5-1-2 home league record and 17-8 home scoring margin contrast with Doncaster’s 1-2-5 away record and 18 goals conceded on the road.",
+                                "No absences are listed for either side, but this is based on one source only and does not confirm fully available squads."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.27,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Doncaster are in the relegation zone and only one point from safety, so they need the result more than Reading, who sit two points off the play-off places.",
+                                "Reading have scored 17 goals in eight home games while Doncaster have lost five of eight away, so the clearer chance of a winning goal is with the hosts.",
+                                "One source lists no absences for either side yet, which does not confirm full squads, so expected goals are left unchanged."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5745,
+                        0.2388,
+                        0.1867
+                    ],
+                    "p_adj": [
+                        0.580535,
+                        0.235489,
+                        0.183976
+                    ],
+                    "p_llm": [
+                        0.550198,
+                        0.252053,
+                        0.197749
+                    ],
+                    "p_shadow": [
+                        0.574508,
+                        0.238784,
+                        0.186708
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "reading-vs-doncaster-rovers-2026-12-01"
+            },
+            "sha256": "3337670cc2789a21b1107623036d43b041041938c5f7d48bf497e5d38aafc0ac",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0084-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "ipswich-town",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0117",
+                "home": "coventry-city",
+                "inputs": {
+                    "elo_away": 1264.2,
+                    "elo_home": 1280.3,
+                    "lambda_away": 1.509426,
+                    "lambda_home": 2.037685,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-11-30T20:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.494822,
+                        0.223647,
+                        0.281531
+                    ],
+                    "p_elo": [
+                        0.437158,
+                        0.280873,
+                        0.281969
+                    ],
+                    "p_market": [
+                        0.407638,
+                        0.269632,
+                        0.32273
+                    ],
+                    "p_stat": [
+                        0.467432,
+                        0.25059,
+                        0.281978
+                    ],
+                    "retained_mass": 0.999999999925,
+                    "rho": -0.054977,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-01T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-11-30T20:08:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6885,
+                    "draw_risk": false,
+                    "over_2_5": 0.6786,
+                    "p": [
+                        0.4674,
+                        0.2506,
+                        0.282
+                    ],
+                    "p_display": [
+                        46.7,
+                        25.1,
+                        28.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1047,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0853,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0763,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.067,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0579,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.27,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Coventry are without forward Taiwo Awoniyi (6 starts, 2 of their 13 goals), defender Amenda and Woolfenden, with Wright and Yirenkyi (8 starts) doubtful, while Ipswich list no absences from one source.",
+                                "Both sides sit on 12 points, 3 above the relegation zone, so a win would open a gap and a loss would drag the loser toward the bottom three.",
+                                "Coventry have lost 8 of 12 and conceded 24, and Ipswich have lost 4 of 6 away, so both defences are likely to be stretched and goals at both ends are plausible."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.27,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Coventry are missing regular forward Taiwo Awoniyi, whose 2 league goals are 15% of their total, and have doubts over regular midfielder Caleb Yirenkyi, weakening their attack and midfield.",
+                                "Both sides sit on 12 points, only 3 above the relegation zone, so this is a high-stakes six-pointer where neither can afford to lose.",
+                                "Coventry have won 3 of 6 home league games while Ipswich have lost 4 of 6 away, giving the hosts a slight edge despite their overall inconsistency."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 0.92,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.27,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Coventry City are without regular starting forward Taiwo Awoniyi (15% of their league goals) and have doubts over midfielder Caleb Yirenkyi (8 starts), while one source lists no absences for Ipswich Town yet without confirming a fully fit s",
+                                "Both sides sit on 12 points just 3 points above the relegation zone, making this a direct six-pointer to avoid slipping toward the bottom three.",
+                                "Coventry have won three of their last four home league games to offset Ipswich's five-match winless run, though both teams have already conceded 24 goals in 12 league matches."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.29,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Coventry are without regular-starting forward Taiwo Awoniyi (2 league goals), with Haji Wright and regular midfielder Caleb Yirenkyi doubtful; Ipswich's empty list is based on one source only.",
+                                "Both sides are only three points above the relegation zone, making this a high-value match for two teams level on 12 points.",
+                                "Coventry's three home wins from six contrast with Ipswich's one away win from six, although Coventry's attacking absences reduce that home advantage."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.3,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Coventry are without regular starter Taiwo Awoniyi (2 league goals, 15% of their total) and defender Aurèle Amenda, both confirmed by two sources; Ipswich have no absences listed, but that is from one source and does not confirm a full squa",
+                                "Both are on 12 points and only 3 above the relegation zone with 26 games left, so avoiding defeat matters more than in an ordinary mid-table meeting.",
+                                "Each side has had only 3 rest days and plays again in the league four days later, which can blunt attacking intensity in a tight relegation six-pointer."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.4377,
+                        0.2601,
+                        0.3021
+                    ],
+                    "p_adj": [
+                        0.454055,
+                        0.254687,
+                        0.291258
+                    ],
+                    "p_llm": [
+                        0.373964,
+                        0.280085,
+                        0.345951
+                    ],
+                    "p_shadow": [
+                        0.437732,
+                        0.260147,
+                        0.302121
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "coventry-city-vs-ipswich-town-2026-12-01"
+            },
+            "sha256": "178a41054b8d56818e04624af91e1a2cc10c812e251b52eb9543c34a51879ec4",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0117-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "las-palmas",
                 "batch_id": "2026-11-30T0014Z-model-predict",
                 "competition": "copa-del-rey",
@@ -229,7 +4416,7 @@
                 "slug": "albacete-vs-las-palmas-2026-12-01"
             },
             "sha256": "5818fb2170aecf5092a0ef90e2a849e56ef30655e6f910e826c1558c0bddb749",
-            "commit": "pending",
+            "commit": "1327b7ad5118ac7950a132757804615d51c5eb3b",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0001-r1.json",
             "status": "pending",
             "result": null
@@ -336,7 +4523,7 @@
                 "slug": "huesca-vs-girona-2026-12-01"
             },
             "sha256": "c7b019e225d6ee230e6a7d93f1a599eda4f45ac77a7144bd11ff74d85cbf78f0",
-            "commit": "pending",
+            "commit": "1327b7ad5118ac7950a132757804615d51c5eb3b",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0016-r1.json",
             "status": "pending",
             "result": null
@@ -443,7 +4630,7 @@
                 "slug": "ponferradina-vs-fc-andorra-2026-12-01"
             },
             "sha256": "45df59687d844efb3fbbf1c386481441d240aacaddf4fa9ac4e22e9a156d8335",
-            "commit": "pending",
+            "commit": "1327b7ad5118ac7950a132757804615d51c5eb3b",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0019-r1.json",
             "status": "pending",
             "result": null
@@ -672,7 +4859,7 @@
                 "slug": "willem-ii-vs-excelsior-2026-12-01"
             },
             "sha256": "5f465d87abc20415940c96f9428f7e2ec7ab8560686be9d259aad1852f61d318",
-            "commit": "pending",
+            "commit": "1327b7ad5118ac7950a132757804615d51c5eb3b",
             "file": "https://thetouchlineatlas.com/ledger/kb-2627-0005-r1.json",
             "status": "pending",
             "result": null
@@ -910,7 +5097,7 @@
                 "slug": "leyton-orient-vs-peterborough-united-2026-12-01"
             },
             "sha256": "147547bded18efa7656c1a35bac0264513d8fd6cd9e62095dc29f95d7d565867",
-            "commit": "pending",
+            "commit": "1327b7ad5118ac7950a132757804615d51c5eb3b",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0073-r1.json",
             "status": "pending",
             "result": null
@@ -3359,8 +7546,12 @@
             "sha256": "c7386fb626752eef4560ad57659141daa697724bee9e26be3378f643d0c7dcf9",
             "commit": "d1ea43e9dd4d5aad717c2ec1a23a5445c3d14e72",
             "file": "https://thetouchlineatlas.com/ledger/dk-2627-0012-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-1",
+                "correct": false,
+                "rps": 0.3856
+            }
         },
         {
             "record": {
@@ -3597,8 +7788,12 @@
             "sha256": "2dd59d9a547a3406dc6d546c94d9d27a006c3a41aefab95bf462790ba7aa5384",
             "commit": "d1ea43e9dd4d5aad717c2ec1a23a5445c3d14e72",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0036-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-2",
+                "correct": true,
+                "rps": 0.1101
+            }
         },
         {
             "record": {
@@ -3835,8 +8030,12 @@
             "sha256": "90f0e8ba0acafefd5b4d1467ba3a77eff2c17da4a285a2f651a6417e1df56e87",
             "commit": "d1ea43e9dd4d5aad717c2ec1a23a5445c3d14e72",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0031-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1448
+            }
         },
         {
             "record": {
