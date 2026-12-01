@@ -7,6 +7,465 @@
     "records": [
         {
             "record": {
+                "away": "rb-leipzig",
+                "batch_id": "2026-11-29T2105Z-model-predict",
+                "competition": "dfb-pokal",
+                "cutoff_utc": "2026-11-29T21:05:57Z",
+                "data_status": "limited_context",
+                "fixture_id": "dp-2627-0005",
+                "home": "bayer-leverkusen",
+                "inputs": {
+                    "elo_away": 1632,
+                    "elo_home": 1660.9,
+                    "lambda_away": 1.562906,
+                    "lambda_home": 1.939258,
+                    "last_result_used": "2026-11-29",
+                    "p_dc": [
+                        0.460402,
+                        0.232767,
+                        0.306831
+                    ],
+                    "p_elo": [
+                        0.434694,
+                        0.28116,
+                        0.284146
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.457735,
+                        0.250156,
+                        0.292109
+                    ],
+                    "retained_mass": 0.999999999964,
+                    "rho": -0.075589,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-02T17:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T17:09:49Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6871,
+                    "draw_risk": false,
+                    "over_2_5": 0.6738,
+                    "p": [
+                        0.4577,
+                        0.2502,
+                        0.2921
+                    ],
+                    "p_display": [
+                        45.8,
+                        25,
+                        29.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1056,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.088,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0744,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0679,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0569,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.23,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Cup ties here have favoured away sides this season (65% away wins in 48 matches), but that is a small sample and this is a tie between two evenly matched top-five sides.",
+                                "Leverkusen have won 14-5 on goals at home in the Bundesliga, while Leipzig have lost 3 of 6 away games and conceded 14 goals, which gives the hosts a slight edge.",
+                                "Both sides have 3 rest days and play a league match 3 days later, so rotation is possible on each side; neither side has any listed absences, so no team news adjustment is applied."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.24,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "DFB-Pokal ties involving covered clubs have been unusually away-heavy this season (65% away wins after 90 minutes), but Leverkusen's strong home Bundesliga record (4W 0D 1L, 14-5 goals) points against that trend here.",
+                                "Leverkusen have won four of their last five in all competitions, including a 2-1 win at Dortmund, while Leipzig's away league form is weaker (2W 1D 3L, 11-14 goals) despite their recent scoring run.",
+                                "No absences are listed for either side, so both can field their regular lineups; the fact sheet's absence lists are empty rather than confirmed full fitness."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.26,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This Round of 16 DFB-Pokal knockout tie brings together two evenly matched sides who both sit on 22 points from 11 Bundesliga games.",
+                                "Leverkusen have won four of their five home league matches while Leipzig have lost half of their six away league outings, giving the hosts an edge in normal time.",
+                                "No absences are listed for either side in the fact sheet, so no team news adjustments are applied rather than guessing at lineups."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.24,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Leverkusen arrive on a five-match winning run, including victories at Dinamo Zagreb and Borussia Dortmund, while Leipzig drew 2-2 at Freiburg last time out.",
+                                "Both sides have had three rest days and identical three-match 14-day workloads, so neither has a scheduling edge before league fixtures three days later.",
+                                "The longer-term Pokal reference still produces away wins often, but draws after 90 minutes occur in one in five ties and remain a meaningful outcome in this knockout meeting."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.27,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "This is not a typical cup mismatch: both sides are level on 22 points from 11 league games, so the cup’s high away-win rate (driven by weaker hosts) is a weak guide here.",
+                                "Leverkusen have won their last four in all competitions, including 2-1 at Dortmund, and are 4W-0D-1L at home, while Leipzig have lost three of six league away games.",
+                                "Both have only three rest days, three matches in the last 14 days and a Bundesliga game three days later, so neither side has a freshness edge."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4535,
+                        0.2498,
+                        0.2968
+                    ],
+                    "p_adj": [
+                        0.457735,
+                        0.250156,
+                        0.292108
+                    ],
+                    "p_llm": [
+                        0.436281,
+                        0.247848,
+                        0.315871
+                    ],
+                    "p_shadow": [
+                        0.453467,
+                        0.249751,
+                        0.296782
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "bayer-leverkusen-vs-rb-leipzig-2026-12-02"
+            },
+            "sha256": "d10b747514dd22d580cd078067b68bd4d09b7d8101a3e7b367645c23b69f4acd",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dp-2627-0005-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sc-freiburg",
+                "batch_id": "2026-11-29T1709Z-model-predict",
+                "competition": "dfb-pokal",
+                "cutoff_utc": "2026-11-29T17:09:09Z",
+                "data_status": "limited_context",
+                "fixture_id": "dp-2627-0006",
+                "home": "kaiserslautern",
+                "inputs": {
+                    "elo_away": 1533.9,
+                    "elo_home": 1307.2,
+                    "lambda_away": 1.768511,
+                    "lambda_home": 0.49033,
+                    "last_result_used": "2026-11-29",
+                    "p_dc": [
+                        0.096361,
+                        0.216702,
+                        0.686936
+                    ],
+                    "p_elo": [
+                        0.059815,
+                        0.171537,
+                        0.768648
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.096361,
+                        0.216702,
+                        0.686936
+                    ],
+                    "retained_mass": 0.999999999917,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.3,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-02T17:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T17:09:49Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3215,
+                    "draw_risk": false,
+                    "over_2_5": 0.393,
+                    "p": [
+                        0.0964,
+                        0.2167,
+                        0.6869
+                    ],
+                    "p_display": [
+                        9.6,
+                        21.7,
+                        68.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1847,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1634,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1045,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0963,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0906,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.24,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Away sides win 65% of this season's DFB-Pokal matches after 90 minutes, and Freiburg are a top-three Bundesliga side visiting a second-tier club.",
+                                "Kaiserslautern lost 0-3 at Holstein Kiel on 28 November, while Freiburg are unbeaten in five (4W 1D) and drew 2-2 with Leipzig.",
+                                "Freiburg have 3 rest days and 3 matches in 14 days with Hoffenheim next, against Kaiserslautern's 4 days and 2 matches, so some rotation is possible. No absences are listed for either side, and the team news may be incomplete."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.24,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "In DFB-Pokal ties involving covered clubs this season, away sides have won 65% after 90 minutes, far above the home side's 21%, so a Bundesliga visitor advancing in normal time is the norm.",
+                                "Freiburg have won five of their last six in all competitions, while Kaiserslautern have lost three of their last four, including a 0-3 home defeat to Hertha Berlin and a 0-3 loss at Holstein Kiel.",
+                                "Freiburg sit 3rd in the Bundesliga and are chasing a deep cup run from a position of strength, whereas Kaiserslautern are mid-table in the 2. Bundesliga and may prioritise their league match against Greuther Fürth three days later."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.61,
+                                "draw": 0.21,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "SC Freiburg arrive on a seven-match unbeaten run across all competitions (six wins, one draw) and sit 3rd in the Bundesliga, giving them a clear quality edge over 2. Bundesliga side Kaiserslautern.",
+                                "Freiburg have only three rest days after playing three matches in the past 14 days including European fixtures, compared to four rest days for Kaiserslautern.",
+                                "Team news is missing for this tie with no absences listed for either side, so no adjustments are made to expected goals."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.24,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Freiburg are unbeaten in their past six matches, including five wins, while Kaiserslautern have lost two of their last three.",
+                                "Freiburg have one fewer rest day and a third match in 14 days, but neither side has a notably congested run before its next fixture.",
+                                "Away wins have accounted for 65% of this season's listed DFB-Pokal ties after 90 minutes, supporting the higher-division visitors."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.53,
+                                "draw": 0.25,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "This is a second-division host against a Bundesliga side in the Pokal, where covered ties already finish as away wins after 90 minutes 49% of the time historically and 65% this season.",
+                                "Freiburg have won five of their last six in all competitions, while Kaiserslautern have only 12 goals in 13 league games and lost their last match 0-3.",
+                                "Freiburg have had three matches in 14 days and only three rest days, with a Bundesliga game three days later, which slightly limits how hard they can push for 90 minutes."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.1138,
+                        0.2225,
+                        0.6637
+                    ],
+                    "p_adj": [
+                        0.096361,
+                        0.216702,
+                        0.686937
+                    ],
+                    "p_llm": [
+                        0.211727,
+                        0.236016,
+                        0.552257
+                    ],
+                    "p_shadow": [
+                        0.113836,
+                        0.222475,
+                        0.663689
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "kaiserslautern-vs-sc-freiburg-2026-12-02"
+            },
+            "sha256": "2a4b27456d1b0c644be8ce178bb9dcc5cd227d13182f2f7713fc6f7cea681bcb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dp-2627-0006-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "genoa",
                 "batch_id": "2026-11-30T0014Z-model-predict",
                 "competition": "coppa-italia",
