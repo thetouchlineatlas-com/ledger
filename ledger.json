@@ -7,6 +7,794 @@
     "records": [
         {
             "record": {
+                "away": "cadiz",
+                "batch_id": "2026-11-30T2206Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-30T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0004",
+                "home": "ceuta",
+                "inputs": {
+                    "elo_away": 1147.7,
+                    "elo_home": 1090.4,
+                    "lambda_away": 1.351645,
+                    "lambda_home": 1.25175,
+                    "last_result_used": "2026-11-30",
+                    "p_dc": [
+                        0.343397,
+                        0.266445,
+                        0.390158
+                    ],
+                    "p_elo": [
+                        0.344539,
+                        0.285586,
+                        0.369875
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.344699,
+                        0.271534,
+                        0.383767
+                    ],
+                    "retained_mass": 0.999999999696,
+                    "rho": -0.012472,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-02T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T18:19:11Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5321,
+                    "draw_risk": false,
+                    "over_2_5": 0.4807,
+                    "p": [
+                        0.3447,
+                        0.2715,
+                        0.3838
+                    ],
+                    "p_display": [
+                        34.5,
+                        27.1,
+                        38.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1292,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0969,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0914,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0833,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0787,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.3,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Cádiz beat Ceuta 3-1 in the league on 2026-10-25, and Ceuta have lost 13 of 16 league games with a 13-38 goal record.",
+                                "Both sides are in the bottom four of La Liga 2 (Ceuta 22nd, Cádiz 19th), so the cup tie competes with league survival and rotation is possible, though no absences are listed.",
+                                "Copa del Rey base rates favour the away side (61% away wins since 2021-22), but Ceuta at home and a Cádiz side with only 3 league wins keep the draw live."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.68,
+                                "draw": 0.22,
+                                "home": 0.1
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Copa del Rey ties involving a covered club have ended in an away win 75% of the time this season, and 61% over the last five seasons, so a Cádiz win is the strong prior even before club strength is considered.",
+                                "Ceuta have lost 9 of their last 10 in all competitions and sit bottom of La Liga 2 with 5 points, while Cádiz beat them 3-1 in the league in October and have been more competitive despite their own low position.",
+                                "Cádiz won the league meeting between these sides 3-1 on 2026-10-25, and Ceuta have lost six of eight home league games this season."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.53,
+                                "draw": 0.26,
+                                "home": 0.21
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Cádiz beat Ceuta 3-1 in the league in late October, demonstrating a clear advantage over the bottom-placed side ahead of this cup meeting.",
+                                "Ceuta have lost all eight of their league matches since October 10 and conceded 38 goals in 16 games, making it difficult for them to keep Cádiz out over 90 minutes.",
+                                "No absences are listed for either club in this tie, so no team news adjustments are made rather than guessing at cup rotation."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.26,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "form",
+                                "base_rate",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Ceuta have lost eight of their last nine matches, while Cádiz won the October league meeting 3-1.",
+                                "Copa del Rey ties in this sample have produced away wins more often than draws or home wins after 90 minutes.",
+                                "Both teams have had three rest days and only two matches in the previous 14 days, so there is no clear workload edge."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.25,
+                                "home": 0.15
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "This Copa del Rey tie differs from a league game: covered cup matches this season ended in an away win after 90 minutes 75% of the time (61% over recent seasons).",
+                                "Ceuta are 22nd on 5 points and Cádiz 19th on 14, so both are in the relegation places and have more riding on upcoming league games than on this second-round cup tie.",
+                                "Cádiz beat Ceuta 3-1 in the league on 25 October, the only meeting this season between a side with 13 league losses and one that is merely lower-mid table."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3069,
+                        0.2733,
+                        0.4198
+                    ],
+                    "p_adj": [
+                        0.344699,
+                        0.271534,
+                        0.383767
+                    ],
+                    "p_llm": [
+                        0.179352,
+                        0.261246,
+                        0.559402
+                    ],
+                    "p_shadow": [
+                        0.306856,
+                        0.273345,
+                        0.419798
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "ceuta-vs-cadiz-2026-12-02"
+            },
+            "sha256": "e54da14d83b953a947dcd21f01eaf0de453ba1f1796681e6a9d8d488ba826aa7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0004-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "deportivo-la-coruna",
+                "batch_id": "2026-11-29T1814Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-29T18:14:34Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0020",
+                "home": "portugalete",
+                "inputs": {
+                    "elo_away": 1310,
+                    "elo_home": 858.6,
+                    "lambda_away": 1.95054,
+                    "lambda_home": 0.457528,
+                    "last_result_used": "2026-11-29",
+                    "outside": {
+                        "club": "portugalete",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.077044,
+                        0.190094,
+                        0.732862
+                    ],
+                    "p_elo": [
+                        0.077044,
+                        0.190094,
+                        0.732862
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.077044,
+                        0.190094,
+                        0.732862
+                    ],
+                    "retained_mass": 0.999999999962,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "portugalete"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T18:19:11Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3149,
+                    "draw_risk": false,
+                    "over_2_5": 0.4324,
+                    "p": [
+                        0.077,
+                        0.1901,
+                        0.7329
+                    ],
+                    "p_display": [
+                        7.7,
+                        19,
+                        73.3
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1755,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1712,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1113,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.09,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0803,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "portugalete-vs-deportivo-la-coruna-2026-12-02"
+            },
+            "sha256": "6ae466b7bb0cd1a05ddc642151a10062a59d6528468320d27045d4c376a2e0bb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0020-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "eibar",
+                "batch_id": "2026-11-28T2008Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T20:08:07Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0026",
+                "home": "sant-andreu",
+                "inputs": {
+                    "elo_away": 1335,
+                    "elo_home": 904.5,
+                    "lambda_away": 1.907713,
+                    "lambda_home": 0.484171,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "sant-andreu",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.085004,
+                        0.197561,
+                        0.717435
+                    ],
+                    "p_elo": [
+                        0.085004,
+                        0.197561,
+                        0.717435
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.085004,
+                        0.197561,
+                        0.717435
+                    ],
+                    "retained_mass": 0.999999999754,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "sant-andreu"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T18:19:11Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3268,
+                    "draw_risk": false,
+                    "over_2_5": 0.4282,
+                    "p": [
+                        0.085,
+                        0.1976,
+                        0.7174
+                    ],
+                    "p_display": [
+                        8.5,
+                        19.8,
+                        71.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1745,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1664,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1058,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0915,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0845,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "sant-andreu-vs-eibar-2026-12-02"
+            },
+            "sha256": "c56b180dc60a395f75990a8d9d01548d4f2b8af1e7efd93e3fd02d21bfd4534e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0026-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "de-treffers",
+                "batch_id": "2026-11-29T1608Z-model-predict",
+                "competition": "knvb-beker",
+                "cutoff_utc": "2026-11-29T16:08:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "kb-2627-0007",
+                "home": "heerenveen",
+                "inputs": {
+                    "elo_away": 862.3,
+                    "elo_home": 1525,
+                    "lambda_away": 0.174845,
+                    "lambda_home": 2.657422,
+                    "last_result_used": "2026-11-29",
+                    "outside": {
+                        "club": "de-treffers",
+                        "kind": "deep",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.896428,
+                        0.089583,
+                        0.013988
+                    ],
+                    "p_elo": [
+                        0.896428,
+                        0.089583,
+                        0.013988
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.896428,
+                        0.089583,
+                        0.013988
+                    ],
+                    "retained_mass": 0.999999999923,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "de-treffers"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-02T17:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T18:19:11Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.1492,
+                    "draw_risk": false,
+                    "over_2_5": 0.5382,
+                    "p": [
+                        0.8964,
+                        0.0896,
+                        0.014
+                    ],
+                    "p_display": [
+                        89.6,
+                        9,
+                        1.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.2079,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1842,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.1565,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1223,
+                            "score": "4-0"
+                        },
+                        {
+                            "p": 0.065,
+                            "score": "5-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "heerenveen-vs-de-treffers-2026-12-02"
+            },
+            "sha256": "456b48902a39acf366338fd1f6ec1daca8990bac483d34791c5127f48a1c3e0e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/kb-2627-0007-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "real-madrid",
+                "batch_id": "2026-11-30T2206Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-11-30T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0119",
+                "home": "real-sociedad",
+                "inputs": {
+                    "elo_away": 1762.9,
+                    "elo_home": 1453.5,
+                    "lambda_away": 1.997967,
+                    "lambda_home": 1.169499,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-01T18:15:12Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.216133,
+                        0.221165,
+                        0.562703
+                    ],
+                    "p_elo": [
+                        0.146126,
+                        0.239668,
+                        0.614206
+                    ],
+                    "p_market": [
+                        0.142581,
+                        0.170344,
+                        0.687075
+                    ],
+                    "p_stat": [
+                        0.170102,
+                        0.223929,
+                        0.605968
+                    ],
+                    "retained_mass": 0.999999999945,
+                    "rho": -0.029785,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T18:19:11Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5972,
+                    "draw_risk": false,
+                    "over_2_5": 0.6147,
+                    "p": [
+                        0.1701,
+                        0.2239,
+                        0.606
+                    ],
+                    "p_display": [
+                        17,
+                        22.4,
+                        60.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1059,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.1026,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0905,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0875,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0705,
+                            "score": "1-3"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.53,
+                                "draw": 0.22,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Real Madrid won all five recent league meetings, including 4-1 twice by wide margins in 2026, and the sides also played a 4-4 cup tie.",
+                                "Real Sociedad have two single-source doubts, Barrenetxea (8 starts, 2 goals) and Herrera (1 goal), which trims their attack slightly; Madrid's absentees Asencio (0 starts) and Endrick matter little.",
+                                "Real Sociedad have lost four of their last five games and conceded 11 goals in them, while Madrid's only loss in their last ten was 1-2 to Alavés."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.22,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Real Madrid have won the last five league meetings, including 4-1 away wins in the last two, and have not lost to Real Sociedad in any of the last seven meetings in all competitions.",
+                                "Real Sociedad have lost three straight La Liga games and conceded 9 goals in that run, while Real Madrid had won 10 straight in all competitions before a surprise home loss to Alavés.",
+                                "Real Sociedad may be without regular starter Ander Barrenetxea, who has 2 goals and 2 assists, though his status is only single-source doubtful; Real Madrid's listed absences are squad players."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.57,
+                                "draw": 0.22,
+                                "home": 0.21
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source lists Real Sociedad regular starter Ander Barrenetxea and midfielder Yangel Herrera as doubtful, which puts 12% of the hosts' league goals at risk while Real Madrid only miss squad players.",
+                                "Real Sociedad have only three days of rest before this fixture and play again three days later, giving them two fewer recovery days across this two-match window than Real Madrid.",
+                                "Real Sociedad enter on a three-match losing streak in all competitions having conceded nine goals, which severely hurts their chances of holding off a Real Madrid side that has won nine of its last ten."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.25,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sociedad have single-source doubts over regular forward Barrenetxea (2 goals, 2 assists) and midfielder Herrera, slightly reducing their attacking outlook.",
+                                "Real Madrid have won each of the last five league meetings with Sociedad, scoring at least twice in all five.",
+                                "Madrid have won nine of their last ten matches in all competitions, while Sociedad enter on three straight defeats."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.56,
+                                "draw": 0.23,
+                                "home": 0.21
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "This is not an ordinary meeting: Madrid have won the last five league games against Sociedad, including 4-1 twice and a 2-0 away in September 2024.",
+                                "Madrid are 3rd and 6 points off the leaders with 24 games left, so they need the points more than 6th-placed Sociedad, who are 10 points clear of the drop zone.",
+                                "Both sides have played three times in 14 days; Sociedad have only three rest days and another league match three days later, which slightly dulls the home edge."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.1764,
+                        0.2248,
+                        0.5989
+                    ],
+                    "p_adj": [
+                        0.166728,
+                        0.223405,
+                        0.609867
+                    ],
+                    "p_llm": [
+                        0.218996,
+                        0.228405,
+                        0.552599
+                    ],
+                    "p_shadow": [
+                        0.176351,
+                        0.22475,
+                        0.598899
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "real-sociedad-vs-real-madrid-2026-12-02"
+            },
+            "sha256": "71fa96a204a3228f942d57b9d3e2a5ac1289923daba7722b269d989526b9f88c",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0119-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "rb-leipzig",
                 "batch_id": "2026-11-29T2105Z-model-predict",
                 "competition": "dfb-pokal",
@@ -229,7 +1017,7 @@
                 "slug": "bayer-leverkusen-vs-rb-leipzig-2026-12-02"
             },
             "sha256": "d10b747514dd22d580cd078067b68bd4d09b7d8101a3e7b367645c23b69f4acd",
-            "commit": "pending",
+            "commit": "b50be989f093b644b86526d198f9591e665aa424",
             "file": "https://thetouchlineatlas.com/ledger/dp-2627-0005-r1.json",
             "status": "pending",
             "result": null
@@ -459,7 +1247,7 @@
                 "slug": "kaiserslautern-vs-sc-freiburg-2026-12-02"
             },
             "sha256": "2a4b27456d1b0c644be8ce178bb9dcc5cd227d13182f2f7713fc6f7cea681bcb",
-            "commit": "pending",
+            "commit": "b50be989f093b644b86526d198f9591e665aa424",
             "file": "https://thetouchlineatlas.com/ledger/dp-2627-0006-r1.json",
             "status": "pending",
             "result": null
