@@ -7,6 +7,244 @@
     "records": [
         {
             "record": {
+                "away": "atletico-madrid",
+                "batch_id": "2026-11-30T2206Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-11-30T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0120",
+                "home": "barcelona",
+                "inputs": {
+                    "elo_away": 1665.4,
+                    "elo_home": 1833.4,
+                    "lambda_away": 1.21634,
+                    "lambda_home": 2.354178,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-01T21:12:16Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.624549,
+                        0.193256,
+                        0.182194
+                    ],
+                    "p_elo": [
+                        0.59373,
+                        0.246441,
+                        0.159829
+                    ],
+                    "p_market": [
+                        0.698416,
+                        0.163002,
+                        0.138582
+                    ],
+                    "p_stat": [
+                        0.62683,
+                        0.210816,
+                        0.162354
+                    ],
+                    "retained_mass": 0.999999999917,
+                    "rho": -0.029785,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-02T20:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T21:15:40Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6425,
+                    "draw_risk": false,
+                    "over_2_5": 0.6869,
+                    "p": [
+                        0.6268,
+                        0.2108,
+                        0.1624
+                    ],
+                    "p_display": [
+                        62.7,
+                        21.1,
+                        16.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "2-1",
+                    "top_scores": [
+                        {
+                            "p": 0.0952,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0905,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0783,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0747,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0641,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.2,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Barcelona have beaten Atlético in each of the last 4 league and cup meetings, including 2-1 away on 2026-11-08, and score freely in this fixture.",
+                                "Atlético have doubts over forward Lookman (9 league starts, 1 goal) and defender Romero, all from one source, so only a small downgrade; Barcelona's only absentee is long-term out Bardghji.",
+                                "Barcelona lead by 5 points and Atlético are the nearest chasers, so a home win would open an 8-point gap while an away win would cut it to 2."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.22,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Barcelona lead Atlético by 5 points, so a home win would stretch the gap to 8 and make Atlético's title chase much harder, while Atlético need at least a draw to stay in close contact.",
+                                "Atlético have several doubts in attack and defence, including regular starter Ademola Lookman, while Barcelona's only listed absence is long-term injury Roony Bardghji, so the visitors' depth is more affected.",
+                                "Barcelona have won the last three league meetings, including a 2-1 away win at Atlético in November, and have won four of the last five in all competitions."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.22,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "First-placed Barcelona lead second-placed Atlético Madrid by five points, meaning a home win would create an eight-point cushion while an away victory pulls the visitors within two points of the top.",
+                                "Team news comes from only one source, which lists Atlético regular-starting forward Ademola Lookman (9 league starts) and defender Cristian Romero as doubtful alongside the absent Alexander Soerloth.",
+                                "Barcelona have won the last four league meetings between the sides, including a 2-1 away victory at Atlético Madrid less than a month ago."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.24,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Atlético have single-source doubts over regular-starting forward Lookman and defender Romero, while Soerloth is out, modestly reducing their attacking expectation.",
+                                "Atlético can cut Barcelona's five-point lead at the top, making this an especially consequential early title meeting.",
+                                "Barcelona have won nine of their last ten matches and beat Atlético 2-1 away on 8 November, but Atlético's 7-1-0 away league record keeps the contest close."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.23,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Barcelona lead by 5 points with 24 games left, so Atlético need a result more if they are to close the title gap.",
+                                "Lookman, a regular starter but only 3% of Atlético’s league goals, is doubtful on one source, and Barcelona’s only listed absence has no starter or scoring role given, so expected goals are barely changed.",
+                                "Barcelona have won the last four league meetings, including 2-1 away on 2026-11-08."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6117,
+                        0.2134,
+                        0.1748
+                    ],
+                    "p_adj": [
+                        0.630878,
+                        0.210098,
+                        0.159024
+                    ],
+                    "p_llm": [
+                        0.528301,
+                        0.222136,
+                        0.249562
+                    ],
+                    "p_shadow": [
+                        0.611722,
+                        0.213444,
+                        0.174835
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "barcelona-vs-atletico-madrid-2026-12-02"
+            },
+            "sha256": "6ef3bb5c0ee3ca775c9e02e2091a3bc55bfb04ebbec4ff13f3e947fceb263240",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0120-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "cremonese",
                 "batch_id": "2026-11-29T2205Z-model-predict",
                 "competition": "coppa-italia",
@@ -230,7 +468,7 @@
                 "slug": "como-vs-cremonese-2026-12-02"
             },
             "sha256": "f18c62acab3b090b22ca6f51a000aedff5cd4cf03e190c022323ef1fa6947bb4",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/ci-2627-0002-r1.json",
             "status": "pending",
             "result": null
@@ -337,7 +575,7 @@
                 "slug": "arosa-vs-celta-vigo-2026-12-02"
             },
             "sha256": "adc0895ba8c941e77345e354d721ce7c10db065ac8f82621c2e96044fc577a5a",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0008-r1.json",
             "status": "pending",
             "result": null
@@ -444,7 +682,7 @@
                 "slug": "rayo-majadahonda-vs-mallorca-2026-12-02"
             },
             "sha256": "72ea1942e60eb07a3c58fc60af5e1c19a4d8561135472362657e09d5e22d09d4",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0021-r1.json",
             "status": "pending",
             "result": null
@@ -551,7 +789,7 @@
                 "slug": "sestao-vs-villarreal-2026-12-02"
             },
             "sha256": "48b6b44062143ff78cd4349971badb8baceb0dd684eb8b0646c34604fec04a75",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0027-r1.json",
             "status": "pending",
             "result": null
@@ -780,7 +1018,7 @@
                 "slug": "eintracht-frankfurt-vs-borussia-dortmund-2026-12-02"
             },
             "sha256": "79d8faa45744db3019a1f72400bd7bbff9e90bc427b3df2c14d930c2c8916c21",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/dp-2627-0007-r1.json",
             "status": "pending",
             "result": null
@@ -1010,7 +1248,7 @@
                 "slug": "vfl-bochum-vs-fc-augsburg-2026-12-02"
             },
             "sha256": "edd1efc0efd6b2ae13beebc2c58e501b55c00554c059e894347837d8eb7ef78d",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/dp-2627-0008-r1.json",
             "status": "pending",
             "result": null
@@ -1239,7 +1477,7 @@
                 "slug": "fortuna-sittard-vs-fc-twente-2026-12-02"
             },
             "sha256": "78a6321c0eb5c2e489c1ca405d104641d36051b00b32e0ddf231f9a74e8a33b3",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/kb-2627-0008-r1.json",
             "status": "pending",
             "result": null
@@ -1477,7 +1715,7 @@
                 "slug": "chelsea-vs-crystal-palace-2026-12-02"
             },
             "sha256": "2d86ab6ea3320859fbe2f4e87172bf6f92d278c808a88e6711d1d79e96ef209e",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0118-r1.json",
             "status": "pending",
             "result": null
@@ -1715,7 +1953,7 @@
                 "slug": "hull-city-vs-nottingham-forest-2026-12-02"
             },
             "sha256": "192c395716dd8086c0246e21dfbf118082e252899e35a9144915e2601ef7159f",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0119-r1.json",
             "status": "pending",
             "result": null
@@ -1953,7 +2191,7 @@
                 "slug": "liverpool-vs-sunderland-2026-12-02"
             },
             "sha256": "f4cdd8c554965a4578fdf92e6f0ca4d63812597e55e33f4de8995ec30ff63f6e",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0120-r1.json",
             "status": "pending",
             "result": null
@@ -2191,7 +2429,7 @@
                 "slug": "manchester-city-vs-leeds-united-2026-12-02"
             },
             "sha256": "5019a240cd6bc58b364c64b640e3f737f5aa5ce3cc59824f7b3d29d30ef575f3",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0121-r1.json",
             "status": "pending",
             "result": null
@@ -2429,7 +2667,7 @@
                 "slug": "bournemouth-vs-brighton-2026-12-02"
             },
             "sha256": "e179361b7ebf0b82528f18c36805e25e9f6746afefdeba303f30637a83c27e22",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0122-r1.json",
             "status": "pending",
             "result": null
@@ -2667,7 +2905,7 @@
                 "slug": "aston-villa-vs-everton-2026-12-02"
             },
             "sha256": "d2fe8775f6dfcad041b9d9b426f9e32d78a7b74c46ca299eb284a4e325d426dc",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0123-r1.json",
             "status": "pending",
             "result": null
@@ -2905,7 +3143,7 @@
                 "slug": "brentford-vs-arsenal-2026-12-02"
             },
             "sha256": "2ef3884197eba735c884268fec098c9ab72b10004231a01ed0dbb670488b4790",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0124-r1.json",
             "status": "pending",
             "result": null
@@ -3143,7 +3381,7 @@
                 "slug": "newcastle-united-vs-manchester-united-2026-12-02"
             },
             "sha256": "55916389ff9c5b6bc362d6d9aa00e18f6ddc40ee32068a2978ef0c3ec8aa0ad3",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0125-r1.json",
             "status": "pending",
             "result": null
@@ -3381,7 +3619,7 @@
                 "slug": "dundee-vs-celtic-2026-12-02"
             },
             "sha256": "65793b5e7cf46da095395a52820cfb8f76a3cf9bc446489b86399a18e550efad",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0022-r1.json",
             "status": "pending",
             "result": null
@@ -3619,7 +3857,7 @@
                 "slug": "falkirk-vs-motherwell-2026-12-02"
             },
             "sha256": "d1310d08662aca6631e244639b638ee586dcf2f80869e0167460e9d935907c81",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0023-r1.json",
             "status": "pending",
             "result": null
@@ -3857,7 +4095,7 @@
                 "slug": "hearts-vs-aberdeen-2026-12-02"
             },
             "sha256": "854d36aa09a1b8e32ccc1b52c9c5faf758acd1b6b686eb7bec1dafb3f7cd7c00",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0024-r1.json",
             "status": "pending",
             "result": null
@@ -4095,7 +4333,7 @@
                 "slug": "kilmarnock-vs-hibernian-2026-12-02"
             },
             "sha256": "20acbbb865d0a401828fa353918f4db3627279d03e35a6b7a4bb655478199733",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0025-r1.json",
             "status": "pending",
             "result": null
@@ -4333,7 +4571,7 @@
                 "slug": "rangers-vs-dundee-united-2026-12-02"
             },
             "sha256": "a46d4283fc61b52a510ed3f0c65702236bbb58c51c569100b79ee13729c3afb2",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0026-r1.json",
             "status": "pending",
             "result": null
@@ -4571,7 +4809,7 @@
                 "slug": "st-johnstone-vs-st-mirren-2026-12-02"
             },
             "sha256": "593d38a655dab00c2d0767165b3bd2411a29a96fcb3df550c2c9a5f69e90b804",
-            "commit": "pending",
+            "commit": "550645e8b97969901c0809da1effc97479118146",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0027-r1.json",
             "status": "pending",
             "result": null
@@ -11244,8 +11482,12 @@
             "sha256": "5818fb2170aecf5092a0ef90e2a849e56ef30655e6f910e826c1558c0bddb749",
             "commit": "1327b7ad5118ac7950a132757804615d51c5eb3b",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0001-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-1",
+                "correct": false,
+                "rps": 0.2712
+            }
         },
         {
             "record": {
@@ -11351,8 +11593,12 @@
             "sha256": "c7b019e225d6ee230e6a7d93f1a599eda4f45ac77a7144bd11ff74d85cbf78f0",
             "commit": "1327b7ad5118ac7950a132757804615d51c5eb3b",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0016-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-3",
+                "correct": true,
+                "rps": 0.0997
+            }
         },
         {
             "record": {
@@ -11925,8 +12171,12 @@
             "sha256": "147547bded18efa7656c1a35bac0264513d8fd6cd9e62095dc29f95d7d565867",
             "commit": "1327b7ad5118ac7950a132757804615d51c5eb3b",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0073-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.1454
+            }
         },
         {
             "record": {
