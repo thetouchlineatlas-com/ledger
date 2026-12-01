@@ -7,6 +7,1014 @@
     "records": [
         {
             "record": {
+                "away": "granada",
+                "batch_id": "2026-11-30T2206Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-30T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0002",
+                "home": "almeria",
+                "inputs": {
+                    "elo_away": 1272.2,
+                    "elo_home": 1374,
+                    "lambda_away": 1.174612,
+                    "lambda_home": 1.791086,
+                    "last_result_used": "2026-11-30",
+                    "p_dc": [
+                        0.516818,
+                        0.234877,
+                        0.248306
+                    ],
+                    "p_elo": [
+                        0.511788,
+                        0.268353,
+                        0.219859
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.530015,
+                        0.244116,
+                        0.225869
+                    ],
+                    "retained_mass": 0.9999999999,
+                    "rho": -0.012472,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-02T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T19:15:45Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5788,
+                    "draw_risk": false,
+                    "over_2_5": 0.5668,
+                    "p": [
+                        0.53,
+                        0.2441,
+                        0.2259
+                    ],
+                    "p_display": [
+                        53,
+                        24.4,
+                        22.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1141,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0996,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0933,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0848,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0594,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Copa del Rey base rates this season are skewed to away wins (75% of 36 matches), but that reflects lower-division sides visiting bigger clubs; both of these sides are in La Liga 2, so I lean on the home side.",
+                                "Almería lead La Liga 2 with 38 points and Granada are third with 30, so this is a close meeting of promotion contenders, and both play each other's level again in the league on 2026-12-06.",
+                                "No absences are listed for either side, but the lists come from limited sources and empty lists do not mean everyone is fit, so I keep both adjustments at 1.0."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Copa del Rey ties involving covered clubs this season have ended level after 90 minutes in 22% of cases, and away sides have won 75%, so a draw or away result is more common than a home win in this competition.",
+                                "Almería are unbeaten at home in La Liga 2 with 7 wins from 8, but Granada have won 6 of their last 7 in all competitions and are strong enough to make this closer than a typical league meeting.",
+                                "Both sides are in the automatic promotion places in La Liga 2, with Almería 8 points clear of Granada, so the cup may be a secondary priority and rotation is possible even though no absences are listed."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both clubs play again on three days' rest before resuming their La Liga 2 promotion campaigns four days later, which points to squad rotation for this cup tie.",
+                                "Almería are unbeaten at home in the league (7W 1D 0L), though Granada arrive on a nine-match unbeaten run in all competitions (8W 1D), suggesting a closely contested knockout match.",
+                                "No absences are listed for either club in the fact sheet, so no team-news adjustment is applied rather than guessing at lineups."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Almería's unbeaten home league record (7 wins, 1 draw, 18-6 goals) gives the Segunda leaders a meaningful edge over another strong second-tier side.",
+                                "Both teams have had three rest days, only two matches in the prior 14 days, and their next league fixture is four days away, so neither has a clear scheduling disadvantage.",
+                                "Copa del Rey ties have produced draws after 90 minutes in roughly one in five matches over recent seasons, supporting a sizeable draw probability in this knockout meeting."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is not a typical Copa mismatch: both clubs are covered La Liga 2 sides, so the season’s 75% away-win rate among covered ties is a weak guide and the league leaders’ home edge matters more.",
+                                "Almería are 1st on 38 points and Granada 3rd on 30 from one game fewer, so both are in the promotion race and each also has a La Liga 2 trip four days later.",
+                                "No absences are listed for either side, and empty lists do not confirm who is fit, so expected goals are left unadjusted."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.516,
+                        0.251,
+                        0.233
+                    ],
+                    "p_adj": [
+                        0.530015,
+                        0.244116,
+                        0.225869
+                    ],
+                    "p_llm": [
+                        0.460065,
+                        0.278433,
+                        0.261502
+                    ],
+                    "p_shadow": [
+                        0.516033,
+                        0.251017,
+                        0.23295
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "almeria-vs-granada-2026-12-02"
+            },
+            "sha256": "17ad0a9fe79f1195075cf603a78ed5571f57db03509edf60c4bc0df08c51dd7e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0002-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sporting-gijon",
+                "batch_id": "2026-11-30T2206Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-30T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0003",
+                "home": "cd-sabadell",
+                "inputs": {
+                    "elo_away": 1249.9,
+                    "elo_home": 1137.4,
+                    "lambda_away": 0.904809,
+                    "lambda_home": 0.90187,
+                    "last_result_used": "2026-11-30",
+                    "p_dc": [
+                        0.333461,
+                        0.331474,
+                        0.335065
+                    ],
+                    "p_elo": [
+                        0.290225,
+                        0.28191,
+                        0.427865
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.310763,
+                        0.304932,
+                        0.384305
+                    ],
+                    "retained_mass": 0.999999999963,
+                    "rho": -0.012472,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-02T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T19:15:45Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3497,
+                    "draw_risk": true,
+                    "over_2_5": 0.2784,
+                    "p": [
+                        0.3108,
+                        0.3049,
+                        0.3843
+                    ],
+                    "p_display": [
+                        31.1,
+                        30.5,
+                        38.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1685,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1526,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1365,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1248,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0771,
+                            "score": "0-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.3,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Copa del Rey base rates lean heavily to away wins (61% since 2021-22), but those mostly reflect lower-league home sides facing top clubs; here two La Liga 2 sides are level on strength.",
+                                "Sabadell are unbeaten at home in the league (3W 4D, 9-5) while Gijón have lost 3 of their last 4 league games, so the home side is slightly favoured to hold its own.",
+                                "Sabadell have 5 rest days against Gijón's 3, and both have a league match within 3-4 days, so rotation is possible on either side."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.32,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Copa del Rey ties involving a covered club are heavily away-skewed, with 61% away wins and only 19% home wins across recent seasons, so Sabadell's home advantage is much weaker than in a league match.",
+                                "Sabadell have drawn five of their last six matches and are unbeaten at home in the league, while Sporting have lost three of their last four, making a tight, low-scoring tie the most likely shape.",
+                                "Sabadell have had two extra rest days and play their next league match a day earlier than Sporting, which may slightly help their intensity late in the 90 minutes."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.35,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both Segunda División sides have league fixtures in three to four days, while Sabadell enter with five rest days against only three for Sporting Gijón.",
+                                "Sabadell are unbeaten in seven home league matches with four draws and five goals conceded, making a tight, low-scoring tie likely against a Sporting side winless in four.",
+                                "No player absences are listed for either side in this cup competition, so no squad adjustments are applied."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.34,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Sabadell have had five rest days versus Sporting's three, giving the hosts a modest freshness edge in a knockout tie.",
+                                "Sabadell are unbeaten in seven league home matches and have conceded only five goals there, which should make Sporting's away task tight.",
+                                "Copa del Rey ties have produced draws after 90 minutes in roughly one in five matches historically, and these similarly placed Segunda sides look closely matched."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.33,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "This season's cup sample is 75% away wins, but those ties often mismatch divisions; both clubs are mid-table La Liga 2, so a close 90-minute result is more relevant than that skew.",
+                                "Sabadell are unbeaten at home in the league (3W 4D, 9-5) and have drawn four of their last six league games, which favours a tight low-scoring home edge over Sporting's recent three defeats in four.",
+                                "Sabadell have a league match in 3 days after three games in 14 days, versus Sporting's 4 days and two games in 14 days, so neither is badly short of rest but Sabadell may stay cautious; no absences are listed for either side."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "3/5",
+                    "ai_combined": [
+                        0.3159,
+                        0.3098,
+                        0.3743
+                    ],
+                    "p_adj": [
+                        0.310763,
+                        0.304932,
+                        0.384305
+                    ],
+                    "p_llm": [
+                        0.336036,
+                        0.328669,
+                        0.335295
+                    ],
+                    "p_shadow": [
+                        0.315926,
+                        0.309798,
+                        0.374276
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "cd-sabadell-vs-sporting-gijon-2026-12-02"
+            },
+            "sha256": "5f67af29fdd182941d313d943f90971fe2043c7f6b70f53fa97be81713c1f7a5",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0003-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "tenerife",
+                "batch_id": "2026-11-30T2206Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-30T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0005",
+                "home": "eldense",
+                "inputs": {
+                    "elo_away": 1141.3,
+                    "elo_home": 1130.1,
+                    "lambda_away": 0.952725,
+                    "lambda_home": 1.180077,
+                    "last_result_used": "2026-11-30",
+                    "p_dc": [
+                        0.409067,
+                        0.297532,
+                        0.293401
+                    ],
+                    "p_elo": [
+                        0.392318,
+                        0.28475,
+                        0.322931
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.406482,
+                        0.287791,
+                        0.305727
+                    ],
+                    "retained_mass": 0.999999999959,
+                    "rho": -0.012472,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-02T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T19:15:45Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.425,
+                    "draw_risk": false,
+                    "over_2_5": 0.362,
+                    "p": [
+                        0.4065,
+                        0.2878,
+                        0.3057
+                    ],
+                    "p_display": [
+                        40.6,
+                        28.8,
+                        30.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1373,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1305,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1162,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1159,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.082,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.3,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "The same two sides meet again in La Liga 2 on 2026-12-05, three days after this tie, so both may manage their squads, and each has 4 rest days.",
+                                "Eldense are 4W 2D 2L at home in the league (14-10), while Tenerife have taken only 1 win in 7 away league games and lost 0-4 at Albacete last time.",
+                                "Copa del Rey ties this season have mostly gone the away side's way, but that sample mixes in mismatches with bigger clubs, so it is a weak guide for two evenly matched second-tier sides."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Copa del Rey ties involving at least one covered club have been extremely away-skewed this season, with 75% away wins after 90 minutes, so Tenerife's away status is less of a handicap than usual.",
+                                "Eldense have lost three of their last four league games by 0-2 scorelines, while Tenerife are winless in six league matches, making a low-scoring draw a plausible outcome.",
+                                "Both sides have only four rest days and meet again in La Liga 2 three days later, which may lead to rotation and reduce the intensity of this cup tie."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.32,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both clubs meet each other again in La Liga 2 at Tenerife just three days after this knockout tie, increasing the likelihood of squad rotation and a cautious 90 minutes.",
+                                "Eldense's strong home record (four wins from eight) gives them an edge over a draw-prone Tenerife side coming off a 4-0 away loss at Albacete.",
+                                "No absences are listed for either club in this cup competition, so no line-up adjustments are applied rather than guessing."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.31,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "The sides meet again in the league at Tenerife three days later, making selection and intensity management a factor for both.",
+                                "Eldense have won five of their past ten matches and their stronger home league record contrasts with Tenerife's one away league win in seven.",
+                                "Copa del Rey ties have produced draws after 90 minutes in roughly one in five matches, and these similarly placed Segunda División teams are closely matched."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.31,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Unlike a normal meeting, both sides have only four rest days and then play each other again in La Liga 2 three days later, so neither is likely to empty the tank in this cup tie.",
+                                "No absences are listed for either side, and an empty list does not confirm everyone is fit, so there is no basis to adjust expected goals for missing players.",
+                                "Eldense's home league return of 4 wins and 14 goals in 8 games is clearly stronger than Tenerife's away return of 1 win and 8 goals in 7, which is the main on-pitch edge in an otherwise even pairing."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.4036,
+                        0.2914,
+                        0.3049
+                    ],
+                    "p_adj": [
+                        0.406483,
+                        0.287791,
+                        0.305727
+                    ],
+                    "p_llm": [
+                        0.392191,
+                        0.306331,
+                        0.301478
+                    ],
+                    "p_shadow": [
+                        0.403639,
+                        0.291447,
+                        0.304914
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "eldense-vs-tenerife-2026-12-02"
+            },
+            "sha256": "29913aa0d4d7daebc8e0ae2cc425c8b217c2b2e985fbc4f950a1a214d9bb4c5e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0005-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "castellon",
+                "batch_id": "2026-11-29T1814Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-29T18:14:34Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0013",
+                "home": "cultural-leonesa",
+                "inputs": {
+                    "elo_away": 1365.1,
+                    "elo_home": 904.5,
+                    "lambda_away": 1.969668,
+                    "lambda_home": 0.446022,
+                    "last_result_used": "2026-11-29",
+                    "outside": {
+                        "club": "cultural-leonesa",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.073703,
+                        0.186771,
+                        0.739526
+                    ],
+                    "p_elo": [
+                        0.073703,
+                        0.186771,
+                        0.739526
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.073703,
+                        0.186771,
+                        0.739526
+                    ],
+                    "retained_mass": 0.999999999956,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "cultural-leonesa"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-02T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T19:15:45Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3096,
+                    "draw_risk": false,
+                    "over_2_5": 0.4344,
+                    "p": [
+                        0.0737,
+                        0.1868,
+                        0.7395
+                    ],
+                    "p_display": [
+                        7.4,
+                        18.7,
+                        73.9
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1759,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1732,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1137,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0893,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0785,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "cultural-leonesa-vs-castellon-2026-12-02"
+            },
+            "sha256": "9e0511d1d7b0effa85ec9f92ce83e779ad6eee555d14b0433206be0398b24bfe",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0013-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "leganes",
+                "batch_id": "2026-11-27T2206Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-27T22:06:13Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0017",
+                "home": "mirandes",
+                "inputs": {
+                    "elo_away": 1145.6,
+                    "elo_home": 904.5,
+                    "lambda_away": 1.51554,
+                    "lambda_home": 0.781115,
+                    "last_result_used": "2026-11-27",
+                    "outside": {
+                        "club": "mirandes",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.192923,
+                        0.259919,
+                        0.547158
+                    ],
+                    "p_elo": [
+                        0.192923,
+                        0.259919,
+                        0.547158
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.192923,
+                        0.259919,
+                        0.547158
+                    ],
+                    "retained_mass": 0.999999999905,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "mirandes"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-02T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T19:15:45Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.423,
+                    "draw_risk": false,
+                    "over_2_5": 0.4031,
+                    "p": [
+                        0.1929,
+                        0.2599,
+                        0.5472
+                    ],
+                    "p_display": [
+                        19.3,
+                        26,
+                        54.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1525,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1191,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1155,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1006,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0902,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "mirandes-vs-leganes-2026-12-02"
+            },
+            "sha256": "d293bf533533bffa7051788bded4531e7170a10031b127a4d076a9572df3c4f1",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0017-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "real-valladolid",
+                "batch_id": "2026-11-28T2205Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T22:05:50Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0028",
+                "home": "zamora-cf",
+                "inputs": {
+                    "elo_away": 1168.6,
+                    "elo_home": 904.5,
+                    "lambda_away": 1.563598,
+                    "lambda_home": 0.740128,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "zamora-cf",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.176127,
+                        0.25355,
+                        0.570324
+                    ],
+                    "p_elo": [
+                        0.176127,
+                        0.25355,
+                        0.570324
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.176127,
+                        0.25355,
+                        0.570324
+                    ],
+                    "retained_mass": 0.999999999855,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "zamora-cf"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-02T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-01T19:15:45Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4135,
+                    "draw_risk": false,
+                    "over_2_5": 0.4049,
+                    "p": [
+                        0.1761,
+                        0.2536,
+                        0.5703
+                    ],
+                    "p_display": [
+                        17.6,
+                        25.4,
+                        57
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1562,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1221,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1156,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0999,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0904,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "zamora-cf-vs-real-valladolid-2026-12-02"
+            },
+            "sha256": "3cd79e1bf137bed8dccb9fe60005060d9a64d26774b9901b792d781aabdb8810",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0028-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "cadiz",
                 "batch_id": "2026-11-30T2206Z-model-predict",
                 "competition": "copa-del-rey",
@@ -229,7 +1237,7 @@
                 "slug": "ceuta-vs-cadiz-2026-12-02"
             },
             "sha256": "e54da14d83b953a947dcd21f01eaf0de453ba1f1796681e6a9d8d488ba826aa7",
-            "commit": "pending",
+            "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0004-r1.json",
             "status": "pending",
             "result": null
@@ -336,7 +1344,7 @@
                 "slug": "portugalete-vs-deportivo-la-coruna-2026-12-02"
             },
             "sha256": "6ae466b7bb0cd1a05ddc642151a10062a59d6528468320d27045d4c376a2e0bb",
-            "commit": "pending",
+            "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0020-r1.json",
             "status": "pending",
             "result": null
@@ -443,7 +1451,7 @@
                 "slug": "sant-andreu-vs-eibar-2026-12-02"
             },
             "sha256": "c56b180dc60a395f75990a8d9d01548d4f2b8af1e7efd93e3fd02d21bfd4534e",
-            "commit": "pending",
+            "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0026-r1.json",
             "status": "pending",
             "result": null
@@ -550,7 +1558,7 @@
                 "slug": "heerenveen-vs-de-treffers-2026-12-02"
             },
             "sha256": "456b48902a39acf366338fd1f6ec1daca8990bac483d34791c5127f48a1c3e0e",
-            "commit": "pending",
+            "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/kb-2627-0007-r1.json",
             "status": "pending",
             "result": null
@@ -788,7 +1796,7 @@
                 "slug": "real-sociedad-vs-real-madrid-2026-12-02"
             },
             "sha256": "71fa96a204a3228f942d57b9d3e2a5ac1289923daba7722b269d989526b9f88c",
-            "commit": "pending",
+            "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0119-r1.json",
             "status": "pending",
             "result": null
@@ -6897,8 +7905,12 @@
             "sha256": "db270e473789de8085db42e160cd8dff8ece07dd53ed0bcba5ed1c4a1e0f74fb",
             "commit": "4acb2ff66d330901880e7d861dd3f5fdbdcf0f10",
             "file": "https://thetouchlineatlas.com/ledger/dp-2627-0001-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "5-2",
+                "correct": false,
+                "rps": 0.5865
+            }
         },
         {
             "record": {
@@ -7127,8 +8139,12 @@
             "sha256": "49c612feee69bf852187f98f0a7a5bafd63a67fa3d741ebeb11e71187bcd2bfb",
             "commit": "4acb2ff66d330901880e7d861dd3f5fdbdcf0f10",
             "file": "https://thetouchlineatlas.com/ledger/dp-2627-0002-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.0296
+            }
         },
         {
             "record": {
