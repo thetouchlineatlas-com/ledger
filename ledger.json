@@ -7,6 +7,1008 @@
     "records": [
         {
             "record": {
+                "away": "sassuolo",
+                "batch_id": "2026-11-30T2206Z-model-predict",
+                "competition": "coppa-italia",
+                "cutoff_utc": "2026-11-30T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "ci-2627-0003",
+                "home": "juventus",
+                "inputs": {
+                    "elo_away": 1318,
+                    "elo_home": 1597.1,
+                    "lambda_away": 0.899022,
+                    "lambda_home": 1.9294,
+                    "last_result_used": "2026-11-30",
+                    "p_dc": [
+                        0.61383,
+                        0.218146,
+                        0.168024
+                    ],
+                    "p_elo": [
+                        0.680463,
+                        0.214191,
+                        0.105346
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.672432,
+                        0.205793,
+                        0.121776
+                    ],
+                    "retained_mass": 0.999999999711,
+                    "rho": -0.012154,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.925,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-03T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-02T20:11:48Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5018,
+                    "draw_risk": false,
+                    "over_2_5": 0.5462,
+                    "p": [
+                        0.6724,
+                        0.2058,
+                        0.1218
+                    ],
+                    "p_display": [
+                        67.2,
+                        20.6,
+                        12.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1236,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1205,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1083,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0979,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0775,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "form",
+                                "base_rate",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Sassuolo are 18th with 0 away league wins in 6 and 31 goals conceded in 13 games, while Juventus have won 4 of 6 at home.",
+                                "Coppa Italia home sides win 60% over the last five seasons and 69% this season, with only 17-24% draws after 90 minutes.",
+                                "Both sides have 4 days of rest, but Juventus play again in 3 days and may rotate; no absences are listed for either team, so no team news adjustment."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "form",
+                                "head_to_head",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Juventus have won 4 of their last 5 at home in Serie A and scored 11 goals in 6 home league games, while Sassuolo have lost 5 of 6 away league games and conceded 15 goals on the road.",
+                                "Sassuolo did win 3-2 at Juventus in Serie A in September, but in their only previous Coppa Italia meeting Juventus won 2-1.",
+                                "Coppa Italia ties involving at least one covered club have ended in a home win 69% of the time this season and 60% over the previous four seasons."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Sassuolo sit 18th in Serie A with just 9 points from 13 games, meaning their primary focus is league survival rather than a Coppa Italia run.",
+                                "Juventus have won four of their six home league games while Sassuolo are winless in six away trips (1D 5L, conceding 15 goals), making a home victory inside 90 minutes highly probable.",
+                                "Team news is missing for this match with no absences listed for either side, so no expected-goals adjustments are made."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.19,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "form",
+                                "head_to_head",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Juventus have won four of their past six home matches in all competitions, while Sassuolo are winless in six Serie A away games and have conceded 15 goals there.",
+                                "Juventus won the only listed cup meeting, 2-1 at home in the 2022 Coppa Italia quarter-finals.",
+                                "Coppa Italia home wins have accounted for 60% across the previous four full seasons and 69% of this season's listed ties."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "No absences are listed for either side, so expected goals are left unadjusted, but empty lists are not a confirmed clean bill of health.",
+                                "Juventus have already played three matches in 14 days and face Udinese in Serie A only three days later, which can blunt a full push in a 90-minute cup tie.",
+                                "Sassuolo sit 18th on 9 points and are in the relegation fight, so the league trip to Venezia four days later matters more to them than a cup night they are unlikely to control."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6743,
+                        0.2037,
+                        0.122
+                    ],
+                    "p_adj": [
+                        0.672432,
+                        0.205793,
+                        0.121776
+                    ],
+                    "p_llm": [
+                        0.681611,
+                        0.195683,
+                        0.122705
+                    ],
+                    "p_shadow": [
+                        0.674292,
+                        0.20374,
+                        0.121967
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "juventus-vs-sassuolo-2026-12-03"
+            },
+            "sha256": "22a4505fdc921cedc29c6e326d5d7b350543f9ce06ea22fdfcf226859be64685",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ci-2627-0003-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "osasuna",
+                "batch_id": "2026-11-29T1506Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-29T15:06:24Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0006",
+                "home": "amorebieta",
+                "inputs": {
+                    "elo_away": 1393.9,
+                    "elo_home": 858.6,
+                    "lambda_away": 2.124442,
+                    "lambda_home": 0.361777,
+                    "last_result_used": "2026-11-29",
+                    "outside": {
+                        "club": "amorebieta",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.05111,
+                        0.16058,
+                        0.788311
+                    ],
+                    "p_elo": [
+                        0.05111,
+                        0.16058,
+                        0.788311
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.05111,
+                        0.16058,
+                        0.788311
+                    ],
+                    "retained_mass": 0.999999999861,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "amorebieta"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-03T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-02T20:11:48Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.2673,
+                    "draw_risk": false,
+                    "over_2_5": 0.4526,
+                    "p": [
+                        0.0511,
+                        0.1606,
+                        0.7883
+                    ],
+                    "p_display": [
+                        5.1,
+                        16.1,
+                        78.8
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1878,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1768,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.133,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0832,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0706,
+                            "score": "0-4"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "amorebieta-vs-osasuna-2026-12-03"
+            },
+            "sha256": "3b85571e0b2df5f0e0e4fe0a2af7eba1bed181c3c4413df1dd4e1b831491ac32",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0006-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "malaga",
+                "batch_id": "2026-11-28T1812Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T18:12:29Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0012",
+                "home": "coria",
+                "inputs": {
+                    "elo_away": 1252.6,
+                    "elo_home": 858.6,
+                    "lambda_away": 1.832358,
+                    "lambda_home": 0.533989,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "coria",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.100712,
+                        0.210677,
+                        0.68861
+                    ],
+                    "p_elo": [
+                        0.100712,
+                        0.210677,
+                        0.68861
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.100712,
+                        0.210677,
+                        0.68861
+                    ],
+                    "retained_mass": 0.999999999862,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "coria"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-03T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-02T20:11:48Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3475,
+                    "draw_risk": false,
+                    "over_2_5": 0.4215,
+                    "p": [
+                        0.1007,
+                        0.2107,
+                        0.6886
+                    ],
+                    "p_display": [
+                        10.1,
+                        21.1,
+                        68.8
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1719,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1575,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0962,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0938,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0918,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "coria-vs-malaga-2026-12-03"
+            },
+            "sha256": "f3a5c1765aa9e85e6416be24a4ecb7dff9de6a6ac29260071e280ea86fc04a8f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0012-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "valencia",
+                "batch_id": "2026-11-29T1506Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-29T15:06:24Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0023",
+                "home": "real-jaen-cf",
+                "inputs": {
+                    "elo_away": 1425.3,
+                    "elo_home": 858.6,
+                    "lambda_away": 2.190105,
+                    "lambda_home": 0.330654,
+                    "last_result_used": "2026-11-29",
+                    "outside": {
+                        "club": "real-jaen-cf",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.043629,
+                        0.150049,
+                        0.806322
+                    ],
+                    "p_elo": [
+                        0.043629,
+                        0.150049,
+                        0.806322
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.043629,
+                        0.150049,
+                        0.806322
+                    ],
+                    "retained_mass": 0.99999999978,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "real-jaen-cf"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-03T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-02T20:11:48Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.2501,
+                    "draw_risk": false,
+                    "over_2_5": 0.4615,
+                    "p": [
+                        0.0436,
+                        0.1501,
+                        0.8063
+                    ],
+                    "p_display": [
+                        4.4,
+                        15,
+                        80.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1928,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1761,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1408,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0804,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0771,
+                            "score": "0-4"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "real-jaen-cf-vs-valencia-2026-12-03"
+            },
+            "sha256": "3086e8cde45a992ef1320d7106157cde94c8f3beb9712d59a50eebd2020bf071",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0023-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "burgos",
+                "batch_id": "2026-11-28T2008Z-model-predict",
+                "competition": "copa-del-rey",
+                "cutoff_utc": "2026-11-28T20:08:07Z",
+                "data_status": "limited_context",
+                "fixture_id": "cr-2627-0024",
+                "home": "real-zaragoza",
+                "inputs": {
+                    "elo_away": 1304.7,
+                    "elo_home": 904.5,
+                    "lambda_away": 1.845242,
+                    "lambda_home": 0.525208,
+                    "last_result_used": "2026-11-28",
+                    "outside": {
+                        "club": "real-zaragoza",
+                        "kind": "nodata",
+                        "label": "Lower division"
+                    },
+                    "p_dc": [
+                        0.097867,
+                        0.208445,
+                        0.693688
+                    ],
+                    "p_elo": [
+                        0.097867,
+                        0.208445,
+                        0.693688
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.097867,
+                        0.208445,
+                        0.693688
+                    ],
+                    "retained_mass": 0.999999999847,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "real-zaragoza"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-03T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-02T20:11:48Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.344,
+                    "draw_risk": false,
+                    "over_2_5": 0.4226,
+                    "p": [
+                        0.0979,
+                        0.2084,
+                        0.6937
+                    ],
+                    "p_display": [
+                        9.8,
+                        20.8,
+                        69.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1724,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1591,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0978,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0934,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0905,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "real-zaragoza-vs-burgos-2026-12-03"
+            },
+            "sha256": "e9f466a505cf3fd9ce91ccc280d50a5574cc56e22c01fbe76e60aaa29dcb2eda",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cr-2627-0024-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "fc-den-bosch",
+                "batch_id": "2026-11-29T1608Z-model-predict",
+                "competition": "knvb-beker",
+                "cutoff_utc": "2026-11-29T16:08:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "kb-2627-0010",
+                "home": "ajax-amsterdam",
+                "inputs": {
+                    "elo_away": 1162.3,
+                    "elo_home": 1678.2,
+                    "lambda_away": 0.270376,
+                    "lambda_home": 2.336511,
+                    "last_result_used": "2026-11-29",
+                    "outside": {
+                        "club": "fc-den-bosch",
+                        "kind": "known",
+                        "label": "Eerste Divisie"
+                    },
+                    "p_dc": [
+                        0.841183,
+                        0.12826,
+                        0.030557
+                    ],
+                    "p_elo": [
+                        0.841183,
+                        0.12826,
+                        0.030557
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.841183,
+                        0.12826,
+                        0.030557
+                    ],
+                    "retained_mass": 0.999999999926,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "fc-den-bosch"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-03T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-02T20:11:48Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.214,
+                    "draw_risk": false,
+                    "over_2_5": 0.4833,
+                    "p": [
+                        0.8412,
+                        0.1282,
+                        0.0306
+                    ],
+                    "p_display": [
+                        84.1,
+                        12.8,
+                        3.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.2014,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1724,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1568,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0916,
+                            "score": "4-0"
+                        },
+                        {
+                            "p": 0.0737,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "ajax-amsterdam-vs-fc-den-bosch-2026-12-03"
+            },
+            "sha256": "dd9398fab01fa9e6f09357435d4f0953c8c99243a2383390b74f467799985ddb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/kb-2627-0010-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "fulham",
+                "batch_id": "2026-12-02T0014Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-02T00:14:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0126",
+                "home": "tottenham-hotspur",
+                "inputs": {
+                    "elo_away": 1436.5,
+                    "elo_home": 1440.2,
+                    "lambda_away": 1.154735,
+                    "lambda_home": 1.445758,
+                    "last_result_used": "2026-12-01",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-02T20:08:15Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.430777,
+                        0.274308,
+                        0.294915
+                    ],
+                    "p_elo": [
+                        0.423895,
+                        0.282317,
+                        0.293788
+                    ],
+                    "p_market": [
+                        0.553067,
+                        0.248278,
+                        0.198655
+                    ],
+                    "p_stat": [
+                        0.42816,
+                        0.27783,
+                        0.29401
+                    ],
+                    "retained_mass": 0.999999999948,
+                    "rho": -0.055437,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-03T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-02T20:11:48Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5312,
+                    "draw_risk": false,
+                    "over_2_5": 0.4805,
+                    "p": [
+                        0.4282,
+                        0.2778,
+                        0.294
+                    ],
+                    "p_display": [
+                        42.8,
+                        27.8,
+                        29.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1325,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0999,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0891,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0821,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0786,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.26,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Fulham are 17th, only 2 points above the drop zone, while Tottenham are 9 points clear of it, so the visitors need the point more and may sit deep.",
+                                "Fulham lose Oscar Bobb, who started 11 of 12 league games, and Tottenham lose forward Mathys Tel, who started 6 of 12; neither absence removes many goals (8% and 7% of team totals).",
+                                "Fulham won three of the last five league meetings, including 2-1 and 2-1 away and home in the last two, so Tottenham's edge is not clear-cut."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.92,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.26,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Fulham are missing regular starter Oscar Bobb, who has started 11 of 12 league games and contributed 1 goal and 1 assist, weakening their midfield and attack.",
+                                "Tottenham are without forward Mathys Tel, a regular starter with 6 league starts and 1 goal, though his absence is less damaging than Fulham's loss of Bobb.",
+                                "Tottenham have won their last three league matches, including a 2-0 home win over Ipswich, while Fulham have won only once in their last six league games."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.25,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are missing a regular attacking starter, with Tottenham forward Mathys Tel (6 starts, 7% of league goals) and Fulham midfielder Oscar Bobb (11 starts, 8% of league goals) both ruled out.",
+                                "Fulham urgently need points as they sit 17th and just two points above the relegation zone, whereas eighth-placed Tottenham have a nine-point cushion.",
+                                "Tottenham have won five of their last six league games with four 2-0 clean-sheet victories, giving them a clear edge over a Fulham side winless in four."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.94,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Fulham are without 11-start midfielder Oscar Bobb (one goal and one assist), while Tottenham's absent regular starter Mathys Tel has supplied only one league goal.",
+                                "Fulham are only two points above the relegation zone, adding urgency to avoid defeat, whereas Tottenham have a nine-point cushion over the bottom three.",
+                                "Tottenham have won three of their past four matches with clean sheets in each win, giving them a modest home edge despite Fulham's recent draws against strong opponents."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.29,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Fulham are unbeaten in the last five league meetings, including a 2-1 win at Tottenham, so this is not a routine home edge.",
+                                "Fulham sit 17th, only 2 points above the relegation zone, so they need the point more than 8th-placed Tottenham.",
+                                "Oscar Bobb, a regular starter in 11 of 12 league games, is out, while Tottenham are without regular forward Mathys Tel (1 league goal, 7% of their goals); other Spurs outs have no start or goal roles listed."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4445,
+                        0.2789,
+                        0.2766
+                    ],
+                    "p_adj": [
+                        0.428952,
+                        0.280852,
+                        0.290196
+                    ],
+                    "p_llm": [
+                        0.506172,
+                        0.268217,
+                        0.225611
+                    ],
+                    "p_shadow": [
+                        0.44445,
+                        0.278943,
+                        0.276606
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "tottenham-hotspur-vs-fulham-2026-12-03"
+            },
+            "sha256": "ea2cd374948aa4cd08233853b68cf46331ea528c74388af24c48a51d6a217bf0",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0126-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "sevilla",
                 "batch_id": "2026-11-29T2205Z-model-predict",
                 "competition": "copa-del-rey",
@@ -7083,8 +8085,12 @@
             "sha256": "e54da14d83b953a947dcd21f01eaf0de453ba1f1796681e6a9d8d488ba826aa7",
             "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0004-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1331
+            }
         },
         {
             "record": {
@@ -7190,8 +8196,12 @@
             "sha256": "6ae466b7bb0cd1a05ddc642151a10062a59d6528468320d27045d4c376a2e0bb",
             "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0020-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-3",
+                "correct": true,
+                "rps": 0.0386
+            }
         },
         {
             "record": {
@@ -7297,8 +8307,12 @@
             "sha256": "c56b180dc60a395f75990a8d9d01548d4f2b8af1e7efd93e3fd02d21bfd4534e",
             "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/cr-2627-0026-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-0",
+                "correct": false,
+                "rps": 0.6759
+            }
         },
         {
             "record": {
@@ -7404,8 +8418,12 @@
             "sha256": "456b48902a39acf366338fd1f6ec1daca8990bac483d34791c5127f48a1c3e0e",
             "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/kb-2627-0007-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-0",
+                "correct": true,
+                "rps": 0.0055
+            }
         },
         {
             "record": {
@@ -7642,8 +8660,12 @@
             "sha256": "71fa96a204a3228f942d57b9d3e2a5ac1289923daba7722b269d989526b9f88c",
             "commit": "35508f0bc517fc8c33e3b98cec6e8a0426d49c78",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0119-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-4",
+                "correct": true,
+                "rps": 0.0921
+            }
         },
         {
             "record": {
@@ -7871,8 +8893,12 @@
             "sha256": "d10b747514dd22d580cd078067b68bd4d09b7d8101a3e7b367645c23b69f4acd",
             "commit": "b50be989f093b644b86526d198f9591e665aa424",
             "file": "https://thetouchlineatlas.com/ledger/dp-2627-0005-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-3",
+                "correct": false,
+                "rps": 0.1474
+            }
         },
         {
             "record": {
