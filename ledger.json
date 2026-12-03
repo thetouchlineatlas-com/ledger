@@ -7,6 +7,1672 @@
     "records": [
         {
             "record": {
+                "away": "fc-groningen",
+                "batch_id": "2026-12-02T0014Z-model-predict",
+                "competition": "eredivisie",
+                "cutoff_utc": "2026-12-02T00:14:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "ed-2627-0031",
+                "home": "telstar",
+                "inputs": {
+                    "elo_away": 1408.1,
+                    "elo_home": 1314.2,
+                    "lambda_away": 1.582104,
+                    "lambda_home": 1.642896,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-03T19:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.389734,
+                        0.24641,
+                        0.363856
+                    ],
+                    "p_elo": [
+                        0.32284,
+                        0.284745,
+                        0.392415
+                    ],
+                    "p_market": [
+                        0.317722,
+                        0.248335,
+                        0.433943
+                    ],
+                    "p_stat": [
+                        0.356412,
+                        0.262901,
+                        0.380687
+                    ],
+                    "retained_mass": 0.999999999955,
+                    "rho": -0.064242,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9596,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T19:09:21Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6511,
+                    "draw_risk": false,
+                    "over_2_5": 0.6195,
+                    "p": [
+                        0.3564,
+                        0.2629,
+                        0.3807
+                    ],
+                    "p_display": [
+                        35.6,
+                        26.3,
+                        38.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1173,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0855,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0776,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0716,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0589,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.26,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Telstar are 16th, 1 point above the drop and in the play-off place, so they need points, while Groningen sit 7 points clear of the relegation zone.",
+                                "Groningen have three doubtful players, from one or two sources each, but the keeper Janse has started 0 of 14 league games, so the effect is small.",
+                                "Telstar have lost 8 of 14 with 29 goals conceded and have won only once at home, while Groningen score freely (31 goals) and have lost four of their last five."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "FC Groningen's only listed doubts are squad players or a goalkeeper with 0 league starts, so their expected goals are unchanged; Telstar also have no absences listed.",
+                                "FC Groningen have won the last two league meetings 2-0, including at Telstar in April 2026.",
+                                "Telstar are only 1 point above the relegation zone and need points at home, but their home record is just 1W 2D 4L with 20 goals conceded in 7 games."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.26,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Telstar sit in the relegation play-off place just one point above the drop zone, giving them an urgent need for points compared to mid-table Groningen.",
+                                "Telstar have no listed absences while Groningen's only two-source doubt is a backup goalkeeper with zero league starts, as their other two doubts are reported by only one source.",
+                                "Both teams have leaked over two goals per game this season, and Groningen's tally of 16 goals across six away fixtures points toward an open, high-scoring contest."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.25,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Telstar are only one point above the relegation zone, so the hosts have greater immediate need for points.",
+                                "Groningen have Hernes and Jeng listed as doubtful by only one source, with no confirmed regular-starter absence, so no goals adjustment is applied.",
+                                "Groningen won both league meetings with Telstar last season, 2-0 home and 2-0 away."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.3,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Telstar sit in the relegation play-off place, only 1 point above the drop zone, so they need the points more than Groningen, who are 7 clear.",
+                                "Groningen won both recent league meetings without conceding, 2-0 away and 0-2 at Telstar.",
+                                "This season away wins (40%) already outnumber home wins (33%), which fits a Telstar side with only 1 win in 7 at home."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3422,
+                        0.2648,
+                        0.393
+                    ],
+                    "p_adj": [
+                        0.356412,
+                        0.262901,
+                        0.380687
+                    ],
+                    "p_llm": [
+                        0.288087,
+                        0.269851,
+                        0.442063
+                    ],
+                    "p_shadow": [
+                        0.342218,
+                        0.264786,
+                        0.392996
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "telstar-vs-fc-groningen-2026-12-04"
+            },
+            "sha256": "f66c1e91a610712286f9258344fed5bcbd8c11bb47685a4605214f98cc09fe41",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ed-2627-0031-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "stade-laval",
+                "batch_id": "2026-12-02T0014Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-02T00:14:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0003",
+                "home": "annecy",
+                "inputs": {
+                    "elo_away": 1182.6,
+                    "elo_home": 1278.5,
+                    "lambda_away": 1.032882,
+                    "lambda_home": 1.600013,
+                    "last_result_used": "2026-11-23",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2026-12-03T19:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.507726,
+                        0.24527,
+                        0.247005
+                    ],
+                    "p_elo": [
+                        0.52129,
+                        0.266242,
+                        0.212468
+                    ],
+                    "p_market": [
+                        0.430597,
+                        0.271669,
+                        0.297734
+                    ],
+                    "p_stat": [
+                        0.519742,
+                        0.253572,
+                        0.226685
+                    ],
+                    "retained_mass": 0.999999999802,
+                    "rho": 0.018747,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T19:09:21Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5135,
+                    "draw_risk": false,
+                    "over_2_5": 0.488,
+                    "p": [
+                        0.5197,
+                        0.2536,
+                        0.2267
+                    ],
+                    "p_display": [
+                        52,
+                        25.3,
+                        22.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1205,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.12,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0973,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0942,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.072,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Annecy are just 1 point off the play-off places, while Laval sit 1 point above the relegation zone, so both sides need the points.",
+                                "Laval have no away win and have conceded 13 goals in 6 away league games, while Annecy have won their last two matches, including 4-2 against Clermont.",
+                                "No absences are listed for either side, but the unavailable list could not be read from one source, so adjustments stay at 1.0."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "No absences are listed for either side, but the fact sheet notes one source could not be read for each club, so team news is incomplete rather than confirmed clean.",
+                                "Annecy have won their last two home league matches, scoring 7 goals, while Laval are winless away this season with 5 defeats from 6 and only 6 away goals.",
+                                "Annecy sit 1 point off the promotion play-off places and need the points to stay in contention, while Laval are only 1 point above the relegation zone and also desperate for a result."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.27,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams have immediate urgency at opposite ends of the table, with Annecy sitting one point off the promotion play-off places and Stade Laval only one point above the relegation zone.",
+                                "Stade Laval have lost five of their six away league games this season without a win, giving Annecy a clear opportunity to take all three points at home.",
+                                "No absences are listed for either club, though a second source could not be read for this match so no squad adjustments are made."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Laval are only one point above relegation, while Annecy are one point outside the promotion play-off places, giving both sides a strong need for points.",
+                                "Laval have lost five of six league away matches, whereas Annecy's recent home league win over Clermont supports a home edge.",
+                                "Annecy are unbeaten in the last five league meetings with Laval, winning three, including their last two home meetings before the 0-0 draw in 2025."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.3,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Laval sit only 1 point above the relegation zone, so a point matters more to them than to Annecy, who are 1 point off the play-off places and 8 clear of the drop.",
+                                "Laval have 0 wins and 5 losses in 6 away league games (6-13), which makes an Annecy home win more likely even though Annecy themselves are only 2W-1D-3L at home.",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for both clubs, so fitness is unconfirmed and expected goals are left unadjusted."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.511,
+                        0.2581,
+                        0.2309
+                    ],
+                    "p_adj": [
+                        0.519742,
+                        0.253572,
+                        0.226686
+                    ],
+                    "p_llm": [
+                        0.476229,
+                        0.275946,
+                        0.247825
+                    ],
+                    "p_shadow": [
+                        0.511043,
+                        0.258053,
+                        0.230904
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "annecy-vs-stade-laval-2026-12-04"
+            },
+            "sha256": "e9ec07fca4b1423faef1d9c4f1cf9f26249daa1408149845d53540fe023ce0f4",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0003-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "pau",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0004",
+                "home": "boulogne",
+                "inputs": {
+                    "elo_away": 1224.9,
+                    "elo_home": 1173.1,
+                    "lambda_away": 1.144504,
+                    "lambda_home": 1.339555,
+                    "last_result_used": "2026-11-23",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-03T19:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.414185,
+                        0.264701,
+                        0.321114
+                    ],
+                    "p_elo": [
+                        0.365585,
+                        0.285658,
+                        0.348757
+                    ],
+                    "p_market": [
+                        0.410423,
+                        0.28882,
+                        0.300757
+                    ],
+                    "p_stat": [
+                        0.391071,
+                        0.273904,
+                        0.335024
+                    ],
+                    "retained_mass": 0.999999999776,
+                    "rho": 0.018696,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T19:09:21Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5033,
+                    "draw_risk": false,
+                    "over_2_5": 0.4489,
+                    "p": [
+                        0.3911,
+                        0.2739,
+                        0.335
+                    ],
+                    "p_display": [
+                        39.1,
+                        27.4,
+                        33.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1298,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1078,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1021,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0838,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0809,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.29,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Boulogne sit only 2 points above the relegation zone, while Pau are level on points with 5th and chasing a play-off place, so both need the points.",
+                                "Boulogne have had 14 days of rest against Pau's 6, and Pau come off a cup penalty exit at Castanet, which gives the hosts a slight freshness edge.",
+                                "Boulogne have drawn 4 of 6 home league games, while Pau have won 3 of 6 away, which points to a tight match with a draw a real chance."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.34,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "No confirmed absences are listed for either side, though one source could not be read for each team, so team news is incomplete rather than clean.",
+                                "Boulogne have had 14 rest days and only one match in the last 14 days, while Pau have had just 6 rest days and two matches in that period, including a cup tie that went to penalties.",
+                                "Pau are level on points with 5th and chasing the promotion play-off places, while Boulogne are only 2 points above the relegation zone, so both sides need points for different reasons."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.34,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams have urgent incentives at opposite ends of the table, with Pau level on points with the final play-off place and Boulogne just two points above the relegation zone.",
+                                "Boulogne have drawn seven of their 13 league games and four of six at home while conceding only 10 goals overall, making them very difficult for a strong away side like Pau to beat.",
+                                "No absences are listed for either club and one source could not be read this time, so no team news adjustments are made."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.31,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Pau have had only six days' rest after a cup tie, compared with 14 days for Boulogne, which slightly offsets Pau's underlying edge.",
+                                "Boulogne are only two points above relegation and have added incentive to protect their home point or push for a result.",
+                                "Pau have won three of their six league away matches, while Boulogne have drawn four of six at home, pointing to a tight game despite the visitors' stronger overall position."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.35,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Boulogne have had 14 rest days and only one match in the previous fortnight, while Pau have had six days and two matches, so freshness favours the hosts.",
+                                "Pau are level on points with the last play-off place, so they need the result more than Boulogne, who are only two points above the relegation zone.",
+                                "No absences are listed for either side and one source's unavailable list could not be read, so fitness is not treated as a factor."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "2/5",
+                    "ai_combined": [
+                        0.3777,
+                        0.2841,
+                        0.3382
+                    ],
+                    "p_adj": [
+                        0.391071,
+                        0.273905,
+                        0.335024
+                    ],
+                    "p_llm": [
+                        0.326,
+                        0.325905,
+                        0.348095
+                    ],
+                    "p_shadow": [
+                        0.37774,
+                        0.284081,
+                        0.338178
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "boulogne-vs-pau-2026-12-04"
+            },
+            "sha256": "ec06d84754c7eb13b7a6a6c0be7810d3f4f8983821fe944e84b39f27031d3cd7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0004-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "metz",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0005",
+                "home": "clermont-foot",
+                "inputs": {
+                    "elo_away": 1177.9,
+                    "elo_home": 1162.1,
+                    "lambda_away": 1.564735,
+                    "lambda_home": 1.214084,
+                    "last_result_used": "2026-11-23",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-03T19:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.298075,
+                        0.24508,
+                        0.456845
+                    ],
+                    "p_elo": [
+                        0.403279,
+                        0.284069,
+                        0.312652
+                    ],
+                    "p_market": [
+                        0.297483,
+                        0.273253,
+                        0.429264
+                    ],
+                    "p_stat": [
+                        0.3511,
+                        0.265333,
+                        0.383567
+                    ],
+                    "retained_mass": 0.999999999849,
+                    "rho": 0.018696,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T19:09:21Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5603,
+                    "draw_risk": false,
+                    "over_2_5": 0.5172,
+                    "p": [
+                        0.3511,
+                        0.2653,
+                        0.3836
+                    ],
+                    "p_display": [
+                        35.1,
+                        26.5,
+                        38.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1253,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0914,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0844,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0835,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0775,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Metz sit 5th in the play-off places, 9 points above Clermont, who are 16th and level on points with the relegation place, so Metz have more to gain.",
+                                "Metz have had 14 rest days against Clermont's 6, with only one match in the last 14 days against Clermont's two.",
+                                "No absences are listed for either side, but the unavailable list for each could not be read from one source, so team news is incomplete and both multipliers stay at 1.0."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.34,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Clermont are in the relegation play-off place and level on points with 17th, so they badly need points at home, while Metz are level on points with 6th and need a result to stay in the promotion play-off places.",
+                                "Clermont have drawn 8 of 13 league games and have only one home league win, while Metz have drawn 5 of 13 and won only once away, pointing to a tight, low-scoring contest.",
+                                "No confirmed absences are listed for either side, but Clermont's unavailable list could not be read by one source, so team news is incomplete rather than clearly clean."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.35,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams face immediate table pressure, with Clermont sitting in the relegation play-off spot level on points with 17th, while Metz hold 5th place only by a tiebreaker over 6th.",
+                                "Clermont have drawn eight of their 13 league games and four of seven at home, while Metz have drawn half of their six away league outings, pointing strongly toward a stalemate.",
+                                "No absences are listed for either club, though the unavailable list from one source could not be read this time."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.31,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Clermont are level with the relegation place while Metz must protect a play-off position that is level on points with sixth, raising the value of avoiding defeat for both.",
+                                "Clermont have scored only four goals in seven home league matches, while Metz have managed one win in six away games, pointing to a tight, low-scoring contest.",
+                                "Metz have had 14 rest days versus Clermont's six, but neither side has listed absences and one team-news source is unavailable for each club."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.34,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Clermont are in the relegation play-off place, level on points with 17th, so they need the points more than Metz, who are in the promotion play-off places and nine points clear of the drop.",
+                                "Clermont have scored only four goals in seven home league games and drawn four of them, which points to another tight home game rather than a home win against a side that has also drawn three of six away.",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for both clubs, so fitness is not confirmed and expected goals are left unadjusted."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3382,
+                        0.277,
+                        0.3848
+                    ],
+                    "p_adj": [
+                        0.3511,
+                        0.265333,
+                        0.383567
+                    ],
+                    "p_llm": [
+                        0.288188,
+                        0.325688,
+                        0.386124
+                    ],
+                    "p_shadow": [
+                        0.338176,
+                        0.276984,
+                        0.38484
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "clermont-foot-vs-metz-2026-12-04"
+            },
+            "sha256": "6217e8db307ff45928162f80cb8fbdec6137c01140c977b4a5ad81983ef57e38",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0005-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sochaux",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0006",
+                "home": "dijon-fco",
+                "inputs": {
+                    "elo_away": 1123.7,
+                    "elo_home": 1170.3,
+                    "lambda_away": 1.010413,
+                    "lambda_home": 1.583921,
+                    "last_result_used": "2026-11-23",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-03T19:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.509117,
+                        0.247013,
+                        0.243871
+                    ],
+                    "p_elo": [
+                        0.469431,
+                        0.276358,
+                        0.25421
+                    ],
+                    "p_market": [
+                        0.52151,
+                        0.254119,
+                        0.22437
+                    ],
+                    "p_stat": [
+                        0.493462,
+                        0.259524,
+                        0.247014
+                    ],
+                    "retained_mass": 0.999999999827,
+                    "rho": 0.018696,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T19:09:21Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5068,
+                    "draw_risk": false,
+                    "over_2_5": 0.4756,
+                    "p": [
+                        0.4935,
+                        0.2595,
+                        0.247
+                    ],
+                    "p_display": [
+                        49.4,
+                        25.9,
+                        24.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1232,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1168,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0918,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0908,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0787,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Dijon have had 14 rest days against 5 for Sochaux, who also went to penalties in the Coupe de France last time out.",
+                                "Dijon are 2 points off the play-off places, while Sochaux sit in the relegation zone on goal difference and are 9 points off the play-offs.",
+                                "No absences are listed for either side, but the unavailable list could only be read from one source, so adjustments stay at 1.0."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sochaux are in the relegation zone on goal difference and need points urgently, but Dijon are only 2 points off the promotion play-off places, so both have clear incentives.",
+                                "Dijon have had 14 rest days and only one match in the last 14 days, while Sochaux have had 5 rest days and two matches in that period, including a cup tie on 29 November.",
+                                "Dijon have won 3 of their last 5 league games, while Sochaux are winless in their last 5 league matches and have lost 3 of their last 4 in Ligue 2."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.28,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides have immediate table incentives, with Dijon sitting two points off the promotion play-off places and Sochaux inside the relegation zone on goal difference.",
+                                "Dijon have a significant freshness advantage with 14 days of rest compared to just five days for Sochaux following their weekend cup match.",
+                                "No absences are listed for either club because one source could not be read this time, so no squad adjustments are applied."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.27,
+                                "home": 0.54
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Dijon have had 14 days' rest versus Sochaux's five, giving the home side a clear freshness advantage.",
+                                "Sochaux are in the relegation zone on goal difference, so the points are especially important in their attempt to climb above 16th.",
+                                "Sochaux are winless in seven league away matches and have scored only four away goals, which favours a narrow Dijon win."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.29,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sochaux are in the drop zone on goal difference, level with 16th, so a point away matters more to them than to Dijon, who are only 2 points off the play-off places and 7 clear of the bottom.",
+                                "Dijon have had 14 rest days and one match in the last fortnight, while Sochaux have had only 5 days and two matches, which tilts freshness toward the home side.",
+                                "Sochaux have still not won away in Ligue 2 (0W 4D 3L, 4 goals), so an away win is less likely than the league base rate even if they again dig in for a draw."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4954,
+                        0.2629,
+                        0.2417
+                    ],
+                    "p_adj": [
+                        0.493462,
+                        0.259524,
+                        0.247014
+                    ],
+                    "p_llm": [
+                        0.502354,
+                        0.276438,
+                        0.221208
+                    ],
+                    "p_shadow": [
+                        0.49539,
+                        0.262908,
+                        0.241702
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "dijon-fco-vs-sochaux-2026-12-04"
+            },
+            "sha256": "d333382295fc0275ce9b42275fe5c48ed8546f980260770e65da644e12599d0a",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0006-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "guingamp",
+                "batch_id": "2026-12-02T0014Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-02T00:14:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0007",
+                "home": "grenoble",
+                "inputs": {
+                    "elo_away": 1226.3,
+                    "elo_home": 1194.4,
+                    "lambda_away": 1.218029,
+                    "lambda_home": 1.225804,
+                    "last_result_used": "2026-11-23",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-03T19:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.367462,
+                        0.268819,
+                        0.363719
+                    ],
+                    "p_elo": [
+                        0.386279,
+                        0.28505,
+                        0.328671
+                    ],
+                    "p_market": [
+                        0.287035,
+                        0.272928,
+                        0.440037
+                    ],
+                    "p_stat": [
+                        0.378122,
+                        0.275634,
+                        0.346244
+                    ],
+                    "retained_mass": 0.999999999878,
+                    "rho": 0.018747,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T19:09:21Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4969,
+                    "draw_risk": false,
+                    "over_2_5": 0.4396,
+                    "p": [
+                        0.3781,
+                        0.2757,
+                        0.3462
+                    ],
+                    "p_display": [
+                        37.8,
+                        27.6,
+                        34.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1305,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.112,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.103,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0866,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0818,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.29,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Grenoble sit 18th in the relegation zone on goal difference, while Guingamp are only 3 points above the drop and 6 off the play-offs, so both need the points.",
+                                "The last five league meetings produced four draws (0-0, 1-1, 1-1, 0-0) and one Guingamp win, which points to a tight low-scoring game.",
+                                "Guingamp have had 14 rest days against Grenoble's 6, a small freshness edge for the visitors that partly offsets home advantage."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.31,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "No confirmed absences are listed for either side, and Grenoble's unavailable list could not be read by one source, so team news is treated as neutral rather than guessed.",
+                                "Guingamp have had 14 rest days to Grenoble's 6 and played only once in the last 14 days, which should leave them fresher for this match.",
+                                "Grenoble are in the relegation zone on goal difference and need the points more urgently at home, while Guingamp sit only 3 points above the drop zone and also cannot afford to lose."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.32,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Both teams are directly involved in the relegation battle, with 18th-placed Grenoble inside the drop zone on goal difference and 13th-placed Guingamp only three points ahead of them.",
+                                "No absences are listed for either club, though one source could not be read for both sides so full squad availability is not confirmed.",
+                                "Four of the last five league meetings between these sides have finished level, including all three played at Grenoble."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.31,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "No absences are listed for either side, but one unavailable-list source could not be read for both clubs, so fitness information is incomplete.",
+                                "Grenoble are in the relegation zone on goal difference while Guingamp are only three points clear, making this a meaningful lower-table match for both.",
+                                "Four of the last five league meetings were draws, including three low-scoring draws in Grenoble."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.33,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Grenoble are in the relegation zone, level with 16th on goal difference, so they need the points more than Guingamp, who sit three points above the drop.",
+                                "Guingamp have had 14 days’ rest and only one match in the last 14 days, while Grenoble have had six days and two matches in that span.",
+                                "No absences are listed for either side, but each unavailable list could not be read from one source, so fitness is not confirmed."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.3759,
+                        0.2827,
+                        0.3414
+                    ],
+                    "p_adj": [
+                        0.378122,
+                        0.275634,
+                        0.346244
+                    ],
+                    "p_llm": [
+                        0.365944,
+                        0.312106,
+                        0.32195
+                    ],
+                    "p_shadow": [
+                        0.375854,
+                        0.282721,
+                        0.341425
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "grenoble-vs-guingamp-2026-12-04"
+            },
+            "sha256": "1a8ac4f4283510360a668b0e584cbf521b838ecbe152ab9d5ddf5e16d1887d68",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0007-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "nantes",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0009",
+                "home": "montpellier",
+                "inputs": {
+                    "elo_away": 1152,
+                    "elo_home": 1285.5,
+                    "lambda_away": 0.726826,
+                    "lambda_home": 1.531713,
+                    "last_result_used": "2026-11-23",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-03T19:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.567897,
+                        0.253172,
+                        0.17893
+                    ],
+                    "p_elo": [
+                        0.559703,
+                        0.256552,
+                        0.183744
+                    ],
+                    "p_market": [
+                        0.367074,
+                        0.279133,
+                        0.353793
+                    ],
+                    "p_stat": [
+                        0.569694,
+                        0.252338,
+                        0.177969
+                    ],
+                    "retained_mass": 0.999999999891,
+                    "rho": 0.018696,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T19:09:21Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4025,
+                    "draw_risk": false,
+                    "over_2_5": 0.3933,
+                    "p": [
+                        0.5697,
+                        0.2523,
+                        0.178
+                    ],
+                    "p_display": [
+                        57,
+                        25.2,
+                        17.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1628,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.123,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1138,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.102,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0894,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.26,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Montpellier are 3rd, 4 points off automatic promotion and 4 clear of 6th, while Nantes are 12th, 5 points off the play-offs and only 4 above the drop, so the home side has more to gain.",
+                                "No absences are listed for either side, but the unavailable list could not be read from one source for each team, so no team-news adjustment is made.",
+                                "Montpellier have 3 wins in 3 at home in league goals scored 8-5 but lost 2 of their last 4 league games, while Nantes have won 3 straight in all competitions yet are only 2W 1D 3L away."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Montpellier are 4 points off automatic promotion and defending a play-off place, while Nantes are only 4 points above the relegation zone, so the home side has the stronger immediate incentive to force the win.",
+                                "Montpellier have won 5 of their last 7 league games and are unbeaten in 5 of 6 at home, whereas Nantes have lost 3 of 6 away and have only recently stabilised after a poor run.",
+                                "No confirmed absences are listed for either side, but the unavailable-list source could not be read for both clubs, so team news is incomplete rather than clearly clean."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.27,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Montpellier sit in the promotion play-off places just four points off automatic promotion, giving them a strong incentive to push for a home win against a Nantes side four points above the relegation zone.",
+                                "Montpellier have conceded just 10 goals in 13 league games and won 7, though Nantes arrive with improved momentum after winning their last two league outings without conceding.",
+                                "No absences are listed for either club as one source could not be read this time, so no lineup adjustments are made."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Montpellier’s stronger defensive record (10 conceded in 13) and Nantes’s 15 goals in 13 point to a narrow home edge.",
+                                "Montpellier are four points from automatic promotion, so a home win would materially strengthen their promotion position.",
+                                "Ligue 2 home wins have been the most common outcome this season (42%), supporting the home-side lean."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.29,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Montpellier are 3rd, 4 points off automatic promotion and in the play-off places, so they need the points more than 12th-placed Nantes, who are 5 off the play-offs and 4 above relegation.",
+                                "Montpellier’s home edge is tempered by two losses in their last three league games, while Nantes have won their last three matches in all competitions.",
+                                "Unavailable lists could not be read from one source for either side, so there are no confirmed absences to adjust expected goals."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5542,
+                        0.2568,
+                        0.189
+                    ],
+                    "p_adj": [
+                        0.569694,
+                        0.252338,
+                        0.177969
+                    ],
+                    "p_llm": [
+                        0.490111,
+                        0.272115,
+                        0.237774
+                    ],
+                    "p_shadow": [
+                        0.554154,
+                        0.2568,
+                        0.189046
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "montpellier-vs-nantes-2026-12-04"
+            },
+            "sha256": "e80bd249dedf59651a031d39263a64a8d2074d047127229bbe95e0cd1802c1c2",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0009-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "dynamo-dresden",
                 "batch_id": "2026-12-03T0010Z-model-predict",
                 "competition": "2-bundesliga",
@@ -238,7 +1904,7 @@
                 "slug": "arminia-bielefeld-vs-dynamo-dresden-2026-12-04"
             },
             "sha256": "4b7a2fe109d881c4bce68cc99f2c6b97f731f4eb5015de4d2a9603b14bcf7cd2",
-            "commit": "pending",
+            "commit": "72828be0f9891a513799966ff802b965c922afb6",
             "file": "https://thetouchlineatlas.com/ledger/b2-2627-0019-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +2142,7 @@
                 "slug": "energie-cottbus-vs-vfl-osnabruck-2026-12-04"
             },
             "sha256": "28b3ae7591b0d81feda1f0c3f64df1bf0b2356ed5a273b00d1234e2a17c31ee6",
-            "commit": "pending",
+            "commit": "72828be0f9891a513799966ff802b965c922afb6",
             "file": "https://thetouchlineatlas.com/ledger/b2-2627-0020-r1.json",
             "status": "pending",
             "result": null
@@ -714,7 +2380,7 @@
                 "slug": "al-nassr-vs-al-qadsiah-2026-12-04"
             },
             "sha256": "17c6561a5e92c7f23c90e2edd1adcd2514c98daa704a8b1c620cd03e6388077d",
-            "commit": "pending",
+            "commit": "72828be0f9891a513799966ff802b965c922afb6",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0014-r2.json",
             "status": "pending",
             "result": null
