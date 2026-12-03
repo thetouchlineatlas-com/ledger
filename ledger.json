@@ -7,6 +7,244 @@
     "records": [
         {
             "record": {
+                "away": "maritimo",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0099",
+                "home": "sporting-cp",
+                "inputs": {
+                    "elo_away": 1267,
+                    "elo_home": 1818.8,
+                    "lambda_away": 0.656554,
+                    "lambda_home": 3.642093,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 17,
+                        "captured_utc": "2026-12-03T21:06:00Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.898601,
+                        0.066898,
+                        0.034501
+                    ],
+                    "p_elo": [
+                        0.856876,
+                        0.117814,
+                        0.02531
+                    ],
+                    "p_market": [
+                        0.853769,
+                        0.102796,
+                        0.043435
+                    ],
+                    "p_stat": [
+                        0.912396,
+                        0.068042,
+                        0.019563
+                    ],
+                    "retained_mass": 0.999999999623,
+                    "rho": 0.070971,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T20:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T21:10:03Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4649,
+                    "draw_risk": false,
+                    "over_2_5": 0.8057,
+                    "p": [
+                        0.9124,
+                        0.068,
+                        0.0196
+                    ],
+                    "p_display": [
+                        91.2,
+                        6.8,
+                        2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "3-0",
+                    "top_score_overall": "3-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1111,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.1011,
+                            "score": "4-0"
+                        },
+                        {
+                            "p": 0.0915,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0737,
+                            "score": "5-0"
+                        },
+                        {
+                            "p": 0.0729,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.16,
+                                "home": 0.74
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Marítimo lose two ever-present starters, midfielder Raphael Guzzo and defender Romain Correia, to suspension, which weakens a side that has conceded 23 goals in 11 games.",
+                                "Sporting are 12 points off the leaders and need wins, while Marítimo are level on points with the 17th-placed relegation side and badly need points.",
+                                "Sporting play at Roma in the Champions League four days later, so rotation is possible, but Marítimo have had 7 rest days and are not a big threat."
+                            ],
+                            "score": "3-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Marítimo are missing two regular starters through suspension: midfielder Raphael Guzzo and defender Romain Correia, who have each started all 11 league games and scored 10% of the team's league goals apiece.",
+                                "Marítimo are level on points with the top relegation place and need points badly, but Sporting CP are 12 points off the leaders and also need a home win to keep pressure on the top two.",
+                                "Sporting CP have won four of the last five league meetings, including a 5-1 home win, and beat Marítimo 2-1 in the Taca da Liga in October."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.92,
+                            "m_home": 1.04,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.08,
+                                "draw": 0.14,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Marítimo are weakened by the suspension of ever-present defender Romain Correia, while one source also lists regular starter midfielder Raphael Guzzo as suspended, stripping out two players who have started all 11 league games and scored 20",
+                                "Sporting CP have a Champions League trip to AS Roma four days after this fixture, which could prompt second-half management once ahead.",
+                                "Marítimo sit 16th and level on eight points with the top relegation place, making points urgent for the visitors while third-placed Sporting CP chase the top two."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 0.93,
+                            "m_home": 1.08,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Marítimo are without ever-present midfielder Raphael Guzzo and ever-present defender Romain Correia; Guzzo's suspension is listed by one source.",
+                                "Marítimo are level on points with the top relegation place, increasing the value of even a draw, while Sporting need to close a 12-point gap to the leaders.",
+                                "Sporting have won four of their last six matches before the Porto defeat, whereas Marítimo have lost six of their last eight."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.21,
+                                "home": 0.67
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Marítimo are without regular centre-back Romain Correia, who has started all 11 league games (two sources); Guzzo is also listed as suspended but only by one source, so that is not treated as confirmed.",
+                                "Marítimo are level on points with the top relegation place and need the result more, but that does not offset a side that has scored 10 and conceded 23.",
+                                "Sporting have played three matches in 14 days and face Champions League at Roma four days later, which can take a little edge off an otherwise clear home favourite."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.8918,
+                        0.0817,
+                        0.0265
+                    ],
+                    "p_adj": [
+                        0.915243,
+                        0.066285,
+                        0.018473
+                    ],
+                    "p_llm": [
+                        0.727536,
+                        0.171033,
+                        0.101432
+                    ],
+                    "p_shadow": [
+                        0.891775,
+                        0.081734,
+                        0.026492
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "sporting-cp-vs-maritimo-2026-12-04"
+            },
+            "sha256": "6b0e8532d1a0706294d333855b7bc798d0a074c8be2b0712202a9a05382524cd",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0099-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "sc-paderborn",
                 "batch_id": "2026-11-29T2105Z-model-predict",
                 "competition": "bundesliga",
@@ -238,7 +476,7 @@
                 "slug": "bayern-munich-vs-sc-paderborn-2026-12-04"
             },
             "sha256": "fca658a33ff60552afb6d757c46b06dbf7966f55667ac0aff73cff30962dc952",
-            "commit": "pending",
+            "commit": "7d1287d1cdaee64d432e381f2e7d7ec058afa812",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0104-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +714,7 @@
                 "slug": "sheffield-united-vs-west-ham-united-2026-12-04"
             },
             "sha256": "0a6ba89b14cdcc8214d3899174826e5e8b848e724065aaa7864b3bbfa4c44dec",
-            "commit": "pending",
+            "commit": "7d1287d1cdaee64d432e381f2e7d7ec058afa812",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0061-r1.json",
             "status": "pending",
             "result": null
@@ -583,7 +821,7 @@
                 "slug": "wimborne-town-vs-bradford-city-2026-12-04"
             },
             "sha256": "66691d941a28202242a2330f3c841f49725fbab3b1d946c9c9edeb9a0d524649",
-            "commit": "pending",
+            "commit": "7d1287d1cdaee64d432e381f2e7d7ec058afa812",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0001-r1.json",
             "status": "pending",
             "result": null
@@ -812,7 +1050,7 @@
                 "slug": "wycombe-wanderers-vs-milton-keynes-dons-2026-12-04"
             },
             "sha256": "e95640d6a1870cd75c64c9fd25b563bc2c6bee89ca086aacc9966fccb96dbbb2",
-            "commit": "pending",
+            "commit": "7d1287d1cdaee64d432e381f2e7d7ec058afa812",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0002-r1.json",
             "status": "pending",
             "result": null
@@ -1050,7 +1288,7 @@
                 "slug": "toulouse-vs-paris-saint-germain-2026-12-04"
             },
             "sha256": "12dd2d661235aef068ef2139f4d632f4cc044a211c2f8d35f9a8a850424abb0e",
-            "commit": "pending",
+            "commit": "7d1287d1cdaee64d432e381f2e7d7ec058afa812",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0085-r1.json",
             "status": "pending",
             "result": null
@@ -1288,7 +1526,7 @@
                 "slug": "alaves-vs-espanyol-2026-12-04"
             },
             "sha256": "2580e8f8c9431d1a7a33533bd0676ed7b7e4f1549dac43094ac1088cfb30d78a",
-            "commit": "pending",
+            "commit": "7d1287d1cdaee64d432e381f2e7d7ec058afa812",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0121-r1.json",
             "status": "pending",
             "result": null
@@ -1526,7 +1764,7 @@
                 "slug": "bologna-vs-roma-2026-12-04"
             },
             "sha256": "9d5288e003a05ff29765abbb68b85ebbd8aed20d2ba8a5b9a2c6efdf63146949",
-            "commit": "pending",
+            "commit": "7d1287d1cdaee64d432e381f2e7d7ec058afa812",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0038-r1.json",
             "status": "pending",
             "result": null
@@ -1764,7 +2002,7 @@
                 "slug": "pisa-vs-sampdoria-2026-12-04"
             },
             "sha256": "8c23ee105245a55984a33b8a92090b86acf84d77f35ea765906d5f323d9ea2ca",
-            "commit": "pending",
+            "commit": "7d1287d1cdaee64d432e381f2e7d7ec058afa812",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0031-r1.json",
             "status": "pending",
             "result": null
