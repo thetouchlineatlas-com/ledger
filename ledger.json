@@ -7,6 +7,244 @@
     "records": [
         {
             "record": {
+                "away": "caykur-rizespor",
+                "batch_id": "2026-12-02T0014Z-model-predict",
+                "competition": "super-lig",
+                "cutoff_utc": "2026-12-02T00:14:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "sl-2627-0032",
+                "home": "galatasaray",
+                "inputs": {
+                    "elo_away": 1437.8,
+                    "elo_home": 1800.2,
+                    "lambda_away": 0.912835,
+                    "lambda_home": 2.659198,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-03T17:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.739884,
+                        0.160088,
+                        0.100028
+                    ],
+                    "p_elo": [
+                        0.754686,
+                        0.178986,
+                        0.066328
+                    ],
+                    "p_market": [
+                        0.716044,
+                        0.160423,
+                        0.123533
+                    ],
+                    "p_stat": [
+                        0.762648,
+                        0.1619,
+                        0.075452
+                    ],
+                    "retained_mass": 0.999999999922,
+                    "rho": -0.068597,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9581,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T17:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T17:10:31Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5588,
+                    "draw_risk": false,
+                    "over_2_5": 0.6939,
+                    "p": [
+                        0.7626,
+                        0.1619,
+                        0.0755
+                    ],
+                    "p_display": [
+                        76.3,
+                        16.2,
+                        7.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1024,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0935,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0908,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0829,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0737,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.94,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.19,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Osimhen (doubtful, 9 of the team's 30 league goals) and Sallai (out) are missing up front, along with Leão (out), so Galatasaray lose some attacking depth; Osimhen's status rests on one source.",
+                                "Galatasaray lead by just 1 point and cannot slip, while Rizespor are 12 points off the top and 10 clear of the drop, so they have less riding on this.",
+                                "Galatasaray won all five recent league meetings, scoring at least twice in four of them, with an aggregate of 19-4."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.14,
+                                "draw": 0.18,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Galatasaray are missing or doubtful for several attacking regulars: Osimhen has 9 league goals (30% of the team's total) and Sallai has started 10 league games, while Leão is also out, reducing their usual firepower.",
+                                "Galatasaray have won the last five league meetings, including 6-2, 5-0 and 3-0 home wins, and Rizespor have not scored in the last two.",
+                                "Galatasaray are only 1 point clear at the top and need the win to protect their title lead, while Rizespor are 10 points above the relegation zone with less immediate pressure."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.16,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Galatasaray's attack is depleted with Rafael Leão confirmed out by two sources, regular starter Roland Sallai listed out by one source, and top scorer Victor Osimhen—who has 30% of their league goals—listed as doubtful by one source, while ",
+                                "Galatasaray need a win to defend their narrow one-point lead at the top of the table, whereas ninth-placed Rizespor are in less immediate danger with a ten-point cushion above the relegation zone.",
+                                "Although Galatasaray have an extra day of rest, they face a Champions League trip to AEK Athens just four days after this match, which could prompt rotation compared to Rizespor having nine days before their next fixture."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.21,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Galatasaray are without forwards Roland Sallai and Rafael Leão, while nine-goal Osimhen is doubtful from one source, reducing their attacking outlook.",
+                                "Galatasaray are only one point clear at the top, so the home side have strong incentive to protect first place.",
+                                "Galatasaray have won each of the last five league meetings with Rizespor, including three consecutive home wins."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 0.98,
+                            "m_home": 0.93,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.22,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Galatasaray are missing regular starter Sallai and forward Leão, while main scorer Osimhen (9 league goals, 30% of the side’s) is only doubtful and single-source; Rizespor’s regular goalkeeper Fofana is also doubtful on one source.",
+                                "Galatasaray have played 3 matches in 14 days and face a Champions League trip to AEK Athens in 4 days, so this is a tighter turnaround than an ordinary league meeting.",
+                                "Galatasaray are only 1 point clear of 2nd with 21 games left, so they still need the points, while Rizespor are 10 points above the drop and not in an immediate survival fight."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.7323,
+                        0.1761,
+                        0.0916
+                    ],
+                    "p_adj": [
+                        0.748021,
+                        0.171425,
+                        0.080554
+                    ],
+                    "p_llm": [
+                        0.657897,
+                        0.191903,
+                        0.1502
+                    ],
+                    "p_shadow": [
+                        0.732251,
+                        0.176105,
+                        0.091644
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "galatasaray-vs-caykur-rizespor-2026-12-04"
+            },
+            "sha256": "af75d4fd9cf6a55e61aa29218e8c33d57019a8e1e43ba115e5321b4e2ed6fc48",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sl-2627-0032-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "al-faisaly",
                 "batch_id": "2026-11-29T0014Z-model-predict",
                 "competition": "saudi-pro-league",
@@ -238,7 +476,7 @@
                 "slug": "al-ahli-vs-al-faisaly-2026-12-04"
             },
             "sha256": "4ebf393bd97cb5b4439e5413fbcf010d5477de622da9e00ea14b58c113ed9028",
-            "commit": "pending",
+            "commit": "9c08a88996fff9120b8d8fe77ef792072a88fe07",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0010-r2.json",
             "status": "pending",
             "result": null
@@ -2753,8 +2991,12 @@
             "sha256": "e315afb53a8574d7cf6f7a2355c642c11457783b675d93ac226077658b171ec5",
             "commit": "aa37238432563c7b51d9fc953aed92cd48e2f2e3",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0016-r2.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-0",
+                "correct": true,
+                "rps": 0.2003
+            }
         },
         {
             "record": {
@@ -2991,8 +3233,12 @@
             "sha256": "9692c2b30bd305d202776c4c3a3c18e74fa18ebf4aa699c911790a1db19e0309",
             "commit": "aa37238432563c7b51d9fc953aed92cd48e2f2e3",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0017-r2.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.0777
+            }
         },
         {
             "record": {
