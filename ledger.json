@@ -7,6 +7,482 @@
     "records": [
         {
             "record": {
+                "away": "al-ittihad",
+                "batch_id": "2026-12-02T0509Z-model-predict",
+                "competition": "saudi-pro-league",
+                "cutoff_utc": "2026-12-02T05:09:05Z",
+                "data_status": "complete",
+                "fixture_id": "ks-2627-0013",
+                "home": "al-khaleej",
+                "inputs": {
+                    "elo_away": 1646.3,
+                    "elo_home": 1400.7,
+                    "lambda_away": 1.926438,
+                    "lambda_home": 1.169837,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 14,
+                        "captured_utc": "2026-12-03T13:06:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.221144,
+                        0.236691,
+                        0.542166
+                    ],
+                    "p_elo": [
+                        0.189572,
+                        0.258721,
+                        0.551707
+                    ],
+                    "p_market": [
+                        0.215704,
+                        0.221228,
+                        0.563068
+                    ],
+                    "p_stat": [
+                        0.194516,
+                        0.239039,
+                        0.566445
+                    ],
+                    "retained_mass": 0.999999999718,
+                    "rho": -0.076362,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9192,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T12:55:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T13:12:58Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.596,
+                    "draw_risk": false,
+                    "over_2_5": 0.5982,
+                    "p": [
+                        0.1945,
+                        0.2391,
+                        0.5664
+                    ],
+                    "p_display": [
+                        19.5,
+                        23.9,
+                        56.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1108,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1025,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0877,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0829,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0658,
+                            "score": "1-3"
+                        }
+                    ]
+                },
+                "revision": 2,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.26,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Al Ittihad have 8 wins in 12 league games with a 22-11 goal record, while Al Khaleej have conceded 21 in 13 and lost 1-2 at Al Kholood last time.",
+                                "Al Ittihad have Hamed Al Ghamdi out and Hasan Kadesh doubtful, both from one source, so only a small downgrade is applied; Al Khaleej list no absences.",
+                                "Al Ittihad play in the AFC Champions League Elite at Al Wasl in 3 days, which could prompt some rotation, though both sides have 7 rest days."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.28,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Al Ittihad are missing Hamed Al Ghamdi and have Hasan Kadesh doubtful, but neither is listed as a confirmed regular starter, so the away attack is only slightly adjusted.",
+                                "Al Ittihad have an AFC Champions League Elite match at Al Wasl only 3 days after this game, which may prompt some rotation, while Al Khaleej have a full week's rest and no midweek distraction.",
+                                "Al Ittihad are 6 points behind the leaders and need the win to stay in the title race, whereas Al Khaleej are 6 points above the relegation zone and can play with less pressure."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.99,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.52,
+                                "draw": 0.27,
+                                "home": 0.21
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Al Ittihad may manage minutes ahead of their AFC Champions League Elite match at Al Wasl just three days later.",
+                                "One source reports Hamed Al Ghamdi out and Hasan Kadesh doubtful for Al Ittihad, while no absences are listed for Al Khaleej.",
+                                "The last three league meetings hosted by Al Khaleej all ended in draws, suggesting the hosts can make this a tight contest despite the 12-point gap in the table."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.27,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Al Ittihad have Hamed Al Ghamdi out and Hasan Kadesh doubtful, but both reports come from one source and the sheet gives no roles or start data to justify a goals adjustment.",
+                                "Al Ittihad face Al Wasl in the AFC Champions League Elite three days later, creating a shorter turnaround than Al Khaleej's six-day gap.",
+                                "Al Ittihad's 3-2-1 away league record, with 11 goals scored in six trips, gives the stronger side a clear edge despite Al Khaleej's home resilience."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.29,
+                                "home": 0.23
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Al Ittihad have an AFC Champions League Elite match at Al Wasl only three days later, so this away league game sits in a tighter run than Al Khaleej's next league trip in six days.",
+                                "Al Ittihad are six points off the leaders and still chasing the top, while Al Khaleej sit six points above the relegation zone and are not in an immediate survival fight.",
+                                "Al Ittihad's absences are single-source only, with no roles, starts or goals listed, and Al Khaleej have no absences listed, so neither side's expected goals are adjusted."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.2025,
+                        0.2469,
+                        0.5507
+                    ],
+                    "p_adj": [
+                        0.195826,
+                        0.240047,
+                        0.564127
+                    ],
+                    "p_llm": [
+                        0.22975,
+                        0.274033,
+                        0.496218
+                    ],
+                    "p_shadow": [
+                        0.202485,
+                        0.246856,
+                        0.550659
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "al-khaleej-vs-al-ittihad-2026-12-04"
+            },
+            "sha256": "0404f138fab7581e358f1902cec15e49102dbfcc5ec0f7a0f1c3861402c9c9a6",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ks-2627-0013-r2.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "al-kholood",
+                "batch_id": "2026-12-02T0014Z-model-predict",
+                "competition": "saudi-pro-league",
+                "cutoff_utc": "2026-12-02T00:14:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "ks-2627-0018",
+                "home": "neom-sc",
+                "inputs": {
+                    "elo_away": 1365,
+                    "elo_home": 1433.5,
+                    "lambda_away": 1.017631,
+                    "lambda_home": 1.710975,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 14,
+                        "captured_utc": "2026-12-03T13:06:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.527621,
+                        0.256584,
+                        0.215795
+                    ],
+                    "p_elo": [
+                        0.492626,
+                        0.272262,
+                        0.235112
+                    ],
+                    "p_market": [
+                        0.574718,
+                        0.23383,
+                        0.191452
+                    ],
+                    "p_stat": [
+                        0.526167,
+                        0.257473,
+                        0.21636
+                    ],
+                    "retained_mass": 0.999999999948,
+                    "rho": -0.076362,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9192,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-04T12:40:00Z",
+                "late": false,
+                "locked_at": "2026-12-03T13:12:58Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5321,
+                    "draw_risk": false,
+                    "over_2_5": 0.513,
+                    "p": [
+                        0.5262,
+                        0.2574,
+                        0.2164
+                    ],
+                    "p_display": [
+                        52.6,
+                        25.8,
+                        21.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1228,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1028,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.097,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0953,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0742,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 2,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.24,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Neom SC are 4W 0D 2L at home with 11 goals scored, while Al Kholood have no away win in six (0W 3D 3L) and have conceded 14.",
+                                "Al Kholood are only 6 points above the relegation zone and need points, but Neom SC in 6th are 11 points off the leaders and still have a lot to play for.",
+                                "Only one source lists no absences for either side, so team news is unconfirmed and no adjustment is made."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.24,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Neom SC have won 4 of 6 home league games this season, while Al Kholood are winless away with 3 draws and 3 defeats, which points to a home-leaning match.",
+                                "Al Kholood sit only 6 points above the relegation zone and need points, but Neom SC are chasing the top places and have the stronger incentive to win at home.",
+                                "No absences are listed for either side, but the fact sheet notes this is based on one source and does not confirm fully available squads, so team news is treated as neutral."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.24,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source lists no absences for either squad yet, so no adjustment is made to expected goals.",
+                                "Al Kholood face a quick three-day turnaround before their next league match at Abha, whereas Neom SC have five days before their Gulf Club Champions League fixture.",
+                                "Neom SC's strong home record of four wins from six games gives them a clear edge against an Al Kholood side that remains winless away and has conceded 27 league goals."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Neom have won four of six home league matches, while Al Kholood remain winless in six away games, favouring the hosts.",
+                                "Al Kholood are only six points above the relegation zone, giving them added need to take something from the match.",
+                                "Saudi Pro League home wins have occurred in 42% of matches this season, supporting a meaningful home-edge baseline."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.28,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Al Kholood are still winless away (0W 3D 3L, 9-14), so a Neom home win or draw is likelier than an away win despite Neom's recent losses.",
+                                "Al Kholood are only 6 points above the relegation zone and need the points more than Neom, who are 11 behind the leaders.",
+                                "Both sides have had 7 days' rest, but Neom face a Gulf Club Champions League match in 5 days and Al Kholood a league game in 3, which can keep this tight."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.525,
+                        0.2559,
+                        0.219
+                    ],
+                    "p_adj": [
+                        0.526167,
+                        0.257473,
+                        0.21636
+                    ],
+                    "p_llm": [
+                        0.520337,
+                        0.249833,
+                        0.22983
+                    ],
+                    "p_shadow": [
+                        0.525042,
+                        0.255949,
+                        0.219009
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "neom-sc-vs-al-kholood-2026-12-04"
+            },
+            "sha256": "a67339cfb9c54c788b40207f621720a142ff963075dfee983db91a9f0d3b4318",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ks-2627-0018-r2.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "kawasaki-frontale",
                 "batch_id": "2026-12-01T0010Z-model-predict",
                 "competition": "j1-league",
