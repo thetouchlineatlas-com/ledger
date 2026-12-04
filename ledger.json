@@ -7,6 +7,244 @@
     "records": [
         {
             "record": {
+                "away": "perth-glory-fc",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "a-league",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "al-2627-0004",
+                "home": "western-sydney-wanderers-fc",
+                "inputs": {
+                    "elo_away": 1381.2,
+                    "elo_home": 1454.2,
+                    "lambda_away": 1.229264,
+                    "lambda_home": 1.867332,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2026-12-04T09:05:51Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.51465,
+                        0.243121,
+                        0.242229
+                    ],
+                    "p_elo": [
+                        0.497351,
+                        0.271341,
+                        0.231307
+                    ],
+                    "p_market": [
+                        0.616551,
+                        0.203756,
+                        0.179693
+                    ],
+                    "p_stat": [
+                        0.485359,
+                        0.266601,
+                        0.24804
+                    ],
+                    "retained_mass": 0.999999999818,
+                    "rho": -0.082087,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.1315,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T08:40:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T09:17:12Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6127,
+                    "draw_risk": false,
+                    "over_2_5": 0.5889,
+                    "p": [
+                        0.4854,
+                        0.2666,
+                        0.248
+                    ],
+                    "p_display": [
+                        48.5,
+                        26.7,
+                        24.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1231,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0914,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0743,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0716,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0653,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Western Sydney have scored 9 goals in 2 home league wins, while Perth have not won away (0W 1D 2L, 2-4).",
+                                "Western Sydney have had 15 rest days with no match in the last 14 days, while Perth have had 14 days and play again in 6 days.",
+                                "No absences are listed for either side, but the lists come from one source that could not be read, so the news is incomplete and the adjustments stay at 1.0."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.28,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "form",
+                                "head_to_head",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Western Sydney have won both home league games this season, scoring 9 goals, while Perth Glory have taken only 1 point from 3 away games and scored just 2 away goals.",
+                                "Western Sydney have won 4 of the last 5 league meetings, including a 4-1 home win in this fixture in March 2025.",
+                                "No confirmed absences are listed for either side, though one source's unavailable list could not be read for each team, so team news is incomplete rather than clearly clean."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "No player absences are listed for either club, though one source could not be read for both sides so unconfirmed injuries remain possible.",
+                                "Western Sydney Wanderers have scored nine goals across two home wins this season, which gives them a strong attacking edge against a Perth Glory side winless in three away trips.",
+                                "Western Sydney Wanderers have won four of the last five league meetings between these clubs, including both home fixtures during that run."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.29,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "No absences are listed for either side, but one unavailable-list source could not be read for both clubs, so fitness information is incomplete.",
+                                "Western Sydney have won both home league matches and scored nine goals, while Perth remain winless in three away league games.",
+                                "Western Sydney have won four of the past five league meetings with Perth, including the last two at home."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.3,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "form",
+                                "head_to_head",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wanderers are 2-0 at home with 9 goals, while Perth have no away win and only 2 goals in 3 road games, so the venue split matters more than the one-point table gap.",
+                                "Wanderers won both recent home league meetings, 4-1 and 1-0.",
+                                "No absences are confirmed for either side, and one source's unavailable list could not be read, so fitness is uncertain and no expected-goals adjustment is applied."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4879,
+                        0.2702,
+                        0.2419
+                    ],
+                    "p_adj": [
+                        0.485359,
+                        0.266601,
+                        0.24804
+                    ],
+                    "p_llm": [
+                        0.496914,
+                        0.28466,
+                        0.218427
+                    ],
+                    "p_shadow": [
+                        0.487854,
+                        0.270232,
+                        0.241914
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "western-sydney-wanderers-fc-vs-perth-glory-fc-2026-12-05"
+            },
+            "sha256": "7f153e9967297156ede9591cc68b6f1027961f5aa7769c44f441ae2ea4e3d1dd",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/al-2627-0004-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "mito-hollyhock",
                 "batch_id": "2026-12-04T0010Z-model-predict",
                 "competition": "j1-league",
