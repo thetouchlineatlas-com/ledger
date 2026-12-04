@@ -7,6 +7,482 @@
     "records": [
         {
             "record": {
+                "away": "psv-eindhoven",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "eredivisie",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "ed-2627-0034",
+                "home": "az-alkmaar",
+                "inputs": {
+                    "elo_away": 1824,
+                    "elo_home": 1586.6,
+                    "lambda_away": 2.256964,
+                    "lambda_home": 1.491359,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T19:06:11Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.245408,
+                        0.210753,
+                        0.543839
+                    ],
+                    "p_elo": [
+                        0.195695,
+                        0.260884,
+                        0.54342
+                    ],
+                    "p_market": [
+                        0.339886,
+                        0.240168,
+                        0.419946
+                    ],
+                    "p_stat": [
+                        0.215034,
+                        0.230739,
+                        0.554227
+                    ],
+                    "retained_mass": 0.999999999957,
+                    "rho": -0.064308,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9596,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T19:11:53Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.7019,
+                    "draw_risk": false,
+                    "over_2_5": 0.7168,
+                    "p": [
+                        0.215,
+                        0.2308,
+                        0.5542
+                    ],
+                    "p_display": [
+                        21.5,
+                        23.1,
+                        55.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.0924,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0912,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0731,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0686,
+                            "score": "1-3"
+                        },
+                        {
+                            "p": 0.0611,
+                            "score": "0-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.24,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "AZ are without Schouten (11 league starts, confirmed by two sources) and Smit, with Patati doubtful, so the defence and midfield are thinner; PSV miss regular defender Mauro Junior (13 starts) and have Perisic doubtful on one source.",
+                                "PSV lead by 2 points and AZ sit 5 points behind in 4th, so AZ need the win more, but PSV can afford a draw.",
+                                "Both sides play in Europe within 4-5 days (PSV v Atlético on Dec 9, AZ v Sturm Graz on Dec 10), which could bring some rotation."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.24,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "AZ are missing regular starting defender Lewis Schouten and have several attacking doubts, while PSV's main confirmed absence is defender Mauro Junior; PSV's deeper squad and stronger attack are less affected.",
+                                "PSV have won four of the last five league meetings, including 5-1 and 2-1 wins in the most recent two, and AZ's only recent success came in the Johan Cruyff Shield.",
+                                "PSV lead the table and need the points to stay clear of second, while AZ are five points behind the leaders and also need a result to keep pressure on the top."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.24,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Both defences are missing confirmed regular starters, with AZ without Lewis Schouten (11 starts) and PSV missing Mauro Junior (13 starts, 2 goals, 2 assists), while only one source lists starting forwards Weslley Patati and Ivan Perisic as ",
+                                "With PSV only two points clear at the top of the table and AZ five points behind in fourth, a win for either side would significantly reshape the title race.",
+                                "Both clubs face European fixtures within five days of this match, though PSV have a slightly tighter turnaround before hosting Atlético Madrid in the Champions League four days later."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1.03,
+                            "m_home": 1.02,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.51,
+                                "draw": 0.24,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "AZ are without 11-start defender Lewis Schouten, while PSV miss 13-start defender Mauro Junior; the Patati and Perisic doubts have only one source and are treated cautiously.",
+                                "PSV have won four of the last five league meetings with AZ, including 5-1 in Alkmaar in November 2025.",
+                                "PSV’s five away league wins have produced 23 goals in seven matches, giving their attack a strong edge despite AZ’s capable home record."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 0.98,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.25,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "PSV have won the last four league meetings, including 5-1 and 2-1 at AZ, even though AZ beat them 4-0 in the Johan Cruyff Shield.",
+                                "PSV are top and 2 points clear of 2nd, while AZ are 5 points behind the leaders with 20 games left, so both still need the points in the title race.",
+                                "Two sources list regular-start defenders Lewis Schouten (11 of 14) and Mauro Junior (13 of 14, 2 goals and 2 assists) out; Perisic is only doubtful from one source and expected back on match day."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.2256,
+                        0.2354,
+                        0.539
+                    ],
+                    "p_adj": [
+                        0.213597,
+                        0.233125,
+                        0.553278
+                    ],
+                    "p_llm": [
+                        0.27772,
+                        0.242197,
+                        0.480083
+                    ],
+                    "p_shadow": [
+                        0.225603,
+                        0.235425,
+                        0.538972
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "az-alkmaar-vs-psv-eindhoven-2026-12-05"
+            },
+            "sha256": "76166c32b7965dfae4ba1f97cd51e1d3e4c7982ac47b0a3b1c7ee33444be25a1",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ed-2627-0034-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "benevento",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0036",
+                "home": "juve-stabia",
+                "inputs": {
+                    "elo_away": 1120.9,
+                    "elo_home": 1166.4,
+                    "lambda_away": 1.032122,
+                    "lambda_home": 1.332206,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T19:06:11Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.4234,
+                        0.299118,
+                        0.277482
+                    ],
+                    "p_elo": [
+                        0.468281,
+                        0.276543,
+                        0.255176
+                    ],
+                    "p_market": [
+                        0.285198,
+                        0.282926,
+                        0.431876
+                    ],
+                    "p_stat": [
+                        0.448738,
+                        0.286615,
+                        0.264647
+                    ],
+                    "retained_mass": 0.999999999809,
+                    "rho": -0.092822,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T18:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T19:11:53Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4826,
+                    "draw_risk": false,
+                    "over_2_5": 0.4257,
+                    "p": [
+                        0.4487,
+                        0.2867,
+                        0.2646
+                    ],
+                    "p_display": [
+                        44.9,
+                        28.7,
+                        26.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1354,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.12,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1016,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0913,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0884,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.99,
+                            "m_home": 0.94,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.29,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juve Stabia lose ever-present defender Marco Bellich (suspended, 14 of 14 starts, 2 goals) plus forward Patanè (out) and two doubtful players, from one source each, which weakens a defence that has conceded 19.",
+                                "Juve Stabia are 18th and just 1 point from safety, while Benevento sit 8th level with 9th and 7 points clear of the drop, so the hosts need the points more.",
+                                "Both sides arrive on poor runs (Juve Stabia lost three straight, Benevento lost 0-3 at Palermo), which points to a tight match with a draw a live outcome."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.3,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juve Stabia are missing suspended regular defender Marco Bellich, who has started all 14 league games and contributed 2 of their 14 goals, plus midfielder Battistella and forward Patanè, weakening a side already in the relegation zone.",
+                                "Juve Stabia sit 18th and one point from safety, so they need the points urgently, while Benevento are level on points with 9th and need a result to protect their promotion play-off place.",
+                                "Juve Stabia have lost their last three league games, conceding seven goals, while Benevento's away record is poor with four defeats in six, making a tight contest likely."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.99,
+                            "m_home": 0.93,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.32,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source lists Juve Stabia without suspended defender Marco Bellich, an ever-present starter with 14% of their league goals, along with suspended midfielder Thomas Battistella and injured forward Nicola Patanè.",
+                                "Both sides have immediate pressure for points, with Juve Stabia one point from safety in the relegation zone and Benevento level on points with ninth to hold onto the final play-off spot.",
+                                "Juve Stabia enter on a three-match losing streak conceding eight goals, though Benevento have lost four of their six away matches including their last three road trips."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.92,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.31,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juve Stabia have suspensions to ever-present defender Marco Bellich and midfielder Thomas Battistella plus forward Nicola Patanè out; all absences are reported by one source.",
+                                "Juve Stabia are one point from safety and need the result more, while Benevento’s play-off place is only secure on goal difference/level points with ninth.",
+                                "Juve Stabia enter on three straight defeats, conceding eight goals, whereas Benevento have been inconsistent but showed a 5-0 win over Empoli in their recent run."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.34,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juve Stabia are without Marco Bellich, an ever-present defender suspended after starting all 14 league games and scoring 14% of their goals, though that absence is listed by one source only.",
+                                "Stabia are in the relegation zone and only one point from safety, so they need the result more than Benevento, who are level with 9th inside the play-off places.",
+                                "Stabia have lost their last three matches, which undercuts their home edge against a Benevento side that has also just lost away and won only twice on the road."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "3/5",
+                    "ai_combined": [
+                        0.4172,
+                        0.2964,
+                        0.2864
+                    ],
+                    "p_adj": [
+                        0.43823,
+                        0.291131,
+                        0.27064
+                    ],
+                    "p_llm": [
+                        0.33578,
+                        0.312094,
+                        0.352126
+                    ],
+                    "p_shadow": [
+                        0.41718,
+                        0.2964,
+                        0.28642
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "juve-stabia-vs-benevento-2026-12-05"
+            },
+            "sha256": "e307cf54eb85d94b5c458619589cc91ee7d49c71b000159e0839447aa860134b",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0036-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "werder-bremen",
                 "batch_id": "2026-12-03T0010Z-model-predict",
                 "competition": "bundesliga",
@@ -238,7 +714,7 @@
                 "slug": "eintracht-frankfurt-vs-werder-bremen-2026-12-05"
             },
             "sha256": "6deb73d3300a6935b5df3e9cb0477f8131a2176ebc11c4c77b40db28d39a0c4a",
-            "commit": "pending",
+            "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0110-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +952,7 @@
                 "slug": "sparta-rotterdam-vs-nec-nijmegen-2026-12-05"
             },
             "sha256": "24447eb770dc9522cbcd959e867b4a62044de647a8b592271a574a832c682c02",
-            "commit": "pending",
+            "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0033-r1.json",
             "status": "pending",
             "result": null
@@ -583,7 +1059,7 @@
                 "slug": "dover-athletic-vs-leicester-city-2026-12-05"
             },
             "sha256": "33a6362b08bfaa07cad6c79e59e9c06b3fdd33918cbcd58c800a009f834766e7",
-            "commit": "pending",
+            "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0009-r1.json",
             "status": "pending",
             "result": null
@@ -821,7 +1297,7 @@
                 "slug": "villarreal-vs-real-sociedad-2026-12-05"
             },
             "sha256": "8bc9ac6b9265b23741840be393650c53cfd9c37017092dc61726c4071fb0e541",
-            "commit": "pending",
+            "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0124-r1.json",
             "status": "pending",
             "result": null
@@ -1059,7 +1535,7 @@
                 "slug": "nottingham-forest-vs-brighton-2026-12-05"
             },
             "sha256": "a9248c0e187d97b54eebd0cca9e33219f31dd9c1df421b003b0675c6a8cdf251",
-            "commit": "pending",
+            "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0132-r1.json",
             "status": "pending",
             "result": null
@@ -1297,7 +1773,7 @@
                 "slug": "santa-clara-vs-porto-2026-12-05"
             },
             "sha256": "3c85a22ea7a67533738e090c98f9d4741030a5f81d36783d9691ad6eb9a627d0",
-            "commit": "pending",
+            "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0101-r1.json",
             "status": "pending",
             "result": null
@@ -1535,7 +2011,7 @@
                 "slug": "fc-andorra-vs-real-oviedo-2026-12-05"
             },
             "sha256": "7d2457a1a08fa6846d9e0c7e3a7c17ea8e96e46b8e8edb4eb30f753d2151964b",
-            "commit": "pending",
+            "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0036-r1.json",
             "status": "pending",
             "result": null
@@ -1773,7 +2249,7 @@
                 "slug": "st-mirren-vs-hearts-2026-12-05"
             },
             "sha256": "2a425a5c2054b16909646d01a96b80328c8e0ae08ffea676c14ad89faa235f5e",
-            "commit": "pending",
+            "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0032-r1.json",
             "status": "pending",
             "result": null
@@ -20133,8 +20609,12 @@
             "sha256": "af75d4fd9cf6a55e61aa29218e8c33d57019a8e1e43ba115e5321b4e2ed6fc48",
             "commit": "c5883931ddd48326cea7034df9ed921cfdf0630f",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0032-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-2",
+                "correct": true,
+                "rps": 0.031
+            }
         },
         {
             "record": {
