@@ -7,6 +7,2624 @@
     "records": [
         {
             "record": {
+                "away": "hertha-berlin",
+                "batch_id": "2026-11-29T1506Z-model-predict",
+                "competition": "2-bundesliga",
+                "cutoff_utc": "2026-11-29T15:06:24Z",
+                "data_status": "limited_context",
+                "fixture_id": "b2-2627-0024",
+                "home": "hannover-96",
+                "inputs": {
+                    "elo_away": 1401.4,
+                    "elo_home": 1352.8,
+                    "lambda_away": 1.341993,
+                    "lambda_home": 1.422903,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.384389,
+                        0.268113,
+                        0.347498
+                    ],
+                    "p_elo": [
+                        0.368925,
+                        0.285604,
+                        0.34547
+                    ],
+                    "p_market": [
+                        0.320276,
+                        0.258338,
+                        0.421386
+                    ],
+                    "p_stat": [
+                        0.377762,
+                        0.275407,
+                        0.346831
+                    ],
+                    "retained_mass": 0.999999999942,
+                    "rho": -0.056948,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T19:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5692,
+                    "draw_risk": false,
+                    "over_2_5": 0.5196,
+                    "p": [
+                        0.3778,
+                        0.2754,
+                        0.3468
+                    ],
+                    "p_display": [
+                        37.8,
+                        27.5,
+                        34.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1306,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0841,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0814,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0805,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0775,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.26,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Hertha are 12W 1D 0L with a 33-9 goal record and 6 wins in 7 away games, far stronger than Hannover's 15-19 goals, though they lost 1-6 at Bayern in the cup.",
+                                "Hertha have 4 rest days and played 3 matches in 14 days, while Hannover have 7 rest days, which trims Hertha's edge a little.",
+                                "Hertha are 11 points clear at the top, while Hannover are 8th and 6 points off the play-off places, so Hannover have more to gain from this match."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.58,
+                                "draw": 0.24,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Hertha Berlin are unbeaten in 13 league games (12W 1D) and have won 6 of 7 away matches, while Hannover have lost 3 of their last 6 league games and sit 19 points behind the leaders.",
+                                "Hertha are 11 points clear at the top and can strengthen their automatic promotion grip, while Hannover are 8 points off the promotion places and have less immediate pressure, making the visitors the more motivated side.",
+                                "Hertha won the most recent meeting 3-0 at Hannover in September 2025, though Hannover did win the return fixture 3-2 in February 2026."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.25,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Hertha Berlin have only four rest days after a midweek 1-6 cup defeat at Bayern Munich, giving Hannover 96 a three-day rest advantage.",
+                                "Hertha Berlin's unbeaten 12W-1D-0L league start and six wins from seven away games make them strong favourites despite Hannover's recent four-game unbeaten league run.",
+                                "Team news comes from only one source with no absences listed yet for either side, so squad availability is unconfirmed and no goal adjustments are made."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.24,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Hertha have had only four rest days after a heavy cup defeat, versus Hannover's seven, but neither side has another match for a week.",
+                                "Hertha's unbeaten league start includes six wins and a draw away, with 18 goals scored and only five conceded on the road.",
+                                "Hannover are six points outside third place and need points to keep promotion contention within reach, while Hertha hold an 11-point lead over second."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.52,
+                                "draw": 0.26,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Hertha are unbeaten in the league and have won 6 of 7 away games, scoring 18 and conceding 5, so an away win is more likely than the league's usual away rate against Hannover's modest home return of 9 goals in 6.",
+                                "Hertha have only 4 rest days and 3 matches in the previous 14 days, including a 1-6 cup defeat, while Hannover have had 7 days, which may slightly blunt the leaders.",
+                                "One source lists no absences for either side yet, which does not confirm that either squad is fully available."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/5",
+                    "ai_combined": [
+                        0.3439,
+                        0.2738,
+                        0.3823
+                    ],
+                    "p_adj": [
+                        0.377763,
+                        0.275407,
+                        0.346831
+                    ],
+                    "p_llm": [
+                        0.221147,
+                        0.250432,
+                        0.528421
+                    ],
+                    "p_shadow": [
+                        0.343897,
+                        0.2738,
+                        0.382303
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "hannover-96-vs-hertha-berlin-2026-12-05"
+            },
+            "sha256": "a2dc40f1bb4d9b2814524c11d808dcea5e947728bca41676c4df209cca618341",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/b2-2627-0024-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "pec-zwolle",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "eredivisie",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "ed-2627-0035",
+                "home": "fortuna-sittard",
+                "inputs": {
+                    "elo_away": 1376.9,
+                    "elo_home": 1405.8,
+                    "lambda_away": 1.222504,
+                    "lambda_home": 1.636729,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.463134,
+                        0.258588,
+                        0.278278
+                    ],
+                    "p_elo": [
+                        0.450677,
+                        0.279153,
+                        0.270171
+                    ],
+                    "p_market": [
+                        0.444484,
+                        0.260639,
+                        0.294877
+                    ],
+                    "p_stat": [
+                        0.46243,
+                        0.265936,
+                        0.271634
+                    ],
+                    "retained_mass": 0.999999999727,
+                    "rho": -0.064308,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9596,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5772,
+                    "draw_risk": false,
+                    "over_2_5": 0.542,
+                    "p": [
+                        0.4624,
+                        0.266,
+                        0.2716
+                    ],
+                    "p_display": [
+                        46.2,
+                        26.6,
+                        27.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1256,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0937,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0863,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0766,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0684,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Fortuna's regular goalkeeper Branderhorst (12 of 14 starts) and midfielder Michut (8 starts, 2 assists) are doubtful on one source, a small dent; Zwolle's two doubtful players are not regular starters.",
+                                "Fortuna have 3 rest days after a cup game on Dec 2 and 3 matches in 14 days, while Zwolle have 6 days rest and only 2 matches.",
+                                "Zwolle are 7 points above the drop zone and Fortuna sit 7th, so neither side is under heavy pressure and a cautious draw is plausible."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.29,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Fortuna's first-choice goalkeeper Branderhorst and regular midfielder Michut are doubtful, which could weaken their defensive stability and build-up; the other listed absences are fringe players.",
+                                "Fortuna have played 3 matches in the last 14 days to PEC Zwolle's 2, and also had only 3 rest days before this match compared to Zwolle's 6.",
+                                "Fortuna are unbeaten in 8 of their last 10 but have drawn 5 of those, while Zwolle have improved after a poor start and are unbeaten in their last 4 league games."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Fortuna Sittard have only three days of rest following a midweek cup win over FC Twente, compared to six rest days for PEC Zwolle.",
+                                "All team news relies on one source, which lists Fortuna Sittard regular starters Mattijs Branderhorst in goal (12 starts) and midfielder Edouard Michut (8 starts) as doubtful.",
+                                "Despite sitting five places higher in the table, Fortuna Sittard have lost three of seven home league matches while PEC Zwolle are unbeaten in four league games and have lost only twice in seven away fixtures."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1.04,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.29,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Fortuna have one-source doubts over regular goalkeeper Mattijs Branderhorst and midfielder Edouard Michut, slightly reducing their attacking outlook and potentially weakening their defensive stability.",
+                                "Fortuna have had only three rest days after a cup win, compared with PEC's six, which modestly favours the visitors late on.",
+                                "PEC are unbeaten in their last four league matches, including wins at Telstar and at home to ADO Den Haag, making their away draw/win chance credible."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.32,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Fortuna have only three rest days after a midweek cup win and three matches in 14 days, while Zwolle have had six days off.",
+                                "Fortuna’s two wins and 9-13 goals in seven home games undercut their higher league place, while Zwolle are unbeaten in their last six league matches and have a positive away record.",
+                                "Team news is one source only: Branderhorst (12 of 14 league starts) and Michut are doubtful, not confirmed out, and the only listed absence, Márquez, has started one league game."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4439,
+                        0.2731,
+                        0.283
+                    ],
+                    "p_adj": [
+                        0.456091,
+                        0.268098,
+                        0.275811
+                    ],
+                    "p_llm": [
+                        0.395865,
+                        0.29208,
+                        0.312055
+                    ],
+                    "p_shadow": [
+                        0.44389,
+                        0.273061,
+                        0.283048
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "fortuna-sittard-vs-pec-zwolle-2026-12-05"
+            },
+            "sha256": "ea2ea4ad738d09d0a864787086ed10b405534fa700b1409f6e47936a4c9304a1",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ed-2627-0035-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "as-nancy-lorraine",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0010",
+                "home": "saint-etienne",
+                "inputs": {
+                    "elo_away": 1230.1,
+                    "elo_home": 1328.7,
+                    "lambda_away": 0.911448,
+                    "lambda_home": 1.727907,
+                    "last_result_used": "2026-11-23",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.568531,
+                        0.2325,
+                        0.198969
+                    ],
+                    "p_elo": [
+                        0.524021,
+                        0.265614,
+                        0.210365
+                    ],
+                    "p_market": [
+                        0.540514,
+                        0.260155,
+                        0.19933
+                    ],
+                    "p_stat": [
+                        0.551966,
+                        0.246284,
+                        0.20175
+                    ],
+                    "retained_mass": 0.99999999994,
+                    "rho": 0.018696,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4938,
+                    "draw_risk": false,
+                    "over_2_5": 0.4862,
+                    "p": [
+                        0.552,
+                        0.2463,
+                        0.2017
+                    ],
+                    "p_display": [
+                        55.2,
+                        24.6,
+                        20.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1218,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1169,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1035,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0943,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0734,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.26,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "First hosts second with a 3-point gap, and both sides sit in the automatic promotion places, so a home win would stretch the lead to 6.",
+                                "Saint-Étienne have won all 6 home league games with a 15-2 goal difference, while Nancy have conceded only 9 goals in 13 games, so a tight home win looks most likely.",
+                                "No absences are listed for either side, but the unavailable list could not be read from one source, so both multipliers stay at 1.0."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is a top-of-the-table clash: Saint-Étienne lead by 3 points and Nancy are 4 points clear of 3rd, so both are playing to protect or gain automatic promotion ground.",
+                                "Saint-Étienne have won all 6 home league games this season with a 15-2 goal difference, while Nancy have been strong but not perfect away, making the home side the likelier winner.",
+                                "No confirmed absences are listed for either side, though one source's unavailable list could not be read for each team, so team news is treated as neutral."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.27,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This top-of-the-table clash pits first against second with just a three-point gap, giving Nancy a chance to go level on points at the summit while Saint-Étienne can pull six points clear.",
+                                "Saint-Étienne have won all six of their home league matches while conceding only twice, giving them a clear edge even against a Nancy side unbeaten in their last nine games across all competitions.",
+                                "No absences are listed for either club because one source could not be read, so no adjustments are made for missing players."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.25,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is a first-versus-second meeting separated by three points, so a Saint-Étienne win would open a significant lead in the promotion race.",
+                                "Saint-Étienne have won all six home league matches while conceding only twice, giving them a clear home-edge despite Nancy's strong away record.",
+                                "No absences are listed for either side, but one unavailable-list source could not be read for each club, so full squad availability cannot be assumed."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is a top-two clash: Saint-Étienne lead by 3 points and both are in the automatic promotion places, so a home win widens the gap while a Nancy result pulls them level or ahead.",
+                                "Saint-Étienne have won all six home games (15-2), but Nancy’s 4 wins from 6 away mean they are likelier than a typical visitor to take something from Guichard.",
+                                "No absences are listed for either side, but each unavailable list comes from one source that could not be read, so fitness is not confirmed and expected goals are left unadjusted."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5433,
+                        0.2491,
+                        0.2076
+                    ],
+                    "p_adj": [
+                        0.551966,
+                        0.246284,
+                        0.20175
+                    ],
+                    "p_llm": [
+                        0.508113,
+                        0.259932,
+                        0.231955
+                    ],
+                    "p_shadow": [
+                        0.543274,
+                        0.249125,
+                        0.2076
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "saint-etienne-vs-as-nancy-lorraine-2026-12-05"
+            },
+            "sha256": "fd694d9dadab7fdb298099d08dd16d57951703373a3808232eed784402d10a48",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0010-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "angers",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "ligue-1",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0087",
+                "home": "as-monaco",
+                "inputs": {
+                    "elo_away": 1320,
+                    "elo_home": 1597.5,
+                    "lambda_away": 0.815256,
+                    "lambda_home": 2.239337,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.694153,
+                        0.186899,
+                        0.118949
+                    ],
+                    "p_elo": [
+                        0.691472,
+                        0.209423,
+                        0.099105
+                    ],
+                    "p_market": [
+                        0.768858,
+                        0.149416,
+                        0.081726
+                    ],
+                    "p_stat": [
+                        0.690775,
+                        0.199305,
+                        0.10992
+                    ],
+                    "retained_mass": 0.999999999694,
+                    "rho": -0.031756,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0083,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5037,
+                    "draw_risk": false,
+                    "over_2_5": 0.5847,
+                    "p": [
+                        0.6908,
+                        0.1993,
+                        0.1099
+                    ],
+                    "p_display": [
+                        69.1,
+                        19.9,
+                        11
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1176,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1023,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0959,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0947,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0878,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Angers are 17th, 3 points from safety, and have lost 8 of 12 league games, conceding 28 goals, including 5 in each of their last two away league matches against Brest and Lens-type attacks.",
+                                "Monaco are without forward Paris Brunner (4 league goals, 24% of team total) and midfielder Aleksandr Golovin (10 starts, 3 assists), with Edan Diop (3 goals) doubtful on one source, which trims their attack slightly.",
+                                "Ligue 1 home sides win about 45% of matches, and Monaco are unbeaten at home this season (2W 3D) while Angers have lost 3 of 5 away."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Monaco are missing regular starters Paris Brunner (4 league goals, 24% of the team's total) and Aleksandr Golovin (10 starts, 3 assists), plus Edan Diop is doubtful (3 goals in 3 starts), which removes a large share of their attacking outpu",
+                                "Angers are in the relegation zone, 3 points from safety, so they need points badly, but Monaco are 12 points clear of the drop and chasing the top, giving the hosts a clearer margin for error.",
+                                "Angers have lost 5 of their last 6 league games and conceded 18 goals in that run, while Monaco are unbeaten at home in Ligue 1 this season (2W 3D)."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.21,
+                                "home": 0.66
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "AS Monaco are without regular starters Paris Brunner (24% of their league goals) and playmaker Aleksandr Golovin (3 assists), while one source lists three-goal midfielder Edan Diop as doubtful, significantly weakening their attack.",
+                                "Despite their absences, unbeaten home side Monaco face an Angers defence that has conceded 13 goals across four consecutive defeats, giving the hosts a clear path to victory.",
+                                "Angers sit in the relegation zone and urgently need points to close a three-point gap to safety, though their only two minor squad absences are reported by just one source."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.88,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.25,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Monaco are without regular starters Brunner (4 league goals) and Golovin (3 assists), reducing their attacking expectation; Diop is only doubtful from one source.",
+                                "Angers are in the relegation zone and three points from safety, so the visitors have strong incentive to protect at least a point.",
+                                "Angers have lost five straight matches while conceding 15 goals, whereas Monaco arrive after a 3-1 win at Lyon."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.92,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.25,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Monaco are without regular starter Paris Brunner (4 league goals, 24% of their total) and Aleksandr Golovin (10 league starts, 3 assists), both confirmed by two sources, which trims their chance creation.",
+                                "Angers sit 17th in the relegation zone, 3 points from safety, so they need the points more than 8th-placed Monaco, who are 12 points clear of the drop.",
+                                "Angers have been shipping goals in a long losing run, including 5-2, 4-0 and 2-0 defeats, so Monaco can still edge a low-scoring home win despite the absences."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6609,
+                        0.2134,
+                        0.1257
+                    ],
+                    "p_adj": [
+                        0.674016,
+                        0.208853,
+                        0.117131
+                    ],
+                    "p_llm": [
+                        0.604832,
+                        0.230188,
+                        0.16498
+                    ],
+                    "p_shadow": [
+                        0.660918,
+                        0.21339,
+                        0.125693
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "as-monaco-vs-angers-2026-12-05"
+            },
+            "sha256": "ca899f45ee9f01a2f719691a36e0c9580fe779c43de25428373ed0772f0535a7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0087-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "le-havre-ac",
+                "batch_id": "2026-12-02T0014Z-model-predict",
+                "competition": "ligue-1",
+                "cutoff_utc": "2026-12-02T00:14:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0088",
+                "home": "lens",
+                "inputs": {
+                    "elo_away": 1310.1,
+                    "elo_home": 1604.6,
+                    "lambda_away": 0.820071,
+                    "lambda_home": 2.178516,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.681682,
+                        0.193234,
+                        0.125084
+                    ],
+                    "p_elo": [
+                        0.705079,
+                        0.203315,
+                        0.091606
+                    ],
+                    "p_market": [
+                        0.733923,
+                        0.16372,
+                        0.102357
+                    ],
+                    "p_stat": [
+                        0.691726,
+                        0.199815,
+                        0.108459
+                    ],
+                    "retained_mass": 0.999999999797,
+                    "rho": -0.031864,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0083,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4996,
+                    "draw_risk": false,
+                    "over_2_5": 0.5756,
+                    "p": [
+                        0.6917,
+                        0.1998,
+                        0.1085
+                    ],
+                    "p_display": [
+                        69.2,
+                        20,
+                        10.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.12,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1073,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0984,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.095,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0872,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.9,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.21,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Le Havre are missing suspended starters Samatta and Mwanga plus forward Fofana, so about 36% of their league goals are unavailable, and Ebonog is doubtful; Lens miss only Aguilar and rotation forwards.",
+                                "Le Havre are 9 points from safety with 2 points from 12 games and no wins, while Lens sit 9 points clear of the drop.",
+                                "Lens play Bodo/Glimt in Europe four days later, which may bring some rotation, but both sides have had 7 rest days."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.88,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.19,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Le Havre are missing suspended regulars Mbwana Samatta (2 goals, 18% of team's goals) and Junior Mwanga, plus injured Rayan Fofana (2 goals, 18% of team's goals), removing much of an already weak attack.",
+                                "Le Havre sit 18th with 2 points, 9 points from safety, so they need points desperately, but Lens are 9 points above the relegation zone and can play with less pressure at home.",
+                                "Le Havre have lost 10 of 12 league games and are winless away, while Lens have won 3 of 6 at home and scored 11 home goals, suggesting a comfortable home win."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.88,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Le Havre AC are without suspended regular starters Mbwana Samatta (18% of their league goals) and Junior Mwanga, while one source also lists forward Rayan Fofana (another 18% of their goals) out and regular midfielder Simon Ebonog doubtful.",
+                                "Winless bottom side Le Havre AC have lost eight straight league matches while conceding 24 goals in that run, leaving them heavily outmatched against a Lens side coming off a 5-2 league win.",
+                                "Although both teams have seven rest days, Lens play a Champions League match against Bodo/Glimt four days later and are missing injured regular defender Ruben Aguilar."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.85,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.19,
+                                "home": 0.69
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Le Havre are without regular starters Samatta and Mwanga, while Fofana's absence is listed by one source; Samatta and Fofana account for 36% of their league goals.",
+                                "Le Havre are nine points from safety after 12 winless league matches, increasing the need for points but also the pressure on a depleted attack.",
+                                "Lens' 5-2 win at Angers contrasts with Le Havre losing their last eight matches, and the visitors are still winless away."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.9,
+                            "m_home": 0.97,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.21,
+                                "home": 0.66
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Le Havre are 18th on 2 points, 9 from safety, so they need points more than 9th-placed Lens, who sit 9 points above the drop zone, but that gap has not yet produced a league win.",
+                                "Le Havre are without suspended regular starter Samatta (18% of their league goals) and regular midfielder Mwanga, both from two sources; Fofana, another 18% of goals, is only one source, while Lens miss regular defender Aguilar.",
+                                "Lens have a Champions League match against Bodo/Glimt four days later after three games in 14 days, which may trim their intensity, though both sides have had seven days' rest."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.693,
+                        0.1991,
+                        0.1079
+                    ],
+                    "p_adj": [
+                        0.696978,
+                        0.200315,
+                        0.102707
+                    ],
+                    "p_llm": [
+                        0.675107,
+                        0.193966,
+                        0.130927
+                    ],
+                    "p_shadow": [
+                        0.692968,
+                        0.199149,
+                        0.107882
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "lens-vs-le-havre-ac-2026-12-05"
+            },
+            "sha256": "2c72f776a23a7bf47e8e9d9573f2d442ff0151a9ff1f2dfb7f16bb9df72e8edb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0088-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "le-mans",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "ligue-1",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0089",
+                "home": "paris-fc",
+                "inputs": {
+                    "elo_away": 1327.1,
+                    "elo_home": 1460.6,
+                    "lambda_away": 1.064,
+                    "lambda_home": 1.986006,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.584381,
+                        0.220854,
+                        0.194765
+                    ],
+                    "p_elo": [
+                        0.559747,
+                        0.25654,
+                        0.183713
+                    ],
+                    "p_market": [
+                        0.672208,
+                        0.196831,
+                        0.130961
+                    ],
+                    "p_stat": [
+                        0.570463,
+                        0.239138,
+                        0.190399
+                    ],
+                    "retained_mass": 0.99999999995,
+                    "rho": -0.031756,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0083,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.573,
+                    "draw_risk": false,
+                    "over_2_5": 0.5813,
+                    "p": [
+                        0.5705,
+                        0.2391,
+                        0.1904
+                    ],
+                    "p_display": [
+                        57.1,
+                        23.9,
+                        19
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1118,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.097,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0912,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0887,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0642,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.23,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Paris FC have won 5 of 6 at home with a 16-5 goal record, while Le Mans have won only 1 of 6 away and conceded 12.",
+                                "Le Mans are missing midfielder Adil Bourabaa (3 league goals, 18% of the team's, 2 assists) plus three other injured players, though only one source lists most of them; Paris FC's only absence is Nhoa Sangui.",
+                                "Paris FC are 6 points off the leaders and need wins to stay in the title race, while Le Mans are 6 points above the relegation zone."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.21,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Le Mans are missing Bourabaa, a regular starter with 3 league goals and 2 assists, which removes 18% of their league goals, while Paris FC's only listed absence is a single-source injury to Sangui.",
+                                "Paris FC are unbeaten at home this season with 5 wins and 1 draw, scoring 16 goals in 6 home games, while Le Mans have lost 3 of 6 away games.",
+                                "Paris FC are 6 points behind the leaders and need a home win to keep pressure on the title race, while Le Mans sit 6 points above the relegation zone and have less immediate pressure."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.21,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Le Mans could be missing 18% of their league goals if midfielder Adil Bourabaa (3 goals, 2 assists) is out, though his injury is reported by only one source alongside defenders Djibril Sidibe (two sources) and Théo Eyoum (one source).",
+                                "Paris FC's unbeaten home record (5W 1D, 16 goals scored in 6 games) makes them strong favourites against a Le Mans side that has conceded 12 goals across 6 away matches.",
+                                "Sitting second and six points behind the leaders, Paris FC have strong motivation to keep pace at the top ahead of next week's trip to Paris Saint-Germain."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Le Mans are without Bourabaa, whose 3 league goals and 2 assists account for a notable share of their attacking output; his absence is listed by one source.",
+                                "Paris FC have won five of six league home matches, scoring 16 times, while Le Mans have lost three of six away games.",
+                                "Paris FC need points to reduce a six-point gap to the leaders, adding urgency to an already strong home matchup."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Paris FC are unbeaten at home (5 wins, 1 draw, 16 goals for and 5 against), so this is a home-controlled match rather than an ordinary meeting of 2nd and 13th.",
+                                "Paris FC are 6 points behind the leaders with 22 games left and need the points more than Le Mans, who are 6 points above the relegation zone.",
+                                "Le Mans miss Bourabaa, a midfielder with 5 league starts, 18% of their league goals and 2 assists, on one source only; the other absentees are not regular starters, and Paris FC’s only listed absence has no role given, so the expected-goals"
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5837,
+                        0.2341,
+                        0.1822
+                    ],
+                    "p_adj": [
+                        0.575387,
+                        0.238662,
+                        0.185951
+                    ],
+                    "p_llm": [
+                        0.616286,
+                        0.216066,
+                        0.167648
+                    ],
+                    "p_shadow": [
+                        0.583669,
+                        0.234092,
+                        0.182239
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "paris-fc-vs-le-mans-2026-12-05"
+            },
+            "sha256": "9d09c8df6a60165dc7efebbb9d814cb5d7a70a887ffd5912b5cada732bdb82f7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0089-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "lorient",
+                "batch_id": "2026-12-01T0010Z-model-predict",
+                "competition": "ligue-1",
+                "cutoff_utc": "2026-12-01T00:10:04Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0090",
+                "home": "strasbourg",
+                "inputs": {
+                    "elo_away": 1417.6,
+                    "elo_home": 1515.8,
+                    "lambda_away": 1.165406,
+                    "lambda_home": 1.667735,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.487388,
+                        0.249572,
+                        0.263041
+                    ],
+                    "p_elo": [
+                        0.523704,
+                        0.265687,
+                        0.210609
+                    ],
+                    "p_market": [
+                        0.468844,
+                        0.274017,
+                        0.257138
+                    ],
+                    "p_stat": [
+                        0.50471,
+                        0.258675,
+                        0.236615
+                    ],
+                    "retained_mass": 0.999999999964,
+                    "rho": -0.031819,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0083,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5635,
+                    "draw_risk": false,
+                    "over_2_5": 0.5361,
+                    "p": [
+                        0.5047,
+                        0.2587,
+                        0.2366
+                    ],
+                    "p_display": [
+                        50.5,
+                        25.9,
+                        23.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1223,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0987,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0978,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0847,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0648,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.27,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Strasbourg are missing two regular starting defenders (Mitchell, Doukoure) plus midfielder Essugo, with three more doubtful, which weakens their back line against a Lorient side that scores little.",
+                                "Strasbourg are 14th, only 5 points above the drop zone, so they need points more than 12th-placed Lorient, who sit 8 clear.",
+                                "Lorient have scored only 10 goals in 12 games and have won 1-0 or 0-0 often, so a low-scoring draw is more likely than usual."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Strasbourg are missing three regular starters in Essugo, Mitchell and Doukoure, including Essugo's 2 league goals, which weakens their midfield and defence.",
+                                "Strasbourg have lost 5 of their last 8 league matches and have only 2 home wins from 5, so their home advantage is less reliable than the league base rate suggests.",
+                                "Strasbourg are only 5 points above the relegation zone and need the points more urgently than Lorient, who are 8 points clear."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.95,
+                            "m_home": 0.91,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Strasbourg are weakened at the back and in midfield, with regular starters Jeyland Mitchell and Ismael Doukoure confirmed out by two sources, while one source also lists regular starter Dario Essugo (10% of their league goals) as out.",
+                                "Lorient are missing defender Panos Katseris (three league assists) according to two sources, while one source also reports defender Isaak Touré (five league starts and 10% of their goals) as injured.",
+                                "Lorient's tight away record of just four goals scored and four conceded in six league trips suggests they can contain a high-scoring but defensively vulnerable Strasbourg side."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1.06,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.28,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Strasbourg are without regular starters Jeyland Mitchell and Ismael Doukouré in defence, which increases Lorient's attacking outlook despite Essugo's midfield absence also reducing the hosts' balance.",
+                                "Strasbourg's 3-1 win at Le Havre offers attacking encouragement, but Lorient's six away league matches have produced only four goals conceded.",
+                                "Strasbourg are only five points above the relegation zone, so the hosts have greater immediate need to avoid another home defeat."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.3,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Unlike a full-strength home night, Strasbourg are without two regular starting defenders, Mitchell and Doukoure (7 league starts each, two sources), which thins the back line; Essugo, a regular midfielder with 10% of their league goals, is ",
+                                "Lorient’s six away games have produced only 4 goals for and 4 against, so their tight away profile is more likely to keep this low-scoring than Strasbourg’s 9 home goals in 5 games imply.",
+                                "With 22 games left, Strasbourg are 5 points above the drop zone and Lorient 8, so neither side is in a must-win relegation fight."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4778,
+                        0.2677,
+                        0.2545
+                    ],
+                    "p_adj": [
+                        0.494257,
+                        0.264331,
+                        0.241413
+                    ],
+                    "p_llm": [
+                        0.411969,
+                        0.27792,
+                        0.310111
+                    ],
+                    "p_shadow": [
+                        0.477829,
+                        0.267694,
+                        0.254477
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "strasbourg-vs-lorient-2026-12-05"
+            },
+            "sha256": "4c3ec8411b9995ef2ba94d3ad6674d2cc19150dc1f7c3fe6f2ecdd6b35f57904",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0090-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "celta-vigo",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0125",
+                "home": "barcelona",
+                "inputs": {
+                    "elo_away": 1440.1,
+                    "elo_home": 1837.6,
+                    "lambda_away": 0.878409,
+                    "lambda_home": 2.853113,
+                    "last_result_used": "2026-12-02",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.777352,
+                        0.137573,
+                        0.085075
+                    ],
+                    "p_elo": [
+                        0.777517,
+                        0.166663,
+                        0.05582
+                    ],
+                    "p_market": [
+                        0.841246,
+                        0.100337,
+                        0.058416
+                    ],
+                    "p_stat": [
+                        0.798529,
+                        0.140549,
+                        0.060922
+                    ],
+                    "retained_mass": 0.999999999753,
+                    "rho": -0.030538,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5506,
+                    "draw_risk": false,
+                    "over_2_5": 0.7216,
+                    "p": [
+                        0.7985,
+                        0.1406,
+                        0.0609
+                    ],
+                    "p_display": [
+                        79.8,
+                        14.1,
+                        6.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1002,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0953,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.088,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0837,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0683,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.08,
+                                "draw": 0.14,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Barcelona lose Lamine Yamal (12 league goals, 21% of the team's, 11 assists, started every league game), though his absence rests on one source; Celta's missing forwards have scored little.",
+                                "Celta are 15th and only 1 point above the drop zone, while Barcelona lead by 6 and have Manchester City in 3 days, so some rotation is possible.",
+                                "Celta have lost five straight in all competitions and have scored 2 goals in 6 away league games without a win, while Barcelona have won 7 of 8 at home, scoring 29."
+                            ],
+                            "score": "3-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.08,
+                                "draw": 0.14,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Barcelona are without Lamine Yamal, who has 12 league goals and 11 assists (21% of their league goals), plus regular defender Xavi Espart; Celta's absences are less severe, with Iago Aspas only doubtful and Hugo González out.",
+                                "Celta Vigo sit just 1 point above the relegation zone and have not won away all season, so they need points but face the league leaders who are 6 points clear at the top.",
+                                "Barcelona have won 9 of their last 10 in all competitions and are unbeaten at home in La Liga with 7 wins from 8, while Celta have lost 4 of their last 5 and scored only 2 away league goals all season."
+                            ],
+                            "score": "3-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 0.9,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.08,
+                                "draw": 0.14,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source lists Barcelona regular starters Lamine Yamal—who has 21% of their league goals and 11 assists—and defender Xavi Espart as out, reducing the hosts' attacking output.",
+                                "Barcelona face Manchester City in the Champions League just three days after this match following four games in 14 days, which could prompt squad rotation.",
+                                "Barcelona have won 14 of 15 league games and face a Celta Vigo side on a four-match losing streak that sits just one point above the relegation zone."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.18,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Barcelona are without Lamine Yamal, whose 12 league goals and 11 assists are a major attacking loss, though his absence is listed by one source.",
+                                "Celta are only one point above the relegation zone, increasing the value of a cautious point away to the leaders.",
+                                "Barcelona have won seven of eight league home matches while Celta remain winless away and have scored only two goals in six such games."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.96,
+                            "m_home": 0.9,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Barcelona are without Lamine Yamal, a 15-of-15 starter with 12 league goals (21% of the side) and 11 assists, plus regular defender Xavi Espart; both are listed by one source only, so the attacking cut is real but not fully confirmed.",
+                                "Celta sit 15th, one point above the relegation places, so they need points more than Barcelona, who are top and six clear of second with 23 games left.",
+                                "Both sides have played four matches in 14 days on three days' rest, and Barcelona face Manchester City in the Champions League three days later, which can temper how hard they push."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.7769,
+                        0.1526,
+                        0.0705
+                    ],
+                    "p_adj": [
+                        0.782122,
+                        0.151835,
+                        0.066043
+                    ],
+                    "p_llm": [
+                        0.753665,
+                        0.155318,
+                        0.091018
+                    ],
+                    "p_shadow": [
+                        0.776897,
+                        0.152634,
+                        0.070469
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "barcelona-vs-celta-vigo-2026-12-05"
+            },
+            "sha256": "00a7cfc77de632cbaba04878edd561aad4dc4886930826a0de86f221de1dcbb7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0125-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "manchester-city",
+                "batch_id": "2026-12-03T2207Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-03T22:07:52Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0133",
+                "home": "brentford",
+                "inputs": {
+                    "elo_away": 1720.3,
+                    "elo_home": 1523.7,
+                    "lambda_away": 1.674918,
+                    "lambda_home": 1.348026,
+                    "last_result_used": "2026-12-03",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.301524,
+                        0.254257,
+                        0.444219
+                    ],
+                    "p_elo": [
+                        0.228295,
+                        0.270587,
+                        0.501118
+                    ],
+                    "p_market": [
+                        0.285776,
+                        0.242224,
+                        0.472001
+                    ],
+                    "p_stat": [
+                        0.262683,
+                        0.262611,
+                        0.474706
+                    ],
+                    "retained_mass": 0.99999999996,
+                    "rho": -0.07174,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6105,
+                    "draw_risk": false,
+                    "over_2_5": 0.5796,
+                    "p": [
+                        0.2627,
+                        0.2626,
+                        0.4747
+                    ],
+                    "p_display": [
+                        26.3,
+                        26.2,
+                        47.5
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1216,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0983,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0787,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0729,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0645,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.27,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Manchester City play their fourth match in 14 days with a Champions League trip to Barcelona three days later, so rotation is possible, while Brentford have 3 matches and a week before Fulham.",
+                                "Brentford miss five players, but only Callum Wilson (2 league goals, 8% of the team's) is a forward, and none of the defenders are regular starters; City's Elliot Anderson (12 of 13 starts) is doubtful on one source only.",
+                                "City are 4 points off the leaders and need points to stay in the title race, while sixth-placed Brentford are 9 points off the top, so City have more at stake."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.99,
+                            "m_home": 0.98,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Brentford are missing several defenders, though none is a first-choice regular this season: Collins and Hickey have only 3 league starts each, Henry has 0, while forward Callum Wilson's 2 league goals are 8% of the team's total.",
+                                "Manchester City have doubts over regular midfielders Elliot Anderson (12 league starts) and Matheus Nunes (7 starts), but neither is confirmed out and only one source lists each, so the effect on City's expected goals is small.",
+                                "Brentford are unbeaten in their last three league games with two 4-0 wins, while City have won only one of their last five league matches, but City's away record and head-to-head edge still make them slight favourites."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.27,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Manchester City have played four matches in the last 14 days and visit Barcelona in the Champions League in three days, which could lead to squad rotation compared to Brentford's clear seven-day break ahead.",
+                                "Manchester City have regular starting midfielders Elliot Anderson (12 starts) and Matheus Nunes (7 starts) listed as doubtful by one source, while Brentford only miss squad options including forward Callum Wilson (8% of their league goals).",
+                                "Brentford have conceded just four goals in seven home league games and took seven points from their last three matches against Everton, Manchester United and Arsenal, making them well equipped to test a Manchester City side with one win in "
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.27,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "City have a Champions League trip to Barcelona three days later after four matches in 14 days, creating a rotation and focus risk despite their stronger squad.",
+                                "Brentford are without several defenders plus Callum Wilson, whose two league goals are 8% of their total, while City's two doubtful regular midfielders are reported by one source.",
+                                "Brentford's 15-4 home goal record and recent draws with Arsenal contrast with City's mixed away league return, making the hosts capable of taking a point."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.32,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "City have already played four matches in 14 days and face Barcelona in the Champions League three days later, a congested week unlike an ordinary league meeting.",
+                                "City are four points behind the leaders in a title chase, so the points matter more to them than to sixth-placed Brentford, who are well clear of the drop.",
+                                "Brentford’s absences are mostly low-start defenders and a forward with only 8% of their league goals; City’s doubtful regulars are listed by one source only, so neither side’s expected goals is adjusted."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.2674,
+                        0.268,
+                        0.4646
+                    ],
+                    "p_adj": [
+                        0.260798,
+                        0.264365,
+                        0.474837
+                    ],
+                    "p_llm": [
+                        0.294207,
+                        0.281877,
+                        0.423915
+                    ],
+                    "p_shadow": [
+                        0.267396,
+                        0.268013,
+                        0.464592
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "brentford-vs-manchester-city-2026-12-05"
+            },
+            "sha256": "797b584b0e05643556ea898a743c23a3c57eeb789e166b12ff5cd22c7858cb79",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0133-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "eldense",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0037",
+                "home": "tenerife",
+                "inputs": {
+                    "elo_away": 1130.1,
+                    "elo_home": 1141.3,
+                    "lambda_away": 0.958155,
+                    "lambda_home": 1.259072,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.430712,
+                        0.288928,
+                        0.280361
+                    ],
+                    "p_elo": [
+                        0.431859,
+                        0.281479,
+                        0.286662
+                    ],
+                    "p_market": [
+                        0.452141,
+                        0.296998,
+                        0.250861
+                    ],
+                    "p_stat": [
+                        0.433925,
+                        0.283898,
+                        0.282177
+                    ],
+                    "retained_mass": 0.999999999908,
+                    "rho": -0.012445,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4418,
+                    "draw_risk": false,
+                    "over_2_5": 0.3835,
+                    "p": [
+                        0.4339,
+                        0.2839,
+                        0.2822
+                    ],
+                    "p_display": [
+                        43.4,
+                        28.4,
+                        28.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1365,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1307,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1086,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1034,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.087,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Eldense are missing suspended defender Jesús Clemente, a regular starter with 10 league starts, though his one goal is only 6% of the team's; this comes from one source, so the effect is small.",
+                                "Tenerife are unbeaten in 8 of 9 home-league-style outings with 4 draws in 8 home games, while Eldense have won only 2 of 8 away and conceded 13 goals on the road.",
+                                "Tenerife won the Copa del Rey tie at Eldense 2-1 three days ago, but both sides are on 3 rest days, so there is no rest edge and a tight game is likely."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Eldense are without suspended regular starting defender Jesús Clemente, who has started 10 of 16 league games and scored 1 of their 18 league goals, weakening a defence that has conceded 13 goals in 8 away matches.",
+                                "Tenerife are unbeaten in 6 home league games (3W 4D 1L overall at home) and have just beaten Eldense 2-1 away in the Copa del Rey, while Eldense have lost 6 of 8 away league games.",
+                                "Both sides sit just above the relegation zone with similar points, but Tenerife have a game in hand and a home match against a direct rival, giving them a stronger incentive to push for the win."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.27,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "These sides met just three days ago in the Copa del Rey, where Tenerife won 2-1 away at Eldense.",
+                                "One source lists Eldense regular starter defender Jesús Clemente as suspended after starting 10 of 16 league games, while no absences are listed for Tenerife.",
+                                "Tenerife's strong home defence (5 goals conceded in 8 games) gives them a clear edge over an Eldense side that has lost 6 of 8 away league matches while scoring just 4 times."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1.04,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.28,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Eldense are without regular-starting defender Jesús Clemente, though the suspension is listed by one source, modestly improving Tenerife's scoring outlook.",
+                                "Tenerife have conceded only five goals in eight home league matches, while Eldense have scored four in eight away league matches, pointing to a low-scoring home edge.",
+                                "Tenerife won 2-1 at Eldense in the Copa del Rey three days ago, giving them a recent psychological and tactical reference point."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.29,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "This is a rematch three days after Tenerife won 2-1 at Eldense in the Copa del Rey, so the league meeting is not an ordinary fixture between these sides.",
+                                "Eldense are without regular starter Jesús Clemente, a defender who has started 10 of 16 league games; that listing is from one source only, so the away expected-goals cut is modest rather than confirmed by a second source.",
+                                "Eldense have taken points in only 2 of 8 away games and have no away draws, which makes a Tenerife home win more likely than the league draw rate despite Tenerife’s own habit of sharing points at home."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4485,
+                        0.2841,
+                        0.2673
+                    ],
+                    "p_adj": [
+                        0.4375,
+                        0.284584,
+                        0.277916
+                    ],
+                    "p_llm": [
+                        0.492282,
+                        0.280311,
+                        0.227407
+                    ],
+                    "p_shadow": [
+                        0.448548,
+                        0.284105,
+                        0.267347
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "tenerife-vs-eldense-2026-12-05"
+            },
+            "sha256": "f7faa3a2e9c601f69c6e680da1bf3cf62b6fd0816c73bca12bebed5a7a44aae8",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0037-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "lecce",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0041",
+                "home": "napoli",
+                "inputs": {
+                    "elo_away": 1295.9,
+                    "elo_home": 1621.2,
+                    "lambda_away": 0.616891,
+                    "lambda_home": 1.795574,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-04T20:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.657123,
+                        0.222379,
+                        0.120498
+                    ],
+                    "p_elo": [
+                        0.728435,
+                        0.192269,
+                        0.079296
+                    ],
+                    "p_market": [
+                        0.728616,
+                        0.17049,
+                        0.100894
+                    ],
+                    "p_stat": [
+                        0.702184,
+                        0.203463,
+                        0.094353
+                    ],
+                    "retained_mass": 0.999999999896,
+                    "rho": -0.012266,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T20:10:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3784,
+                    "draw_risk": false,
+                    "over_2_5": 0.4444,
+                    "p": [
+                        0.7022,
+                        0.2034,
+                        0.0944
+                    ],
+                    "p_display": [
+                        70.2,
+                        20.4,
+                        9.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1706,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1543,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0952,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0924,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0919,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.93,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.24,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Lecce lose ever-present right-back Danilo Veiga to suspension and centre-back Tiago Gabriel (2 of the team's 13 goals) is out, so their defence, already conceding 27, is weakened further.",
+                                "Napoli are without goalkeeper Alex Meret and midfielder Lobotka, with De Bruyne (4 league goals) and Di Lorenzo doubtful, which trims their attacking and defensive solidity slightly.",
+                                "Lecce sit just 1 point above the relegation zone while Napoli are 10 points clear, though Napoli have Club Brugge in 3 days and may rotate."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Napoli are missing first-choice goalkeeper Alex Meret and regular midfielder Stanislav Lobotka, while Kevin De Bruyne is doubtful; Lecce are without regular defenders Danilo Veiga and Tiago Gabriel, who also contributed 2 of Lecce's 13 leag",
+                                "Lecce sit only 1 point above the relegation zone and need points badly, but Napoli's home strength and 10-point cushion give the hosts far more margin.",
+                                "Napoli have won the last four league meetings, including a 2-1 home win in March 2026, and have not lost to Lecce in this run."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.92,
+                            "m_home": 0.93,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.21,
+                                "home": 0.67
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Lecce are missing two starting defenders in suspended Danilo Veiga (13 starts) and injured Tiago Gabriel (10 starts, 15% of team goals), while Napoli lack goalkeeper Alex Meret and midfielder Stanislav Lobotka and have a doubt over Kevin De",
+                                "Napoli have a Champions League match against Club Brugge just three days later, which could encourage rotation or conservative second-half game management.",
+                                "Lecce sit just one point above the relegation zone with nine losses in 13 league games, putting them under heavy pressure to play for a point away to a top-half side."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.92,
+                            "m_home": 1.06,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.25,
+                                "home": 0.57
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Lecce are without ever-present defender Danilo Veiga and regular defender Tiago Gabriel, while Napoli's confirmed absences include regular goalkeeper Alex Meret and midfield controller Stanislav Lobotka.",
+                                "Lecce are only one point above the relegation zone, increasing the urgency to take something despite a difficult away assignment.",
+                                "Napoli's solid home record (3W-2D-1L) and Lecce's nine losses in 13 league matches favour the hosts, even with Napoli's attacking absences and doubts."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.91,
+                            "m_home": 0.93,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.27,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Confirmed absences hit both sides: Napoli are without regular goalkeeper Meret and regular midfielder Lobotka, with De Bruyne (21% of their league goals) only doubtful, while Lecce miss ever-present defender Veiga and regular defender Tiago",
+                                "Lecce sit only 1 point above the relegation zone and need the points more than mid-table Napoli, who are 10 clear of the drop.",
+                                "Napoli have played 3 matches in 14 days and face Club Brugge in the Champions League in 3 days, so this league game is squeezed by a European week."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6788,
+                        0.215,
+                        0.1062
+                    ],
+                    "p_adj": [
+                        0.698751,
+                        0.208006,
+                        0.093243
+                    ],
+                    "p_llm": [
+                        0.587665,
+                        0.238749,
+                        0.173586
+                    ],
+                    "p_shadow": [
+                        0.678788,
+                        0.21503,
+                        0.106181
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "napoli-vs-lecce-2026-12-05"
+            },
+            "sha256": "2b00b91e3589ebbeaa4454381e6483624165634553736a3b869a1fcf29572f1e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0041-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "psv-eindhoven",
                 "batch_id": "2026-12-04T0010Z-model-predict",
                 "competition": "eredivisie",
@@ -238,7 +2856,7 @@
                 "slug": "az-alkmaar-vs-psv-eindhoven-2026-12-05"
             },
             "sha256": "76166c32b7965dfae4ba1f97cd51e1d3e4c7982ac47b0a3b1c7ee33444be25a1",
-            "commit": "pending",
+            "commit": "d62b48e12e468b0f990fc0d27e0125a16426805f",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0034-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +3094,7 @@
                 "slug": "juve-stabia-vs-benevento-2026-12-05"
             },
             "sha256": "e307cf54eb85d94b5c458619589cc91ee7d49c71b000159e0839447aa860134b",
-            "commit": "pending",
+            "commit": "d62b48e12e468b0f990fc0d27e0125a16426805f",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0036-r1.json",
             "status": "pending",
             "result": null
@@ -19895,8 +22513,12 @@
             "sha256": "4b7a2fe109d881c4bce68cc99f2c6b97f731f4eb5015de4d2a9603b14bcf7cd2",
             "commit": "72828be0f9891a513799966ff802b965c922afb6",
             "file": "https://thetouchlineatlas.com/ledger/b2-2627-0019-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1449
+            }
         },
         {
             "record": {
@@ -20133,8 +22755,12 @@
             "sha256": "28b3ae7591b0d81feda1f0c3f64df1bf0b2356ed5a273b00d1234e2a17c31ee6",
             "commit": "72828be0f9891a513799966ff802b965c922afb6",
             "file": "https://thetouchlineatlas.com/ledger/b2-2627-0020-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.1857
+            }
         },
         {
             "record": {
@@ -20371,8 +22997,12 @@
             "sha256": "17c6561a5e92c7f23c90e2edd1adcd2514c98daa704a8b1c620cd03e6388077d",
             "commit": "72828be0f9891a513799966ff802b965c922afb6",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0014-r2.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-0",
+                "correct": true,
+                "rps": 0.1656
+            }
         },
         {
             "record": {
