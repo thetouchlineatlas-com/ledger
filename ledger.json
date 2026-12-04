@@ -7,6 +7,482 @@
     "records": [
         {
             "record": {
+                "away": "kyoto-sanga",
+                "batch_id": "2026-11-29T0905Z-model-predict",
+                "competition": "j1-league",
+                "cutoff_utc": "2026-11-29T09:05:56Z",
+                "data_status": "limited_context",
+                "fixture_id": "j1-2627-0030",
+                "home": "tokyo-verdy-1969",
+                "inputs": {
+                    "elo_away": 1483.6,
+                    "elo_home": 1376.6,
+                    "lambda_away": 1.298931,
+                    "lambda_home": 1.056958,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T05:05:47Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.301376,
+                        0.27924,
+                        0.419384
+                    ],
+                    "p_elo": [
+                        0.30995,
+                        0.283858,
+                        0.406192
+                    ],
+                    "p_market": [
+                        0.336708,
+                        0.296553,
+                        0.366739
+                    ],
+                    "p_stat": [
+                        0.304868,
+                        0.280245,
+                        0.414887
+                    ],
+                    "retained_mass": 0.999999999857,
+                    "rho": -0.008283,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T05:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T05:09:16Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4758,
+                    "draw_risk": false,
+                    "over_2_5": 0.4183,
+                    "p": [
+                        0.3049,
+                        0.2802,
+                        0.4149
+                    ],
+                    "p_display": [
+                        30.5,
+                        28,
+                        41.5
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1317,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1208,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1003,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0962,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0836,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Tokyo Verdy are 18th on 15 points, level with 17th, and need points badly, while Kyoto are 7 points above the drop zone.",
+                                "Kyoto have 4 rest days and 4 matches in 14 days, including a 0-1 loss at Buriram on Dec 1, against 6 rest days for Verdy, which narrows Kyoto's edge.",
+                                "Verdy are winless at home with 1 win in 9 and scored 6 goals there, while Kyoto won 4-1 and 2-1 in their last two league games."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Tokyo Verdy are in the relegation zone on goal difference and need points at home, but Kyoto are 7 points clear of danger and can play with less pressure.",
+                                "Kyoto have won four straight J1 matches and scored 9 goals in their last three league games, while Verdy have lost their last two league games 0-1 and 1-4.",
+                                "Kyoto played an AFC Champions League Elite match in Thailand only 4 days ago, which may reduce their energy despite their strong recent league form."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Kyoto Sanga have only four rest days after an away continental match at Buriram United and a crowded run of four games in 14 days, giving Tokyo Verdy a two-day rest advantage.",
+                                "Kyoto Sanga have won four consecutive league matches while Tokyo Verdy are winless in their last three and have won only once in nine home league games, making the visitors clear favourites despite the travel.",
+                                "No absences are listed for either club because one source's unavailable list could not be read, so no team news adjustments are applied."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.27,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Kyoto have only four rest days after four matches in 14 days, versus Verdy's six days, slightly limiting the visitors' edge.",
+                                "No absences are listed for either side, but one team-news source was unavailable for both clubs, so no fitness adjustment is made.",
+                                "Kyoto won five of their previous seven matches before the Buriram defeat, while Verdy have lost their last two and have scored only six home league goals."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.3,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Verdy are 18th and in the relegation zone on goal difference, level with 17th, so they need points more than Kyoto, who sit 7 points above the drop zone.",
+                                "That need is undercut by Verdy's home record of 1 win from 9 with only 6 goals scored, while Kyoto have won four of their last five league matches.",
+                                "No absences are listed for either side, but each unavailable list could not be read from one source, so fitness is not confirmed and expected goals are left unchanged."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3,
+                        0.2812,
+                        0.4188
+                    ],
+                    "p_adj": [
+                        0.304868,
+                        0.280245,
+                        0.414887
+                    ],
+                    "p_llm": [
+                        0.280844,
+                        0.284622,
+                        0.434534
+                    ],
+                    "p_shadow": [
+                        0.299976,
+                        0.281181,
+                        0.418843
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "tokyo-verdy-1969-vs-kyoto-sanga-2026-12-05"
+            },
+            "sha256": "1f1ceff48ee9ac2735b98e802a1d31a4d2c032b83f28440fd3120369d83ba8db",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/j1-2627-0030-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "nagoya-grampus",
+                "batch_id": "2026-11-30T0014Z-model-predict",
+                "competition": "j1-league",
+                "cutoff_utc": "2026-11-30T00:14:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "j1-2627-0031",
+                "home": "urawa-red-diamonds",
+                "inputs": {
+                    "elo_away": 1453.9,
+                    "elo_home": 1482.5,
+                    "lambda_away": 1.149661,
+                    "lambda_home": 1.511356,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T05:05:47Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.454736,
+                        0.257375,
+                        0.287888
+                    ],
+                    "p_elo": [
+                        0.450337,
+                        0.279199,
+                        0.270464
+                    ],
+                    "p_market": [
+                        0.435177,
+                        0.256293,
+                        0.30853
+                    ],
+                    "p_stat": [
+                        0.455894,
+                        0.266456,
+                        0.27765
+                    ],
+                    "retained_mass": 0.999999999907,
+                    "rho": -0.008128,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T05:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T05:09:16Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5357,
+                    "draw_risk": false,
+                    "over_2_5": 0.494,
+                    "p": [
+                        0.4559,
+                        0.2664,
+                        0.2777
+                    ],
+                    "p_display": [
+                        45.6,
+                        26.6,
+                        27.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1267,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1049,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.092,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.08,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0765,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.27,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "No absences are listed for either side, but one source's unavailable list could not be read for each club, so the lists may be incomplete and no adjustment is applied.",
+                                "Nagoya are 6 points above the drop zone and Urawa 8, so Nagoya need the points slightly more, but neither is in immediate danger.",
+                                "Urawa have won 4 of 7 at home (14-13) while Nagoya have won 3 of 9 away, and Urawa beat Nagoya 2-1 in the League Cup on 28 October."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Urawa have won four of the last five league meetings with Nagoya, including both recent home games at Saitama Stadium.",
+                                "Urawa's home record is solid (4W 1D 2L) while Nagoya have lost five of nine away games, suggesting the hosts are likelier to edge a close match.",
+                                "No confirmed absences are listed for either side, though one source's unavailable list could not be read for each team, so team news is incomplete rather than clearly clean."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.27,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Urawa Red Diamonds face an Emperor's Cup tie at Gamba Osaka just four days after this match, whereas Nagoya Grampus have an eight-day break before their next league fixture.",
+                                "No absences are listed for either club because one source's unavailable list could not be read, so team news adjustments are kept neutral rather than guessing.",
+                                "Urawa are winless in their last four matches across all competitions while Nagoya have won their last two, narrowing the gap between the hosts' strong home record and the visitors' five away defeats."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.26,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Urawa have won four of the last five league meetings with Nagoya, including each of the last three at Saitama Stadium.",
+                                "Both teams have had adequate rest, but Urawa's Emperor's Cup trip to Gamba Osaka follows four days later while Nagoya have eight days until their next match.",
+                                "Urawa's stronger home record (4 wins in 7) and Nagoya's five defeats in nine away league matches support a modest home edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.27,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "No absences are listed for either side, but one source's unavailable list could not be read for each club, so fitness is not confirmed and expected goals are left unadjusted.",
+                                "Urawa have won the last three league meetings at Saitama (1-0, 2-1, 2-1) and also beat Nagoya 2-1 after extra time in the League Cup on 28 October.",
+                                "Both sides have had a week off after three matches in 14 days, but Urawa play an Emperors Cup tie at Gamba Osaka only four days later, which slightly tempers a full home push."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4551,
+                        0.2672,
+                        0.2777
+                    ],
+                    "p_adj": [
+                        0.455894,
+                        0.266456,
+                        0.27765
+                    ],
+                    "p_llm": [
+                        0.451964,
+                        0.270207,
+                        0.277829
+                    ],
+                    "p_shadow": [
+                        0.455108,
+                        0.267204,
+                        0.277688
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "urawa-red-diamonds-vs-nagoya-grampus-2026-12-05"
+            },
+            "sha256": "46f030b04f0edae211a286b97a18235cfd11e52272b73d5cce818b131b27e993",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/j1-2627-0031-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "kashima-antlers",
                 "batch_id": "2026-12-01T0010Z-model-predict",
                 "competition": "j1-league",
@@ -238,7 +714,7 @@
                 "slug": "jef-united-ichihara-chiba-vs-kashima-antlers-2026-12-05"
             },
             "sha256": "d40e49e7bda160d939cd8402d2bd77dca3ec068fb73baa9ef5c39dd6d96ad348",
-            "commit": "pending",
+            "commit": "1d9f50000fba53cff4801c605c86821db84e1208",
             "file": "https://thetouchlineatlas.com/ledger/j1-2627-0029-r1.json",
             "status": "pending",
             "result": null
