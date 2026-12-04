@@ -7,6 +7,244 @@
     "records": [
         {
             "record": {
+                "away": "arouca",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0102",
+                "home": "braga",
+                "inputs": {
+                    "elo_away": 1459.2,
+                    "elo_home": 1618.8,
+                    "lambda_away": 0.94947,
+                    "lambda_home": 1.832017,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-04T21:06:00Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.588779,
+                        0.211374,
+                        0.199848
+                    ],
+                    "p_elo": [
+                        0.585586,
+                        0.248991,
+                        0.165423
+                    ],
+                    "p_market": [
+                        0.609458,
+                        0.230147,
+                        0.160396
+                    ],
+                    "p_stat": [
+                        0.621252,
+                        0.214176,
+                        0.164572
+                    ],
+                    "retained_mass": 0.999999999862,
+                    "rho": 0.070971,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T20:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T21:14:31Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5068,
+                    "draw_risk": false,
+                    "over_2_5": 0.5283,
+                    "p": [
+                        0.6213,
+                        0.2141,
+                        0.1646
+                    ],
+                    "p_display": [
+                        62.1,
+                        21.4,
+                        16.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1278,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1097,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1042,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.1014,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.067,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.99,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.28,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Braga are without suspended defender Diogo Travassos (7 league starts) and midfielder Vitor Carvalho (8 starts, 1 assist), both confirmed by two sources, which weakens the back line and midfield slightly.",
+                                "Braga have played 3 times in 14 days and have a Conference League trip to Brann in 5 days, while Arouca had 7 days of rest and only 2 recent matches.",
+                                "Braga won the last four league meetings with Arouca, including 1-0 in April, but Arouca's strong defence (8 goals conceded in 12) points to a tight game."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Braga are missing suspended regular defender Diogo Travassos and injured regular midfielder Vitor Carvalho, weakening their spine; Arouca's doubts are mostly squad players, so Braga's absences matter more.",
+                                "Braga have won the last four league meetings, including 4-0 away and 1-0 at home, and have not lost to Arouca since April 2024.",
+                                "Braga are unbeaten in their last six matches in all competitions, while Arouca have won only one of their last four and were knocked out of the cup by lower-league Mafra."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1.03,
+                            "m_home": 0.94,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Braga are missing two regular starters in defender Diogo Travassos and midfielder Vitor Carvalho, weakening their spine and defensive solidity.",
+                                "Braga have two fewer rest days after playing three matches in 14 days and face a Conference League away trip five days later.",
+                                "Despite trailing Arouca by three points this season, Braga have won each of the last four league meetings between the sides."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Braga are without regular starters Diogo Travassos and Vitor Carvalho, reducing their defensive and midfield continuity; Niakaté is also doubtful.",
+                                "Braga have had three matches in 14 days and a Conference League trip five days later, while Arouca have had more rest.",
+                                "Braga’s recent run of five wins in their last eight completed matches, including a 4-0 European win, still gives them a home-edge over an Arouca side with only four away goals in six league trips."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.93,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.29,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Braga are without regular starters Travassos (suspended defender, 7 of 12 league starts) and Carvalho (injured midfielder, 8 of 12, 1 assist); Niakaté is only doubtful, and Arouca’s listed doubts are not confirmed regular starters (Santos h",
+                                "Braga have had 3 matches in 14 days and a Conference League trip to SK Brann in 5 days, against 5 rest days, while Arouca had 7 rest days and only 2 matches in that span.",
+                                "Braga have won the last four league meetings, including 1-0 at home in April 2026, which still points to a narrow home edge despite Arouca sitting two places and three points higher."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.584,
+                        0.2305,
+                        0.1855
+                    ],
+                    "p_adj": [
+                        0.607599,
+                        0.220583,
+                        0.171819
+                    ],
+                    "p_llm": [
+                        0.485947,
+                        0.268034,
+                        0.246019
+                    ],
+                    "p_shadow": [
+                        0.583965,
+                        0.2305,
+                        0.185535
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "braga-vs-arouca-2026-12-05"
+            },
+            "sha256": "318fcb26fe63e7c39f94b2b40031bdc7666307d7801cc40e7cd5e0212f4bcbbd",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0102-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "hertha-berlin",
                 "batch_id": "2026-11-29T1506Z-model-predict",
                 "competition": "2-bundesliga",
@@ -238,7 +476,7 @@
                 "slug": "hannover-96-vs-hertha-berlin-2026-12-05"
             },
             "sha256": "a2dc40f1bb4d9b2814524c11d808dcea5e947728bca41676c4df209cca618341",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/b2-2627-0024-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +714,7 @@
                 "slug": "fortuna-sittard-vs-pec-zwolle-2026-12-05"
             },
             "sha256": "ea2ea4ad738d09d0a864787086ed10b405534fa700b1409f6e47936a4c9304a1",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0035-r1.json",
             "status": "pending",
             "result": null
@@ -714,7 +952,7 @@
                 "slug": "saint-etienne-vs-as-nancy-lorraine-2026-12-05"
             },
             "sha256": "fd694d9dadab7fdb298099d08dd16d57951703373a3808232eed784402d10a48",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/f2-2627-0010-r1.json",
             "status": "pending",
             "result": null
@@ -952,7 +1190,7 @@
                 "slug": "as-monaco-vs-angers-2026-12-05"
             },
             "sha256": "ca899f45ee9f01a2f719691a36e0c9580fe779c43de25428373ed0772f0535a7",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0087-r1.json",
             "status": "pending",
             "result": null
@@ -1190,7 +1428,7 @@
                 "slug": "lens-vs-le-havre-ac-2026-12-05"
             },
             "sha256": "2c72f776a23a7bf47e8e9d9573f2d442ff0151a9ff1f2dfb7f16bb9df72e8edb",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0088-r1.json",
             "status": "pending",
             "result": null
@@ -1428,7 +1666,7 @@
                 "slug": "paris-fc-vs-le-mans-2026-12-05"
             },
             "sha256": "9d09c8df6a60165dc7efebbb9d814cb5d7a70a887ffd5912b5cada732bdb82f7",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0089-r1.json",
             "status": "pending",
             "result": null
@@ -1666,7 +1904,7 @@
                 "slug": "strasbourg-vs-lorient-2026-12-05"
             },
             "sha256": "4c3ec8411b9995ef2ba94d3ad6674d2cc19150dc1f7c3fe6f2ecdd6b35f57904",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0090-r1.json",
             "status": "pending",
             "result": null
@@ -1904,7 +2142,7 @@
                 "slug": "barcelona-vs-celta-vigo-2026-12-05"
             },
             "sha256": "00a7cfc77de632cbaba04878edd561aad4dc4886930826a0de86f221de1dcbb7",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0125-r1.json",
             "status": "pending",
             "result": null
@@ -2142,7 +2380,7 @@
                 "slug": "brentford-vs-manchester-city-2026-12-05"
             },
             "sha256": "797b584b0e05643556ea898a743c23a3c57eeb789e166b12ff5cd22c7858cb79",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0133-r1.json",
             "status": "pending",
             "result": null
@@ -2380,7 +2618,7 @@
                 "slug": "tenerife-vs-eldense-2026-12-05"
             },
             "sha256": "f7faa3a2e9c601f69c6e680da1bf3cf62b6fd0816c73bca12bebed5a7a44aae8",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0037-r1.json",
             "status": "pending",
             "result": null
@@ -2618,7 +2856,7 @@
                 "slug": "napoli-vs-lecce-2026-12-05"
             },
             "sha256": "2b00b91e3589ebbeaa4454381e6483624165634553736a3b869a1fcf29572f1e",
-            "commit": "pending",
+            "commit": "1380df09c5d9515318830e673ad14329c67705e2",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0041-r1.json",
             "status": "pending",
             "result": null
@@ -20847,8 +21085,12 @@
             "sha256": "f66c1e91a610712286f9258344fed5bcbd8c11bb47685a4605214f98cc09fe41",
             "commit": "de3ee03360eab82667267c062fa7db163920aff0",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0031-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.136
+            }
         },
         {
             "record": {
@@ -21085,8 +21327,12 @@
             "sha256": "e9ec07fca4b1423faef1d9c4f1cf9f26249daa1408149845d53540fe023ce0f4",
             "commit": "de3ee03360eab82667267c062fa7db163920aff0",
             "file": "https://thetouchlineatlas.com/ledger/f2-2627-0003-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-3",
+                "correct": false,
+                "rps": 0.1607
+            }
         },
         {
             "record": {
@@ -21323,8 +21569,12 @@
             "sha256": "ec06d84754c7eb13b7a6a6c0be7810d3f4f8983821fe944e84b39f27031d3cd7",
             "commit": "de3ee03360eab82667267c062fa7db163920aff0",
             "file": "https://thetouchlineatlas.com/ledger/f2-2627-0004-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "4-3",
+                "correct": true,
+                "rps": 0.2415
+            }
         },
         {
             "record": {
@@ -21561,8 +21811,12 @@
             "sha256": "6217e8db307ff45928162f80cb8fbdec6137c01140c977b4a5ad81983ef57e38",
             "commit": "de3ee03360eab82667267c062fa7db163920aff0",
             "file": "https://thetouchlineatlas.com/ledger/f2-2627-0005-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-3",
+                "correct": true,
+                "rps": 0.2516
+            }
         },
         {
             "record": {
@@ -21799,8 +22053,12 @@
             "sha256": "d333382295fc0275ce9b42275fe5c48ed8546f980260770e65da644e12599d0a",
             "commit": "de3ee03360eab82667267c062fa7db163920aff0",
             "file": "https://thetouchlineatlas.com/ledger/f2-2627-0006-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1523
+            }
         },
         {
             "record": {
@@ -22037,8 +22295,12 @@
             "sha256": "1a8ac4f4283510360a668b0e584cbf521b838ecbe152ab9d5ddf5e16d1887d68",
             "commit": "de3ee03360eab82667267c062fa7db163920aff0",
             "file": "https://thetouchlineatlas.com/ledger/f2-2627-0007-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-2",
+                "correct": false,
+                "rps": 0.2852
+            }
         },
         {
             "record": {
@@ -22275,8 +22537,12 @@
             "sha256": "e80bd249dedf59651a031d39263a64a8d2074d047127229bbe95e0cd1802c1c2",
             "commit": "de3ee03360eab82667267c062fa7db163920aff0",
             "file": "https://thetouchlineatlas.com/ledger/f2-2627-0009-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1781
+            }
         },
         {
             "record": {
