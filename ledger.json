@@ -7,6 +7,244 @@
     "records": [
         {
             "record": {
+                "away": "gaziantep-fk",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "super-lig",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sl-2627-0033",
+                "home": "konyaspor",
+                "inputs": {
+                    "elo_away": 1330.6,
+                    "elo_home": 1406,
+                    "lambda_away": 0.988934,
+                    "lambda_home": 1.479996,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-04T11:05:59Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.476907,
+                        0.279038,
+                        0.244054
+                    ],
+                    "p_elo": [
+                        0.499909,
+                        0.270831,
+                        0.229259
+                    ],
+                    "p_market": [
+                        0.501099,
+                        0.261195,
+                        0.237706
+                    ],
+                    "p_stat": [
+                        0.495448,
+                        0.272023,
+                        0.232529
+                    ],
+                    "retained_mass": 0.999999999931,
+                    "rho": -0.068556,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9581,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T10:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T11:11:09Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4914,
+                    "draw_risk": false,
+                    "over_2_5": 0.4512,
+                    "p": [
+                        0.4954,
+                        0.2721,
+                        0.2325
+                    ],
+                    "p_display": [
+                        49.5,
+                        27.2,
+                        23.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1291,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1214,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0963,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0953,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0909,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Konyaspor are 1 point above the relegation zone while 17th-placed Gaziantep FK are 3 points from safety, so both need the points and a draw helps neither much.",
+                                "Konyaspor are without defender Adil Demirbağ (out, two sources) and Awaziem is doubtful (one source), while Gaziantep FK have forward Stewart and defender Sylla doubtful, so both sides lose some strength.",
+                                "Gaziantep FK have lost 8 of their last 10 games in all competitions and scored once or less in most of them, while Konyaspor have won their last two away games."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Konyaspor are missing regular starting centre-back Adil Demirbağ and have fellow defender Chidozie Awaziem doubtful, weakening a defence that has conceded 11 goals in 7 home league games.",
+                                "This is a relegation six-pointer: Konyaspor are 1 point above the drop zone while Gaziantep are 3 points from safety, so both sides badly need the points, which often makes such matches tight and tense.",
+                                "Konyaspor have won their last two matches in all competitions, including a 2-0 Turkish Cup win at Karabukspor, while Gaziantep have lost six of their last seven league games, suggesting the hosts carry more momentum."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.97,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.25,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "This is a direct relegation six-pointer, as 15th-placed Konyaspor sit just one point above the drop zone while 17th-placed Gaziantep FK can draw level with them on 11 points with an away victory.",
+                                "Konyaspor's central defense is weakened with regular starter Adil Demirbağ confirmed out by a second source, while one source lists fellow seven-game starter and two-goal defender Chidozie Awaziem as doubtful.",
+                                "Gaziantep FK arrive on an eight-match league losing streak and face a Konyaspor side boosted by back-to-back wins in league and cup play."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1.04,
+                            "m_home": 1.02,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.28,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Konyaspor are without regular-starting defender Adil Demirbağ and have Awaziem doubtful from one source, while Gaziantep's Sylla is doubtful despite being a regular defensive starter.",
+                                "This is a direct relegation-area match: Konyaspor sit one point above danger and Gaziantep are three points from safety.",
+                                "Gaziantep have lost seven straight league matches, giving Konyaspor a meaningful home edge despite their own inconsistent results."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.98,
+                            "m_home": 0.94,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.24,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Gaziantep are in the relegation zone, three points from safety, while Konyaspor are only one point above the drop, so the visitors need the result more.",
+                                "Konyaspor are without regular starter Demirbağ (two sources); Awaziem, doubtful from one source only, has scored 20% of their league goals, while Gaziantep’s outs are a one-start forward and a player with no listed role, both single-source.",
+                                "Konyaspor won the last two home league meetings, 1-0 and 3-0."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4858,
+                        0.2734,
+                        0.2408
+                    ],
+                    "p_adj": [
+                        0.490912,
+                        0.275662,
+                        0.233427
+                    ],
+                    "p_llm": [
+                        0.46447,
+                        0.26387,
+                        0.27166
+                    ],
+                    "p_shadow": [
+                        0.485805,
+                        0.27343,
+                        0.240765
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "konyaspor-vs-gaziantep-fk-2026-12-05"
+            },
+            "sha256": "150488277b62f58d1b61a6ee00722b19350d4ad3c59b1f6c1d930bddc6cbc2f8",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sl-2627-0033-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "perth-glory-fc",
                 "batch_id": "2026-12-04T0010Z-model-predict",
                 "competition": "a-league",
