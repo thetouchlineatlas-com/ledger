@@ -7,6 +7,958 @@
     "records": [
         {
             "record": {
+                "away": "como",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0039",
+                "home": "monza",
+                "inputs": {
+                    "elo_away": 1575.2,
+                    "elo_home": 1244.4,
+                    "lambda_away": 2.053508,
+                    "lambda_home": 0.882965,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-04T14:05:59Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.151155,
+                        0.205066,
+                        0.64378
+                    ],
+                    "p_elo": [
+                        0.133353,
+                        0.232619,
+                        0.634028
+                    ],
+                    "p_market": [
+                        0.120641,
+                        0.190944,
+                        0.688416
+                    ],
+                    "p_stat": [
+                        0.138267,
+                        0.215067,
+                        0.646666
+                    ],
+                    "retained_mass": 0.999999999916,
+                    "rho": -0.012266,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T14:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T14:13:42Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5144,
+                    "draw_risk": false,
+                    "over_2_5": 0.5597,
+                    "p": [
+                        0.1383,
+                        0.215,
+                        0.6467
+                    ],
+                    "p_display": [
+                        13.8,
+                        21.5,
+                        64.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1124,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1083,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1021,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0992,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0769,
+                            "score": "0-3"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.25,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Como are without regular starter Luis Milla (9 of 13 starts, two sources) and forwards Kean and Rodríguez, though the forwards have started only once each, so the cost is mostly in midfield.",
+                                "Como have 3 rest days after a Coppa Italia loss and play at Real Betis in 4 days, with 4 matches in 14 days, against Monza's 6 rest days and 2 matches.",
+                                "Monza are 1 point above the relegation zone and need points, while Como are 6 points off the leaders and have conceded only 10 goals in 13 games."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.98,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.24,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Como are missing regular starter Luis Milla in midfield, but Monza's absences are mostly squad players, so the visitors' strong spine is largely intact.",
+                                "Como have won 9 of 13 league games and just beat Juventus 3-0, while Monza have lost 9 of 13 and were beaten 4-0 at Roma last time out.",
+                                "Monza sit only 1 point above the relegation zone and need points badly, but Como are chasing the leaders 6 points behind and have far more quality to impose themselves."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 0.99,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.25,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Como face a crowded run of four matches in the past 14 days with only three rest days and a Champions League trip to Real Betis in four days, whereas Monza have had six rest days.",
+                                "Como are missing regular starting midfielder Luis Milla (9 league starts, confirmed by two sources), while Monza's listed absences only involve squad players reported by one source.",
+                                "Monza sit just one point above the relegation zone and urgently need points to stay up, while fifth-placed Como are competing near the top of the table, sitting 19 points ahead of the hosts."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.94,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.26,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Como are without regular-starting midfielder Luis Milla (9 league starts), while Monza's confirmed Folorunsho absence removes a midfielder with four starts; several other Monza listings are from one source.",
+                                "Como have had only three rest days, played four times in 14 days and face Real Betis in the Champions League four days later, reducing their usual edge.",
+                                "Como's league record of 9 wins from 13 and 23-10 goal difference still makes them the stronger side, but Monza have scored 12 times in six home matches."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.25,
+                                "home": 0.26
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Monza are only 1 point above the relegation places after 13 games, so they need the points more than Como, who sit 5th and 6 points off the leaders.",
+                                "Como have had 4 matches in 14 days and only 3 rest days, with a Champions League trip to Real Betis four days later, which can blunt an otherwise much stronger side.",
+                                "Como are without regular midfielder Luis Milla (9 of 13 league starts, two sources); Monza's listed absences are single-source and not regular starters, so home expected goals are left unchanged."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.1593,
+                        0.2269,
+                        0.6138
+                    ],
+                    "p_adj": [
+                        0.14063,
+                        0.219179,
+                        0.640191
+                    ],
+                    "p_llm": [
+                        0.251615,
+                        0.250295,
+                        0.49809
+                    ],
+                    "p_shadow": [
+                        0.159271,
+                        0.226912,
+                        0.613816
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "monza-vs-como-2026-12-05"
+            },
+            "sha256": "2c34fd7236fb0f88783b13cb8eada482df580f82b436d5a7017ac0e6bf93e148",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0039-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "carrarese",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0032",
+                "home": "cesena",
+                "inputs": {
+                    "elo_away": 1148,
+                    "elo_home": 1164,
+                    "lambda_away": 1.011958,
+                    "lambda_home": 1.381898,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-04T14:05:59Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.441873,
+                        0.294817,
+                        0.263309
+                    ],
+                    "p_elo": [
+                        0.436941,
+                        0.280898,
+                        0.28216
+                    ],
+                    "p_market": [
+                        0.406132,
+                        0.299383,
+                        0.294485
+                    ],
+                    "p_stat": [
+                        0.442354,
+                        0.286581,
+                        0.271065
+                    ],
+                    "retained_mass": 0.999999999973,
+                    "rho": -0.092822,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T14:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T14:13:42Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4867,
+                    "draw_risk": false,
+                    "over_2_5": 0.4315,
+                    "p": [
+                        0.4424,
+                        0.2865,
+                        0.2711
+                    ],
+                    "p_display": [
+                        44.2,
+                        28.7,
+                        27.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1356,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1144,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1002,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0883,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0873,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Cesena are unbeaten at home (3W 4D, 13-7) and hold a play-off place 3 points clear of 9th, while Carrarese have won only 2 of 6 away.",
+                                "Carrarese are level on 19 points with 8th, the last play-off spot, so they also need points, but Cesena are 3 points clear of 9th.",
+                                "Both injury listings (Cesena's Klinsmann, Carrarese's Bonfanti) rest on one source and Bonfanti has started 0 of 14 league games, so no adjustment is made."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.3,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Cesena are 6th and inside the promotion play-off places, while Carrarese are level on points with 8th, so both need points, but Cesena have a 3-point cushion and home advantage.",
+                                "Cesena are unbeaten at home this season (3W 4D) and have won their last three home league games, while Carrarese have lost three of six away.",
+                                "Team news is limited to one source each: Cesena's Klinsmann is doubtful and Carrarese's Bonfanti is doubtful but has not started a league game, so neither absence is expected to shift the match materially."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.3,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both teams are competing directly for a Serie B promotion play-off spot, with sixth-placed Cesena just three points ahead of ninth-placed Carrarese.",
+                                "Team news is unconfirmed by a second source, with one source listing Jonathan Klinsmann as doubtful for Cesena and reserve forward Nicholas Bonfanti doubtful for Carrarese.",
+                                "Cesena are unbeaten in seven home league games and six overall, giving them the edge even against a Carrarese side on a three-match winning streak."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.29,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Cesena's Klinsmann and Carrarese forward Bonfanti are only doubtful from one source, so no confirmed personnel adjustment is made.",
+                                "Carrarese are level with the final play-off place, while Cesena need points to protect their three-point cushion in the play-off positions.",
+                                "Cesena's unbeaten home league record (3W, 4D) and 13-7 home goals give them a narrow edge over a Carrarese side that has lost three of six away matches."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.28,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Carrarese are level on points with 8th, the last play-off place, so a result here matters more to them than to Cesena, who are already in the play-off places and 3 points clear of 9th.",
+                                "Both have had 7 days' rest, but Carrarese have played 3 matches in the last 14 days and face Pisa only 3 days later, a tighter turnaround than Cesena's trip to Arezzo in 4 days.",
+                                "Cesena are unbeaten at home (3 wins, 4 draws) yet draw often, while Carrarese have won three of their last four, including 1-0 at Vicenza, so a tight home result is more likely than a routine home win."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4472,
+                        0.2882,
+                        0.2646
+                    ],
+                    "p_adj": [
+                        0.442354,
+                        0.286581,
+                        0.271065
+                    ],
+                    "p_llm": [
+                        0.466112,
+                        0.294031,
+                        0.239858
+                    ],
+                    "p_shadow": [
+                        0.447196,
+                        0.288178,
+                        0.264626
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "cesena-vs-carrarese-2026-12-05"
+            },
+            "sha256": "15bd8db3f8b3fdb1f94ee3c3397bb9a00edfa38b0c78841d428b08ab0621fcc6",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0032-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "ascoli",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0033",
+                "home": "mantova",
+                "inputs": {
+                    "elo_away": 1150.8,
+                    "elo_home": 1184.1,
+                    "lambda_away": 1.149727,
+                    "lambda_home": 1.390383,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T14:05:59Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.412516,
+                        0.288599,
+                        0.298886
+                    ],
+                    "p_elo": [
+                        0.455305,
+                        0.278507,
+                        0.266188
+                    ],
+                    "p_market": [
+                        0.473234,
+                        0.255742,
+                        0.271024
+                    ],
+                    "p_stat": [
+                        0.436527,
+                        0.282474,
+                        0.280999
+                    ],
+                    "retained_mass": 0.999999999969,
+                    "rho": -0.092822,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T14:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T14:13:42Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5231,
+                    "draw_risk": false,
+                    "over_2_5": 0.469,
+                    "p": [
+                        0.4365,
+                        0.2825,
+                        0.281
+                    ],
+                    "p_display": [
+                        43.7,
+                        28.2,
+                        28.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1348,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1036,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0927,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0886,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0807,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Ascoli lose two regular defenders to suspension, Rizzo (13 of 14 starts) and Guiébré (14 of 14), plus midfielder Acampora out, all from one source each, which weakens their back line against a side with no listed absences.",
+                                "Mantova are 5 points off automatic promotion and Ascoli 6, so both are in the play-off places and the match is close to a direct play-off rival clash with little separating them.",
+                                "Serie B home wins run at 41% this season and 45% last season, and with Mantova's 3W 2D 2L home record they get a modest home edge."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.3,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Ascoli are missing two regular starting defenders in Rizzo and Guiébré, plus midfielder Acampora, which weakens a defence that has conceded 14 goals in 14 games and removes a combined 1 goal and 2 assists from the side.",
+                                "Both sides are in the promotion play-off places and separated by one point, so a home win would lift Mantova further clear of 9th while Ascoli need points to keep pace in the top-eight race.",
+                                "Mantova have won their last two league games 3-0 and 2-0, while Ascoli's most recent away match was a 5-1 defeat at Cesena, suggesting contrasting momentum despite similar overall records."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 1.05,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.31,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "One source lists two regular starting Ascoli defenders, Abdoul Guiébré (14 starts) and Nicholas Rizzo (13 starts), as suspended, alongside injured midfielder Gennaro Acampora, weakening the visitors' back line.",
+                                "Third-placed Mantova and fourth-placed Ascoli are separated by a single point in the promotion play-off places, with both sides chasing the five- and six-point gaps to automatic promotion.",
+                                "Both teams face a crowded schedule with three matches in the past 14 days and another league fixture in just three days, which could encourage a cautious approach."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 1.06,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.31,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Ascoli have two suspended near-ever-present starting defenders, Rizzo and Guiébré, although both absences are reported by only one source.",
+                                "Just one point separates the two promotion-play-off sides, with Mantova five points and Ascoli six points from automatic promotion.",
+                                "Both arrive from consecutive wins, but Mantova's home record is only 3-2-2 while Ascoli have been even away at 2-2-2, pointing to a close game."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.94,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.33,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Ascoli are without two regular starting defenders, Rizzo (13 of 14 league starts) and Guiébré (14 of 14, 2 assists), both listed by one source only, which trims their expected goals more than Acampora (5 starts) or the doubtful Alagna.",
+                                "A point splits 3rd from 4th, so this is a direct play-off-place clash: Mantova are 5 points off automatic promotion and Ascoli 6, and both still have 24 games left.",
+                                "Neither side has a rest edge (6 and 7 days), and both play again in Serie B three days later after three matches in 14 days, which points to a tighter game than the table gap alone."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4421,
+                        0.288,
+                        0.2698
+                    ],
+                    "p_adj": [
+                        0.44457,
+                        0.283689,
+                        0.271741
+                    ],
+                    "p_llm": [
+                        0.432073,
+                        0.305857,
+                        0.262071
+                    ],
+                    "p_shadow": [
+                        0.442126,
+                        0.288045,
+                        0.26983
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "mantova-vs-ascoli-2026-12-05"
+            },
+            "sha256": "ed4dcc1465938b15da5b3cb0268b0b12caff9cddbc68206af963447fdbfa682e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0033-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "arezzo",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0034",
+                "home": "modena",
+                "inputs": {
+                    "elo_away": 1074.6,
+                    "elo_home": 1259.9,
+                    "lambda_away": 0.656196,
+                    "lambda_home": 1.993474,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T14:05:59Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.680785,
+                        0.215294,
+                        0.103921
+                    ],
+                    "p_elo": [
+                        0.610365,
+                        0.240978,
+                        0.148657
+                    ],
+                    "p_market": [
+                        0.687313,
+                        0.194893,
+                        0.117794
+                    ],
+                    "p_stat": [
+                        0.654066,
+                        0.225031,
+                        0.120903
+                    ],
+                    "retained_mass": 0.999999999947,
+                    "rho": -0.092822,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T14:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T14:13:42Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4286,
+                    "draw_risk": false,
+                    "over_2_5": 0.4879,
+                    "p": [
+                        0.6541,
+                        0.225,
+                        0.1209
+                    ],
+                    "p_display": [
+                        65.4,
+                        22.5,
+                        12.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1349,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1271,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1056,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0897,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0885,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.99,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.24,
+                                "home": 0.6
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Modena are 2nd, 3 points behind the leaders and 5 clear of 3rd, while Arezzo are only 3 points above the relegation zone, so both need points but Modena are far stronger.",
+                                "Six Modena players are doubtful from one source, including regular starters Tonoli (8 starts, 3 assists) and Zampano, which trims their attack slightly; Arezzo only lose rotation midfielder Chierico.",
+                                "Modena won 5 of their last 6 including 3-0 over Padova, and Arezzo have scored 11 goals in 14 games with a 6-13 away record."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.99,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Modena have several doubtful regular starters (Tonoli, Zampano) but none confirmed out, while Arezzo are missing only squad midfielder Chierico, so the team news slightly narrows Modena's edge but does not change the match shape.",
+                                "Modena are 2nd and 5 points clear of 3rd, chasing the leaders 3 points ahead, so they need the win to protect automatic promotion; Arezzo are 3 points above the relegation zone and also need points, but their away record (3W 0D 4L) makes an",
+                                "Modena are unbeaten in 7 league games with 5 wins and have scored 14 goals in 7 home matches, while Arezzo have lost 4 of 7 away and scored only 6 away goals."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.99,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.22,
+                                "home": 0.65
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source lists six Modena players as doubtful with injuries, including regular starters Daniel Tonoli (3 assists) and Francesco Zampano, while one source reports Arezzo squad midfielder Luca Chierico out.",
+                                "Both sides have high stakes as second-placed Modena sit three points off the title lead in an automatic promotion spot, while Arezzo are just three points above the relegation zone.",
+                                "Modena's seven-game unbeaten run and five home wins from seven matches give them a clear edge over an Arezzo side that has conceded 13 goals across seven away fixtures."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.23,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Modena have regular starters Tonoli and Zampano doubtful, though both injuries are reported by only one source, while Arezzo are without Chierico.",
+                                "Arezzo are only three points above the relegation zone, adding urgency, but Modena need wins to protect second place and chase leaders three points ahead.",
+                                "Modena's 5-1-1 home record with 14 goals scored and five conceded strongly contrasts with Arezzo's four away defeats in seven."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.25,
+                                "home": 0.6
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Modena are 2nd and 5 points clear in the automatic promotion places, while Arezzo are only 3 points above the relegation zone, so the home side can protect a cushion and the visitors need points more urgently.",
+                                "Modena’s absences are only doubtful and from one source, including regular starters Tonoli and Zampano, so they are not treated as confirmed outs; Arezzo are without Chierico, a squad midfielder with 3 league starts and 9% of their goals.",
+                                "Both sides have had 3 matches in 14 days and 6 days’ rest, but Modena’s next Serie B game is only 3 days later, which slightly raises the chance of managing minutes."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6434,
+                        0.2298,
+                        0.1269
+                    ],
+                    "p_adj": [
+                        0.648439,
+                        0.22862,
+                        0.122941
+                    ],
+                    "p_llm": [
+                        0.622326,
+                        0.234027,
+                        0.143647
+                    ],
+                    "p_shadow": [
+                        0.643355,
+                        0.229772,
+                        0.126873
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "modena-vs-arezzo-2026-12-05"
+            },
+            "sha256": "f0b9e8ab8edef05a6ed38933c9c17045eb898a49642fb3c7fa848cd21d4b9937",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0034-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "blackburn-rovers",
                 "batch_id": "2026-12-01T0010Z-model-predict",
                 "competition": "championship",
@@ -238,7 +1190,7 @@
                 "slug": "bolton-wanderers-vs-blackburn-rovers-2026-12-05"
             },
             "sha256": "03925469edfcfe9563ba36a8d90d266668966296520ae3f71a977ead4c193f9a",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0062-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +1428,7 @@
                 "slug": "bristol-city-vs-swansea-city-2026-12-05"
             },
             "sha256": "0a754d6f215673ac4465e3f771ed8d9ee413cbf255711465a836f4a288e92007",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0063-r1.json",
             "status": "pending",
             "result": null
@@ -714,7 +1666,7 @@
                 "slug": "middlesbrough-vs-derby-county-2026-12-05"
             },
             "sha256": "0596e4e6ad6ba94325a0000e562276851f93f70120ef55ed2a2c07a9ad63d581",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0064-r1.json",
             "status": "pending",
             "result": null
@@ -952,7 +1904,7 @@
                 "slug": "watford-vs-millwall-2026-12-05"
             },
             "sha256": "5ff4812303b9dce924926637151be7604b4ad2676d11d0a7dcad8694a4183011",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0065-r1.json",
             "status": "pending",
             "result": null
@@ -1190,7 +2142,7 @@
                 "slug": "dunkerque-vs-red-star-fc-93-2026-12-05"
             },
             "sha256": "c29024624f9dfa6c79e7ff969bfe2319ab11f6fdf13a892ec3212d2fb388cad9",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/f2-2627-0008-r1.json",
             "status": "pending",
             "result": null
@@ -1428,7 +2380,7 @@
                 "slug": "racing-santander-vs-deportivo-la-coruna-2026-12-05"
             },
             "sha256": "289e7cef1ee6fc859755b956d75b84bc1087400c76f8a2aac23da676782a15e1",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0122-r1.json",
             "status": "pending",
             "result": null
@@ -1666,7 +2618,7 @@
                 "slug": "chelsea-vs-liverpool-2026-12-05"
             },
             "sha256": "2016ef080f070934cb99b0a14babad669cb7521321912cd3bcde57749cfa81b5",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0127-r1.json",
             "status": "pending",
             "result": null
@@ -1904,7 +2856,7 @@
                 "slug": "real-sociedad-ii-vs-leganes-2026-12-05"
             },
             "sha256": "b47ce7eb9b2fb5077012f735fa411430c2df06e2f02985ba2c8cad2da0372ebb",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0034-r1.json",
             "status": "pending",
             "result": null
@@ -2142,7 +3094,7 @@
                 "slug": "amed-sfk-vs-alanyaspor-2026-12-05"
             },
             "sha256": "ebd25873bdbcaf4532224b0118e2126d12ee8b08c765c8bba1af8cff732a3f79",
-            "commit": "pending",
+            "commit": "5fb820866536a334cea4726b6982372391636204",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0034-r1.json",
             "status": "pending",
             "result": null
