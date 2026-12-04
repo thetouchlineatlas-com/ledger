@@ -7,6 +7,482 @@
     "records": [
         {
             "record": {
+                "away": "mito-hollyhock",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "j1-league",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "j1-2627-0032",
+                "home": "cerezo-osaka",
+                "inputs": {
+                    "elo_away": 1334.6,
+                    "elo_home": 1465,
+                    "lambda_away": 1.049725,
+                    "lambda_home": 1.806848,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-04T06:10:17Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.550252,
+                        0.232125,
+                        0.217623
+                    ],
+                    "p_elo": [
+                        0.556592,
+                        0.257406,
+                        0.186003
+                    ],
+                    "p_market": [
+                        0.525566,
+                        0.243847,
+                        0.230587
+                    ],
+                    "p_stat": [
+                        0.559668,
+                        0.242076,
+                        0.198256
+                    ],
+                    "retained_mass": 0.999999999887,
+                    "rho": -0.007784,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T06:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T06:16:20Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.546,
+                    "draw_risk": false,
+                    "over_2_5": 0.5415,
+                    "p": [
+                        0.5597,
+                        0.242,
+                        0.1983
+                    ],
+                    "p_display": [
+                        56,
+                        24.2,
+                        19.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1145,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1048,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1002,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0954,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0608,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.27,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides sit on 18 points, 3 above the relegation zone with 21 points left, so a draw is a fairly acceptable result for each.",
+                                "Mito have won three straight 1-0 or 2-1 games, while Cerezo have conceded 4 goals twice and 3 once in their last 6 league games, which makes a low-scoring Mito result plausible.",
+                                "No absences are listed for either side, but one source's list could not be read, so the team news is incomplete and the adjustments stay at 1.0."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides sit only 3 points above the relegation zone with 21 games left, so this is a high-stakes meeting between direct rivals near the bottom.",
+                                "Cerezo Osaka have lost three of their last four league games and conceded 10 goals in that run, while Mito have won three straight, so the away side arrives with more momentum despite a poor away record.",
+                                "No confirmed absences are listed for either side, though one source for each club could not be read, so team news is incomplete rather than clearly clean."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.27,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both clubs are tied on 18 points and sit just three points above the relegation zone, making this a crucial six-pointer for survival.",
+                                "Mito Hollyhock enter on a three-match winning streak, while Cerezo Osaka are winless in their last five games and conceded nine goals in their last three.",
+                                "No absences are listed for either club because one source was unavailable, so no adjustments can be made for missing players."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams are only three points above the relegation zone, making this a high-value direct meeting for survival.",
+                                "Mito arrive on a three-match winning run, while Cerezo have lost their last two matches and conceded seven goals.",
+                                "No absences are listed for either side, but one unavailable-list source could not be read for each club, so full availability is not confirmed."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.33,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are on 18 points and only 3 above the drop zone with 21 games left, so neither can treat this as a free swing and a shared point is more valuable than usual.",
+                                "Cerezo have played 3 matches in 14 days and face Kashima in the Emperors Cup four days later, a tighter turnaround than Mito’s next league game in eight days.",
+                                "Mito have won their last three, including 2-1 at Vissel Kobe, while Cerezo’s recent run includes 0-3 and 1-4 defeats, so the visitors arrive in better shape despite a weak away record."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5324,
+                        0.2519,
+                        0.2157
+                    ],
+                    "p_adj": [
+                        0.559668,
+                        0.242076,
+                        0.198256
+                    ],
+                    "p_llm": [
+                        0.42201,
+                        0.285626,
+                        0.292365
+                    ],
+                    "p_shadow": [
+                        0.532439,
+                        0.251873,
+                        0.215688
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "cerezo-osaka-vs-mito-hollyhock-2026-12-05"
+            },
+            "sha256": "02ed48f0d56d6e112d28648f06d030bcdc9b1aba2a2d535e843a0fe21ba9ca0f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/j1-2627-0032-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "shimizu-s-pulse",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "j1-league",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "j1-2627-0033",
+                "home": "v-varen-nagasaki",
+                "inputs": {
+                    "elo_away": 1362.9,
+                    "elo_home": 1359.1,
+                    "lambda_away": 0.96968,
+                    "lambda_home": 1.258181,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T06:10:17Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.428331,
+                        0.287245,
+                        0.284424
+                    ],
+                    "p_elo": [
+                        0.415974,
+                        0.283061,
+                        0.300965
+                    ],
+                    "p_market": [
+                        0.34387,
+                        0.290873,
+                        0.365257
+                    ],
+                    "p_stat": [
+                        0.424553,
+                        0.283927,
+                        0.29152
+                    ],
+                    "retained_mass": 0.999999999908,
+                    "rho": -0.007784,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T06:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T06:16:20Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4447,
+                    "draw_risk": false,
+                    "over_2_5": 0.3856,
+                    "p": [
+                        0.4246,
+                        0.2839,
+                        0.2915
+                    ],
+                    "p_display": [
+                        42.5,
+                        28.4,
+                        29.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1334,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1309,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1075,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.106,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0845,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Nagasaki are 19th, 1 point from safety, while Shimizu are only 3 points above the drop, so both sides need points and a draw suits neither much.",
+                                "Shimizu have an Emperors Cup tie at Vissel Kobe 4 days after this match, which could limit their rotation appetite, while Nagasaki have 8 days before their next game.",
+                                "No absences are listed for either side, but the list could only be read from one source, so team news is incomplete and the multipliers stay at 1.0."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.28,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Nagasaki are in the relegation zone, one point from safety, while Shimizu are only three points above the drop, so both sides badly need points and the stakes may make this tighter than a normal meeting.",
+                                "Nagasaki have lost four of their last five league games and Shimizu have lost five of their last six before beating Urawa, so neither side arrives with much momentum.",
+                                "No absences are listed for either side, but the fact sheet notes one source's unavailable list could not be read for each club, so team news is incomplete rather than confirmed clean."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams are fighting to stay up, with 19th-placed V-Varen Nagasaki one point from safety and 14th-placed Shimizu S-Pulse only three points above the relegation zone.",
+                                "V-Varen Nagasaki have outscored visitors 13-11 at home while Shimizu S-Pulse have scored only five goals in eight away games, giving the hosts a clear attacking edge.",
+                                "No absences are listed for either team, though one source could not be read this time so no adjustments are made."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.28,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Nagasaki are one point from safety and Shimizu only three above the drop zone, making this a high-value relegation fixture for both.",
+                                "Shimizu have scored only five goals in eight away league matches, while Nagasaki's 13 home goals give them a meaningful home attacking edge.",
+                                "No absences are listed for either side, but one team-news source was unavailable for both clubs, so no fitness assumptions are made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.29,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Nagasaki are in the drop zone, one point from safety, so they need the points more than Shimizu, who sit three points above the line.",
+                                "Shimizu have an Emperors Cup tie in four days, while Nagasaki’s next league match is eight days away after six days’ rest.",
+                                "No absences are listed for either side, but one source’s unavailable list could not be read, so fitness is not confirmed and expected goals are left unchanged."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4229,
+                        0.2832,
+                        0.2939
+                    ],
+                    "p_adj": [
+                        0.424553,
+                        0.283927,
+                        0.29152
+                    ],
+                    "p_llm": [
+                        0.416143,
+                        0.280436,
+                        0.303421
+                    ],
+                    "p_shadow": [
+                        0.42288,
+                        0.283241,
+                        0.293879
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "v-varen-nagasaki-vs-shimizu-s-pulse-2026-12-05"
+            },
+            "sha256": "3a3554db7a15b3e82563aa01972c83d91dc2293c143e42f965a9bbf6976442ff",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/j1-2627-0033-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "kyoto-sanga",
                 "batch_id": "2026-11-29T0905Z-model-predict",
                 "competition": "j1-league",
@@ -238,7 +714,7 @@
                 "slug": "tokyo-verdy-1969-vs-kyoto-sanga-2026-12-05"
             },
             "sha256": "1f1ceff48ee9ac2735b98e802a1d31a4d2c032b83f28440fd3120369d83ba8db",
-            "commit": "pending",
+            "commit": "43894e0736438914292d5469ed66326b45a44cab",
             "file": "https://thetouchlineatlas.com/ledger/j1-2627-0030-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +952,7 @@
                 "slug": "urawa-red-diamonds-vs-nagoya-grampus-2026-12-05"
             },
             "sha256": "46f030b04f0edae211a286b97a18235cfd11e52272b73d5cce818b131b27e993",
-            "commit": "pending",
+            "commit": "43894e0736438914292d5469ed66326b45a44cab",
             "file": "https://thetouchlineatlas.com/ledger/j1-2627-0031-r1.json",
             "status": "pending",
             "result": null
