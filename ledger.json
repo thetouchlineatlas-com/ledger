@@ -7,6 +7,958 @@
     "records": [
         {
             "record": {
+                "away": "randers-fc",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "danish-superliga",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "dk-2627-0013",
+                "home": "agf-dk",
+                "inputs": {
+                    "elo_away": 1431.4,
+                    "elo_home": 1614.9,
+                    "lambda_away": 0.936023,
+                    "lambda_home": 1.854206,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-04T16:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.578927,
+                        0.2452,
+                        0.175873
+                    ],
+                    "p_elo": [
+                        0.608584,
+                        0.241579,
+                        0.149837
+                    ],
+                    "p_market": [
+                        0.644402,
+                        0.201683,
+                        0.153914
+                    ],
+                    "p_stat": [
+                        0.600489,
+                        0.240655,
+                        0.158856
+                    ],
+                    "retained_mass": 0.999999999836,
+                    "rho": -0.098602,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T16:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T16:11:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5207,
+                    "draw_risk": false,
+                    "over_2_5": 0.5311,
+                    "p": [
+                        0.6005,
+                        0.2406,
+                        0.1589
+                    ],
+                    "p_display": [
+                        60,
+                        24.1,
+                        15.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1149,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1095,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1072,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1025,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0706,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.92,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.26,
+                                "home": 0.54
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Randers are missing two regular defenders, Høegh (14 starts) and Sabil Hansen (14 starts), plus goalkeeper Storch (7 starts), all from one source, which weakens a side that has conceded 27 in 16.",
+                                "Randers are only 4 points above the relegation zone and need the points more, but AGF sit 10 clear and have the stronger home record (4W 3D 1L).",
+                                "AGF have only 3 days of rest after a cup tie and face FC Twente in 5 days, so rotation is possible, while Randers have had 6 days of rest."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.26,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Randers are missing several regular starters, including first-choice goalkeeper Jannich Storch and defenders Daniel Høegh and Sabil Hansen, which weakens the away side's spine.",
+                                "AGF have won four of their last five league matches and are unbeaten in six at home, while Randers have lost six of their last eight league games.",
+                                "Randers sit only four points above the relegation zone and need points, but their away record of one win in seven makes that difficult."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.94,
+                            "m_home": 0.95,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.26,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source reports Randers FC are missing regular starting defenders Daniel Høegh and Sabil Hansen, while AGF have a doubt over forward Janni Serra, who has scored 21% of their league goals.",
+                                "AGF have only three rest days after a midweek cup match and face FC Twente in the UEFA Conference League in five days, whereas Randers FC have had six days to prepare.",
+                                "AGF are unbeaten in six matches across all competitions with four wins and just one home league defeat all season, putting them in strong position to exploit a Randers side with four losses in seven away league games."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.94,
+                            "m_home": 1.1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.26,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Randers have only one-source reports, but are missing two 14-start defenders and a goalkeeper with seven starts, weakening an already depleted defensive unit.",
+                                "AGF's one-source absences include defender Tingager, while five-goal forward Serra is doubtful, reducing some of their attacking certainty.",
+                                "AGF have won five of their past seven matches and are 4-3-1 at home, whereas Randers have won only one of their last ten and are 1-2-4 away."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 0.94,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.28,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Randers are without regular starters Høegh and Hansen (14 league starts each) plus goalkeeper Storch (7 starts), all from one source, which cuts their chance of keeping AGF quiet; AGF's listed absences are fringe or only doubtful and also o",
+                                "AGF have just 3 rest days after 3 matches in 14 days and a Conference League game against Twente five days later, so fatigue can blunt an otherwise stronger side.",
+                                "Randers are only 4 points above the relegation places and need the result more than AGF, who are 10 clear, but that urgency is limited by one away win in seven."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5913,
+                        0.2451,
+                        0.1636
+                    ],
+                    "p_adj": [
+                        0.607416,
+                        0.239734,
+                        0.15285
+                    ],
+                    "p_llm": [
+                        0.524047,
+                        0.263996,
+                        0.211958
+                    ],
+                    "p_shadow": [
+                        0.591326,
+                        0.245057,
+                        0.163616
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "agf-dk-vs-randers-fc-2026-12-05"
+            },
+            "sha256": "6c19f836ab56c1f0c4cd78a6f0aa833fcaa03ed093883c60458d78ec8c6fe9e9",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dk-2627-0013-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "feyenoord-rotterdam",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "eredivisie",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "ed-2627-0032",
+                "home": "willem-ii",
+                "inputs": {
+                    "elo_away": 1690.1,
+                    "elo_home": 1202.7,
+                    "lambda_away": 2.939247,
+                    "lambda_home": 0.871587,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-04T16:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.077286,
+                        0.134594,
+                        0.78812
+                    ],
+                    "p_elo": [
+                        0.064735,
+                        0.177217,
+                        0.758048
+                    ],
+                    "p_market": [
+                        0.065186,
+                        0.116305,
+                        0.818509
+                    ],
+                    "p_stat": [
+                        0.065182,
+                        0.147081,
+                        0.787736
+                    ],
+                    "retained_mass": 0.999999999942,
+                    "rho": -0.064308,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9596,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T15:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T16:11:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5566,
+                    "draw_risk": false,
+                    "over_2_5": 0.7287,
+                    "p": [
+                        0.0652,
+                        0.1471,
+                        0.7877
+                    ],
+                    "p_display": [
+                        6.5,
+                        14.7,
+                        78.8
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.0955,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0936,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0833,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0816,
+                            "score": "1-3"
+                        },
+                        {
+                            "p": 0.0688,
+                            "score": "0-4"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.67,
+                                "draw": 0.2,
+                                "home": 0.13
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Willem II are 18th with 4 points from 14 games and 6 points from safety, while Feyenoord are 6th and 6 points behind the leaders, so both need the points.",
+                                "Feyenoord could miss ever-present midfielder Zechiel (5 goals, 4 assists) and starter St. Juste, but both are single or two-source doubtful, so the effect is small; Willem II have doubts at goalkeeper and defence.",
+                                "Willem II have 0 wins in 6 home league games with a 5-17 goal record, and Feyenoord have won 5 of 7 away, though they are winless in their last five league and European games."
+                            ],
+                            "score": "0-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.72,
+                                "draw": 0.18,
+                                "home": 0.1
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Feyenoord are missing or doubtful over several regulars, including midfielder Gjivai Zechiel, who has started all 14 league games and contributed 5 goals and 4 assists, so their attack may be less fluent.",
+                                "Willem II are winless in 14 league games with 4 points and have lost 4 of 6 home matches, conceding 17 goals, while Feyenoord have won 5 of 7 away games.",
+                                "Willem II are 6 points from safety and desperate for points, but Feyenoord are only 6 points off the top and need a win to stay in the title race."
+                            ],
+                            "score": "0-3",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.94,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.65,
+                                "draw": 0.21,
+                                "home": 0.14
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Feyenoord have doubts over regular starting defender Jerry St. Juste according to two sources, while one source lists ever-present midfielder Gjivai Zechiel—who has contributed five goals and four assists—as doubtful.",
+                                "Feyenoord face a Champions League trip just three days after this match, while Willem II have two fewer rest days following a midweek cup tie that went to penalties.",
+                                "Despite a winless eight-match run in all competitions, Feyenoord have scored 24 goals in seven league away games and face a bottom-placed Willem II side that has conceded 43 league goals."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.94,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.76,
+                                "draw": 0.16,
+                                "home": 0.08
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Feyenoord may be without Zechiel, an ever-present midfielder with five league goals and four assists, though this doubtful report has only one source.",
+                                "Willem II are six points from safety after taking four points from 14 games, while Feyenoord are six points off the lead and need a win to keep pace.",
+                                "Willem II's winless home league record and 5-17 home goals contrast with Feyenoord's 5-1-1 away record, making the visitors clear favourites despite their recent dip."
+                            ],
+                            "score": "0-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.66,
+                                "draw": 0.24,
+                                "home": 0.1
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Feyenoord have a Champions League match three days later after three games in 14 days, which can take the edge off an otherwise much stronger side.",
+                                "Willem II sit in the relegation zone, six points from safety with 20 games left, but they still have no league win and have scored only five home goals in six.",
+                                "Feyenoord’s away record is five wins from seven, yet they have only one league win in their last five, so a clear away win is likelier than a rout."
+                            ],
+                            "score": "0-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.0756,
+                        0.1619,
+                        0.7625
+                    ],
+                    "p_adj": [
+                        0.068836,
+                        0.153504,
+                        0.777659
+                    ],
+                    "p_llm": [
+                        0.108376,
+                        0.197183,
+                        0.694441
+                    ],
+                    "p_shadow": [
+                        0.075603,
+                        0.16187,
+                        0.762527
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "willem-ii-vs-feyenoord-rotterdam-2026-12-05"
+            },
+            "sha256": "dedb843130a7e92dd08f1c006b8e6408eacdd6f18fcf37b97b5a6116dc9a426d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ed-2627-0032-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "benfica",
+                "batch_id": "2026-12-02T0014Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-02T00:14:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0100",
+                "home": "nacional",
+                "inputs": {
+                    "elo_away": 1825.4,
+                    "elo_home": 1347.3,
+                    "lambda_away": 2.244401,
+                    "lambda_home": 0.804708,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2026-12-04T16:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.125418,
+                        0.168214,
+                        0.706368
+                    ],
+                    "p_elo": [
+                        0.067743,
+                        0.180532,
+                        0.751725
+                    ],
+                    "p_market": [
+                        0.045529,
+                        0.101702,
+                        0.852769
+                    ],
+                    "p_stat": [
+                        0.074246,
+                        0.15279,
+                        0.772964
+                    ],
+                    "retained_mass": 0.999999999684,
+                    "rho": 0.070974,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T15:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T16:11:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.48,
+                    "draw_risk": false,
+                    "over_2_5": 0.6013,
+                    "p": [
+                        0.0742,
+                        0.1528,
+                        0.773
+                    ],
+                    "p_display": [
+                        7.4,
+                        15.3,
+                        77.3
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1306,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1231,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1051,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0977,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.0787,
+                            "score": "1-3"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.7,
+                                "draw": 0.17,
+                                "home": 0.13
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Benfica are without Leandro Barreiro (out, 7 starts, 2 goals) and Joao Veloso is doubtful on one source, while Nacional may miss Léo Santos (doubtful) and Filipe Soares (out); the effect is small on both sides.",
+                                "Benfica have played 3 matches in 14 days on 5 rest days with a Europa League game on 10 December, so some rotation is possible, but Nacional have had 8 days of rest.",
+                                "Benfica won all five recent league meetings, scoring 11 goals and conceding 1, and Nacional have not scored more than once in any of them."
+                            ],
+                            "score": "0-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.7,
+                                "draw": 0.18,
+                                "home": 0.12
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica are missing regular starter Leandro Barreiro, who has 2 league goals and 1 assist, but their attack still has plenty of depth; Nacional are without midfielder Filipe Soares and have doubts over Léo Santos and Liziero, weakening a si",
+                                "Benfica sit 5 points behind the leaders and need the points to keep pressure on the title race, while Nacional are only 5 points above the relegation zone and will be desperate but outmatched.",
+                                "Benfica have won 5 of 6 away league games this season, scoring 20 goals, while Nacional have lost 3 of 6 at home and were beaten 0-2 by Benfica in this fixture last season."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.72,
+                                "draw": 0.17,
+                                "home": 0.11
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica are missing regular starting midfielder Leandro Barreiro (7 starts, 6% of their league goals), while Nacional are without squad midfielder Filipe Soares and have defensive doubt Léo Santos.",
+                                "Benfica face a busier schedule with three matches in the past 14 days and a European fixture in five days, giving Nacional an eight-day rest advantage.",
+                                "Despite a tighter schedule, Benfica's clinical away form (20 goals in 6 away league games) gives them a huge edge in pursuing the league leaders."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.73,
+                                "draw": 0.17,
+                                "home": 0.1
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica are without regular-starting midfielder Leandro Barreiro, while Nacional's confirmed Filipe Soares absence and possible Léo Santos absence reduce their depth.",
+                                "Benfica have had three matches in 14 days and face Europa League football five days later, a minor constraint despite their clear quality edge.",
+                                "Benfica have won five of six league away matches with 20 goals scored, whereas Nacional have lost seven of 12 league games."
+                            ],
+                            "score": "0-2"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.24,
+                                "home": 0.16
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Unlike a typical Primeira Liga away trip, Benfica have won all five listed recent league meetings, including three at Nacional.",
+                                "Benfica have played three matches in 14 days and face Europa League in five days, so they may not be at full intensity, while Nacional have had eight days' rest and only one match in that span.",
+                                "Barreiro, a regular midfield starter (7 of 12, 6% of Benfica's league goals), is out on two sources; Nacional's only confirmed absence is Filipe Soares (3 starts), with other names doubtful and Veloso listed by one source only."
+                            ],
+                            "score": "0-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.0823,
+                        0.1605,
+                        0.7573
+                    ],
+                    "p_adj": [
+                        0.0741,
+                        0.154242,
+                        0.771658
+                    ],
+                    "p_llm": [
+                        0.123006,
+                        0.185167,
+                        0.691828
+                    ],
+                    "p_shadow": [
+                        0.082253,
+                        0.160469,
+                        0.757278
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "nacional-vs-benfica-2026-12-05"
+            },
+            "sha256": "41df11fd04a363376a9decab26a929e35a6691307e3453de47627cc8b2b3f458",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0100-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "fenerbahce",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "super-lig",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "sl-2627-0035",
+                "home": "istanbul-basaksehir",
+                "inputs": {
+                    "elo_away": 1744.1,
+                    "elo_home": 1571.7,
+                    "lambda_away": 1.897503,
+                    "lambda_home": 1.557835,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-04T16:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.313194,
+                        0.234033,
+                        0.452773
+                    ],
+                    "p_elo": [
+                        0.248977,
+                        0.27532,
+                        0.475703
+                    ],
+                    "p_market": [
+                        0.257453,
+                        0.231321,
+                        0.511226
+                    ],
+                    "p_stat": [
+                        0.277428,
+                        0.251137,
+                        0.471435
+                    ],
+                    "retained_mass": 0.999999999759,
+                    "rho": -0.068342,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9581,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-05T16:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-04T16:11:52Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6803,
+                    "draw_risk": false,
+                    "over_2_5": 0.6654,
+                    "p": [
+                        0.2774,
+                        0.2512,
+                        0.4714
+                    ],
+                    "p_display": [
+                        27.8,
+                        25.1,
+                        47.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.107,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0922,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.074,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0644,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0592,
+                            "score": "0-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.25,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Basaksehir have four defenders doubtful, including regular starter Emin Bayram (12 of 13 starts), which weakens a back line facing Fenerbahçe's 34 league goals; most of this news has two sources.",
+                                "Fenerbahçe play LASK Linz in the Champions League four days later and had three matches in the last 14 days, so some rotation is possible, while Basaksehir have 8 days before their next game.",
+                                "Fenerbahçe won four of the last five league meetings and drew the other, though Basaksehir are much stronger at home this season (5W 1D 1L, 20-9)."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.25,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Basaksehir have several defensive doubts: regular starter Emin Bayram (12 starts) plus Ousseynou Ba and Christopher Opéri are all doubtful, weakening the back line that has conceded 9 home goals in 7 games.",
+                                "Fenerbahçe play a Champions League match at LASK Linz only 4 days after this, which may prompt some rotation, though their squad depth is strong.",
+                                "Fenerbahçe have won 4 of the last 5 league meetings, including 3-1 and 4-1 away wins at Basaksehir, and are unbeaten in the last 5 head-to-heads."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.25,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both defences have injury concerns, with Başakşehir regular starter Emin Bayram (12 starts) doubtful according to two sources, while Fenerbahçe's Nathan Aké (8 starts) is doubtful based on one source.",
+                                "Fenerbahçe may need to manage their squad ahead of an away Champions League match against LASK Linz just four days later, whereas Başakşehir have eight days until their next fixture.",
+                                "Başakşehir enter on a four-match winning streak scoring 16 goals, making them a stronger threat than usual despite Fenerbahçe winning four of the last five league meetings."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1.05,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.25,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Başakşehir have regular defender Emin Bayram doubtful after 12 league starts, with Ba also doubtful; Opéri's doubtful listing has only one source, increasing uncertainty at the back.",
+                                "Fenerbahçe are unbeaten in the last five league meetings with four wins, including victories in each of the last two trips to Başakşehir.",
+                                "Başakşehir's five wins in their last six matches and 20 home league goals in seven games make their home attack capable of offsetting Fenerbahçe's stronger overall defensive record."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.27,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Unlike a level meeting of two sides on 23 points, Fenerbahçe are unbeaten in the last five league meetings, winning four, including 0-1 and 1-4 here.",
+                                "Fenerbahçe have played three matches in 14 days and face a Champions League trip to LASK in four days, so this league game is the more congested side of an otherwise equal six-day rest.",
+                                "Basaksehir’s regular centre-back Emin Bayram (12 of 13 league starts) is only doubtful from two sources, while Fenerbahçe’s listed absences are single-source and Asensio is not a regular starter."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.2874,
+                        0.254,
+                        0.4586
+                    ],
+                    "p_adj": [
+                        0.273633,
+                        0.252994,
+                        0.473373
+                    ],
+                    "p_llm": [
+                        0.345741,
+                        0.254848,
+                        0.399411
+                    ],
+                    "p_shadow": [
+                        0.28741,
+                        0.253958,
+                        0.458632
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "istanbul-basaksehir-vs-fenerbahce-2026-12-05"
+            },
+            "sha256": "c268f626978ec9e1e2ae42c8ea903c43ddd40a6eb4f7954bf01535422a86d173",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sl-2627-0035-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "hamburger-sv",
                 "batch_id": "2026-12-04T0010Z-model-predict",
                 "competition": "bundesliga",
@@ -238,7 +1190,7 @@
                 "slug": "union-berlin-vs-hamburger-sv-2026-12-05"
             },
             "sha256": "b7e313bbb1a596e7289d528c4d3228c3328731721a33063241e70a53919f5657",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0105-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +1428,7 @@
                 "slug": "bayer-leverkusen-vs-borussia-monchengladbach-2026-12-05"
             },
             "sha256": "e6b58573fb01e85b0d69cd031336586c144625124db648c675eed438ee3a184d",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0106-r1.json",
             "status": "pending",
             "result": null
@@ -714,7 +1666,7 @@
                 "slug": "fc-augsburg-vs-fc-koln-2026-12-05"
             },
             "sha256": "f1dc21e8b3208c81a1917403b7be8d4f3b894b2f91111f32e4e8f9068ad011a0",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0107-r1.json",
             "status": "pending",
             "result": null
@@ -952,7 +1904,7 @@
                 "slug": "rb-leipzig-vs-mainz-05-2026-12-05"
             },
             "sha256": "0a079bd2d27a153bf68107b8dabbc1fc18b1873eae8960188d504123f487bb9f",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0108-r1.json",
             "status": "pending",
             "result": null
@@ -1190,7 +2142,7 @@
                 "slug": "sc-freiburg-vs-hoffenheim-2026-12-05"
             },
             "sha256": "eba3a3afa9e05293aceb7b853d66049569bfe6a43b22ae75786d9b0c9a4184ad",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0109-r1.json",
             "status": "pending",
             "result": null
@@ -1428,7 +2380,7 @@
                 "slug": "cardiff-city-vs-lincoln-city-2026-12-05"
             },
             "sha256": "2a81a70989baa6d591297562a6c5733ee08b7eb23c19049fff01d802dbeff1e8",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0066-r1.json",
             "status": "pending",
             "result": null
@@ -1666,7 +2618,7 @@
                 "slug": "charlton-athletic-vs-birmingham-city-2026-12-05"
             },
             "sha256": "8926e4379909599d10413a188b806935b54697b42323ece7ed01d35cb5dedad5",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0067-r1.json",
             "status": "pending",
             "result": null
@@ -1904,7 +2856,7 @@
                 "slug": "norwich-city-vs-wrexham-2026-12-05"
             },
             "sha256": "66fa98cf86f3c29268782cff2919fa99647351ff28cf178f0a8951b1124d2704",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0068-r1.json",
             "status": "pending",
             "result": null
@@ -2142,7 +3094,7 @@
                 "slug": "portsmouth-vs-west-bromwich-albion-2026-12-05"
             },
             "sha256": "da39eeba90a26c1124bf74e38efffffe67ddf9ee72d4e3ad80b1b46c412daa92",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0069-r1.json",
             "status": "pending",
             "result": null
@@ -2380,7 +3332,7 @@
                 "slug": "stoke-city-vs-queens-park-rangers-2026-12-05"
             },
             "sha256": "7c4f606f7895b0b33898535e75f0e0b42eb7d1160c6c929fd0f10009c706cc21",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0070-r1.json",
             "status": "pending",
             "result": null
@@ -2618,7 +3570,7 @@
                 "slug": "wolverhampton-wanderers-vs-southampton-2026-12-05"
             },
             "sha256": "ddb47e2c03faf275a2f29c297708db5374161498e9677bcb269596530f096434",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0071-r1.json",
             "status": "pending",
             "result": null
@@ -2725,7 +3677,7 @@
                 "slug": "colchester-united-vs-mansfield-town-2026-12-05"
             },
             "sha256": "227100beee5c0bd4820afc0a5c72a5f5a8362eaa3eb04f78f1c2470e19599baf",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0003-r1.json",
             "status": "pending",
             "result": null
@@ -2832,7 +3784,7 @@
                 "slug": "exeter-city-vs-stevenage-2026-12-05"
             },
             "sha256": "46ca207672499053794bda5b4beb8a08c863080ece4bf09c82bbd8d98f90bb14",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0004-r1.json",
             "status": "pending",
             "result": null
@@ -2939,7 +3891,7 @@
                 "slug": "port-vale-vs-leyton-orient-2026-12-05"
             },
             "sha256": "3a0a7007dc8448e094737ce032e38eb251f3ce9c06d552a3e3c3a83b58f90768",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0005-r1.json",
             "status": "pending",
             "result": null
@@ -3168,7 +4120,7 @@
                 "slug": "reading-vs-stockport-county-2026-12-05"
             },
             "sha256": "515c9319c3e316dcc3d4a1c5f69423db20bb271ea5fce39531ffb3f312b073ee",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0006-r1.json",
             "status": "pending",
             "result": null
@@ -3275,7 +4227,7 @@
                 "slug": "shrewsbury-town-vs-burton-albion-2026-12-05"
             },
             "sha256": "b8a5280ed2d92eaeb0561e7d02f9d83e644f4dccb55882d1722c207f0bf23d61",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0007-r1.json",
             "status": "pending",
             "result": null
@@ -3504,7 +4456,7 @@
                 "slug": "wigan-athletic-vs-barnsley-2026-12-05"
             },
             "sha256": "83ad1881039c2c5614585480636dd97b13245bfa688a30720bf6cead03757b0d",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0008-r1.json",
             "status": "pending",
             "result": null
@@ -3742,7 +4694,7 @@
                 "slug": "al-riyadh-vs-al-hazem-2026-12-05"
             },
             "sha256": "79a384818ceae86614d6de270fd1f33b3b191a17e82c7dc9626c5759270049a4",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0015-r2.json",
             "status": "pending",
             "result": null
@@ -3980,7 +4932,7 @@
                 "slug": "peterborough-united-vs-oxford-united-2026-12-05"
             },
             "sha256": "794fbed023e9a73624346f3d8a4593596cd1492a4eb2f442ab528b2d9fdf198f",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0022-r1.json",
             "status": "pending",
             "result": null
@@ -4218,7 +5170,7 @@
                 "slug": "rayo-vallecano-vs-levante-2026-12-05"
             },
             "sha256": "84520a87ec9b3977f25e54b1fbae687c7cd06291c10fb13a9dca2fe1a6d70c02",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0123-r1.json",
             "status": "pending",
             "result": null
@@ -4456,7 +5408,7 @@
                 "slug": "bournemouth-vs-hull-city-2026-12-05"
             },
             "sha256": "5e89e16f877b2c2559f08cc6986cf1f283bdbbbf461fb39d63500f187e39a1c9",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0128-r1.json",
             "status": "pending",
             "result": null
@@ -4694,7 +5646,7 @@
                 "slug": "aston-villa-vs-crystal-palace-2026-12-05"
             },
             "sha256": "ecdf79b55a118d1e34d43da9bb1b641c41e6556d409dbac7911ae71070dcb27f",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0129-r1.json",
             "status": "pending",
             "result": null
@@ -4932,7 +5884,7 @@
                 "slug": "leeds-united-vs-ipswich-town-2026-12-05"
             },
             "sha256": "e4191082a498c7ab5ef401b2b584a8d9a17b3b4d7204c6ba720122ca812186fe",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0130-r1.json",
             "status": "pending",
             "result": null
@@ -5170,7 +6122,7 @@
                 "slug": "manchester-united-vs-coventry-city-2026-12-05"
             },
             "sha256": "cf156c49d52d87331d9cb559d1b163fdf64f8915e73750672846dd6cab66d8a0",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0131-r1.json",
             "status": "pending",
             "result": null
@@ -5408,7 +6360,7 @@
                 "slug": "cd-sabadell-vs-eibar-2026-12-05"
             },
             "sha256": "5e6980c22a8139bedb1a78b9c71df94860804846c33a7d32b6acb0a6098cac51",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0035-r1.json",
             "status": "pending",
             "result": null
@@ -5646,7 +6598,7 @@
                 "slug": "aberdeen-vs-dundee-united-2026-12-05"
             },
             "sha256": "d60030e5472723d995654107929feae343385f218800a02c900e25a53914c7bd",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0028-r1.json",
             "status": "pending",
             "result": null
@@ -5884,7 +6836,7 @@
                 "slug": "celtic-vs-st-johnstone-2026-12-05"
             },
             "sha256": "394b404dfe5347eba748d238f8d61f70d748be10d017a8a9aa23b3853cfc82bc",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0029-r1.json",
             "status": "pending",
             "result": null
@@ -6122,7 +7074,7 @@
                 "slug": "dundee-vs-falkirk-2026-12-05"
             },
             "sha256": "12007bd9dde88f0aa2864e6565184154e4a0bea9d4e3a0221e25a5277976c78b",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0030-r1.json",
             "status": "pending",
             "result": null
@@ -6360,7 +7312,7 @@
                 "slug": "motherwell-vs-kilmarnock-2026-12-05"
             },
             "sha256": "e3d89f0f33b097aea5271ffe3ca513d530e2961c13cea7a7514a14709663eab4",
-            "commit": "pending",
+            "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0031-r1.json",
             "status": "pending",
             "result": null
