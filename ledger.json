@@ -7,6 +7,870 @@
     "records": [
         {
             "record": {
+                "away": "nice",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "ligue-1",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0093",
+                "home": "marseille",
+                "inputs": {
+                    "elo_away": 1501,
+                    "elo_home": 1601.9,
+                    "lambda_away": 1.234036,
+                    "lambda_home": 2.003418,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-05T20:08:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.548979,
+                        0.221959,
+                        0.229062
+                    ],
+                    "p_elo": [
+                        0.526451,
+                        0.265047,
+                        0.208502
+                    ],
+                    "p_market": [
+                        0.484296,
+                        0.242735,
+                        0.272969
+                    ],
+                    "p_stat": [
+                        0.536575,
+                        0.243678,
+                        0.219747
+                    ],
+                    "retained_mass": 0.999999999942,
+                    "rho": -0.032599,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0083,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T20:15:22Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6217,
+                    "draw_risk": false,
+                    "over_2_5": 0.6204,
+                    "p": [
+                        0.5366,
+                        0.2437,
+                        0.2197
+                    ],
+                    "p_display": [
+                        53.6,
+                        24.4,
+                        22
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1101,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.095,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.077,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0738,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0659,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.22,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Nice are missing Abergel and Bombito (both out, two sources) plus Mendy, and Abdul Samed is doubtful on one source, which thins their defence and midfield.",
+                                "Marseille have played 3 matches in 14 days and face Celta Vigo in 4 days, while Nice have played once and had 8 rest days, so Marseille may rotate.",
+                                "Marseille score and concede freely at home (15-11 in 6 games), so a goal for Nice is likely but the Vélodrome edge still favours the hosts."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.99,
+                            "m_home": 0.98,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.24,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Marseille are missing Emerson Palmieri and have Geoffrey Kondogbia doubtful, but Kondogbia has started only 4 of 12 league games, so the impact is limited; Nice's absentees are mostly squad players, with only Mendy a starter in 1 of 12 game",
+                                "Marseille have played 3 matches in the last 14 days and face a Europa League match against Celta Vigo 4 days after this, while Nice have had 8 rest days and only 1 match in the same period, which may give Nice fresher legs.",
+                                "Marseille have won 5 of their last 6 league matches, including a 5-1 win at Nice in the most recent head-to-head, while Nice have won 4 of their last 5 but lost narrowly to PSG."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 1.02,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.23,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Nice have three confirmed injury absences and Salis Abdul Samed is doubtful from one source, marginally reducing their options; Marseille are without Emerson, while Kondogbia is doubtful after four league starts.",
+                                "Nice have had only one match in the previous 14 days and six days until their next game, whereas Marseille have a Europa League match four days later.",
+                                "Marseille have won seven of their last eight matches in all competitions, including successive league wins, supporting a narrow home edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.26,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Marseille have played three matches in 14 days and face Celta Vigo in the Europa League four days later, while Nice had eight rest days and only one match in that window.",
+                                "Marseille won four of their last five league games, but Nice have scored only five goals in five away league matches, which points to a narrow home win rather than a rout.",
+                                "The last two league meetings at Marseille finished 2-2 and 1-1, so a draw remains live despite Marseille having no league draws in 12 games."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5271,
+                        0.2433,
+                        0.2296
+                    ],
+                    "p_adj": [
+                        0.536429,
+                        0.244447,
+                        0.219123
+                    ],
+                    "p_llm": [
+                        0.487892,
+                        0.237271,
+                        0.274837
+                    ],
+                    "p_shadow": [
+                        0.527075,
+                        0.24333,
+                        0.229595
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "marseille-vs-nice-2026-12-06"
+            },
+            "sha256": "7fb677461ccd7f61b778380975246c1c00d5ed2eaed1b2c5597b7bab38cbec5d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0093-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "real-betis",
+                "batch_id": "2026-12-04T2305Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-12-04T23:05:57Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0129",
+                "home": "atletico-madrid",
+                "inputs": {
+                    "elo_away": 1555.1,
+                    "elo_home": 1661.2,
+                    "lambda_away": 1.003349,
+                    "lambda_home": 1.826992,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-05T20:08:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.563597,
+                        0.234567,
+                        0.201836
+                    ],
+                    "p_elo": [
+                        0.531767,
+                        0.263782,
+                        0.204451
+                    ],
+                    "p_market": [
+                        0.608266,
+                        0.209353,
+                        0.182381
+                    ],
+                    "p_stat": [
+                        0.561265,
+                        0.242868,
+                        0.195867
+                    ],
+                    "retained_mass": 0.999999999867,
+                    "rho": -0.030221,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T20:15:22Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5367,
+                    "draw_risk": false,
+                    "over_2_5": 0.535,
+                    "p": [
+                        0.5613,
+                        0.2428,
+                        0.1959
+                    ],
+                    "p_display": [
+                        56.1,
+                        24.3,
+                        19.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1153,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1041,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0984,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0981,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0644,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.26,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Atlético lack Lookman, a regular starter who has only 1 league goal (3% of the team's), and Sorloth, who has not started a league game, so the attacking loss is small; Romero is doubtful from one source.",
+                                "Both sides play in the Champions League on 2026-12-09, three days later, and Atlético have 4 rest days against 5 for Betis, so rotation or fatigue is possible.",
+                                "Atlético are 8 points off the leaders and just lost at Barcelona, so they need the points; Betis in 4th are 15 points clear of relegation and are chasing a top-four finish."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.24,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Atlético are missing regular forward Ademola Lookman, but his league output is modest (1 goal, 3% of the team's total), so the attack is only slightly weakened; Betis' only confirmed absence is Lo Celso, who has started just 1 of 14 league ",
+                                "Atlético have won 4 of their last 5 at home in La Liga and beat Betis 2-0 in the most recent league meeting, while Betis lost their last home league game to Rayo Vallecano.",
+                                "Atlético are 8 points behind the leaders and need a home win to stay in the title race, whereas Betis are comfortably 15 points above the relegation zone with less immediate pressure."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.97,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.25,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Atlético are without regular-starting forward Ademola Lookman, whose absence slightly reduces their attacking expectation, while Betis miss only infrequent starter Giovani Lo Celso.",
+                                "Both have Champions League matches three days later, but Atlético have played four times in the previous 14 days and have one day less rest than Betis.",
+                                "Atlético’s 4-1-1 home league record with only five goals conceded gives them a meaningful edge, although Betis’ 3-3-1 away return suggests a tight match."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.28,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Lookman, a regular starter (9 of 15), is out but has only one league goal, so Atlético lose a starter rather than their main scorer; Sorloth and Lo Celso have barely started, and Lemar and Romero are only single-source doubtfuls.",
+                                "Both have a Champions League match three days later, and Atlético have played four games in 14 days to Betis’s three, so this is a slightly more congested week for the home side.",
+                                "Betis have lost only once in seven away league games (3W 3D), so a draw or away result is more realistic than against a typical visitor."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5453,
+                        0.2484,
+                        0.2064
+                    ],
+                    "p_adj": [
+                        0.55454,
+                        0.245839,
+                        0.199621
+                    ],
+                    "p_llm": [
+                        0.507632,
+                        0.257706,
+                        0.234662
+                    ],
+                    "p_shadow": [
+                        0.545274,
+                        0.248373,
+                        0.206354
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "atletico-madrid-vs-real-betis-2026-12-06"
+            },
+            "sha256": "2af4ddd8e5aaede330e08d5cd91c015721924719eb9544b5d305287da62bbac6",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0129-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "real-valladolid",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0042",
+                "home": "girona",
+                "inputs": {
+                    "elo_away": 1168.6,
+                    "elo_home": 1183.8,
+                    "lambda_away": 1.002512,
+                    "lambda_home": 1.739504,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T20:08:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.545354,
+                        0.239209,
+                        0.215438
+                    ],
+                    "p_elo": [
+                        0.436145,
+                        0.280992,
+                        0.282863
+                    ],
+                    "p_market": [
+                        0.564237,
+                        0.239467,
+                        0.196296
+                    ],
+                    "p_stat": [
+                        0.494937,
+                        0.258878,
+                        0.246185
+                    ],
+                    "retained_mass": 0.999999999934,
+                    "rho": -0.012445,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T20:15:22Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.53,
+                    "draw_risk": false,
+                    "over_2_5": 0.5074,
+                    "p": [
+                        0.4949,
+                        0.2589,
+                        0.2462
+                    ],
+                    "p_display": [
+                        49.5,
+                        25.9,
+                        24.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1231,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1005,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0887,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0885,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0722,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.25,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Girona have scored 18 and conceded 8 in 9 home games, while Valladolid have won once in 8 away games (8-11).",
+                                "Girona are without suspended Oleksandr Pyshchur (one source only), and his role is not given in the fact sheet, so the adjustment is small.",
+                                "Girona are 4th and 1 point clear of 7th, while Valladolid are 11th and 5 points off the play-offs, so the home side needs the points more."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.24,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Girona are missing Oleksandr Pyshchur through suspension, but only one source lists the absence and his role is not specified, so the effect is unclear and no adjustment is made.",
+                                "Girona sit 4th and are defending a promotion play-off place with only a 1-point cushion over 7th, while Valladolid are 5 points off the play-offs, so the home side has the sharper need for points.",
+                                "Girona have won 5 of 9 home league games and scored 18 goals at Montilivi, while Valladolid have won only 1 of 8 away games, which points to a home win."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Girona list Oleksandr Pyshchur as suspended, but this comes from one source and no role or appearance data is supplied, so it does not alter the goal adjustment.",
+                                "Girona are only one point clear of seventh despite holding a play-off place, increasing the value of protecting home points.",
+                                "Girona's 5-2-2 home record includes 18 goals scored, while Valladolid have won only one of eight away league matches."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.26,
+                                "home": 0.54
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Valladolid have only one away league win and four draws in eight, so an away win is less likely than the league base rate against a Girona side averaging two home goals.",
+                                "Girona are only one point clear of 7th in the play-off places, so they need the result more than Valladolid, who are five off the play-offs and eight above relegation.",
+                                "Girona list Oleksandr Pyshchur as suspended from one source only, with no role, starts or goals given, so his absence is not treated as a proven hit to expected goals."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5,
+                        0.2572,
+                        0.2428
+                    ],
+                    "p_adj": [
+                        0.494937,
+                        0.258878,
+                        0.246185
+                    ],
+                    "p_llm": [
+                        0.520373,
+                        0.250172,
+                        0.229456
+                    ],
+                    "p_shadow": [
+                        0.500033,
+                        0.257169,
+                        0.242798
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "girona-vs-real-valladolid-2026-12-06"
+            },
+            "sha256": "64c5068371d5d656efb8f88f6104b0e09577e3404ac57df07348367e026a5a70",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0042-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "parma",
+                "batch_id": "2026-12-04T2207Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-04T22:07:48Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0045",
+                "home": "ac-milan",
+                "inputs": {
+                    "elo_away": 1312,
+                    "elo_home": 1632.4,
+                    "lambda_away": 0.723171,
+                    "lambda_home": 1.880809,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-05T20:08:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.648242,
+                        0.215795,
+                        0.135963
+                    ],
+                    "p_elo": [
+                        0.724858,
+                        0.194008,
+                        0.081135
+                    ],
+                    "p_market": [
+                        0.792093,
+                        0.140517,
+                        0.06739
+                    ],
+                    "p_stat": [
+                        0.696666,
+                        0.201603,
+                        0.101731
+                    ],
+                    "retained_mass": 0.999999999799,
+                    "rho": -0.006682,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T20:15:22Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4308,
+                    "draw_risk": false,
+                    "over_2_5": 0.4922,
+                    "p": [
+                        0.6967,
+                        0.2016,
+                        0.1017
+                    ],
+                    "p_display": [
+                        69.7,
+                        20.1,
+                        10.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1488,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1406,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1017,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0946,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0882,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.17,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Parma are missing Britschgi (7 of 13 league starts) and Drobnič (5 starts) in defence, with Romero also out, while Milan's only absentee is a goalkeeper who has not started a league game (one source).",
+                                "Parma sit 19th, 1 point from safety, and need points badly, but Milan at 4th and 5 points off the lead are chasing the top places.",
+                                "Milan have won 5 of 6 at home, scoring 18, while Parma have lost 5 of 6 away and conceded 12, including 0-3 at Frosinone last time."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.94,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.16,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Parma are missing regular starting defenders Britschgi and Drobnic, plus Romero, weakening a defence that has already conceded 25 goals in 13 league games.",
+                                "AC Milan are 5 points off the Serie A lead and need a home win to keep pressure on the leaders, while Parma are in the relegation zone and 1 point from safety.",
+                                "Milan have won 5 of 6 home league games this season, scoring 18 goals, while Parma have lost 5 of 6 away games and conceded 12."
+                            ],
+                            "score": "3-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1.1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Parma are without regular-starting defender Sascha Britschgi and likely another starter in Dominik Drobnič, though the latter absence has only one source, increasing Milan's scoring outlook.",
+                                "Milan have won five of their last six matches and five of six home league games, while Parma have lost five of six away league matches.",
+                                "Milan have had two fewer rest days than Parma and face Europa League football four days later, a modest factor against an otherwise strong home edge."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "This is not a mid-table meeting: Milan are 4th and 5 points off the leaders, while Parma are 19th and only 1 point from safety, so Parma need the points more but from a much weaker position.",
+                                "Parma are without regular starter Britschgi (defender, 7 of 13 league starts, two sources), plus other defensive absences, while Milan’s only listed absence is unused goalkeeper Terracciano (0 league starts, one source).",
+                                "Milan have taken 5 wins from 6 home league games (18 goals) and Parma have lost 5 of 6 away, so the gap in current results points to a controlled Milan win rather than a repeat of last season’s home slip."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.7024,
+                        0.1944,
+                        0.1032
+                    ],
+                    "p_adj": [
+                        0.699597,
+                        0.200862,
+                        0.099541
+                    ],
+                    "p_llm": [
+                        0.711022,
+                        0.170149,
+                        0.118829
+                    ],
+                    "p_shadow": [
+                        0.702357,
+                        0.194441,
+                        0.103202
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "ac-milan-vs-parma-2026-12-06"
+            },
+            "sha256": "90293c1456b6ce71b961599db685daebb95a43f4dc3e6645a53a925f547d0460",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0045-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "empoli",
                 "batch_id": "2026-12-05T0010Z-model-predict",
                 "competition": "serie-b",
@@ -216,7 +1080,7 @@
                 "slug": "virtus-entella-vs-empoli-2026-12-06"
             },
             "sha256": "7730361f46f379299673d42978afb04d75f280e5e261bf68c791f6bea12769fb",
-            "commit": "pending",
+            "commit": "920fc0372fb09bf8f5c503ac66c4f86e60c71895",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0040-r1.json",
             "status": "pending",
             "result": null
@@ -15943,8 +16807,12 @@
             "sha256": "6deb73d3300a6935b5df3e9cb0477f8131a2176ebc11c4c77b40db28d39a0c4a",
             "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0110-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.159
+            }
         },
         {
             "record": {
@@ -16181,8 +17049,12 @@
             "sha256": "24447eb770dc9522cbcd959e867b4a62044de647a8b592271a574a832c682c02",
             "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0033-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-3",
+                "correct": true,
+                "rps": 0.2049
+            }
         },
         {
             "record": {
@@ -16288,8 +17160,12 @@
             "sha256": "33a6362b08bfaa07cad6c79e59e9c06b3fdd33918cbcd58c800a009f834766e7",
             "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0009-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-5",
+                "correct": true,
+                "rps": 0.0039
+            }
         },
         {
             "record": {
@@ -16526,8 +17402,12 @@
             "sha256": "8bc9ac6b9265b23741840be393650c53cfd9c37017092dc61726c4071fb0e541",
             "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0124-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-1",
+                "correct": true,
+                "rps": 0.1
+            }
         },
         {
             "record": {
@@ -16764,8 +17644,12 @@
             "sha256": "a9248c0e187d97b54eebd0cca9e33219f31dd9c1df421b003b0675c6a8cdf251",
             "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0132-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1304
+            }
         },
         {
             "record": {
@@ -17002,8 +17886,12 @@
             "sha256": "3c85a22ea7a67533738e090c98f9d4741030a5f81d36783d9691ad6eb9a627d0",
             "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0101-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.2191
+            }
         },
         {
             "record": {
@@ -17240,8 +18128,12 @@
             "sha256": "7d2457a1a08fa6846d9e0c7e3a7c17ea8e96e46b8e8edb4eb30f753d2151964b",
             "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0036-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-0",
+                "correct": true,
+                "rps": 0.2133
+            }
         },
         {
             "record": {
@@ -17478,8 +18370,12 @@
             "sha256": "2a425a5c2054b16909646d01a96b80328c8e0ae08ffea676c14ad89faa235f5e",
             "commit": "1cab099072e7ba848d8b6743f1e929a6f43b9c84",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0032-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-5",
+                "correct": true,
+                "rps": 0.1068
+            }
         },
         {
             "record": {
