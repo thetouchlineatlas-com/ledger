@@ -7,6 +7,2386 @@
     "records": [
         {
             "record": {
+                "away": "1-fc-heidenheim-1846",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "2-bundesliga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "b2-2627-0025",
+                "home": "st-pauli",
+                "inputs": {
+                    "elo_away": 1209.2,
+                    "elo_home": 1200.2,
+                    "lambda_away": 1.269777,
+                    "lambda_home": 1.7886,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.489122,
+                        0.245657,
+                        0.265221
+                    ],
+                    "p_elo": [
+                        0.410412,
+                        0.283531,
+                        0.306056
+                    ],
+                    "p_market": [
+                        0.450107,
+                        0.248329,
+                        0.301564
+                    ],
+                    "p_stat": [
+                        0.452559,
+                        0.262983,
+                        0.284459
+                    ],
+                    "retained_mass": 0.999999999901,
+                    "rho": -0.064743,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T12:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6107,
+                    "draw_risk": false,
+                    "over_2_5": 0.5828,
+                    "p": [
+                        0.4526,
+                        0.2629,
+                        0.2845
+                    ],
+                    "p_display": [
+                        45.3,
+                        26.3,
+                        28.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1215,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0883,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0726,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0713,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0695,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "St. Pauli are only 3 points above the relegation zone while Heidenheim sit 5 points off the play-off places, so the hosts need points more.",
+                                "Heidenheim have won just 1 of 6 away games (goals 7-14), while St. Pauli have lost 3 of their last 4 league-and-cup matches yet are 3W 1D 2L at home.",
+                                "Only one source lists no absences for either side, which does not confirm full squads, so no team news adjustment is applied."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.3,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "St. Pauli have lost their last two away games 1-3 and 1-4, but at home they have won three of six and just beat Bochum 2-0, so the Millerntor crowd should keep them competitive against a Heidenheim side with only one away win all season.",
+                                "Heidenheim are 5 points off the promotion play-off places and need away points to stay in the race, while St. Pauli are only 3 points above the relegation zone and cannot afford to lose at home.",
+                                "St. Pauli are unbeaten in the last five league meetings with Heidenheim, winning four, including a 1-0 home win in 2022 and a 0-0 draw in the most recent Millerntor meeting."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "St. Pauli sit just three points above the relegation zone, giving them an urgent need for home points while Heidenheim look to close a five-point gap to the promotion play-off spot.",
+                                "Despite sitting five places higher in the table, Heidenheim have lost four of their six away league games and conceded 14 goals on the road, which hands the initiative to a St. Pauli side that has won half of its home fixtures.",
+                                "Only one source has reported team news with no absences listed for either club so far, which does not confirm fully fit squads."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "form",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Heidenheim have lost four of six away league matches, conceding 14 goals, while St. Pauli have won three of six at Millerntor.",
+                                "St. Pauli are unbeaten in the last five league meetings with Heidenheim, winning four.",
+                                "Only three points above the relegation zone, St. Pauli have stronger immediate pressure to turn home advantage into points."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.31,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Heidenheim’s 1 win and 14 goals conceded in 6 away games cut the case for an away win despite their higher league place.",
+                                "St. Pauli sit only 3 points above the relegation zone, so a home result matters more for them than for Heidenheim, who are 5 points off the play-off places and 7 clear of the drop.",
+                                "One source lists no absences for either side, which does not confirm full squads, so team news does not shift either side’s expected goals."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4502,
+                        0.2683,
+                        0.2816
+                    ],
+                    "p_adj": [
+                        0.452559,
+                        0.262983,
+                        0.284459
+                    ],
+                    "p_llm": [
+                        0.44007,
+                        0.289983,
+                        0.269946
+                    ],
+                    "p_shadow": [
+                        0.450167,
+                        0.268254,
+                        0.281579
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "st-pauli-vs-1-fc-heidenheim-1846-2026-12-06"
+            },
+            "sha256": "849047b2d8053995e94562b72c2459af0ccab9c25bd0b34b072c81afed8af98f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/b2-2627-0025-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "tsv-eintracht-braunschweig",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "2-bundesliga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "b2-2627-0026",
+                "home": "sv-darmstadt-98",
+                "inputs": {
+                    "elo_away": 1204.4,
+                    "elo_home": 1242.9,
+                    "lambda_away": 1.089062,
+                    "lambda_home": 1.739675,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.518815,
+                        0.251145,
+                        0.23004
+                    ],
+                    "p_elo": [
+                        0.460883,
+                        0.27769,
+                        0.261427
+                    ],
+                    "p_market": [
+                        0.395803,
+                        0.258976,
+                        0.345221
+                    ],
+                    "p_stat": [
+                        0.493997,
+                        0.262606,
+                        0.243396
+                    ],
+                    "retained_mass": 0.999999999934,
+                    "rho": -0.064743,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T12:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5578,
+                    "draw_risk": false,
+                    "over_2_5": 0.5324,
+                    "p": [
+                        0.494,
+                        0.2626,
+                        0.2434
+                    ],
+                    "p_display": [
+                        49.4,
+                        26.3,
+                        24.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1246,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0927,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.091,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0851,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0694,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Darmstadt sit 16th, level on points with 17th, while Braunschweig are only 3 points above the drop zone, so both need points.",
+                                "Darmstadt have 5 rest days after a cup win at Gladbach on 1 December, against 7 for Braunschweig, a small edge to the visitors.",
+                                "Only one source lists no absences for either side, which does not confirm full squads, so no adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.29,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Darmstadt sit in the relegation play-off place, level on points with 17th, so they badly need home points; Braunschweig are only 3 points above the drop zone and also cannot afford to lose.",
+                                "Darmstadt's home record is solid (3W 3D 1L, 11-7 goals) while Braunschweig have lost 4 of 6 away games, which points to a tight home-leaning contest.",
+                                "No absences are listed for either side, but the fact sheet notes this comes from one source and does not confirm fully available squads, so team news is not used to adjust the forecast."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.27,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams are fighting to stay out of the relegation zone, as Darmstadt sit in the 16th-place play-off spot on 12 points while Braunschweig are only three points ahead of them.",
+                                "Darmstadt have earned all 12 of their league points at home (3W 3D 1L), giving them a strong edge over a Braunschweig side that has lost four of six away league matches.",
+                                "One source lists no absences for either squad yet, meaning there are no confirmed missing starters to alter expected goals."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.28,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Darmstadt are level on points with 17th and in the relegation play-off place, adding urgency to protect their home points.",
+                                "Darmstadt's 3-3-1 home league record contrasts with Braunschweig losing four of six away matches, favouring the hosts but not decisively.",
+                                "Only one source lists no absences for either side, so squad availability is not fully confirmed and no team-news adjustment is applied."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Darmstadt sit in the relegation play-off place, level on points with 17th, so they need the result more than Braunschweig, who are three points above the drop zone.",
+                                "Darmstadt have lost only once in seven home games, while Braunschweig have lost four of six away and drawn none, so the venue outweighs a narrow table gap.",
+                                "One source lists no absences for either side yet, which does not confirm a fully available squad, so neither attack is adjusted."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.486,
+                        0.2662,
+                        0.2478
+                    ],
+                    "p_adj": [
+                        0.493997,
+                        0.262606,
+                        0.243396
+                    ],
+                    "p_llm": [
+                        0.454021,
+                        0.280446,
+                        0.265533
+                    ],
+                    "p_shadow": [
+                        0.485982,
+                        0.266219,
+                        0.247799
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "sv-darmstadt-98-vs-tsv-eintracht-braunschweig-2026-12-06"
+            },
+            "sha256": "0a8606a4d7be5c5366c26b9fa9acfa5fe2a54da36221bfad267aa9b326b12ed7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/b2-2627-0026-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "1-fc-magdeburg",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "2-bundesliga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "b2-2627-0027",
+                "home": "vfl-wolfsburg",
+                "inputs": {
+                    "elo_away": 1328,
+                    "elo_home": 1256.6,
+                    "lambda_away": 1.495308,
+                    "lambda_home": 2.29316,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.550307,
+                        0.208395,
+                        0.241298
+                    ],
+                    "p_elo": [
+                        0.345482,
+                        0.285604,
+                        0.368914
+                    ],
+                    "p_market": [
+                        0.545415,
+                        0.223003,
+                        0.231582
+                    ],
+                    "p_stat": [
+                        0.448655,
+                        0.247319,
+                        0.304026
+                    ],
+                    "retained_mass": 0.999999999945,
+                    "rho": -0.064743,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T12:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.7146,
+                    "draw_risk": false,
+                    "over_2_5": 0.7142,
+                    "p": [
+                        0.4487,
+                        0.2473,
+                        0.304
+                    ],
+                    "p_display": [
+                        44.9,
+                        24.7,
+                        30.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.098,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0789,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0731,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0725,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0555,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.26,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wolfsburg are 4th, 3 points off 2nd and 1 off the play-off place, while 2nd-placed Magdeburg are only 2 points clear of 3rd, so this is a direct promotion-race match.",
+                                "Wolfsburg are unbeaten at home (4W 2D, 17-6), while Magdeburg's away record is mixed (2W 2D 2L, 8-7), which gives the hosts an edge.",
+                                "One source lists no absences for either side, which does not confirm full squads, so no team news adjustment is made."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wolfsburg are 3 points off automatic promotion and 1 point off the play-off place, so they need the points at home to keep pressure on the top two.",
+                                "Wolfsburg are unbeaten at home this season (4W 2D) with 17 goals scored in 6 home games, while Magdeburg have only 2 wins in 6 away games.",
+                                "No absences are listed for either side, but the fact sheet notes this is based on one source and does not confirm full availability."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.25,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Fourth-placed Wolfsburg can draw level on 26 points with second-placed Magdeburg in the automatic promotion spots, giving both sides high motivation in the promotion race.",
+                                "Wolfsburg are unbeaten at home with 17 goals scored across six league matches, giving them a clear edge over a Magdeburg side with two wins from six away games.",
+                                "One source lists no absences for either squad yet, so no expected-goals adjustments are applied rather than guessing at team news."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Wolfsburg are one point outside the promotion play-off place and three off automatic promotion, giving this home match added importance.",
+                                "Wolfsburg are unbeaten in six home league matches with 17 goals scored, while Magdeburg have split their six away games evenly between wins, draws and defeats.",
+                                "Home wins have been the most common 2. Bundesliga outcome this season at 49%."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.29,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wolfsburg are unbeaten at home with 17 goals in six, so they should create more than Magdeburg have managed on the road (8 in six).",
+                                "Magdeburg are only 2 points clear of 3rd in the automatic promotion places, while Wolfsburg are 1 point off the play-off spot and 3 off automatic promotion, so both need the points.",
+                                "One source lists no absences for either side, which does not confirm a fully available squad, so team news does not shift expected goals."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4536,
+                        0.2515,
+                        0.2949
+                    ],
+                    "p_adj": [
+                        0.448655,
+                        0.247319,
+                        0.304026
+                    ],
+                    "p_llm": [
+                        0.472005,
+                        0.267997,
+                        0.259998
+                    ],
+                    "p_shadow": [
+                        0.453587,
+                        0.25152,
+                        0.294893
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "vfl-wolfsburg-vs-1-fc-magdeburg-2026-12-06"
+            },
+            "sha256": "fc2a092e497b612e07a9a926428e6854cf8d06c9236e79c1f12fe1a0a685c9fe",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/b2-2627-0027-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "silkeborg-if",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "danish-superliga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "dk-2627-0014",
+                "home": "fc-midtjylland-dk",
+                "inputs": {
+                    "elo_away": 1429.4,
+                    "elo_home": 1746.1,
+                    "lambda_away": 0.994827,
+                    "lambda_home": 2.561401,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.704568,
+                        0.177412,
+                        0.118019
+                    ],
+                    "p_elo": [
+                        0.722119,
+                        0.195327,
+                        0.082554
+                    ],
+                    "p_market": [
+                        0.759133,
+                        0.150066,
+                        0.090801
+                    ],
+                    "p_stat": [
+                        0.722709,
+                        0.182227,
+                        0.095065
+                    ],
+                    "retained_mass": 0.999999999687,
+                    "rho": -0.098635,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T13:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5872,
+                    "draw_risk": false,
+                    "over_2_5": 0.6891,
+                    "p": [
+                        0.7227,
+                        0.1822,
+                        0.0951
+                    ],
+                    "p_display": [
+                        72.3,
+                        18.2,
+                        9.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.0961,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0956,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0821,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.082,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0816,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Silkeborg have two suspended players and several doubtful or out, all from one source, though none is a clear regular starter, so their attack is only slightly weakened.",
+                                "Midtjylland lead by 3 points and cannot slip, while Silkeborg sit only 4 points above the relegation zone and have lost their last 2 league games.",
+                                "Midtjylland played 4 matches in 14 days and face Lincoln Red Imps in 4 days, so some rotation is possible, but Silkeborg had 7 rest days and only 2 matches."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.98,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.2,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Midtjylland are missing only fringe players: Castillo has 6 league starts and 2 goals, Bakker has 4 starts in goal, and Martínez is doubtful with 3 starts, so their core XI is largely intact.",
+                                "Silkeborg's absences are mostly squad players, but the suspensions of Møller and Priesborg Madsen plus several doubtful injuries reduce their depth for an away match against the league leaders.",
+                                "Midtjylland are 3 points clear at the top and need to keep winning to protect their title lead, while Silkeborg are only 4 points above the relegation zone and badly need points, but their away record is poor."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "FC Midtjylland face a crowded schedule with four matches in the preceding 14 days and a European trip four days later, giving Silkeborg IF a three-day rest advantage that may limit the hosts' margin of victory.",
+                                "Unbeaten league leaders FC Midtjylland need a win to maintain or extend their three-point lead at the top, while 9th-placed Silkeborg IF sit just four points clear of the relegation zone.",
+                                "All listed absences and suspensions for both sides rely on only one source and involve squad players with six or fewer league starts, leaving the starting lineups largely unaffected."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.19,
+                                "home": 0.69
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both teams’ absences are only supported by one source; Midtjylland lose midfielder Denil Castillo (six starts, two goals), while Silkeborg have several listed injuries and two suspensions but limited role detail.",
+                                "Midtjylland have played four times in 14 days and face a Conference League trip four days later, whereas Silkeborg have had seven days’ rest.",
+                                "Midtjylland are unbeaten in the league and have won five of seven home matches, while Silkeborg have lost five of eight away games."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Midtjylland are top and 3 points clear with 16 games left, while Silkeborg sit 9th and only 4 points above the relegation zone, so the hosts have more to protect than the visitors can demand.",
+                                "Midtjylland have had 4 matches in 14 days and a Conference League trip four days later, against Silkeborg's 7 rest days and only 2 matches in that span.",
+                                "In the last five league meetings Midtjylland won four and drew one, including 4-2 and 1-0 at home."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.712,
+                        0.1875,
+                        0.1005
+                    ],
+                    "p_adj": [
+                        0.721505,
+                        0.183782,
+                        0.094712
+                    ],
+                    "p_llm": [
+                        0.671171,
+                        0.201921,
+                        0.126908
+                    ],
+                    "p_shadow": [
+                        0.711971,
+                        0.187492,
+                        0.100537
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "fc-midtjylland-dk-vs-silkeborg-if-2026-12-06"
+            },
+            "sha256": "f49a153f37cbaf90f45f61472ab964a2fa2084de3eeccec86a65db047e417640",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dk-2627-0014-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "lyngby-boldklub",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "danish-superliga",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "dk-2627-0015",
+                "home": "fc-nordsjaelland",
+                "inputs": {
+                    "elo_away": 1345.9,
+                    "elo_home": 1611.2,
+                    "lambda_away": 0.973558,
+                    "lambda_home": 2.321909,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.666931,
+                        0.198383,
+                        0.134686
+                    ],
+                    "p_elo": [
+                        0.681479,
+                        0.213758,
+                        0.104764
+                    ],
+                    "p_market": [
+                        0.695402,
+                        0.173533,
+                        0.131065
+                    ],
+                    "p_stat": [
+                        0.682672,
+                        0.20228,
+                        0.115048
+                    ],
+                    "retained_mass": 0.999999999933,
+                    "rho": -0.098609,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T13:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5684,
+                    "draw_risk": false,
+                    "over_2_5": 0.6394,
+                    "p": [
+                        0.6827,
+                        0.2023,
+                        0.115
+                    ],
+                    "p_display": [
+                        68.3,
+                        20.2,
+                        11.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1022,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0995,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0938,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0796,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0791,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.99,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.24,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Lyngby are missing defender Munashe Garananga (out, started 8 of 16 league games) and Oskar Snorre is doubtful, both from one source, which slightly weakens their back line.",
+                                "Lyngby won the cup tie 4-0 three days ago and drew 3-3 in the league in October, so Nordsjælland come in looking for a response at home.",
+                                "Nordsjælland have won 5 of 7 home league games (14-4), while Lyngby have won 1 of 8 away and sit 4 points from safety."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.22,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Lyngby are missing regular starting defender Munashe Garananga, which weakens a defence that has conceded 18 goals in 8 away league games.",
+                                "FC Nordsjælland have won 5 of 7 home league games this season, scoring 14 and conceding only 4, while Lyngby have lost 7 of 8 away league games.",
+                                "Lyngby are in the relegation zone, 4 points from safety, so they need points badly, but their away record suggests that need may not translate into a result here."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.2,
+                                "home": 0.65
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "These two clubs just met three days ago in the DBU Pokalen, where Lyngby won 4-0 at home, and they will face each other again in the return leg eight days after this league clash.",
+                                "Lyngby's defence is weakened with regular starter Munashe Garananga listed as out by one source after starting 8 of 16 league games.",
+                                "Lyngby desperately need points in the league as they sit in the relegation zone four points from safety, though they have lost seven of their eight away league matches."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1.04,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Lyngby regular-starting defender Munashe Garananga is out, which slightly improves Nordsjælland's scoring outlook; the listed injury news is from one source.",
+                                "Nordsjælland's 5-1-1 home league record with only four goals conceded contrasts with Lyngby's 1-0-7 away record.",
+                                "Lyngby won Thursday's cup tie 4-0, but Nordsjælland have home advantage for this rapid league rematch."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.24,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is not an ordinary league meeting: Lyngby beat Nordsjælland 4-0 in the cup three days ago, after a 3-3 league draw in October.",
+                                "Lyngby are in the relegation zone and 4 points from safety, so they need the points more than 4th-placed Nordsjælland, who are 10 points off the leaders.",
+                                "Lyngby are without regular-starter defender Garananga (8 of 16 league starts), but that is only one source; Nordsjælland’s Alio is only doubtful from one source and has no listed role."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6702,
+                        0.2061,
+                        0.1237
+                    ],
+                    "p_adj": [
+                        0.68587,
+                        0.201466,
+                        0.112664
+                    ],
+                    "p_llm": [
+                        0.600907,
+                        0.22221,
+                        0.176883
+                    ],
+                    "p_shadow": [
+                        0.670165,
+                        0.20613,
+                        0.123706
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "fc-nordsjaelland-vs-lyngby-boldklub-2026-12-06"
+            },
+            "sha256": "c555e568364f9edd6f93f47d9804ff9dba77230db913ca7e3aedb1875a81eb3c",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dk-2627-0015-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "levadiakos",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "greek-super-league",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "gr-2627-0016",
+                "home": "kalamata",
+                "inputs": {
+                    "elo_away": 1445.5,
+                    "elo_home": 1324.7,
+                    "lambda_away": 1.492815,
+                    "lambda_home": 1.518878,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.367287,
+                        0.27687,
+                        0.355843
+                    ],
+                    "p_elo": [
+                        0.296601,
+                        0.28262,
+                        0.420778
+                    ],
+                    "p_market": [
+                        0.380666,
+                        0.297859,
+                        0.321474
+                    ],
+                    "p_stat": [
+                        0.331005,
+                        0.279346,
+                        0.389648
+                    ],
+                    "retained_mass": 0.999999999825,
+                    "rho": -0.15429,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T13:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6233,
+                    "draw_risk": false,
+                    "over_2_5": 0.5784,
+                    "p": [
+                        0.331,
+                        0.2794,
+                        0.3896
+                    ],
+                    "p_display": [
+                        33.1,
+                        27.9,
+                        39
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.13,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0912,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0764,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.067,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0638,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Levadiakos sit 13th in the relegation zone on 7 points, with 5 goals scored in 12 games, while Kalamata are 6 points clear, so the visitors need the points more but struggle to score.",
+                                "Kalamata are without forward Kenneth Vargas (18% of their goals) and Arnór Sigurdsson is doubtful; Levadiakos miss regular defender Liagas (9 starts); all from one source.",
+                                "Levadiakos have scored 1 goal in 6 away games and are winless on the road, which points to a low-scoring game with Kalamata slight favourites."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.26,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Kalamata are missing Kenneth Vargas, who has scored 18% of their league goals, and have doubts over regular midfielder Arnór Sigurdsson, weakening their attack.",
+                                "Levadiakos are without regular starting defender Panagiotis Liagas, which further weakens a side that has scored only 5 goals in 12 league games.",
+                                "Levadiakos are in the relegation zone and need points more urgently, but their away record of 0 wins and 1 goal in 6 games makes an away win unlikely."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 0.94,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.29,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source reports Kalamata are missing forward Kenneth Vargas and doubt regular midfielder Arnór Sigurdsson, who together account for 24% of their league goals, while Levadiakos lose regular defender Panagiotis Liagas.",
+                                "Levadiakos sit in the relegation zone on goal difference and urgently need points to escape the bottom two, whereas Kalamata can widen their six-point cushion above the drop.",
+                                "Levadiakos have scored just once in six winless away league games, giving home side Kalamata a clear edge in attack despite having only four days of rest after a midweek cup tie."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.29,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Kalamata are without Vargas, whose three league goals account for 18% of their total, though all listed news is from one source.",
+                                "Levadiakos are in the relegation zone on goal difference and need points, but their return of five goals in 12 league games limits their upside.",
+                                "Levadiakos have no away win and only one away goal in six league trips, favouring Kalamata despite the hosts' uneven home record."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.29,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Levadiakos are in the drop zone, level with 12th on goal difference, so they need points more than Kalamata, who sit six clear of the bottom three.",
+                                "One source only: Kalamata are without Kenneth Vargas, 18% of their league goals from four starts, with regular midfielder Arnór Sigurdsson only doubtful, while Levadiakos miss regular starter Panagiotis Liagas, a defender rather than a scor",
+                                "Levadiakos have no away win and only one goal in six league trips, so even with the points pressure they are more likely to be held than to take three."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/5",
+                    "ai_combined": [
+                        0.3574,
+                        0.2869,
+                        0.3557
+                    ],
+                    "p_adj": [
+                        0.32403,
+                        0.283201,
+                        0.392768
+                    ],
+                    "p_llm": [
+                        0.494309,
+                        0.282175,
+                        0.223516
+                    ],
+                    "p_shadow": [
+                        0.357423,
+                        0.286876,
+                        0.355701
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "kalamata-vs-levadiakos-2026-12-06"
+            },
+            "sha256": "529d81e4237d34e2800ba7fb2425fda5c4b272032236ce22e02ec7dcda9afca6",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/gr-2627-0016-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "elche",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0126",
+                "home": "osasuna",
+                "inputs": {
+                    "elo_away": 1335.6,
+                    "elo_home": 1393.9,
+                    "lambda_away": 1.166544,
+                    "lambda_home": 1.454292,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.433477,
+                        0.266936,
+                        0.299587
+                    ],
+                    "p_elo": [
+                        0.481853,
+                        0.274252,
+                        0.243895
+                    ],
+                    "p_market": [
+                        0.479466,
+                        0.272019,
+                        0.248515
+                    ],
+                    "p_stat": [
+                        0.466058,
+                        0.267106,
+                        0.266836
+                    ],
+                    "retained_mass": 0.999999999943,
+                    "rho": -0.03023,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T13:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5309,
+                    "draw_risk": false,
+                    "over_2_5": 0.4875,
+                    "p": [
+                        0.4661,
+                        0.2671,
+                        0.2668
+                    ],
+                    "p_display": [
+                        46.6,
+                        26.7,
+                        26.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1272,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1097,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0965,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0827,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0765,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.29,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Osasuna are without left-back Abel Bretones (10 league starts) and goalkeeper Aitor Fernández (6 starts), both confirmed by two sources, which weakens their defence slightly.",
+                                "Elche are 19th, 2 points from safety, while Osasuna are only 4 points clear of the drop, so both need points and a draw suits neither much.",
+                                "The last five league meetings produced four draws and one Osasuna win, with no more than 3 goals in any of them."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.99,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.3,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Osasuna are missing first-choice left-back Abel Bretones and goalkeeper Aitor Fernández, who has started 6 of 14 league games, weakening a defence that has conceded 24 goals.",
+                                "Elche are in the relegation zone, two points from safety, so they need points more urgently than Osasuna, who sit four points above the drop zone.",
+                                "The last five league meetings have produced four draws, including 1-1 and 0-0 in the most recent two, suggesting a tight, low-scoring contest."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1.01,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.31,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Osasuna are missing regular starting defender Abel Bretones (10 league starts) and six-time starter goalkeeper Aitor Fernández, whereas Elche's doubtful status for midfielder Thomas Lemar is reported by only one source.",
+                                "Sitting 19th and two points from safety, Elche have a pressing need for points to climb out of the relegation zone, while 12th-placed Osasuna look to widen their four-point cushion above the bottom three.",
+                                "Despite sitting in the relegation zone, Elche have lost just once in seven away league matches (2W 4D 1L), suggesting they can frustrate an Osasuna side that has conceded only four goals in seven home games."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1.08,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.3,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Osasuna are without defender Abel Bretones (10 league starts) and goalkeeper Aitor Fernández (6 starts), which raises Elche's attacking outlook; Elche's Thomas Lemar doubt is reported by one source.",
+                                "Elche are two points from safety and need the result more urgently, while Osasuna are four points above the relegation zone.",
+                                "Elche's 2W-4D-1L away record makes them more capable of taking a point at El Sadar than their 19th-place standing suggests."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.96,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.35,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Elche are 19th and 2 points from safety, so they need the points more than Osasuna, who are 4 points above the drop zone.",
+                                "Osasuna miss regular starter Bretones (10 of 14 league starts, two sources); Elche's only confirmed absence is a defender with 2 starts, and Lemar is doubtful from one source only.",
+                                "Elche have lost only once in seven away league games, while Osasuna have scored just 6 goals in 7 home games, pointing to a tight match rather than a home rout."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4503,
+                        0.2772,
+                        0.2725
+                    ],
+                    "p_adj": [
+                        0.459937,
+                        0.269244,
+                        0.27082
+                    ],
+                    "p_llm": [
+                        0.41205,
+                        0.309868,
+                        0.278082
+                    ],
+                    "p_shadow": [
+                        0.450335,
+                        0.277165,
+                        0.2725
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "osasuna-vs-elche-2026-12-06"
+            },
+            "sha256": "cd473e5a51ad7ab086430e9db25f92e5ac6cc1f257a6c98740f65a7825a76970",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0126-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "mallorca",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0038",
+                "home": "rc-celta-fortuna",
+                "inputs": {
+                    "elo_away": 1180.4,
+                    "elo_home": 1118,
+                    "lambda_away": 1.308932,
+                    "lambda_home": 1.068601,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.302175,
+                        0.278896,
+                        0.418929
+                    ],
+                    "p_elo": [
+                        0.354663,
+                        0.285709,
+                        0.359628
+                    ],
+                    "p_market": [
+                        0.225445,
+                        0.244926,
+                        0.529629
+                    ],
+                    "p_stat": [
+                        0.327885,
+                        0.281655,
+                        0.390461
+                    ],
+                    "retained_mass": 0.999999999842,
+                    "rho": -0.012562,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T13:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4818,
+                    "draw_risk": false,
+                    "over_2_5": 0.4229,
+                    "p": [
+                        0.3279,
+                        0.2816,
+                        0.3905
+                    ],
+                    "p_display": [
+                        32.8,
+                        28.2,
+                        39
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1327,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1117,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1058,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0953,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0792,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.34,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Mallorca have drawn 7 of 15 league games and 5 of 7 away, with only 10 goals conceded, which points to a low-margin match against a Celta Fortuna side that has drawn 6 of 16.",
+                                "Celta Fortuna sit 1 point above the relegation zone and badly need points, while Mallorca are 2 points off the play-offs and need wins more than draws.",
+                                "Mallorca are without suspended midfielder Arnau Puigmal, who started only 4 of 15 league games (one source), so the effect is small."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.33,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Mallorca are missing Arnau Puigmal to suspension, but he has started only 4 of 15 league games, so the effect on their expected goals is small and no adjustment is applied.",
+                                "Celta Fortuna sit 1 point above the relegation zone and need points at home, while Mallorca are 2 points off the promotion play-off places, so both sides have a clear incentive to avoid defeat.",
+                                "Celta Fortuna have drawn 4 of their last 5 home league games and Mallorca have drawn 5 of 7 away league games, making a draw a strong possibility."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.99,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.34,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Mallorca arrive on four days of rest after playing extra time and penalties in the cup, and face another league game three days later, giving RC Celta Fortuna a clear freshness advantage.",
+                                "Both sides have high stakes at opposite ends of the table, with RC Celta Fortuna just one point above the relegation zone and Mallorca two points outside the promotion play-off places.",
+                                "Mallorca's five draws in seven low-scoring away league games (three goals scored, four conceded) combined with RC Celta Fortuna's four draws in eight home matches make a stalemate very likely."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.34,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Mallorca are without suspended midfielder Arnau Puigmal, but he has started only four league matches and is listed by one source, so the attacking impact is limited.",
+                                "Mallorca have only four days' rest and face FC Andorra three days later, a tighter turnaround than Celta Fortuna's six-day rest and next match six days away.",
+                                "Mallorca's five draws in seven away league matches, with only three goals scored, point toward another low-scoring, closely contested game despite their stronger overall record."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.35,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Celta Fortuna are only 1 point above the relegation zone and need the points more than Mallorca, who are 2 off the play-offs but 11 clear of the drop.",
+                                "Mallorca have drawn 5 of 7 away league games and scored only 3 goals on the road, so their higher table place is less likely to produce an open away win here.",
+                                "Mallorca have 4 rest days and a league match in 3 days, while Celta Fortuna have 6 days' rest and a week until their next game."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3239,
+                        0.2933,
+                        0.3828
+                    ],
+                    "p_adj": [
+                        0.329167,
+                        0.282196,
+                        0.388636
+                    ],
+                    "p_llm": [
+                        0.301976,
+                        0.340019,
+                        0.358004
+                    ],
+                    "p_shadow": [
+                        0.323941,
+                        0.293278,
+                        0.382781
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "rc-celta-fortuna-vs-mallorca-2026-12-06"
+            },
+            "sha256": "4efc53b6bd49bb109d324cd5bb563aef6308cae12302b30de6840e2b5b132976",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0038-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "samsunspor",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "super-lig",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "sl-2627-0037",
+                "home": "besiktas",
+                "inputs": {
+                    "elo_away": 1423,
+                    "elo_home": 1613.1,
+                    "lambda_away": 0.97018,
+                    "lambda_home": 2.046218,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.615868,
+                        0.21977,
+                        0.164363
+                    ],
+                    "p_elo": [
+                        0.614764,
+                        0.239476,
+                        0.14576
+                    ],
+                    "p_market": [
+                        0.785392,
+                        0.137192,
+                        0.077416
+                    ],
+                    "p_stat": [
+                        0.62739,
+                        0.224035,
+                        0.148576
+                    ],
+                    "retained_mass": 0.999999999921,
+                    "rho": -0.068044,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9581,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T13:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5473,
+                    "draw_risk": false,
+                    "over_2_5": 0.5799,
+                    "p": [
+                        0.6274,
+                        0.224,
+                        0.1486
+                    ],
+                    "p_display": [
+                        62.7,
+                        22.4,
+                        14.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1058,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1045,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1013,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0954,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0712,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.19,
+                                "home": 0.66
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Beşiktaş are 6W 1D 0L at home with 18 goals scored, while Samsunspor have lost 5 of 6 away and conceded 13.",
+                                "Samsunspor are 1 point from safety in 16th and need points badly, but Beşiktaş are 3rd and 9 points off the leaders, so they also have a reason to win.",
+                                "Samsunspor are without midfielder Celil Yüksel (8 league starts, confirmed by two sources) and defender Yunus Emre Cift, with Borevkovic doubtful from one source; Beşiktaş list no absences."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.14,
+                                "draw": 0.18,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Samsunspor are missing regular midfielder Celil Yüksel, who has started 8 of 13 league games and scored 1 of their 15 league goals, weakening a side already in the relegation zone.",
+                                "Beşiktaş are unbeaten at home in the league this season with 6 wins and 1 draw, scoring 18 and conceding only 4, while Samsunspor have lost 5 of 6 away games.",
+                                "Beşiktaş are 9 points behind the leaders and need a home win to keep pressure on the title race, while Samsunspor sit 1 point from safety and are desperate for points."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Samsunspor are missing regular starting midfielder Celil Yüksel (8 league starts), while two defensive absences are reported by only one source.",
+                                "Beşiktaş have six rest days compared to Samsunspor's four, though the hosts may manage minutes ahead of an away Europa League match in four days.",
+                                "Beşiktaş are unbeaten at home with six wins and 18 goals in seven matches, making them strong favorites against a Samsunspor side sitting in the relegation zone with five losses in six away trips."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.18,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Samsunspor are without regular-starting midfielder Celil Yüksel, whose 8 league starts and one goal slightly reduce their expected output; their other listed defensive concerns have only one source.",
+                                "Beşiktaş’s unbeaten 6-1-0 home league record, with 18 goals scored and four conceded, contrasts sharply with Samsunspor losing five of six away matches.",
+                                "Samsunspor are in the relegation zone and only one point from safety, so they have a clear need for a result despite a difficult away assignment."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.21,
+                                "home": 0.66
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Unlike an ordinary meeting, Samsunspor are 16th and one point from safety, so they need the result more, while Beşiktaş are third and nine points off the leaders with a title chase still alive.",
+                                "Celil Yüksel, a regular midfielder with 8 of 13 league starts and 7% of Samsunspor's league goals, is out on two sources; the other listed absences are single-source and not regular starters, so the cut to Samsunspor is real but limited.",
+                                "Beşiktaş have played three matches in 14 days and face Bayer Leverkusen in the Europa League four days later, which can temper how hard they push despite six days' rest."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6429,
+                        0.2154,
+                        0.1417
+                    ],
+                    "p_adj": [
+                        0.63206,
+                        0.223232,
+                        0.144708
+                    ],
+                    "p_llm": [
+                        0.684734,
+                        0.185827,
+                        0.129439
+                    ],
+                    "p_shadow": [
+                        0.642923,
+                        0.215414,
+                        0.141663
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "besiktas-vs-samsunspor-2026-12-06"
+            },
+            "sha256": "bead1fc38fded1f04dfc6ea6cd5e3e364df5f5f73624224b635beb6906858949",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sl-2627-0037-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "eyupspor",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "super-lig",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "sl-2627-0038",
+                "home": "genclerbirligi",
+                "inputs": {
+                    "elo_away": 1282.5,
+                    "elo_home": 1329.9,
+                    "lambda_away": 0.917286,
+                    "lambda_home": 1.531867,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T13:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.508264,
+                        0.274148,
+                        0.217588
+                    ],
+                    "p_elo": [
+                        0.470366,
+                        0.276207,
+                        0.253427
+                    ],
+                    "p_market": [
+                        0.675835,
+                        0.204136,
+                        0.120029
+                    ],
+                    "p_stat": [
+                        0.496543,
+                        0.272512,
+                        0.230945
+                    ],
+                    "retained_mass": 0.99999999989,
+                    "rho": -0.068044,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9581,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T13:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T13:12:08Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.479,
+                    "draw_risk": false,
+                    "over_2_5": 0.443,
+                    "p": [
+                        0.4965,
+                        0.2726,
+                        0.2309
+                    ],
+                    "p_display": [
+                        49.6,
+                        27.3,
+                        23.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1289,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1212,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.099,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0941,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0908,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.2,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Eyüpspor have four suspensions (first-choice keeper Moldovan, forward Boutobba, defender El Yamiq, Sabiri), though each is listed by only one source; Gençlerbirliği are missing defenders Goutas (out) and doubtful Kelven and Diabate, which w",
+                                "Gençlerbirliği are 4 points above the drop zone, while Eyüpspor are 8 points from safety with 3 points from 13 games and need a result badly.",
+                                "Eyüpspor have lost all 6 away league games with 1 goal scored and 20 conceded, while Gençlerbirliği have won 3 and drawn 2 of 7 at home."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.88,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Eyüpspor are missing four suspended players, including first-choice goalkeeper Horaţiu Moldovan, regular forward Bilal Boutobba and regular defender Jawad El Yamiq, which weakens a side already conceding 2.8 goals per away game.",
+                                "Eyüpspor are 8 points from safety and effectively must win, but their away record is 0W 0D 6L with 1 goal scored and 20 conceded, so an open approach is likely to help Gençlerbirliği.",
+                                "Gençlerbirliği have won their last two home league matches 5-0 and 1-0, while Eyüpspor have lost all six away league games this season."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.9,
+                            "m_home": 0.94,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.19,
+                                "home": 0.69
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Eyüpspor have lost all six away league matches while being outscored 20-1, giving Gençlerbirliği a huge advantage at home where they have scored 12 goals in seven games.",
+                                "Gençlerbirliği are missing regular defender Dimitrios Goutas with starters Thalisson Kelven and Ousmane Diabate doubtful, while one source lists three Eyüpspor regular starters including goalkeeper Horaţiu Moldovan as suspended.",
+                                "Both clubs are fighting to avoid relegation, with bottom-placed Eyüpspor desperately needing points from an eight-point deficit to safety and Gençlerbirliği trying to widen a four-point cushion above the drop zone."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 0.9,
+                            "m_home": 1.12,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.19,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Eyüpspor have a suspended regular goalkeeper, defender and forward, although these suspensions are each reported by one source, weakening an already fragile side at both ends.",
+                                "Eyüpspor are eight points from safety and need a result urgently, while Gençlerbirliği are only four points above the relegation zone and cannot afford to waste a home fixture.",
+                                "Gençlerbirliği’s 3-2-2 home record contrasts sharply with Eyüpspor losing all six away league games while scoring once and conceding 20."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.96,
+                            "m_home": 0.98,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.17,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Eyüpspor have lost all six away league games and scored only once, so this is a much softer away side than the league’s high away-win rate would suggest.",
+                                "Goutas, a regular starter at centre-back, is a confirmed absence for Gençlerbirliği; Eyüpspor’s listed suspensions of first-choice goalkeeper Moldovan, forward Boutobba and defender El Yamiq are one source only and are not treated as confir",
+                                "Eyüpspor are 18th and eight points from safety, while Gençlerbirliği are only four points above the drop, so both still need the points but the visitors need them more."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5345,
+                        0.2611,
+                        0.2044
+                    ],
+                    "p_adj": [
+                        0.498427,
+                        0.277693,
+                        0.22388
+                    ],
+                    "p_llm": [
+                        0.671218,
+                        0.19392,
+                        0.134863
+                    ],
+                    "p_shadow": [
+                        0.534479,
+                        0.261128,
+                        0.204393
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "genclerbirligi-vs-eyupspor-2026-12-06"
+            },
+            "sha256": "4ae959e0d3189f59fc7aefa5531d363d542e223b546c5a2282fa49846a7a6286",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sl-2627-0038-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "preston-north-end",
                 "batch_id": "2026-12-05T0010Z-model-predict",
                 "competition": "championship",
@@ -238,7 +2618,7 @@
                 "slug": "burnley-vs-preston-north-end-2026-12-06"
             },
             "sha256": "9220cb1c518bde236632ab5adec1e653d8d0301a3835f7359d31eddb1da898cf",
-            "commit": "pending",
+            "commit": "f6c8cd8b680bbc0e9f0eae812ba30e198618ee3d",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0072-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +2856,7 @@
                 "slug": "heerenveen-vs-sc-cambuur-2026-12-06"
             },
             "sha256": "645bf396cb73f42d3b7b92279ca2f2423e13c46216bc88e4f92b30b8541db08c",
-            "commit": "pending",
+            "commit": "f6c8cd8b680bbc0e9f0eae812ba30e198618ee3d",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0036-r1.json",
             "status": "pending",
             "result": null
@@ -583,7 +2963,7 @@
                 "slug": "salisbury-fc-vs-blackpool-2026-12-06"
             },
             "sha256": "a6695d25a584a6de81320cefe1f27dcfdfa8b30efa7b98af03a699f64c17ecf3",
-            "commit": "pending",
+            "commit": "f6c8cd8b680bbc0e9f0eae812ba30e198618ee3d",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0010-r1.json",
             "status": "pending",
             "result": null
@@ -821,7 +3201,7 @@
                 "slug": "genoa-vs-torino-2026-12-06"
             },
             "sha256": "6bfe64e6fdc0ba39897524d88f78a70f8d7572bf2019a0655cc41543e8032426",
-            "commit": "pending",
+            "commit": "f6c8cd8b680bbc0e9f0eae812ba30e198618ee3d",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0042-r1.json",
             "status": "pending",
             "result": null
@@ -19904,8 +22284,12 @@
             "sha256": "150488277b62f58d1b61a6ee00722b19350d4ad3c59b1f6c1d930bddc6cbc2f8",
             "commit": "d7ddb8e88acd740e9c4a07592e39d63cb2b24fd0",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0033-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.1543
+            }
         },
         {
             "record": {
