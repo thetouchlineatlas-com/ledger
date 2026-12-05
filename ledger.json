@@ -7,6 +7,244 @@
     "records": [
         {
             "record": {
+                "away": "vissel-kobe",
+                "batch_id": "2026-12-04T1210Z-model-predict",
+                "competition": "j1-league",
+                "cutoff_utc": "2026-12-04T12:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "j1-2627-0034",
+                "home": "sanfrecce-hiroshima",
+                "inputs": {
+                    "elo_away": 1606.6,
+                    "elo_home": 1620.5,
+                    "lambda_away": 1.063596,
+                    "lambda_home": 1.405665,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T05:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.447469,
+                        0.26814,
+                        0.284391
+                    ],
+                    "p_elo": [
+                        0.434794,
+                        0.281148,
+                        0.284058
+                    ],
+                    "p_market": [
+                        0.504319,
+                        0.242186,
+                        0.253496
+                    ],
+                    "p_stat": [
+                        0.444027,
+                        0.273059,
+                        0.282914
+                    ],
+                    "retained_mass": 0.999999999965,
+                    "rho": -0.003954,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T05:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T05:09:39Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.496,
+                    "draw_risk": false,
+                    "over_2_5": 0.4466,
+                    "p": [
+                        0.444,
+                        0.2731,
+                        0.2829
+                    ],
+                    "p_display": [
+                        44.4,
+                        27.3,
+                        28.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1294,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1176,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0891,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0883,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0867,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.26,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Hiroshima have 8 rest days against Kobe's 5, and Kobe played 3 matches in the last 14 days including an Asian Champions League game on 1 December.",
+                                "Hiroshima are unbeaten at home (5W 2D, goals 22-4), but they have won only 0 of their last 4 league and cup games, drawing 3 and losing 1, which tempers the home edge.",
+                                "No absences are listed for either side, but the unavailable list could not be read from one source for either team, so the news is incomplete and both multipliers stay at 1.0."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Vissel Kobe have won three of the last five league meetings and are unbeaten in four, including a 1-1 draw in the most recent match at this ground.",
+                                "Sanfrecce are winless in their last four league games (three draws and a 3-1 loss at Kashiwa), while Kobe have also lost two of their last three J1 matches, so neither side arrives in strong league form.",
+                                "Sanfrecce have had eight rest days to Kobe's five, and Kobe have played three matches in the last 14 days including AFC Champions League travel, which may blunt their away performance."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.26,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Sanfrecce Hiroshima have eight rest days compared to five for Vissel Kobe, though both face Emperor's Cup ties in three days.",
+                                "Sanfrecce Hiroshima's unbeaten home league record with 22 goals in seven games gives them an edge despite a four-game winless run.",
+                                "No absences are listed for either club as one source could not be read this time, so no team news adjustments are made."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.25,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Kobe are unbeaten in the last five league meetings with Hiroshima, winning four, which tempers the home side's usual edge.",
+                                "Hiroshima's unbeaten 5W-2D home league record, with 22 goals scored and only four conceded, makes them clear favourites at Edion Peace Wing.",
+                                "No absences are listed for either side, but one team-news source is unavailable for each club, so no fitness assumptions are made."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.26,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Unlike an ordinary home match, Vissel Kobe are unbeaten in the last five league meetings, including a 1-1 here in May and three earlier wins.",
+                                "Both sides have an Emperor's Cup tie three days later; Kobe have had only five rest days and three matches in the last 14, against Hiroshima's eight days and two matches.",
+                                "No absences are listed for either side, but each unavailable list could not be read from one source, so fitness is not confirmed."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4468,
+                        0.2705,
+                        0.2827
+                    ],
+                    "p_adj": [
+                        0.444027,
+                        0.273059,
+                        0.282914
+                    ],
+                    "p_llm": [
+                        0.457975,
+                        0.260364,
+                        0.28166
+                    ],
+                    "p_shadow": [
+                        0.44682,
+                        0.270494,
+                        0.282686
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "sanfrecce-hiroshima-vs-vissel-kobe-2026-12-06"
+            },
+            "sha256": "2026a307e040a991b1a4794561dcd6dc7c0ba749d521da580ecc5cc588f60454",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/j1-2627-0034-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "adelaide-united-fc",
                 "batch_id": "2026-12-03T0010Z-model-predict",
                 "competition": "a-league",
