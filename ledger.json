@@ -7,6 +7,1152 @@
     "records": [
         {
             "record": {
+                "away": "volos-nfc",
+                "batch_id": "2026-12-04T0010Z-model-predict",
+                "competition": "greek-super-league",
+                "cutoff_utc": "2026-12-04T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "gr-2627-0020",
+                "home": "paok",
+                "inputs": {
+                    "elo_away": 1299.4,
+                    "elo_home": 1716.2,
+                    "lambda_away": 0.66661,
+                    "lambda_home": 2.793444,
+                    "last_result_used": "2026-11-29",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2026-12-05T18:10:35Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.804593,
+                        0.141571,
+                        0.053836
+                    ],
+                    "p_elo": [
+                        0.789193,
+                        0.160075,
+                        0.050732
+                    ],
+                    "p_market": [
+                        0.816498,
+                        0.125291,
+                        0.058211
+                    ],
+                    "p_stat": [
+                        0.805041,
+                        0.145724,
+                        0.049236
+                    ],
+                    "retained_mass": 0.999999999825,
+                    "rho": -0.154043,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T18:15:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4661,
+                    "draw_risk": false,
+                    "over_2_5": 0.67,
+                    "p": [
+                        0.805,
+                        0.1458,
+                        0.0492
+                    ],
+                    "p_display": [
+                        80.5,
+                        14.6,
+                        4.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1227,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1142,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0818,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0798,
+                            "score": "4-0"
+                        },
+                        {
+                            "p": 0.0788,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.94,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.19,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Volos sit 14th with 1 point (after a 3-point deduction), 6 from safety, and have lost 8 of 12 with 7 goals scored; PAOK are 11 behind the leaders and still need wins.",
+                                "PAOK lack main scorer Ndiaye (suspended, 6 goals, 24% of the team's) and regular right-back Kenny, plus several others, but Volos also lose regular midfielder Lamprou (9 starts) to suspension; all news is from one source.",
+                                "PAOK have won 5 of 6 at home (15-5) while Volos have taken 1 point from 6 away games and scored only 3 goals."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.9,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "PAOK are missing several regulars, including top scorer Cherif Ndiaye (6 league goals, 24% of the team's total) and first-choice right-back Jonjoe Kenny, which should reduce their attacking output.",
+                                "Volos are without suspended regular midfielder Lazaros Lamprou and three other squad players, weakening a side that has scored only 7 league goals all season.",
+                                "PAOK have won 5 of 6 home league games this season, scoring 15 goals, while Volos have lost 5 of 6 away games and scored only 3."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.94,
+                            "m_home": 0.87,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.08,
+                                "draw": 0.14,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "One source reports PAOK without regular starters Cherif Ndiaye (24% of their league goals) and Jonjoe Kenny alongside several squad options, while Volos NFC miss regular starter Lazaros Lamprou to suspension.",
+                                "PAOK have won five of six home league games outscoring opponents 15-5, making them heavy favourites against a winless Volos side that has lost five of six away outings.",
+                                "Volos sit bottom in the relegation zone six points adrift of safety, though PAOK also need a victory to close an 11-point gap to the league leaders."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.93,
+                            "m_home": 0.88,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.2,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "PAOK are without Ndiaye, scorer of 6 league goals, plus regular starter Kenny and several midfield options; all listed absences have only one source.",
+                                "Volos lose regular-starting midfielder Lamprou to suspension and have two defenders injured, weakening an already low-scoring side; their team news also has only one source.",
+                                "PAOK's 5-0-1 home league record with 15 goals contrasts with Volos's 0-1-5 away record and only three away goals."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 0.91,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.21,
+                                "home": 0.66
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "PAOK are without regular starter Cherif Ndiaye (suspended, 12 of 12 league starts, 6 goals, 24% of their league goals) plus regular defender Jonjoe Kenny, all from one source, which trims their attack more than Volos losing midfielder Lampr",
+                                "Volos are 14th on 1 point and 6 points from safety with 20 games left, so they need points, but the gap to 4th-placed PAOK (22 points, 11 off the leaders) still points to a home win rather than a relegation upset.",
+                                "PAOK are 5W 0D 1L at home (15-5) while Volos are 0W 1D 5L away (3-12) and still winless in the league, so this is likelier a controlled home win than a typical Super League split."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.7774,
+                        0.1618,
+                        0.0608
+                    ],
+                    "p_adj": [
+                        0.791907,
+                        0.156034,
+                        0.052059
+                    ],
+                    "p_llm": [
+                        0.706161,
+                        0.183141,
+                        0.110697
+                    ],
+                    "p_shadow": [
+                        0.777372,
+                        0.161823,
+                        0.060804
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "paok-vs-volos-nfc-2026-12-06"
+            },
+            "sha256": "02b49f5c2b54685b81d7586fb4e5bbbc270cc758307db0eed4293f955697aea5",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/gr-2627-0020-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "valencia",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0128",
+                "home": "getafe",
+                "inputs": {
+                    "elo_away": 1425.3,
+                    "elo_home": 1392.4,
+                    "lambda_away": 0.831051,
+                    "lambda_home": 0.983831,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T18:10:35Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.374627,
+                        0.333882,
+                        0.291491
+                    ],
+                    "p_elo": [
+                        0.38527,
+                        0.285095,
+                        0.329635
+                    ],
+                    "p_market": [
+                        0.361569,
+                        0.325098,
+                        0.313333
+                    ],
+                    "p_stat": [
+                        0.383522,
+                        0.307471,
+                        0.309007
+                    ],
+                    "retained_mass": 0.999999999941,
+                    "rho": -0.03023,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T18:15:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3518,
+                    "draw_risk": true,
+                    "over_2_5": 0.2806,
+                    "p": [
+                        0.3835,
+                        0.3075,
+                        0.309
+                    ],
+                    "p_display": [
+                        38.4,
+                        30.7,
+                        30.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1599,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1537,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1392,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1263,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0807,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.29,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Both sides sit on 13 points, one point above the drop zone, so a draw is a fair result for either and neither will take risks.",
+                                "Valencia lose Guido Rodriguez, suspended and a starter in 11 of 14 league games, while Getafe's Mario Martin (9 starts) is doubtful on one source only.",
+                                "Getafe have played 4 matches in 14 days and face Conference League action in 4 days, while Valencia have played 2 and have 7 days before their next game."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.94,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.31,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Getafe are missing regular starter Mario Martin (doubtful, 9 league starts) and have Juanmi, Uche and Carvajal out, weakening a side that has scored only 8 league goals all season.",
+                                "Valencia lose suspended regular starter Guido Rodriguez (11 league starts) and have Diego Lopez, Jesus Vazquez and Aliou Dieng out, reducing their midfield control for a relegation six-pointer.",
+                                "Both sides sit on 13 points, one point above the relegation zone, so this is a direct survival battle where avoiding defeat matters more than chasing a win."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.93,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.34,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Both sides sit on 13 points just one point above the relegation zone, making this a cautious six-pointer where avoiding defeat is vital.",
+                                "Valencia are missing suspended regular midfield starter Guido Rodriguez according to two sources, while one source lists Getafe regular starter Mario Martin as doubtful.",
+                                "Getafe face a crowded run with four matches in the past 14 days and a European tie in four days, whereas Valencia have played only twice in the past fortnight."
+                            ],
+                            "score": "0-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.94,
+                            "m_home": 0.99,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.31,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Valencia are without regular-starting midfielder Guido Rodríguez (11 league starts), reducing their midfield control, while some Getafe injury information is only from one source.",
+                                "Getafe have played four matches in 14 days and have Conference League football again four days later, compared with Valencia's two-match run.",
+                                "Both clubs are only one point above relegation, making this a high-stakes, likely cautious meeting between two low-scoring sides."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.33,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Getafe and Valencia are level on 13 points and only 1 point above the relegation zone, so both need a result and a draw leaves the gap unchanged.",
+                                "Valencia miss regular midfielder Guido Rodriguez, suspended after 11 of 14 league starts and listed by two sources, which trims their midfield; Getafe's outs are either single-source, doubtful, or without a confirmed regular-starter role.",
+                                "Getafe have played 4 matches in 14 days and have a Conference League game in 4 days, while Valencia have had only 2 matches in that span and a week until their next league match."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.382,
+                        0.3126,
+                        0.3054
+                    ],
+                    "p_adj": [
+                        0.38497,
+                        0.311805,
+                        0.303225
+                    ],
+                    "p_llm": [
+                        0.369972,
+                        0.315856,
+                        0.314172
+                    ],
+                    "p_shadow": [
+                        0.381955,
+                        0.312637,
+                        0.305409
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "getafe-vs-valencia-2026-12-06"
+            },
+            "sha256": "fe673b3434d7f6daee86bc2cefe6f66cd47382c1e4a6331b55c493417bd2e914",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0128-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "vitoria-guimaraes",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0105",
+                "home": "estoril-praia",
+                "inputs": {
+                    "elo_away": 1448.8,
+                    "elo_home": 1353.4,
+                    "lambda_away": 1.397472,
+                    "lambda_home": 1.322673,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-05T18:10:35Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.363081,
+                        0.239486,
+                        0.397433
+                    ],
+                    "p_elo": [
+                        0.321376,
+                        0.284659,
+                        0.393965
+                    ],
+                    "p_market": [
+                        0.286178,
+                        0.267429,
+                        0.446393
+                    ],
+                    "p_stat": [
+                        0.34261,
+                        0.252671,
+                        0.404719
+                    ],
+                    "retained_mass": 0.999999999954,
+                    "rho": 0.07136,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T18:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T18:15:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5473,
+                    "draw_risk": false,
+                    "over_2_5": 0.5075,
+                    "p": [
+                        0.3426,
+                        0.2527,
+                        0.4047
+                    ],
+                    "p_display": [
+                        34.2,
+                        25.3,
+                        40.5
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1193,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1026,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0904,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0866,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.076,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.29,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Estoril are 18th on 2 points, 6 from safety, while Vitória are only 2 points above the drop, so both badly need points and a cautious draw is plausible.",
+                                "Vitória lack regular starting defender João Mendes (11 of 12 starts, one source) and suspended Gustavo Silva, while Estoril have three doubtful players, so both adjustments are small.",
+                                "Estoril have lost 9 of 11 league games and conceded 23, but Vitória have won none of 5 away games, which keeps the home side competitive."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.96,
+                            "m_home": 0.98,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Vitória SC are missing regular starting defender João Mendes (11 of 12 league starts) and have Gustavo Silva suspended, weakening a defence that has conceded only 13 goals in 12 games.",
+                                "Estoril are bottom on 2 points and 6 from safety, so they must chase the game at home, while Vitória SC are only 2 points above the relegation zone and also badly need points.",
+                                "Estoril have lost 9 of 11 league games and their last four league matches, including a 1-4 home defeat to Gil Vicente, while Vitória SC have drawn three of their last four league games."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 0.99,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.28,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are fighting relegation early on, with bottom-placed Estoril Praia already six points from safety and Vitória SC sitting just two points above the drop zone.",
+                                "Vitória SC have Gustavo Silva suspended by two sources and regular starting defender João Mendes (11 league starts) listed out by one source, weakening their backline.",
+                                "Estoril Praia are winless in 11 league matches (0W 2D 9L) and have lost five straight in regular time across all competitions, though Vitória SC are also winless away in the league (0W 1D 4L)."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.91,
+                            "m_home": 1.03,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.3,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Vitória SC are without suspended Gustavo Silva and regular-starting defender João Mendes (11 starts), with the latter absence reported by one source, reducing their defensive outlook.",
+                                "Estoril are six points from safety and Vitória only two above the drop zone, making this a high-pressure relegation-area match.",
+                                "Estoril have lost seven of their past eight matches and concede heavily, but Vitória are winless in five league away games, which tempers the away edge."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.35,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Estoril are 18th and 6 points from safety, so they need the points more than Vitória, who sit only 2 points above the relegation places.",
+                                "Vitória’s João Mendes, a regular-starting defender in 11 of 12 league games, is listed out on one source only, and Gustavo Silva is suspended on two sources with no role given; Estoril’s three names are only doubtful, so expected goals are ",
+                                "Neither side has won in this setting — Estoril 0 wins from 5 home games, Vitória 0 from 5 away — which points to a tight, low-scoring match rather than a home banker."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.3384,
+                        0.264,
+                        0.3976
+                    ],
+                    "p_adj": [
+                        0.346902,
+                        0.25497,
+                        0.398128
+                    ],
+                    "p_llm": [
+                        0.304919,
+                        0.301566,
+                        0.393515
+                    ],
+                    "p_shadow": [
+                        0.338424,
+                        0.263954,
+                        0.397622
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "estoril-praia-vs-vitoria-guimaraes-2026-12-06"
+            },
+            "sha256": "b27bfd280c93122b788ba7f199cb0ea382b021495261ede4e2923fa26d8ec9ff",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0105-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "albacete",
+                "batch_id": "2026-12-03T0010Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2026-12-03T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0040",
+                "home": "ceuta",
+                "inputs": {
+                    "elo_away": 1225,
+                    "elo_home": 1090.4,
+                    "lambda_away": 1.506925,
+                    "lambda_home": 1.316803,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T18:10:35Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.330478,
+                        0.253263,
+                        0.416259
+                    ],
+                    "p_elo": [
+                        0.283434,
+                        0.281067,
+                        0.435499
+                    ],
+                    "p_market": [
+                        0.326065,
+                        0.266256,
+                        0.407679
+                    ],
+                    "p_stat": [
+                        0.305653,
+                        0.265518,
+                        0.428829
+                    ],
+                    "retained_mass": 0.999999999898,
+                    "rho": -0.012574,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T18:15:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5742,
+                    "draw_risk": false,
+                    "over_2_5": 0.5324,
+                    "p": [
+                        0.3057,
+                        0.2655,
+                        0.4288
+                    ],
+                    "p_display": [
+                        30.6,
+                        26.5,
+                        42.9
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1251,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0915,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0907,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0718,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.071,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.27,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Ceuta are 22nd, 10 points from safety, while Albacete are only 2 points above the drop zone, so both need the points badly.",
+                                "Ceuta have lost 9 of their last 10 games in all competitions, conceding 38 league goals, while Albacete have won 7 of their last 10 including a 4-0 over Tenerife.",
+                                "Only one source lists no absences for either side, which does not confirm full squads, so no adjustment is applied."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.27,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Ceuta have lost 13 of 16 league games and 6 of 8 at home, while Albacete have won 5 of their last 7 in all competitions, so the visitors arrive in far better shape.",
+                                "Ceuta are 10 points from safety and effectively need wins immediately, but that desperation has not translated into results, whereas Albacete are only 2 points above the drop zone and also need points to avoid being dragged in.",
+                                "The last league meeting at this ground ended 1-0 to Ceuta, but that was one of only two league wins for Ceuta in this season's sample and offers little evidence they can repeat it."
+                            ],
+                            "score": "0-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.28,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Ceuta have lost eight straight matches, while Albacete have won six of their last seven in all competitions.",
+                                "Ceuta are 10 points from safety, whereas Albacete are only two points above the relegation zone and have a more immediate need to protect their margin.",
+                                "No absences are listed for either side, but each squad-status list comes from one source and does not confirm full availability."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.28,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Ceuta are 22nd, 10 points from safety with 26 games left, while Albacete sit only 2 points above the relegation zone, so the visitors can treat this as a must-not-lose trip against the league's bottom side.",
+                                "Ceuta have lost nine of their last ten in all competitions, whereas Albacete have won six of their last eight, which outweighs Albacete's poor season-long away record for this specific match.",
+                                "One source lists no absences for either side, which does not confirm full squads, so expected goals are left unadjusted."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "3/4",
+                    "ai_combined": [
+                        0.3033,
+                        0.268,
+                        0.4286
+                    ],
+                    "p_adj": [
+                        0.305653,
+                        0.265518,
+                        0.428829
+                    ],
+                    "p_llm": [
+                        0.294026,
+                        0.27823,
+                        0.427744
+                    ],
+                    "p_shadow": [
+                        0.303317,
+                        0.268036,
+                        0.428647
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "ceuta-vs-albacete-2026-12-06"
+            },
+            "sha256": "948080946a2fe721d339190e28876276abd4c7e9be591b9618186b6232eeba95",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0040-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "granada",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0041",
+                "home": "sporting-gijon",
+                "inputs": {
+                    "elo_away": 1272.2,
+                    "elo_home": 1249.9,
+                    "lambda_away": 1.163132,
+                    "lambda_home": 1.371051,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T18:10:35Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.414503,
+                        0.269328,
+                        0.316169
+                    ],
+                    "p_elo": [
+                        0.396337,
+                        0.284521,
+                        0.319142
+                    ],
+                    "p_market": [
+                        0.406648,
+                        0.287292,
+                        0.306061
+                    ],
+                    "p_stat": [
+                        0.407307,
+                        0.275472,
+                        0.317221
+                    ],
+                    "retained_mass": 0.999999999973,
+                    "rho": -0.012562,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T18:15:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5162,
+                    "draw_risk": false,
+                    "over_2_5": 0.4628,
+                    "p": [
+                        0.4073,
+                        0.2755,
+                        0.3172
+                    ],
+                    "p_display": [
+                        40.7,
+                        27.6,
+                        31.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.131,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1053,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.091,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0852,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0828,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.27,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Granada are without suspended midfielder Rubén Alcaraz, an ever-present starter (15 of 15) who has scored only 1 of the team's goals, so the attacking loss is small (one source).",
+                                "Granada sit 4 points off automatic promotion and need points, while Sporting are 4 points off the play-offs and 11 off the top two.",
+                                "Granada play Tenerife just 3 days later and Sporting have 7 days before Eibar, which may stretch Granada's squad a little."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.27,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Granada are without suspended regular midfielder Rubén Alcaraz, who has started all 15 league games and contributed 1 goal, so their midfield loses a near ever-present starter.",
+                                "Granada are 3rd and only 4 points off automatic promotion, while Sporting Gijón are 10th and 4 points off the play-off places, so the away side has the stronger immediate incentive to take points.",
+                                "Sporting Gijón have lost three of their last four league games and have a negative home record this season, while Granada have won six of their last seven league matches."
+                            ],
+                            "score": "0-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.28,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Granada are without regular-starting midfielder Rubén Alcaraz, who has started all 15 league matches, although this suspension is listed by one source.",
+                                "Granada have only three days before their next league match, while Sporting have a full week until Eibar.",
+                                "Granada's nine wins in their last 10 matches in all competitions, including four away wins in eight league trips, make them slight favourites despite Sporting's home advantage."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.28,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Granada are without Rubén Alcaraz, a regular starter in all 15 league games, though only one source lists the suspension and he has just one league goal, so the midfield loss is real but limited.",
+                                "Granada have another league match in three days, a tighter turnaround than Sporting’s next game a week later, which can blunt an otherwise strong away side.",
+                                "Sporting have lost four of eight at home and scored only seven there, while Granada have won four of eight away, so a low home score and an away edge fit the records better than a typical home win."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.392,
+                        0.2772,
+                        0.3308
+                    ],
+                    "p_adj": [
+                        0.411266,
+                        0.276305,
+                        0.312429
+                    ],
+                    "p_llm": [
+                        0.317156,
+                        0.275369,
+                        0.407475
+                    ],
+                    "p_shadow": [
+                        0.391995,
+                        0.277218,
+                        0.330787
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "sporting-gijon-vs-granada-2026-12-06"
+            },
+            "sha256": "4b99d8fcc2ead82fb6bf0675eef47f47eabd6cc1ae87ada1d4441946d9776654",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0041-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "vfb-stuttgart",
                 "batch_id": "2026-12-05T0010Z-model-predict",
                 "competition": "bundesliga",
@@ -238,7 +1384,7 @@
                 "slug": "sv-elversberg-vs-vfb-stuttgart-2026-12-06"
             },
             "sha256": "a6771889d6d88ec071b6e74fe841b3a6500871b0e26851825b96d4689ea01a99",
-            "commit": "pending",
+            "commit": "09a29a35f14728d8a01f05b717ce8ffebf425309",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0112-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +1622,7 @@
                 "slug": "ac-horsens-vs-fc-copenhagen-2026-12-06"
             },
             "sha256": "b8ddb6cd896260640e399bda4cf41f96ea0eb376136437610c31090697d3c7cd",
-            "commit": "pending",
+            "commit": "09a29a35f14728d8a01f05b717ce8ffebf425309",
             "file": "https://thetouchlineatlas.com/ledger/dk-2627-0017-r1.json",
             "status": "pending",
             "result": null
@@ -714,7 +1860,7 @@
                 "slug": "stade-rennais-vs-brest-2026-12-06"
             },
             "sha256": "ff0fee3a901ee3ba40fe9afb4eac745d95331cdbd2a16d13e27af59b362e6db4",
-            "commit": "pending",
+            "commit": "09a29a35f14728d8a01f05b717ce8ffebf425309",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0092-r1.json",
             "status": "pending",
             "result": null
@@ -952,7 +2098,7 @@
                 "slug": "tottenham-hotspur-vs-arsenal-2026-12-06"
             },
             "sha256": "ec2604f13b855b422fd6889328e9b8bf8a8be2683db18552d0acdb47fdca2686",
-            "commit": "pending",
+            "commit": "09a29a35f14728d8a01f05b717ce8ffebf425309",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0136-r1.json",
             "status": "pending",
             "result": null
@@ -1190,7 +2336,7 @@
                 "slug": "juventus-vs-udinese-2026-12-06"
             },
             "sha256": "202f846029181b8d8580fb9cd8d2c436b01feeb5679d01e2e2330d388c70e174",
-            "commit": "pending",
+            "commit": "09a29a35f14728d8a01f05b717ce8ffebf425309",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0044-r1.json",
             "status": "pending",
             "result": null
@@ -1406,7 +2552,7 @@
                 "slug": "hellas-verona-vs-palermo-2026-12-06"
             },
             "sha256": "56ba08e2710eaf23bdfb4b471caecc64f5b67b4483e4a65ebef5a247d4805a42",
-            "commit": "pending",
+            "commit": "09a29a35f14728d8a01f05b717ce8ffebf425309",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0039-r1.json",
             "status": "pending",
             "result": null
@@ -17068,8 +18214,12 @@
             "sha256": "6c19f836ab56c1f0c4cd78a6f0aa833fcaa03ed093883c60458d78ec8c6fe9e9",
             "commit": "e84c841a8f97346e055ed45617191a98de9123fe",
             "file": "https://thetouchlineatlas.com/ledger/dk-2627-0013-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.1929
+            }
         },
         {
             "record": {
@@ -17306,8 +18456,12 @@
             "sha256": "dedb843130a7e92dd08f1c006b8e6408eacdd6f18fcf37b97b5a6116dc9a426d",
             "commit": "e84c841a8f97346e055ed45617191a98de9123fe",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0032-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-0",
+                "correct": false,
+                "rps": 0.7472
+            }
         },
         {
             "record": {
@@ -17544,8 +18698,12 @@
             "sha256": "41df11fd04a363376a9decab26a929e35a6691307e3453de47627cc8b2b3f458",
             "commit": "e84c841a8f97346e055ed45617191a98de9123fe",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0100-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-4",
+                "correct": true,
+                "rps": 0.0285
+            }
         },
         {
             "record": {
@@ -17782,8 +18940,12 @@
             "sha256": "c268f626978ec9e1e2ae42c8ea903c43ddd40a6eb4f7954bf01535422a86d173",
             "commit": "e84c841a8f97346e055ed45617191a98de9123fe",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0035-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.1496
+            }
         },
         {
             "record": {
@@ -22076,8 +23238,12 @@
             "sha256": "84520a87ec9b3977f25e54b1fbae687c7cd06291c10fb13a9dca2fe1a6d70c02",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0123-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.1462
+            }
         },
         {
             "record": {
@@ -23278,8 +24444,12 @@
             "sha256": "5e6980c22a8139bedb1a78b9c71df94860804846c33a7d32b6acb0a6098cac51",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0035-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1306
+            }
         },
         {
             "record": {
