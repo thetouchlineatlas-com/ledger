@@ -7,6 +7,482 @@
     "records": [
         {
             "record": {
+                "away": "avispa-fukuoka",
+                "batch_id": "2026-12-04T1210Z-model-predict",
+                "competition": "j1-league",
+                "cutoff_utc": "2026-12-04T12:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "j1-2627-0036",
+                "home": "kashiwa-reysol",
+                "inputs": {
+                    "elo_away": 1353.5,
+                    "elo_home": 1560,
+                    "lambda_away": 0.824004,
+                    "lambda_home": 1.66682,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T07:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.573514,
+                        0.243093,
+                        0.183392
+                    ],
+                    "p_elo": [
+                        0.630105,
+                        0.234053,
+                        0.135842
+                    ],
+                    "p_market": [
+                        0.639365,
+                        0.220221,
+                        0.140414
+                    ],
+                    "p_stat": [
+                        0.609306,
+                        0.236106,
+                        0.154587
+                    ],
+                    "retained_mass": 0.999999999964,
+                    "rho": -0.003954,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T07:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T07:14:03Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4526,
+                    "draw_risk": false,
+                    "over_2_5": 0.4588,
+                    "p": [
+                        0.6093,
+                        0.2361,
+                        0.1546
+                    ],
+                    "p_display": [
+                        60.9,
+                        23.6,
+                        15.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1462,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1223,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1109,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1007,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0809,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.19,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Fukuoka are 20th, 7 points from safety, while Kashiwa are 2nd and 7 points off the leaders, so both sides need the points, but Kashiwa are far stronger.",
+                                "Fukuoka have lost 8 of 8 away league games (4 goals scored, 17 conceded) and 8 of their last 9 matches, while Kashiwa are 6W 0D 3L at home.",
+                                "No absences are listed for either side, but the unavailable list could not be read from one source, so adjustments stay at 1.0."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Kashiwa are 2nd and chasing the leaders, while Fukuoka are bottom and 7 points from safety, so the home side has far more to play for.",
+                                "Fukuoka have lost 8 of 8 away league games this season, scoring only 4 goals, which makes an away upset very unlikely.",
+                                "No confirmed absences are listed for either side, though one source for each club could not be read, so team news is treated as neutral."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Avispa Fukuoka have lost all eight of their away league matches this season, making them heavy underdogs at second-placed Kashiwa Reysol, who have won eight of their last ten games in all competitions.",
+                                "Kashiwa Reysol have played three times in the last 14 days and face an Emperor's Cup tie in three days, whereas Avispa Fukuoka arrive on a full week of rest.",
+                                "No absences are listed for either club, though one source could not be read for both sides so unconfirmed injuries remain possible."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.2,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Kashiwa are seven points off the leaders, while bottom-side Fukuoka are seven points from safety, giving both strong but very different points pressure.",
+                                "Kashiwa have won eight of their past ten in all competitions, whereas Fukuoka have lost eight of their past nine and are 0-8 away in the league.",
+                                "Kashiwa have only three days before an Emperor's Cup tie after this match, but Fukuoka have a full week until their next fixture."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.16,
+                                "home": 0.74
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Avispa are 20th and 7 points from safety with 21 games left, so they need points more, while Kashiwa are 2nd and only 7 behind the leaders.",
+                                "Avispa have lost all eight league away games, scoring only four, so an away result is far less likely than the league’s usual away-win rate.",
+                                "No absences are listed for either side, but each unavailable list could not be read from one source, so fitness is not confirmed."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6302,
+                        0.2239,
+                        0.1459
+                    ],
+                    "p_adj": [
+                        0.609307,
+                        0.236106,
+                        0.154587
+                    ],
+                    "p_llm": [
+                        0.708624,
+                        0.177662,
+                        0.113714
+                    ],
+                    "p_shadow": [
+                        0.630246,
+                        0.223853,
+                        0.145901
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "kashiwa-reysol-vs-avispa-fukuoka-2026-12-06"
+            },
+            "sha256": "ce98f3d872e1b4509d117b6f28adf81edb2db400dbfcfb4932946d0ee00747b0",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/j1-2627-0036-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "fagiano-okayama",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "j1-league",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "j1-2627-0037",
+                "home": "machida-zelvia",
+                "inputs": {
+                    "elo_away": 1440.6,
+                    "elo_home": 1591.9,
+                    "lambda_away": 0.78231,
+                    "lambda_home": 1.605853,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T07:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.569363,
+                        0.249719,
+                        0.180918
+                    ],
+                    "p_elo": [
+                        0.577442,
+                        0.251459,
+                        0.171099
+                    ],
+                    "p_market": [
+                        0.507584,
+                        0.267589,
+                        0.224827
+                    ],
+                    "p_stat": [
+                        0.579529,
+                        0.247953,
+                        0.172518
+                    ],
+                    "retained_mass": 0.999999999792,
+                    "rho": -0.003922,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T07:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T07:14:03Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4334,
+                    "draw_risk": false,
+                    "over_2_5": 0.4285,
+                    "p": [
+                        0.5795,
+                        0.248,
+                        0.1725
+                    ],
+                    "p_display": [
+                        58,
+                        24.8,
+                        17.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1496,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1205,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.115,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0942,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0916,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Machida are 3rd with 34 goals scored and 11 conceded, and have 4W 4D 1L at home, while Okayama have conceded 12 in 9 away league games.",
+                                "Machida have 3 rest days after a Thursday continental match against 8 for Okayama, and both sides have an Emperors Cup tie 3 days later, so some rotation is possible.",
+                                "No absences are listed for either side, but the unavailable list could not be read from one source for each, so adjustments stay at 1.0."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Machida have played 3 matches in the last 14 days and only 3 rest days before this one, while Okayama have had 8 rest days, so fatigue could narrow the gap between the sides.",
+                                "Machida are 3rd and 8 points behind the leaders with 22 left, so they still need wins to keep any title pressure on, whereas Okayama are 9 points clear of the relegation zone and have less at stake.",
+                                "Machida are unbeaten in their last 5 league games and have lost only once at home all season, while Okayama have lost 4 of their last 6 away league matches."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.25,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Machida Zelvia have only three days of rest following an AFC Champions League Two fixture compared to Fagiano Okayama's eight days, which could temper the hosts' energy with an Emperor's Cup tie also coming three days later.",
+                                "No absences are listed for either club, though one source could not be read for both sides so we do not guess at potential missing players.",
+                                "Machida Zelvia have lost just once in 16 league games while conceding only 11 goals, giving them a clear edge in quality over an Okayama side that is unbeaten in four league outings."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.27,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Machida have only three rest days after their 2-1 AFC Champions League Two win, versus Okayama's eight, which slightly tempers the home edge.",
+                                "Machida's 34-11 league goal record and 4-1 win over Tokyo Verdy point to a stronger baseline than Okayama, despite the visitors' improved three-match unbeaten finish.",
+                                "Machida won the most recent league meeting at this stadium 1-0."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.29,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Machida have only 3 rest days and 3 matches in the last 14 days, including continental football, with an Emperors Cup tie 3 days later, while Okayama have had 8 days' rest.",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for both clubs, so fitness is not confirmed and expected goals are left unchanged.",
+                                "Machida are unbeaten in the league aside from one loss and far tighter defensively (34-11) than mid-table Okayama, but four of their nine home games have been draws, which points to a narrow home win rather than a rout."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.569,
+                        0.2524,
+                        0.1786
+                    ],
+                    "p_adj": [
+                        0.579529,
+                        0.247953,
+                        0.172518
+                    ],
+                    "p_llm": [
+                        0.52607,
+                        0.269924,
+                        0.204006
+                    ],
+                    "p_shadow": [
+                        0.568978,
+                        0.252447,
+                        0.178576
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "machida-zelvia-vs-fagiano-okayama-2026-12-06"
+            },
+            "sha256": "4f23be8fc2eace936c2e8359372a35223eeeba74c40552cae94461b44625aa0a",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/j1-2627-0037-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "melbourne-victory",
                 "batch_id": "2026-12-05T0010Z-model-predict",
                 "competition": "a-league",
@@ -238,7 +714,7 @@
                 "slug": "sydney-fc-vs-melbourne-victory-2026-12-06"
             },
             "sha256": "5207ebf8f277ed887faa0a94aed578195404759f91c4482d5fb291b966bf5e02",
-            "commit": "pending",
+            "commit": "4d0f96f6c1f70f8e17b069d11db38843d33882fc",
             "file": "https://thetouchlineatlas.com/ledger/al-2627-0006-r1.json",
             "status": "pending",
             "result": null
@@ -476,7 +952,7 @@
                 "slug": "gamba-osaka-vs-yokohama-f-marinos-2026-12-06"
             },
             "sha256": "78fca0a178a9701826411a4d7cc6ba99c896188a08e245f789477bb86a9f2451",
-            "commit": "pending",
+            "commit": "4d0f96f6c1f70f8e17b069d11db38843d33882fc",
             "file": "https://thetouchlineatlas.com/ledger/j1-2627-0035-r1.json",
             "status": "pending",
             "result": null
@@ -19321,8 +19797,12 @@
             "sha256": "1f1ceff48ee9ac2735b98e802a1d31a4d2c032b83f28440fd3120369d83ba8db",
             "commit": "43894e0736438914292d5469ed66326b45a44cab",
             "file": "https://thetouchlineatlas.com/ledger/j1-2627-0030-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-0",
+                "correct": false,
+                "rps": 0.3277
+            }
         },
         {
             "record": {
@@ -19559,8 +20039,12 @@
             "sha256": "46f030b04f0edae211a286b97a18235cfd11e52272b73d5cce818b131b27e993",
             "commit": "43894e0736438914292d5469ed66326b45a44cab",
             "file": "https://thetouchlineatlas.com/ledger/j1-2627-0031-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1425
+            }
         },
         {
             "record": {
