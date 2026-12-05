@@ -7,6 +7,1412 @@
     "records": [
         {
             "record": {
+                "away": "vfb-stuttgart",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "bundesliga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "bl-2627-0112",
+                "home": "sv-elversberg",
+                "inputs": {
+                    "elo_away": 1584.5,
+                    "elo_home": 1320.2,
+                    "lambda_away": 2.139466,
+                    "lambda_home": 1.48542,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-05T17:08:08Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.260035,
+                        0.219749,
+                        0.520216
+                    ],
+                    "p_elo": [
+                        0.175984,
+                        0.253492,
+                        0.570524
+                    ],
+                    "p_market": [
+                        0.258832,
+                        0.217845,
+                        0.523323
+                    ],
+                    "p_stat": [
+                        0.220779,
+                        0.242401,
+                        0.53682
+                    ],
+                    "retained_mass": 0.999999999845,
+                    "rho": -0.070616,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0521,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T16:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T17:13:34Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6918,
+                    "draw_risk": false,
+                    "over_2_5": 0.6949,
+                    "p": [
+                        0.2208,
+                        0.2424,
+                        0.5368
+                    ],
+                    "p_display": [
+                        22.1,
+                        24.2,
+                        53.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0935,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0742,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0667,
+                            "score": "1-3"
+                        },
+                        {
+                            "p": 0.0629,
+                            "score": "0-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.25,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Stuttgart are missing regular centre-back Jeff Chabot (10 of 11 league starts) and Finn Jeltsch is doubtful, which weakens their defence; team news here rests mostly on one source per player.",
+                                "Stuttgart have played 3 matches in 14 days with a Champions League game against Lille in 3 days, while Elversberg have had 8 rest days, so rotation or tired legs are possible.",
+                                "Elversberg have lost 4 of their last 5 league games including 0-5 at Köln, so their home goals (12 in 5) are offset by a leaky defence."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.93,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.27,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Stuttgart are missing regular starting centre-back Jeff Chabot (10 league starts) and have doubts over fellow regular defender Finn Jeltsch (7 starts), weakening a defence that has conceded 17 goals in 11 games.",
+                                "Stuttgart have played 3 matches in the last 14 days and face a Champions League game against Lille 3 days after this one, while Elversberg have had 8 rest days and only 1 match in the same period.",
+                                "Elversberg have lost their last three Bundesliga matches, conceding 8 goals in that run, while Stuttgart are unbeaten in their last three league games."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.94,
+                            "m_home": 1.03,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.25,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Stuttgart have played three matches in the past 14 days and face a Champions League tie against Lille in just three days, whereas Elversberg come in with eight rest days.",
+                                "Stuttgart's defense is weakened with regular starter Jeff Chabot (10 league starts) confirmed out by a second source and fellow regular starter Finn Jeltsch (7 starts) listed as doubtful by one source.",
+                                "Elversberg enter on a three-match losing streak in the league, but having scored 12 goals in five home games gives them a real chance to exploit Stuttgart's depleted backline."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.25,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Stuttgart have had three matches in 14 days and face Lille in the Champions League three days later, while Elversberg have had eight days' rest.",
+                                "Elversberg are without Campbell, who has scored 2 of their 17 league goals, though his absence is listed by one source; Stuttgart miss regular-starting centre-back Chabot.",
+                                "Elversberg enter after five defeats in their last six matches, including a 0-5 loss at Köln, whereas Stuttgart have lost only one of their last six."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 0.98,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.28,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Stuttgart have played 3 matches in 14 days and face Lille in the Champions League in 3 days, while Elversberg have had 8 rest days and only 1 match in that span.",
+                                "Stuttgart are without confirmed regular starter Jeff Chabot (10 of 11 league starts); Elversberg’s Cole Campbell (5 starts, 12% of their league goals) is listed out by one source only, and other absences are single-source or non-starters.",
+                                "Elversberg have lost their last three matches and failed to score in three of the last four, so their decent home record is less reliable than Stuttgart’s more competitive recent results."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.2435,
+                        0.2507,
+                        0.5058
+                    ],
+                    "p_adj": [
+                        0.223292,
+                        0.246394,
+                        0.530314
+                    ],
+                    "p_llm": [
+                        0.333873,
+                        0.260498,
+                        0.405629
+                    ],
+                    "p_shadow": [
+                        0.243512,
+                        0.25071,
+                        0.505778
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "sv-elversberg-vs-vfb-stuttgart-2026-12-06"
+            },
+            "sha256": "a6771889d6d88ec071b6e74fe841b3a6500871b0e26851825b96d4689ea01a99",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/bl-2627-0112-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "fc-copenhagen",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "danish-superliga",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "dk-2627-0017",
+                "home": "ac-horsens",
+                "inputs": {
+                    "elo_away": 1676.8,
+                    "elo_home": 1395.3,
+                    "lambda_away": 1.934144,
+                    "lambda_home": 1.245554,
+                    "last_result_used": "2026-11-30",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-05T17:08:08Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.234684,
+                        0.240776,
+                        0.52454
+                    ],
+                    "p_elo": [
+                        0.164171,
+                        0.248431,
+                        0.587398
+                    ],
+                    "p_market": [
+                        0.152459,
+                        0.219489,
+                        0.628053
+                    ],
+                    "p_stat": [
+                        0.193898,
+                        0.242964,
+                        0.563138
+                    ],
+                    "retained_mass": 0.999999999701,
+                    "rho": -0.098635,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T17:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T17:13:34Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6175,
+                    "draw_risk": false,
+                    "over_2_5": 0.6163,
+                    "p": [
+                        0.1939,
+                        0.243,
+                        0.5631
+                    ],
+                    "p_display": [
+                        19.4,
+                        24.3,
+                        56.3
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1111,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.104,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0835,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0758,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0671,
+                            "score": "1-3"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.26,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Copenhagen play their fifth match in 15 days on 4 days' rest, with a Conference League game against Lugano 4 days later, while Horsens have had 7 rest days and only 2 matches in 14 days.",
+                                "Horsens are without Vestergaard and Kolskogen (a regular starter with 1 league goal) is doubtful, but both reports come from one source and the goal impact is small.",
+                                "Copenhagen are 2nd and three points off the lead, but they have lost 3 of their last 4 games without scoring, while Horsens have lost 3 of their last 4 league games."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.55,
+                                "draw": 0.27,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Horsens may be without regular starting defender Ole Martin Kolskogen (9 league starts), weakening a defence that has conceded in 5 of their last 6 league matches.",
+                                "FC Copenhagen have played 4 matches in 14 days and have a Conference League match in 4 days, but their squad depth should absorb this better than Horsens' thinner squad.",
+                                "FC Copenhagen are 3 points behind the leaders and need a win to keep pressure on the title race, while Horsens are 8 points above the relegation zone with less immediate urgency."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.26,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "FC Copenhagen face a crowded run of four matches in the past 14 days with a European tie against FC Lugano in four days, giving AC Horsens a three-day rest advantage.",
+                                "FC Copenhagen need the points to stay in the title race as they sit second, just three points behind the league leaders.",
+                                "Team news relies on only one source, which lists AC Horsens regular starting defender Ole Martin Kolskogen (9 league starts) as doubtful."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.99,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.52,
+                                "draw": 0.26,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Copenhagen have had only four rest days, four matches in 14 days and a Conference League match four days later, which may temper their usual edge.",
+                                "Horsens have regular-starting defender Ole Martin Kolskogen doubtful, alongside Christian Vestergaard out; both reports are from one source, so the defensive reduction is modest.",
+                                "Copenhagen are stronger over the season but have failed to score in each of their last three matches, making a narrow away win more likely than a high-scoring one."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.25,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Copenhagen have played four matches in 14 days and face Lugano in Europe four days later, while Horsens have had seven days' rest.",
+                                "Horsens regular-starting defender Kolskogen (9 of 16 league starts) is only doubtful from one source, and Copenhagen's Mattsson is likewise single-source and doubtful with no role listed, so neither absence is confirmed.",
+                                "Copenhagen are 3 points behind the leaders with 16 games left, so the points matter more for them than for 8th-placed Horsens, who are 8 points above the relegation zone."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.2015,
+                        0.2469,
+                        0.5516
+                    ],
+                    "p_adj": [
+                        0.191402,
+                        0.242782,
+                        0.565816
+                    ],
+                    "p_llm": [
+                        0.24519,
+                        0.261527,
+                        0.493284
+                    ],
+                    "p_shadow": [
+                        0.201515,
+                        0.246903,
+                        0.551582
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "ac-horsens-vs-fc-copenhagen-2026-12-06"
+            },
+            "sha256": "b8ddb6cd896260640e399bda4cf41f96ea0eb376136437610c31090697d3c7cd",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dk-2627-0017-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "brest",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "ligue-1",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0092",
+                "home": "stade-rennais",
+                "inputs": {
+                    "elo_away": 1501.3,
+                    "elo_home": 1544.6,
+                    "lambda_away": 1.415253,
+                    "lambda_home": 1.905342,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-05T17:08:08Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.487571,
+                        0.228976,
+                        0.283453
+                    ],
+                    "p_elo": [
+                        0.466027,
+                        0.2769,
+                        0.257073
+                    ],
+                    "p_market": [
+                        0.47252,
+                        0.252744,
+                        0.274736
+                    ],
+                    "p_stat": [
+                        0.476196,
+                        0.252871,
+                        0.270934
+                    ],
+                    "retained_mass": 0.999999999755,
+                    "rho": -0.032599,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0083,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T16:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T17:13:34Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6532,
+                    "draw_risk": false,
+                    "over_2_5": 0.6369,
+                    "p": [
+                        0.4762,
+                        0.2529,
+                        0.2709
+                    ],
+                    "p_display": [
+                        47.6,
+                        25.3,
+                        27.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1111,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0907,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0725,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0659,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0641,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.25,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Rennes are without first-choice goalkeeper Brice Samba (9 league starts) and midfielder Mahdi Camara (7 starts), both confirmed by two sources, which weakens a side that has conceded 25 in 12 games.",
+                                "Brest have won five of their last six in all competitions and conceded only 12 league goals, while Rennes have lost five of their last seven and shipped 14 goals in their last four losses.",
+                                "Rennes play Dinamo Zagreb in the Europa League four days later after three matches in 14 days, while Brest have had nine rest days and only one recent match."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.26,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Rennes are missing first-choice goalkeeper Brice Samba (9 league starts) and regular midfielder Mahdi Camara (7 starts), weakening their spine; Brest's absentees are less central, with only Raphaël Le Guen (5 starts) a regular and Chardonne",
+                                "Rennes have lost four of their last five league games and conceded 13 goals in that run, while Brest have won four straight Ligue 1 matches without conceding.",
+                                "Rennes played three matches in the 14 days before this one and have a Europa League game four days later, whereas Brest had nine rest days and only one recent match."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1.07,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.25,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Stade Rennais are without confirmed regular starters in goalkeeper Brice Samba and midfielder Mahdi Camara, while Brest's listed absences only come from one source.",
+                                "Stade Rennais have played three matches in the last 14 days and face a Europa League fixture in four days, whereas Brest have had nine rest days and no midweek commitments.",
+                                "Brest arrive on a four-match winning streak with four consecutive clean sheets to challenge a Winless-in-six Stade Rennais side that remains strong at Roazhon Park."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1.04,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.27,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Rennes are without regular goalkeeper Brice Samba and regular midfielder Mahdi Camara, while Brest's defensive concerns are only listed by one source.",
+                                "Brest have had nine rest days and one match in the previous 14 days, whereas Rennes have a Europa League match four days later after a busier run.",
+                                "Brest arrive on a five-match winning run with four clean sheets, while Rennes have lost their past two and conceded six goals."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.96,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.29,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Rennes are without first-choice goalkeeper Samba (9 of 12 league starts) and regular midfielder Camara (7 starts), both confirmed by two sources; Brest’s listed absences are single-source and not regular starters, so they are not treated as",
+                                "Rennes have had 3 matches in 14 days and face Dinamo Zagreb in the Europa League four days later, while Brest have had one match in that span and six days until Troyes.",
+                                "Brest have won four straight, including away, while Rennes have taken one point from their last four league games, which offsets Rennes’ strong home record in a tight match."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.4491,
+                        0.2582,
+                        0.2926
+                    ],
+                    "p_adj": [
+                        0.46774,
+                        0.255601,
+                        0.27666
+                    ],
+                    "p_llm": [
+                        0.375429,
+                        0.264557,
+                        0.360014
+                    ],
+                    "p_shadow": [
+                        0.449143,
+                        0.258243,
+                        0.292614
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "stade-rennais-vs-brest-2026-12-06"
+            },
+            "sha256": "ff0fee3a901ee3ba40fe9afb4eac745d95331cdbd2a16d13e27af59b362e6db4",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0092-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "arsenal",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0136",
+                "home": "tottenham-hotspur",
+                "inputs": {
+                    "elo_away": 1739.5,
+                    "elo_home": 1439.2,
+                    "lambda_away": 1.660734,
+                    "lambda_home": 0.935288,
+                    "last_result_used": "2026-12-03",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-05T17:08:08Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.203376,
+                        0.260619,
+                        0.536005
+                    ],
+                    "p_elo": [
+                        0.151847,
+                        0.24259,
+                        0.605563
+                    ],
+                    "p_market": [
+                        0.237891,
+                        0.269683,
+                        0.492427
+                    ],
+                    "p_stat": [
+                        0.175157,
+                        0.251371,
+                        0.573472
+                    ],
+                    "retained_mass": 0.999999999966,
+                    "rho": -0.07201,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T16:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T17:13:34Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4966,
+                    "draw_risk": false,
+                    "over_2_5": 0.4857,
+                    "p": [
+                        0.1752,
+                        0.2513,
+                        0.5735
+                    ],
+                    "p_display": [
+                        17.5,
+                        25.1,
+                        57.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1236,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1197,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.11,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1029,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0799,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.29,
+                                "home": 0.26
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Arsenal won all five recent league meetings, including 4-1 and 4-1 in the last two seasons' meetings, scoring at least twice in four of them.",
+                                "Tottenham are missing Tel (6 starts, 1 goal) plus four other injured players, while Arsenal's Saka (3 goals, 15% of the team's) is doubtful, with two sources for each.",
+                                "Arsenal have drawn their last five games and face Real Madrid in 3 days, so rotation is possible, while Tottenham have 8 days before their next match."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.28,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Tottenham are missing Mathys Tel, a forward with 6 league starts, and have several other absentees, while Arsenal's main doubt is Bukayo Saka, who has 3 league goals; Saka's potential absence matters more to Arsenal's attack than Tel's does",
+                                "Arsenal have won the last five league meetings, including 4-1 and 1-4 wins in the most recent two, so this fixture has been heavily one-sided.",
+                                "Arsenal are top and four points clear, so they need the points to protect their lead, while Tottenham are mid-table and 11 points off the top, giving Arsenal the sharper incentive."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.27,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Arsenal's regular starter Bukayo Saka (15% of their league goals) is doubtful, while Tottenham are missing forward Mathys Tel (6 league starts) and four other attackers.",
+                                "Arsenal face a Champions League tie against Real Madrid just three days after this match, whereas Tottenham have an eight-day break before their next fixture.",
+                                "League-leaders Arsenal have won each of the last five league meetings against Tottenham, including three consecutive away victories in this derby."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.29,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Tottenham are without several attackers including Tel, who has six league starts, while Arsenal’s Saka is doubtful after contributing three league goals.",
+                                "Arsenal have won each of the last five league derbies, including their last three visits to Tottenham.",
+                                "Tottenham’s recent run of four wins in six has improved their prospects, but Arsenal remain league leaders and have lost only once in 13 league matches."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.96,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.29,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Arsenal have won all five listed recent league meetings, including 4-1 and 1-4, so this derby has not been level on recent results.",
+                                "Arsenal have had 3 matches in the previous 14 days and play Real Madrid in the Champions League three days later, a heavier run than Spurs, who next play in eight days.",
+                                "Spurs are confirmed without several attackers, including Tel (6 league starts, 7% of their goals); Saka is only doubtful, not confirmed out, so Arsenal's expected goals are left unchanged."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.19,
+                        0.2613,
+                        0.5488
+                    ],
+                    "p_adj": [
+                        0.173074,
+                        0.253933,
+                        0.572994
+                    ],
+                    "p_llm": [
+                        0.26773,
+                        0.284197,
+                        0.448074
+                    ],
+                    "p_shadow": [
+                        0.189981,
+                        0.261267,
+                        0.548752
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "tottenham-hotspur-vs-arsenal-2026-12-06"
+            },
+            "sha256": "ec2604f13b855b422fd6889328e9b8bf8a8be2683db18552d0acdb47fdca2686",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0136-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "udinese",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0044",
+                "home": "juventus",
+                "inputs": {
+                    "elo_away": 1374,
+                    "elo_home": 1597.1,
+                    "lambda_away": 0.833679,
+                    "lambda_home": 1.749242,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-05T17:08:08Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.59034,
+                        0.234495,
+                        0.175165
+                    ],
+                    "p_elo": [
+                        0.645088,
+                        0.228475,
+                        0.126438
+                    ],
+                    "p_market": [
+                        0.678803,
+                        0.201496,
+                        0.119701
+                    ],
+                    "p_stat": [
+                        0.625669,
+                        0.22885,
+                        0.145481
+                    ],
+                    "retained_mass": 0.999999999929,
+                    "rho": -0.006607,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T17:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T17:13:34Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4649,
+                    "draw_risk": false,
+                    "over_2_5": 0.482,
+                    "p": [
+                        0.6257,
+                        0.2288,
+                        0.1455
+                    ],
+                    "p_display": [
+                        62.6,
+                        22.9,
+                        14.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1393,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1225,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1082,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1021,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0744,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.22,
+                                "home": 0.63
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Juventus lack suspended ever-present forward Kolo Muani (2 league goals, 2 assists), though his output is modest; Udinese miss regular starter Keinan Davis and midfielder Piotrowski, with defender Ebosse doubtful.",
+                                "Udinese are level on points with 18th place and need points badly, while Juventus sit 12 points above the drop zone.",
+                                "Juventus have only 3 rest days and 4 matches in 14 days with a Europa League trip next, while Udinese had 7 days of rest, which trims the home edge slightly."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.94,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.19,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juventus are without suspended regular starter Kolo Muani, who has started all 13 league games and contributed 2 goals and 2 assists, but retain most of their core; Udinese miss regular forward Keinan Davis (9 starts, 2 assists) and midfiel",
+                                "Udinese are level on points with 18th and in the relegation zone on tiebreakers, so they need points desperately, but Juventus are 12 points clear of the drop and chasing European places, giving the home side more margin and motivation to c",
+                                "Juventus have won 4 of 6 home league games this season and beat Udinese 3-1 in their most recent league meeting, while Udinese have lost 3 of 6 away games and only ended a long winless run with a 1-0 home win over Fiorentina last time out."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.92,
+                            "m_home": 0.93,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Both attacks are weakened, with Juventus missing suspended ever-present forward Randal Kolo Muani (13 starts, 11% of league goals) and Udinese without regular starting striker Keinan Davis (9 starts) and midfielder Jakub Piotrowski (6 start",
+                                "Juventus have a much heavier workload, coming off three days' rest after playing four times in 14 days with a Europa League trip in four days, whereas Udinese have had a full week to prepare.",
+                                "Udinese sit 17th and are level on nine points with the top relegation spot, giving them an urgent need for points despite losing the last five meetings across all competitions against Juventus."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.89,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juventus lose ever-present forward Kolo Muani (13 league starts, two goals and two assists), but Udinese are without regular-starting creator Davis and midfielder Piotrowski.",
+                                "Juventus have had only three rest days and four matches in 14 days, with a Europa League trip four days away, whereas Udinese have had seven days' rest.",
+                                "Juventus' 4-1-1 home league record and 11-4 home goal difference make them strong favourites against an Udinese side with only two league wins and 26 goals conceded."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.93,
+                            "m_home": 0.94,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.23,
+                                "home": 0.61
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Juventus are without suspended regular starter Randal Kolo Muani (13 of 13 league starts, 11% of their league goals and 2 assists); Udinese miss regular starter Keinan Davis (9 starts, 2 assists) and midfielder Jakub Piotrowski (6 starts), ",
+                                "Udinese are level on points with 18th and need the result to stay out of the relegation places, while Juventus are 12 points clear of that zone.",
+                                "Juventus have had only 3 rest days and 4 matches in the last 14 days, with a Europa League match 4 days later, against Udinese’s 7 days’ rest."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6246,
+                        0.2298,
+                        0.1457
+                    ],
+                    "p_adj": [
+                        0.620494,
+                        0.234424,
+                        0.145082
+                    ],
+                    "p_llm": [
+                        0.640343,
+                        0.211823,
+                        0.147833
+                    ],
+                    "p_shadow": [
+                        0.624564,
+                        0.229774,
+                        0.145663
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "juventus-vs-udinese-2026-12-06"
+            },
+            "sha256": "202f846029181b8d8580fb9cd8d2c436b01feeb5679d01e2e2330d388c70e174",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0044-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "palermo",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0039",
+                "home": "hellas-verona",
+                "inputs": {
+                    "elo_away": 1344.1,
+                    "elo_home": 1109.9,
+                    "lambda_away": 1.65511,
+                    "lambda_home": 1.333362,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T17:08:08Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.299018,
+                        0.260778,
+                        0.440204
+                    ],
+                    "p_elo": [
+                        0.198195,
+                        0.261735,
+                        0.540071
+                    ],
+                    "p_market": [
+                        0.426988,
+                        0.269643,
+                        0.303369
+                    ],
+                    "p_stat": [
+                        0.243072,
+                        0.261332,
+                        0.495595
+                    ],
+                    "retained_mass": 0.999999999967,
+                    "rho": -0.09285,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T16:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T17:13:34Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6048,
+                    "draw_risk": false,
+                    "over_2_5": 0.575,
+                    "p": [
+                        0.2431,
+                        0.2613,
+                        0.4956
+                    ],
+                    "p_display": [
+                        24.3,
+                        26.1,
+                        49.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1217,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1036,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0822,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0777,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0614,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.28,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Palermo lead Serie B by 3 points and are 8 clear of 3rd, while Verona at 12th are only 2 points off the play-offs and 5 above the drop, so Palermo are the stronger side with more at stake.",
+                                "Both sides have injury doubts from one source only; Palermo's Bani (8 starts) is doubtful and Verona's absences are mostly rotation players, so the effect is small.",
+                                "Palermo have scored 33 goals in 14 games and won their last two by 4-1 and 3-0, while Verona have won only one of their last five and conceded in most of them."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.29,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Palermo are top and 8 points clear of 3rd, so they can strengthen their automatic-promotion grip, while Verona are only 2 points off the play-off places and need a result at home.",
+                                "Verona have several single-source injury doubts, but none are regular starters; Palermo's main concern is regular starter Mattia Bani, though he is only doubtful.",
+                                "Palermo have won 4 of their last 5 and scored 11 goals in that run, while Verona are winless in 4 with 3 defeats, suggesting the leaders are better placed to take the points."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1.04,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.28,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Palermo have Pierozzi out and regular-starting defender Bani doubtful, modestly improving Verona's scoring outlook, but all listed team news is from one source.",
+                                "Verona are only two points off the promotion play-off places, giving the hosts a strong need to pursue a home result.",
+                                "Palermo have won 10 of 14 league matches and scored 33 goals, while Verona have taken one point from their last three league games."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.3,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Palermo lead by 3 points and are 8 clear of 3rd, while Verona are only 2 points off the play-off places, so the leaders have more to protect away.",
+                                "Palermo have lost once in 10 recent matches and scored freely, whereas Verona have one win in five, which points to an away edge despite a solid home defence.",
+                                "Every absence is from one source and mostly doubtful squad players, with no confirmed first-choice scorer or goalkeeper out, so neither side's expected goals are cut."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.2473,
+                        0.2673,
+                        0.4854
+                    ],
+                    "p_adj": [
+                        0.242903,
+                        0.262177,
+                        0.494919
+                    ],
+                    "p_llm": [
+                        0.264829,
+                        0.287674,
+                        0.447496
+                    ],
+                    "p_shadow": [
+                        0.247317,
+                        0.267283,
+                        0.4854
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "hellas-verona-vs-palermo-2026-12-06"
+            },
+            "sha256": "56ba08e2710eaf23bdfb4b471caecc64f5b67b4483e4a65ebef5a247d4805a42",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0039-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "excelsior",
                 "batch_id": "2026-12-05T0010Z-model-predict",
                 "competition": "eredivisie",
@@ -238,7 +1644,7 @@
                 "slug": "ado-den-haag-vs-excelsior-2026-12-06"
             },
             "sha256": "c625fe3f325af9c88ae91eaf779fd4afedf62964ceeb0101412421fbe345bedc",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0039-r1.json",
             "status": "pending",
             "result": null
@@ -345,7 +1751,7 @@
                 "slug": "crewe-alexandra-vs-plymouth-argyle-2026-12-06"
             },
             "sha256": "4006e6d4a1f626558251841e3f9d7e2c45f0f3d5aa18eb9a8fb7ba3fe86a627f",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0012-r1.json",
             "status": "pending",
             "result": null
@@ -583,7 +1989,7 @@
                 "slug": "panathinaikos-gr-vs-aris-2026-12-06"
             },
             "sha256": "27507853c1bd7b7a714d90b30553cb1420afcfa12a42070be89cf70556578266",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/gr-2627-0018-r1.json",
             "status": "pending",
             "result": null
@@ -821,7 +2227,7 @@
                 "slug": "ofi-crete-gr-vs-iraklis-2026-12-06"
             },
             "sha256": "1602dd1199b4e9692472dc2525396f3262d2bdb2fb0816e99ba14cfe93a5711a",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/gr-2627-0019-r1.json",
             "status": "pending",
             "result": null
@@ -1059,7 +2465,7 @@
                 "slug": "athletic-club-vs-real-madrid-2026-12-06"
             },
             "sha256": "47515c97956e99699ee617c778dc6bea7d5094c8b42cf401bb1a51af8b36a9fd",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0127-r1.json",
             "status": "pending",
             "result": null
@@ -1297,7 +2703,7 @@
                 "slug": "estrela-amadora-vs-gil-vicente-2026-12-06"
             },
             "sha256": "b3f6f96665ec30e4eac293c20832008ce2a15a1c9869c57e1ec2637eddf6e593",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0103-r1.json",
             "status": "pending",
             "result": null
@@ -1535,7 +2941,7 @@
                 "slug": "rio-ave-vs-casa-pia-2026-12-06"
             },
             "sha256": "80a00fe164934e1061b97908d9ddd32690e5ef19a4f2a997c3f74bf8f81b1c4f",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0104-r1.json",
             "status": "pending",
             "result": null
@@ -1773,7 +3179,7 @@
                 "slug": "castellon-vs-almeria-2026-12-06"
             },
             "sha256": "d948f228fd49fa5bdfc15a47a0819a9fb9332abd0a9e64f1a78d1deb59256c2e",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0039-r1.json",
             "status": "pending",
             "result": null
@@ -2011,7 +3417,7 @@
                 "slug": "trabzonspor-vs-corum-fk-2026-12-06"
             },
             "sha256": "599aaa7f8fe775b8258df6f6924c201421a06203f74c3e35a97a836107cac1c5",
-            "commit": "pending",
+            "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0039-r1.json",
             "status": "pending",
             "result": null
@@ -16614,8 +18020,12 @@
             "sha256": "b7e313bbb1a596e7289d528c4d3228c3328731721a33063241e70a53919f5657",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0105-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-2",
+                "correct": false,
+                "rps": 0.343
+            }
         },
         {
             "record": {
@@ -16852,8 +18262,12 @@
             "sha256": "e6b58573fb01e85b0d69cd031336586c144625124db648c675eed438ee3a184d",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0106-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-1",
+                "correct": true,
+                "rps": 0.0582
+            }
         },
         {
             "record": {
@@ -17090,8 +18504,12 @@
             "sha256": "f1dc21e8b3208c81a1917403b7be8d4f3b894b2f91111f32e4e8f9068ad011a0",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0107-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.1553
+            }
         },
         {
             "record": {
@@ -17328,8 +18746,12 @@
             "sha256": "0a079bd2d27a153bf68107b8dabbc1fc18b1873eae8960188d504123f487bb9f",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0108-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-3",
+                "correct": false,
+                "rps": 0.5254
+            }
         },
         {
             "record": {
@@ -17566,8 +18988,12 @@
             "sha256": "eba3a3afa9e05293aceb7b853d66049569bfe6a43b22ae75786d9b0c9a4184ad",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0109-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1524
+            }
         },
         {
             "record": {
@@ -17804,8 +19230,12 @@
             "sha256": "2a81a70989baa6d591297562a6c5733ee08b7eb23c19049fff01d802dbeff1e8",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0066-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-2",
+                "correct": true,
+                "rps": 0.1755
+            }
         },
         {
             "record": {
@@ -18042,8 +19472,12 @@
             "sha256": "8926e4379909599d10413a188b806935b54697b42323ece7ed01d35cb5dedad5",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0067-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-1",
+                "correct": false,
+                "rps": 0.324
+            }
         },
         {
             "record": {
@@ -18280,8 +19714,12 @@
             "sha256": "66fa98cf86f3c29268782cff2919fa99647351ff28cf178f0a8951b1124d2704",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0068-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1425
+            }
         },
         {
             "record": {
@@ -18518,8 +19956,12 @@
             "sha256": "da39eeba90a26c1124bf74e38efffffe67ddf9ee72d4e3ad80b1b46c412daa92",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0069-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-2",
+                "correct": true,
+                "rps": 0.2592
+            }
         },
         {
             "record": {
@@ -18756,8 +20198,12 @@
             "sha256": "7c4f606f7895b0b33898535e75f0e0b42eb7d1160c6c929fd0f10009c706cc21",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0070-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-0",
+                "correct": true,
+                "rps": 0.2161
+            }
         },
         {
             "record": {
@@ -18994,8 +20440,12 @@
             "sha256": "ddb47e2c03faf275a2f29c297708db5374161498e9677bcb269596530f096434",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0071-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "4-1",
+                "correct": true,
+                "rps": 0.2294
+            }
         },
         {
             "record": {
@@ -19101,8 +20551,12 @@
             "sha256": "227100beee5c0bd4820afc0a5c72a5f5a8362eaa3eb04f78f1c2470e19599baf",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0003-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-1",
+                "correct": true,
+                "rps": 0.074
+            }
         },
         {
             "record": {
@@ -19208,8 +20662,12 @@
             "sha256": "46ca207672499053794bda5b4beb8a08c863080ece4bf09c82bbd8d98f90bb14",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0004-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-1",
+                "correct": false,
+                "rps": 0.6
+            }
         },
         {
             "record": {
@@ -19315,8 +20773,12 @@
             "sha256": "3a0a7007dc8448e094737ce032e38eb251f3ce9c06d552a3e3c3a83b58f90768",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0005-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.2215
+            }
         },
         {
             "record": {
@@ -19544,8 +21006,12 @@
             "sha256": "515c9319c3e316dcc3d4a1c5f69423db20bb271ea5fce39531ffb3f312b073ee",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0006-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-1",
+                "correct": false,
+                "rps": 0.3137
+            }
         },
         {
             "record": {
@@ -19651,8 +21117,12 @@
             "sha256": "b8a5280ed2d92eaeb0561e7d02f9d83e644f4dccb55882d1722c207f0bf23d61",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0007-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-2",
+                "correct": false,
+                "rps": 0.5152
+            }
         },
         {
             "record": {
@@ -19880,8 +21350,12 @@
             "sha256": "83ad1881039c2c5614585480636dd97b13245bfa688a30720bf6cead03757b0d",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0008-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.2068
+            }
         },
         {
             "record": {
@@ -20118,8 +21592,12 @@
             "sha256": "79a384818ceae86614d6de270fd1f33b3b191a17e82c7dc9626c5759270049a4",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0015-r2.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-6",
+                "correct": false,
+                "rps": 0.2993
+            }
         },
         {
             "record": {
@@ -20356,8 +21834,12 @@
             "sha256": "794fbed023e9a73624346f3d8a4593596cd1492a4eb2f442ab528b2d9fdf198f",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0022-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1363
+            }
         },
         {
             "record": {
@@ -20832,8 +22314,12 @@
             "sha256": "5e89e16f877b2c2559f08cc6986cf1f283bdbbbf461fb39d63500f187e39a1c9",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0128-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-2",
+                "correct": false,
+                "rps": 0.5301
+            }
         },
         {
             "record": {
@@ -21070,8 +22556,12 @@
             "sha256": "ecdf79b55a118d1e34d43da9bb1b641c41e6556d409dbac7911ae71070dcb27f",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0129-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-3",
+                "correct": false,
+                "rps": 0.1784
+            }
         },
         {
             "record": {
@@ -21308,8 +22798,12 @@
             "sha256": "e4191082a498c7ab5ef401b2b584a8d9a17b3b4d7204c6ba720122ca812186fe",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0130-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.0859
+            }
         },
         {
             "record": {
@@ -22022,8 +23516,12 @@
             "sha256": "d60030e5472723d995654107929feae343385f218800a02c900e25a53914c7bd",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0028-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-2",
+                "correct": false,
+                "rps": 0.3106
+            }
         },
         {
             "record": {
@@ -22260,8 +23758,12 @@
             "sha256": "394b404dfe5347eba748d238f8d61f70d748be10d017a8a9aa23b3853cfc82bc",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0029-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "5-1",
+                "correct": true,
+                "rps": 0.0216
+            }
         },
         {
             "record": {
@@ -22498,8 +24000,12 @@
             "sha256": "12007bd9dde88f0aa2864e6565184154e4a0bea9d4e3a0221e25a5277976c78b",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0030-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-0",
+                "correct": false,
+                "rps": 0.3075
+            }
         },
         {
             "record": {
@@ -22736,8 +24242,12 @@
             "sha256": "e3d89f0f33b097aea5271ffe3ca513d530e2961c13cea7a7514a14709663eab4",
             "commit": "c5eb1862e1484ef8e566d24ccd8c37c07cdbf387",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0031-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-1",
+                "correct": false,
+                "rps": 0.4881
+            }
         },
         {
             "record": {
