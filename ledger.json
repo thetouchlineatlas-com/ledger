@@ -7,6 +7,827 @@
     "records": [
         {
             "record": {
+                "away": "preston-north-end",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0072",
+                "home": "burnley",
+                "inputs": {
+                    "elo_away": 1394.9,
+                    "elo_home": 1556.9,
+                    "lambda_away": 0.988243,
+                    "lambda_home": 1.755584,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-05T12:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.551104,
+                        0.240555,
+                        0.208341
+                    ],
+                    "p_elo": [
+                        0.587968,
+                        0.248253,
+                        0.163778
+                    ],
+                    "p_market": [
+                        0.571418,
+                        0.227943,
+                        0.200639
+                    ],
+                    "p_stat": [
+                        0.543869,
+                        0.256312,
+                        0.199819
+                    ],
+                    "retained_mass": 0.999999999925,
+                    "rho": -0.026043,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T12:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T12:18:43Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5261,
+                    "draw_risk": false,
+                    "over_2_5": 0.5117,
+                    "p": [
+                        0.5439,
+                        0.2563,
+                        0.1998
+                    ],
+                    "p_display": [
+                        54.4,
+                        25.6,
+                        20
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.122,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1086,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0978,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0967,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0716,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.31,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are in the relegation zone, Burnley 2 points and Preston 3 points from safety, so a draw is an acceptable result for each and the match is tight.",
+                                "Burnley are missing forwards Satpaev and Mejbri's midfield option, with Bruun Larsen (2 goals) and Broja doubtful, all from one source; Preston lack Kenny (2 goals, 11% of team total), so both attacks lose some depth.",
+                                "Burnley have drawn 6 of 9 home games and won none, which points to a draw more than usual at Turf Moor."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.33,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are in the relegation zone and within 3 points of safety, so this is a high-stakes derby where neither can afford to lose; Burnley are 2 points from 21st and Preston 3 points from 21st.",
+                                "Burnley could be without Jacob Bruun Larsen, who has 2 goals and 2 assists in 8 league starts, while Preston are missing Johnny Kenny, their joint contributor with 2 of the team's 19 league goals; both attacks are weakened.",
+                                "Burnley have drawn 6 of 9 home league games and Preston have lost 6 of 9 away, but Burnley's only home wins this season are absent, pointing towards another tight, low-scoring contest."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.97,
+                            "m_home": 0.97,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.34,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides sit in the relegation zone separated by just one point, making this a direct six-pointer where Burnley are two points from safety and Preston are three.",
+                                "Burnley are winless in all nine home league matches this season with six draws, while Preston arrive unbeaten in four recent games, pointing toward a tight contest.",
+                                "Most listed absences have only one source, with forwards Jacob Bruun Larsen for Burnley (8 starts, 2 goals) and Johnny Kenny for Preston (7 starts, 2 goals) flagged by one source while Preston's Ali McCann is doubtful according to two sourc"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.95,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.32,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both attacks are weakened on single-source reports: Burnley may lack Bruun Larsen (8 starts, two goals and two assists) while Preston are without Kenny (seven starts, two goals).",
+                                "Both sides are in the relegation zone and only two or three points from safety, increasing the value of avoiding defeat in a direct survival fixture.",
+                                "Burnley have drawn six of nine home league matches, while Preston have lost six of nine away, giving the hosts a modest edge but supporting a low-margin outcome."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.36,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Both are in the relegation zone after 18 games, Burnley two points from safety and Preston three, so this is a points chase rather than an ordinary mid-table meeting.",
+                                "Burnley have drawn six and won none of nine home league games, so a stalemate is more plausible here than the league’s usual home-win rate.",
+                                "The last two league meetings both finished 0-0, which fits another low-scoring share of the points."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5109,
+                        0.274,
+                        0.2151
+                    ],
+                    "p_adj": [
+                        0.541454,
+                        0.258686,
+                        0.19986
+                    ],
+                    "p_llm": [
+                        0.390017,
+                        0.332011,
+                        0.277972
+                    ],
+                    "p_shadow": [
+                        0.510908,
+                        0.273984,
+                        0.215108
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "burnley-vs-preston-north-end-2026-12-06"
+            },
+            "sha256": "9220cb1c518bde236632ab5adec1e653d8d0301a3835f7359d31eddb1da898cf",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0072-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sc-cambuur",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "eredivisie",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "ed-2627-0036",
+                "home": "heerenveen",
+                "inputs": {
+                    "elo_away": 1299.9,
+                    "elo_home": 1525,
+                    "lambda_away": 1.523451,
+                    "lambda_home": 2.344408,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-05T12:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.554443,
+                        0.205761,
+                        0.239797
+                    ],
+                    "p_elo": [
+                        0.646836,
+                        0.227805,
+                        0.125358
+                    ],
+                    "p_market": [
+                        0.620483,
+                        0.19591,
+                        0.183607
+                    ],
+                    "p_stat": [
+                        0.616842,
+                        0.213653,
+                        0.169505
+                    ],
+                    "retained_mass": 0.999999999922,
+                    "rho": -0.06862,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9596,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T11:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T12:18:43Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.7101,
+                    "draw_risk": false,
+                    "over_2_5": 0.7414,
+                    "p": [
+                        0.6168,
+                        0.2137,
+                        0.1695
+                    ],
+                    "p_display": [
+                        61.7,
+                        21.4,
+                        16.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "2-1",
+                    "top_scores": [
+                        {
+                            "p": 0.0974,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0829,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0761,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0692,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0639,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.24,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Heerenveen have won nine of their last ten matches in all competitions, including 5-3 v Feyenoord, and score about two goals per league game at home.",
+                                "Cambuur are missing Vink and Amofa, who are both squad players (3 and 5 starts), so the loss is small. Heerenveen's Willemsen is a doubtful starter on one source, but he is a defender with only 1 goal.",
+                                "Heerenveen are 5th, 5 points off the lead, and still have a title chance. Cambuur are 10 points clear of relegation and have little to play for."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 0.99,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.25,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Heerenveen's only concern is regular starting defender Maas Willemsen, who is doubtful through illness, while Cambuur are missing forward Skye Vink and defender Jamal Amofa, with backup goalkeeper Jasper Meijster also doubtful.",
+                                "Heerenveen have won nine straight matches in all competitions, including a 5-3 home win over Feyenoord, and have scored 13 goals in 7 home league games.",
+                                "Heerenveen sit 5th, only 5 points off the Eredivisie leaders, so they have a strong incentive to keep their winning run going at home."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.98,
+                            "m_home": 0.98,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source lists regular starting defender Maas Willemsen (13 league starts) as doubtful for Heerenveen, while SC Cambuur miss squad defender Jamal Amofa (5 starts) according to two sources.",
+                                "Heerenveen sit fifth and just five points behind the Eredivisie leaders, giving them a clear incentive to push for a home win against an eighth-placed SC Cambuur side safely ten points above the relegation zone.",
+                                "Heerenveen arrive on an eight-match winning streak across all competitions, though SC Cambuur's strong away record of only one defeat in six league trips suggests a competitive, high-scoring game."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.25,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Cambuur are without defender Jamal Amofa, a five-start player, while forward Skye Vink is also out; Willemsen is only a one-source doubt for Heerenveen.",
+                                "Heerenveen have won nine of their last ten matches in all competitions, including successive league wins, but Cambuur's strong 3-2-1 away league record keeps this competitive.",
+                                "Heerenveen are five points off the leaders and have added incentive to protect their home advantage."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Heerenveen are 5 points off the leaders with 20 games left, so a home win matters more to them than to Cambuur, who are 10 points clear of the relegation zone.",
+                                "Willemsen, a regular starting defender (13 of 14), is only doubtful from one source; Cambuur's listed absences are not regular starters (Amofa 5 starts, two sources; Vink 3; Meijster 0).",
+                                "Heerenveen have won their last eight listed matches, which outweighs Cambuur's solid away record of 3 wins from 6."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5934,
+                        0.2226,
+                        0.184
+                    ],
+                    "p_adj": [
+                        0.617431,
+                        0.214246,
+                        0.168323
+                    ],
+                    "p_llm": [
+                        0.492184,
+                        0.252039,
+                        0.255777
+                    ],
+                    "p_shadow": [
+                        0.593385,
+                        0.222569,
+                        0.184046
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "heerenveen-vs-sc-cambuur-2026-12-06"
+            },
+            "sha256": "645bf396cb73f42d3b7b92279ca2f2423e13c46216bc88e4f92b30b8541db08c",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ed-2627-0036-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "blackpool",
+                "batch_id": "2026-12-01T2211Z-model-predict",
+                "competition": "fa-cup",
+                "cutoff_utc": "2026-12-01T22:11:49Z",
+                "data_status": "limited_context",
+                "fixture_id": "fa-2627-0010",
+                "home": "salisbury-fc",
+                "inputs": {
+                    "elo_away": 1137.5,
+                    "elo_home": 241.5,
+                    "lambda_away": 2.916417,
+                    "lambda_home": 0.12441,
+                    "last_result_used": "2026-12-01",
+                    "outside": {
+                        "club": "salisbury-fc",
+                        "kind": "deep",
+                        "label": "Non-league"
+                    },
+                    "p_dc": [
+                        0.007526,
+                        0.066775,
+                        0.925699
+                    ],
+                    "p_elo": [
+                        0.007526,
+                        0.066775,
+                        0.925699
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.007526,
+                        0.066775,
+                        0.925699
+                    ],
+                    "retained_mass": 0.999999999647,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "salisbury-fc"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-06T12:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T12:18:43Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.1107,
+                    "draw_risk": false,
+                    "over_2_5": 0.5859,
+                    "p": [
+                        0.0075,
+                        0.0668,
+                        0.9257
+                    ],
+                    "p_display": [
+                        0.7,
+                        6.7,
+                        92.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.2033,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1976,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.1441,
+                            "score": "0-4"
+                        },
+                        {
+                            "p": 0.1394,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.084,
+                            "score": "0-5"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "salisbury-fc-vs-blackpool-2026-12-06"
+            },
+            "sha256": "a6695d25a584a6de81320cefe1f27dcfdfa8b30efa7b98af03a699f64c17ecf3",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/fa-2627-0010-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "torino",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0042",
+                "home": "genoa",
+                "inputs": {
+                    "elo_away": 1395.3,
+                    "elo_home": 1386.6,
+                    "lambda_away": 1.068237,
+                    "lambda_home": 1.236161,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-05T12:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.399477,
+                        0.283828,
+                        0.316694
+                    ],
+                    "p_elo": [
+                        0.410826,
+                        0.283498,
+                        0.305676
+                    ],
+                    "p_market": [
+                        0.424313,
+                        0.301346,
+                        0.274341
+                    ],
+                    "p_stat": [
+                        0.407052,
+                        0.282429,
+                        0.310518
+                    ],
+                    "retained_mass": 0.999999999919,
+                    "rho": -0.006607,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T11:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T12:18:43Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4662,
+                    "draw_risk": false,
+                    "over_2_5": 0.4057,
+                    "p": [
+                        0.4071,
+                        0.2824,
+                        0.3105
+                    ],
+                    "p_display": [
+                        40.7,
+                        28.2,
+                        31.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.132,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1249,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1037,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1002,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.083,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.27,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Torino are missing Cacciamani, who started 11 of 13 league games, plus goalkeeper Israel (one source), while Genoa lack Colombo and may lack Baldanzi (7 starts, 2 assists), so both attacks are slightly weaker.",
+                                "Genoa have 5 rest days after 3 matches in 14 days, including a Coppa Italia loss at Inter, while Torino have had 8 days and played once in 14.",
+                                "Torino are only 5 points above the drop and Genoa 7, so both sides need points and a cautious draw is a real outcome."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Genoa are missing forward Lorenzo Colombo (2 assists) and have regular midfielder Tommaso Baldanzi doubtful (1 goal, 2 assists), removing some of their limited attacking output; Torino are without regular midfielder Alessio Cacciamani (11 s",
+                                "Genoa have played 3 matches in the last 14 days including a Coppa Italia loss at Inter, while Torino have had 8 rest days and only 1 match in that period, giving Torino a freshness edge.",
+                                "Both sides are in the lower half and looking over their shoulders: Genoa are 7 points clear of the drop zone and Torino 5, so this is a relegation six-pointer where neither can afford to lose."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 0.96,
+                            "m_home": 0.96,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Torino are without regular starting midfielder Alessio Cacciamani (11 starts), while Genoa are missing forward Lorenzo Colombo and have regular starter Tommaso Baldanzi listed as doubtful by two sources.",
+                                "Torino have an eight-day rest advantage having played just once in the last 14 days, whereas Genoa have had five days of rest after playing three matches in that fortnight including a midweek Coppa Italia game.",
+                                "Torino enter this match on a five-game winless run in the league (1D 4L), giving Genoa an opportunity to recover from back-to-back defeats against Internazionale."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google AI Studio"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.95,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.29,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Genoa are without forward Lorenzo Colombo and may miss regular starter Tommaso Baldanzi, while Torino lose regular-starting midfielder Alessio Cacciamani; Torino's Rodriguez and Ilic doubts have only one source.",
+                                "Genoa have had three matches in 14 days, including a cup defeat at Internazionale five days ago, whereas Torino have had eight days' rest.",
+                                "Torino arrive without a win in five matches, but Genoa have lost their last two and their home record is an even three wins and three defeats."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.31,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Genoa have played three matches in 14 days and have only five rest days, against Torino’s eight and one match in that span, so the hosts are the more fatigued side.",
+                                "Torino are without regular midfielder Cacciamani (11 of 13 starts, one assist); Genoa’s confirmed outs are part-time forward Colombo and Oestigaard, whose role is not listed, while Baldanzi is only doubtful and several other names are singl",
+                                "Torino are winless in their last five (one draw, four losses), which undercuts an away side that has otherwise been even on the road (2W 1D 3L)."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4089,
+                        0.2851,
+                        0.306
+                    ],
+                    "p_adj": [
+                        0.406575,
+                        0.285417,
+                        0.308007
+                    ],
+                    "p_llm": [
+                        0.418132,
+                        0.283784,
+                        0.298084
+                    ],
+                    "p_shadow": [
+                        0.408882,
+                        0.285105,
+                        0.306013
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "genoa-vs-torino-2026-12-06"
+            },
+            "sha256": "6bfe64e6fdc0ba39897524d88f78a70f8d7572bf2019a0655cc41543e8032426",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0042-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "kocaelispor",
                 "batch_id": "2026-12-05T0010Z-model-predict",
                 "competition": "super-lig",
@@ -238,7 +1059,7 @@
                 "slug": "erzurum-bb-vs-kocaelispor-2026-12-06"
             },
             "sha256": "0691fb16646fd78fe64b65c3326fb415e478c134b60b68c2e5ba59cd968c222b",
-            "commit": "pending",
+            "commit": "4719046108286c6304dcdbac138e29f064809e3b",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0036-r1.json",
             "status": "pending",
             "result": null
