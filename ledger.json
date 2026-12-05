@@ -7,6 +7,482 @@
     "records": [
         {
             "record": {
+                "away": "melbourne-victory",
+                "batch_id": "2026-12-05T0010Z-model-predict",
+                "competition": "a-league",
+                "cutoff_utc": "2026-12-05T00:10:23Z",
+                "data_status": "limited_context",
+                "fixture_id": "al-2627-0006",
+                "home": "sydney-fc",
+                "inputs": {
+                    "elo_away": 1520.9,
+                    "elo_home": 1524.4,
+                    "lambda_away": 1.163802,
+                    "lambda_home": 1.37652,
+                    "last_result_used": "2026-11-28",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2026-12-05T06:10:01Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.406988,
+                        0.286515,
+                        0.306498
+                    ],
+                    "p_elo": [
+                        0.423652,
+                        0.282341,
+                        0.294007
+                    ],
+                    "p_market": [
+                        0.401473,
+                        0.267952,
+                        0.330575
+                    ],
+                    "p_stat": [
+                        0.405438,
+                        0.290194,
+                        0.304367
+                    ],
+                    "retained_mass": 0.999999999972,
+                    "rho": -0.082423,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.1315,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T06:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T06:16:10Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5253,
+                    "draw_risk": false,
+                    "over_2_5": 0.4652,
+                    "p": [
+                        0.4054,
+                        0.2902,
+                        0.3044
+                    ],
+                    "p_display": [
+                        40.5,
+                        29,
+                        30.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1385,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0977,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0904,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0866,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0808,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Sydney FC have had 15 rest days and no matches in the last 14 days, while Melbourne Victory have had 4 days after 2 matches in 14, including a Champions League Two game on 2026-12-02 away at FC Seoul.",
+                                "Melbourne Victory have drawn 4 of 5 league games and 8 of their last 10 matches in all competitions, but lost 0-2 at Sydney's expense in no recent league game, so a draw is a real risk; Sydney are unbeaten at home (2W 1D, 6-2).",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for each team, so team news is incomplete and both multipliers stay at 1.0."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.3,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Melbourne Victory have played 2 matches in the 14 days before this one, including an AFC Champions League Two trip to FC Seoul on 2026-12-02, while Sydney FC have had 15 rest days and no matches in that period.",
+                                "Sydney FC are unbeaten at home this A-League season with 2 wins and a draw from 3 games, scoring 6 and conceding 2, while Melbourne Victory have not won away in 3 league games.",
+                                "Sydney FC sit 5th on 8 points, only 3 behind the leaders, and can push toward the top with a home win, whereas Melbourne Victory are 9th on 4 points and winless in the league, needing points to avoid falling further adrift."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.29,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Melbourne Victory return from an away match at FC Seoul with only 4 rest days, whereas Sydney FC have had 15 days to prepare.",
+                                "No absences are listed for either club, though one source could not be read for this match so team news is incomplete.",
+                                "Sydney FC are unbeaten at home in the league with two wins from three, while Melbourne Victory are yet to win in five league games, drawing four."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.31,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Victory have only four rest days after their 2-2 AFC Champions League Two trip to FC Seoul, while Sydney have had 15 days' rest.",
+                                "Sydney's unbeaten home league start (two wins and a draw, 6-2 goals) gives them a stronger platform than Victory's winless away record.",
+                                "One team-news source was unavailable for each club, so the empty absence lists do not justify assuming either squad is fully fit."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.32,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Sydney have had 15 days and no match in the previous 14, while Victory have had only 4 days' rest after two matches in that span, so the visitors are the more fatigued side.",
+                                "Victory are still winless in the league (0W 4D 1L) and have drawn four of five, so they are more likely to cling to a point than turn Sydney's home edge into an away win.",
+                                "Unavailable lists could not be read for either side, so there are no confirmed absences to adjust expected goals and empty lists do not mean both squads are fully fit."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4238,
+                        0.293,
+                        0.2832
+                    ],
+                    "p_adj": [
+                        0.405439,
+                        0.290194,
+                        0.304367
+                    ],
+                    "p_llm": [
+                        0.494498,
+                        0.297929,
+                        0.207572
+                    ],
+                    "p_shadow": [
+                        0.42376,
+                        0.293036,
+                        0.283204
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "sydney-fc-vs-melbourne-victory-2026-12-06"
+            },
+            "sha256": "5207ebf8f277ed887faa0a94aed578195404759f91c4482d5fb291b966bf5e02",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/al-2627-0006-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "yokohama-f-marinos",
+                "batch_id": "2026-12-04T1210Z-model-predict",
+                "competition": "j1-league",
+                "cutoff_utc": "2026-12-04T12:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "j1-2627-0035",
+                "home": "gamba-osaka",
+                "inputs": {
+                    "elo_away": 1524.4,
+                    "elo_home": 1462.2,
+                    "lambda_away": 1.489745,
+                    "lambda_home": 1.425381,
+                    "last_result_used": "2026-12-04",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-05T06:10:01Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.361772,
+                        0.247787,
+                        0.390441
+                    ],
+                    "p_elo": [
+                        0.35482,
+                        0.28571,
+                        0.35947
+                    ],
+                    "p_market": [
+                        0.419378,
+                        0.258968,
+                        0.321654
+                    ],
+                    "p_stat": [
+                        0.359215,
+                        0.264741,
+                        0.376044
+                    ],
+                    "retained_mass": 0.999999999884,
+                    "rho": -0.003954,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-06T06:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-05T06:16:10Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5931,
+                    "draw_risk": false,
+                    "over_2_5": 0.552,
+                    "p": [
+                        0.3592,
+                        0.2648,
+                        0.376
+                    ],
+                    "p_display": [
+                        35.9,
+                        26.5,
+                        37.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1235,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0826,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0814,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0773,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0763,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.3,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Gamba Osaka are 17th on 15 points, level with 18th, while Yokohama F. Marinos are 12 points clear of the drop, so the hosts need the points more.",
+                                "Gamba have 4 rest days against 7 for Yokohama, with 3 matches in 14 days, and both face Emperors Cup ties 3 days later, so rotation is possible.",
+                                "No absences are listed for either side, but the lists come from one source and could not be fully read, so no adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.3,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Gamba Osaka are level on points with the top relegation place and need the points far more than Yokohama F. Marinos, who sit 12 points clear of the drop.",
+                                "Gamba Osaka have played 3 matches in the last 14 days and had only 4 rest days, while Yokohama F. Marinos have had 7 rest days and played 2 matches in the same period.",
+                                "Gamba Osaka have won only 1 of 7 home league games this season, while Yokohama F. Marinos have lost only 1 of 9 away league games."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gemini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "google/gemini-4-argon",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.31,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Gamba Osaka have only four rest days after an away continental fixture at Jeonbuk compared to seven for Yokohama F. Marinos, while both clubs play an Emperor's Cup tie three days later.",
+                                "Gamba Osaka are in 17th place and level on 15 points with the top relegation spot, giving them an urgent need for points even with 22 league games remaining.",
+                                "No absences are listed for either club because one source could not be read this time, so no team news adjustments are made."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Google"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.3,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Gamba have had only four rest days and three matches in 14 days, compared with Marinos' seven days and two matches.",
+                                "Gamba are level on points with the relegation place, increasing the importance of avoiding another home defeat.",
+                                "Marinos' one away league loss in nine and five away draws point to a resilient, draw-capable performance despite Gamba's need for points."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.34,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Gamba are level on points with 18th, the top relegation place, so they need the result more than Marinos, who sit 12 points above the drop zone.",
+                                "Gamba have had only 4 rest days after three matches in 14 days, including an ACL game, and both sides have an Emperors Cup tie three days later.",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for each, so fitness is not confirmed."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.3477,
+                        0.2737,
+                        0.3786
+                    ],
+                    "p_adj": [
+                        0.359215,
+                        0.264741,
+                        0.376044
+                    ],
+                    "p_llm": [
+                        0.303207,
+                        0.310659,
+                        0.386135
+                    ],
+                    "p_shadow": [
+                        0.347718,
+                        0.273722,
+                        0.37856
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "gamba-osaka-vs-yokohama-f-marinos-2026-12-06"
+            },
+            "sha256": "78fca0a178a9701826411a4d7cc6ba99c896188a08e245f789477bb86a9f2451",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/j1-2627-0035-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "vissel-kobe",
                 "batch_id": "2026-12-04T1210Z-model-predict",
                 "competition": "j1-league",
@@ -238,7 +714,7 @@
                 "slug": "sanfrecce-hiroshima-vs-vissel-kobe-2026-12-06"
             },
             "sha256": "2026a307e040a991b1a4794561dcd6dc7c0ba749d521da580ecc5cc588f60454",
-            "commit": "pending",
+            "commit": "e76ad45c8f38b3e9b65df69cea539b75ffecd960",
             "file": "https://thetouchlineatlas.com/ledger/j1-2627-0034-r1.json",
             "status": "pending",
             "result": null
@@ -19321,8 +19797,12 @@
             "sha256": "d40e49e7bda160d939cd8402d2bd77dca3ec068fb73baa9ef5c39dd6d96ad348",
             "commit": "1d9f50000fba53cff4801c605c86821db84e1208",
             "file": "https://thetouchlineatlas.com/ledger/j1-2627-0029-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-2",
+                "correct": false,
+                "rps": 0.5136
+            }
         },
         {
             "record": {
