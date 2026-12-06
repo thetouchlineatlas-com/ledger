@@ -7,6 +7,654 @@
     "records": [
         {
             "record": {
+                "away": "sonderjyske",
+                "batch_id": "2026-12-05T1810Z-model-predict",
+                "competition": "danish-superliga",
+                "cutoff_utc": "2026-12-05T18:10:39Z",
+                "data_status": "limited_context",
+                "fixture_id": "dk-2627-0018",
+                "home": "viborg-ff",
+                "inputs": {
+                    "elo_away": 1411.9,
+                    "elo_home": 1565.5,
+                    "lambda_away": 1.185437,
+                    "lambda_home": 1.970741,
+                    "last_result_used": "2026-12-05",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-06T18:10:19Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.546269,
+                        0.237342,
+                        0.216388
+                    ],
+                    "p_elo": [
+                        0.579779,
+                        0.250759,
+                        0.169462
+                    ],
+                    "p_market": [
+                        0.667927,
+                        0.190126,
+                        0.141947
+                    ],
+                    "p_stat": [
+                        0.569706,
+                        0.241727,
+                        0.188567
+                    ],
+                    "retained_mass": 0.999999999955,
+                    "rho": -0.098723,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-07T18:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T18:17:27Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6068,
+                    "draw_risk": false,
+                    "over_2_5": 0.6102,
+                    "p": [
+                        0.5697,
+                        0.2417,
+                        0.1886
+                    ],
+                    "p_display": [
+                        57,
+                        24.2,
+                        18.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1113,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1022,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0862,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0773,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0672,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sønderjyske sit 12th, 5 points from safety, while Viborg are 3rd and only 6 points behind the leaders, so Viborg have more to gain from a win.",
+                                "Viborg lack suspended midfielder Jeppe Gronning, who started all 16 league games, and Valgeir Lunddal is out; the other absences rest on one source and are only doubtful, so the effect is small.",
+                                "Viborg have won 5 of 8 at home with 13 goals scored, and Sønderjyske have no away win in 7 and have conceded 18 goals."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Viborg are without regular midfielder Jeppe Gronning through suspension, a starter in all 16 league games, which slightly weakens their midfield control.",
+                                "Viborg sit 3rd and are chasing the leaders, while Sønderjyske are in the relegation zone and 5 points from safety, so the home side has both the quality and motivation edge.",
+                                "Sønderjyske have not won away in the league this season, taking only 2 points from 7 away games, while Viborg have won 5 of 8 at home."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.22,
+                                "home": 0.65
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Viborg are without ever-present midfielder Jeppe Gronning (16 league starts), a small reduction to their midfield control; the remaining injury information is from one source.",
+                                "Viborg are six points off the lead, while Sønderjyske are five points from safety, so both have clear incentives but the hosts have the stronger platform to convert them.",
+                                "Viborg's 5-1-2 home record contrasts with Sønderjyske having no away wins in seven and conceding 18 goals on the road."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.96,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sønderjyske sit in the relegation zone, five points from safety, so they need points more urgently than third-placed Viborg, who are six behind the leaders with a game in hand in the table race.",
+                                "Viborg are without regular midfielder Jeppe Gronning, who has started all 16 league games, though that suspension is only from one source; Sønderjyske’s only listed absence is a part-time defender.",
+                                "Sønderjyske have not won any of seven away league games and have conceded 18, so Viborg’s solid home record is more likely to produce a controlled home win than a tight contest."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5746,
+                        0.2419,
+                        0.1835
+                    ],
+                    "p_adj": [
+                        0.560782,
+                        0.245698,
+                        0.19352
+                    ],
+                    "p_llm": [
+                        0.627748,
+                        0.225081,
+                        0.147172
+                    ],
+                    "p_shadow": [
+                        0.574603,
+                        0.241861,
+                        0.183536
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "viborg-ff-vs-sonderjyske-2026-12-07"
+            },
+            "sha256": "db2286006adb93fa962a552a297a5c64d8cdd3dc9fcaad70b02e072c4311e7c7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/dk-2627-0018-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "las-palmas",
+                "batch_id": "2026-12-05T2206Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2026-12-05T22:06:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0044",
+                "home": "cordoba",
+                "inputs": {
+                    "elo_away": 1264.5,
+                    "elo_home": 1251.2,
+                    "lambda_away": 1.393256,
+                    "lambda_home": 1.56279,
+                    "last_result_used": "2026-12-05",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-06T18:10:19Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.413936,
+                        0.247102,
+                        0.338962
+                    ],
+                    "p_elo": [
+                        0.40599,
+                        0.283873,
+                        0.310137
+                    ],
+                    "p_market": [
+                        0.548124,
+                        0.223402,
+                        0.228474
+                    ],
+                    "p_stat": [
+                        0.412365,
+                        0.263447,
+                        0.324188
+                    ],
+                    "retained_mass": 0.999999999826,
+                    "rho": -0.013267,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-07T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T18:17:27Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5997,
+                    "draw_risk": false,
+                    "over_2_5": 0.5616,
+                    "p": [
+                        0.4124,
+                        0.2634,
+                        0.3242
+                    ],
+                    "p_display": [
+                        41.3,
+                        26.3,
+                        32.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1223,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0882,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0795,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0755,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0679,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.25,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Córdoba are without suspended defender Dani Tasende, who started 15 of 16 league games, which slightly weakens their back line (one source only).",
+                                "Both sides are on 26 points and only 1 point off the play-off places, so the match is effectively a direct contest for 6th.",
+                                "Córdoba have scored 14 goals in 7 home games and won 5 of them, a better home record than Las Palmas have away (4W 4L, 13-14)."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.26,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Córdoba are without regular starting defender Dani Tasende through suspension; he has started 15 of 16 league games, so their back line is slightly weakened.",
+                                "Both sides are level on 26 points and only 1 point off the promotion play-off places, so this is a direct six-pointer for a top-six push.",
+                                "Córdoba have won their last two league games 3-0 and 3-1, while Las Palmas lost their most recent away league match 0-1 at Granada, though they won 2-0 at Sporting Gijón before that."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.25,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Córdoba are without regular-starting defender Dani Tasende (15 league starts), although this suspension is reported by one source.",
+                                "Both sides are one point outside the play-off places, making this a direct opportunity to strengthen promotion contention.",
+                                "Córdoba have won four of their last five league matches and scored 14 goals across them, supporting a narrow home-edge forecast."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.22,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Córdoba are without regular starter Dani Tasende (defender, 15 of 16 league starts), listed suspended by one source only, a modest defensive loss rather than a missing scorer; Las Palmas have no absences listed.",
+                                "Both are level on 26 points and only 1 point off the play-off places, so neither side can treat this as a dead rubber and a win matters equally for sixth.",
+                                "Córdoba are 5-0-2 at home and Las Palmas 4-0-4 away, so this fixture is more likely to produce a winner than the league's usual draw rate."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.4151,
+                        0.261,
+                        0.3239
+                    ],
+                    "p_adj": [
+                        0.406495,
+                        0.264986,
+                        0.32852
+                    ],
+                    "p_llm": [
+                        0.450089,
+                        0.244787,
+                        0.305124
+                    ],
+                    "p_shadow": [
+                        0.415119,
+                        0.260979,
+                        0.323902
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "cordoba-vs-las-palmas-2026-12-07"
+            },
+            "sha256": "122683183556d11f975a5786f24ead5b73c667288c0fa69f45501d02e425e989",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0044-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sassuolo",
+                "batch_id": "2026-12-05T2206Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-05T22:06:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0046",
+                "home": "venezia",
+                "inputs": {
+                    "elo_away": 1318,
+                    "elo_home": 1211.8,
+                    "lambda_away": 1.4096,
+                    "lambda_home": 1.118068,
+                    "last_result_used": "2026-12-05",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-06T18:10:19Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.298903,
+                        0.26441,
+                        0.436687
+                    ],
+                    "p_elo": [
+                        0.310653,
+                        0.283914,
+                        0.405433
+                    ],
+                    "p_market": [
+                        0.437034,
+                        0.276809,
+                        0.286157
+                    ],
+                    "p_stat": [
+                        0.304043,
+                        0.272635,
+                        0.423322
+                    ],
+                    "retained_mass": 0.999999999963,
+                    "rho": 0.001782,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-07T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T18:17:27Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5107,
+                    "draw_risk": false,
+                    "over_2_5": 0.4603,
+                    "p": [
+                        0.304,
+                        0.2727,
+                        0.4233
+                    ],
+                    "p_display": [
+                        30.4,
+                        27.3,
+                        42.3
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1296,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1093,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.091,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.086,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0821,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.29,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides are in the relegation zone, with Venezia 2 points from safety and Sassuolo level with 17th on goal difference, so a draw is a fair outcome for each.",
+                                "Venezia have had 10 rest days against Sassuolo's 4, after Sassuolo played a Coppa Italia match on 3 December.",
+                                "Sassuolo are without Adžić (3 league goals, 19% of the team's) and Leysen, and Venezia are missing only fringe defenders Correia and Franjic, who have started 3 and 2 league games."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.94,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.28,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Sassuolo are missing Adžić, who has 3 of their 16 league goals, and have doubts over Boloca and Koné, while Venezia's absences are mostly squad defenders, so the away side's attack is more weakened.",
+                                "Sassuolo played at Juventus in the Coppa Italia only 4 days ago and have had 2 matches in 14 days, while Venezia have had 10 rest days and only 1 match in that period.",
+                                "Both are in the relegation zone, with Venezia 2 points from safety and Sassuolo level with 17th on goal difference, so this is a direct six-pointer where neither can afford to lose."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.29,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sassuolo are without Adžić, whose three league goals are 19% of their total, while Venezia's confirmed defensive absences slightly offset that blow; Sassuolo's Leysen and Turati reports have only one source.",
+                                "Venezia have had 10 days' rest versus Sassuolo's four after their Coppa Italia trip to Juventus.",
+                                "Sassuolo's 0-1-5 away league record makes Venezia's home edge more meaningful despite both sides being in the relegation zone."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.3,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both are in the drop zone after 13 games: Venezia are 20th and two points from safety, while Sassuolo are 18th and level with 17th only on goal difference, so this is a points scrap rather than an ordinary meeting.",
+                                "Sassuolo have had only four rest days after a Coppa Italia defeat and two matches in 14 days, while Venezia have had ten days and one match, which tilts freshness toward the hosts.",
+                                "Sassuolo are without Adžić, a midfielder with six league starts and 19% of their league goals (two sources); Leysen and Turati are only single-source, and Venezia’s listed absences are low-start defenders rather than regular starters."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.3299,
+                        0.2804,
+                        0.3897
+                    ],
+                    "p_adj": [
+                        0.309102,
+                        0.275908,
+                        0.41499
+                    ],
+                    "p_llm": [
+                        0.41526,
+                        0.290547,
+                        0.294192
+                    ],
+                    "p_shadow": [
+                        0.329857,
+                        0.280437,
+                        0.389706
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "venezia-vs-sassuolo-2026-12-07"
+            },
+            "sha256": "17633a4709998ff4c9fd0c70d2c8b914c1c3159f154598d0c4d2fa9d5e9837f8",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0046-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "atromitos",
                 "batch_id": "2026-12-04T0010Z-model-predict",
                 "competition": "greek-super-league",
@@ -216,7 +864,7 @@
                 "slug": "panetolikos-vs-atromitos-2026-12-07"
             },
             "sha256": "943f99211361804b55d5fea05bec51233e9da361d4e9cee6758777692902b865",
-            "commit": "pending",
+            "commit": "a0c1c57ab7131a366f416a0e7ead19baec522a76",
             "file": "https://thetouchlineatlas.com/ledger/gr-2627-0021-r1.json",
             "status": "pending",
             "result": null
@@ -432,7 +1080,7 @@
                 "slug": "kasimpasa-vs-goztepe-2026-12-07"
             },
             "sha256": "aedb2fb6231f26d63e2f298dd4f64d83b789d50bb27e4a29ec8b6a67bb4243b5",
-            "commit": "pending",
+            "commit": "a0c1c57ab7131a366f416a0e7ead19baec522a76",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0040-r1.json",
             "status": "pending",
             "result": null
@@ -5059,8 +5707,12 @@
             "sha256": "4006e6d4a1f626558251841e3f9d7e2c45f0f3d5aa18eb9a8fb7ba3fe86a627f",
             "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/fa-2627-0012-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.2105
+            }
         },
         {
             "record": {
@@ -5297,8 +5949,12 @@
             "sha256": "27507853c1bd7b7a714d90b30553cb1420afcfa12a42070be89cf70556578266",
             "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/gr-2627-0018-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.0886
+            }
         },
         {
             "record": {
@@ -5535,8 +6191,12 @@
             "sha256": "1602dd1199b4e9692472dc2525396f3262d2bdb2fb0816e99ba14cfe93a5711a",
             "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/gr-2627-0019-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.1388
+            }
         },
         {
             "record": {
@@ -5773,8 +6433,12 @@
             "sha256": "47515c97956e99699ee617c778dc6bea7d5094c8b42cf401bb1a51af8b36a9fd",
             "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0127-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1789
+            }
         },
         {
             "record": {
@@ -6011,8 +6675,12 @@
             "sha256": "b3f6f96665ec30e4eac293c20832008ce2a15a1c9869c57e1ec2637eddf6e593",
             "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0103-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-0",
+                "correct": false,
+                "rps": 0.3669
+            }
         },
         {
             "record": {
@@ -6249,8 +6917,12 @@
             "sha256": "80a00fe164934e1061b97908d9ddd32690e5ef19a4f2a997c3f74bf8f81b1c4f",
             "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0104-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.1383
+            }
         },
         {
             "record": {
@@ -6487,8 +7159,12 @@
             "sha256": "d948f228fd49fa5bdfc15a47a0819a9fb9332abd0a9e64f1a78d1deb59256c2e",
             "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0039-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.1899
+            }
         },
         {
             "record": {
@@ -6725,8 +7401,12 @@
             "sha256": "599aaa7f8fe775b8258df6f6924c201421a06203f74c3e35a97a836107cac1c5",
             "commit": "350f9325239d42003d95707c90641bea2eaf4ed2",
             "file": "https://thetouchlineatlas.com/ledger/sl-2627-0039-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-0",
+                "correct": true,
+                "rps": 0.0428
+            }
         },
         {
             "record": {
