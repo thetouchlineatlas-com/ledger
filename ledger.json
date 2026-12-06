@@ -7,6 +7,222 @@
     "records": [
         {
             "record": {
+                "away": "al-kholood",
+                "batch_id": "2026-12-06T0010Z-model-predict",
+                "competition": "saudi-pro-league",
+                "cutoff_utc": "2026-12-06T00:10:46Z",
+                "data_status": "limited_context",
+                "fixture_id": "ks-2627-0020",
+                "home": "abha",
+                "inputs": {
+                    "elo_away": 1379.1,
+                    "elo_home": 1249.9,
+                    "lambda_away": 1.604638,
+                    "lambda_home": 1.184579,
+                    "last_result_used": "2026-12-05",
+                    "market": {
+                        "books": 14,
+                        "captured_utc": "2026-12-06T14:06:04Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.274517,
+                        0.261493,
+                        0.46399
+                    ],
+                    "p_elo": [
+                        0.288557,
+                        0.281711,
+                        0.429731
+                    ],
+                    "p_market": [
+                        0.301991,
+                        0.270424,
+                        0.427586
+                    ],
+                    "p_stat": [
+                        0.276739,
+                        0.266021,
+                        0.457239
+                    ],
+                    "retained_mass": 0.999999999791,
+                    "rho": -0.061731,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9192,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-07T13:40:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T14:11:19Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5631,
+                    "draw_risk": false,
+                    "over_2_5": 0.5262,
+                    "p": [
+                        0.2767,
+                        0.2661,
+                        0.4572
+                    ],
+                    "p_display": [
+                        27.7,
+                        26.6,
+                        45.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1262,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0924,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0901,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.078,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0699,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.27,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Abha are 18th with 3 points, 8 from safety, and have no league win in 13 games, but they scored only 8 goals, so they need points more than they are likely to take them.",
+                                "Al Kholood come in with two straight wins (2-1, 3-1) while Abha have lost 8 of their last 10 matches across all competitions.",
+                                "Abha's only listed absence, Basil Yousef Alsayyali, comes from one source with no role data, so the adjustment is small; Al Kholood list no absences."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.51,
+                                "draw": 0.27,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Abha are 8 points from safety with 21 left and must chase a win, but that desperation has produced only 3 points all season and can leave them open against a mid-table side with little pressure.",
+                                "Abha have lost 10 of 13 league games and are winless at home, while Al Kholood have won their last two, scoring 5 goals in those wins.",
+                                "Abha's only listed absence is Basil Yousef Alsayyali from a single source, with no regular-starter data available, so the team-news impact is treated as neutral rather than guessed."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.58,
+                                "draw": 0.25,
+                                "home": 0.17
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Abha's Basil Yousef Alsayyali is listed out by one source only, with no role data supplied, so no goals adjustment is made.",
+                                "Abha are eight points from safety after 13 matches, making this a high-pressure home fixture for the bottom side.",
+                                "Al Kholood have won their last two matches, while Abha have no wins in 13 league games and have scored only three goals in six home fixtures."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.28,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Abha are 18th and eight points from safety with 21 games left, so they need points more than ninth-placed Al Kholood, who are nine points above the drop.",
+                                "That urgency has not produced results: Abha are still winless in 13 league games and have only two points from six home matches, so a home win remains unlikely.",
+                                "Abha list only Basil Yousef Alsayyali out, from one source and with no role given, so expected goals are left unchanged; Al Kholood have no absences listed."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.2619,
+                        0.2672,
+                        0.4709
+                    ],
+                    "p_adj": [
+                        0.27674,
+                        0.266021,
+                        0.457239
+                    ],
+                    "p_llm": [
+                        0.207644,
+                        0.268781,
+                        0.523575
+                    ],
+                    "p_shadow": [
+                        0.261902,
+                        0.267197,
+                        0.470901
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "abha-vs-al-kholood-2026-12-07"
+            },
+            "sha256": "adea7e762bbf26a278c1526713d188bd2a51f68b498932a0706e84056be0b2fb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ks-2627-0020-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "academico-viseu",
                 "batch_id": "2026-12-05T0010Z-model-predict",
                 "competition": "primeira-liga",
@@ -11204,8 +11420,12 @@
             "sha256": "9220cb1c518bde236632ab5adec1e653d8d0301a3835f7359d31eddb1da898cf",
             "commit": "f6c8cd8b680bbc0e9f0eae812ba30e198618ee3d",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0072-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1679
+            }
         },
         {
             "record": {
@@ -11787,8 +12007,12 @@
             "sha256": "6bfe64e6fdc0ba39897524d88f78a70f8d7572bf2019a0655cc41543e8032426",
             "commit": "f6c8cd8b680bbc0e9f0eae812ba30e198618ee3d",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0042-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.1311
+            }
         },
         {
             "record": {
