@@ -7,6 +7,977 @@
     "records": [
         {
             "record": {
+                "away": "stade-de-reims",
+                "batch_id": "2026-12-05T2206Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-05T22:06:08Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0011",
+                "home": "rodez-aveyron",
+                "inputs": {
+                    "elo_away": 1297.1,
+                    "elo_home": 1289.2,
+                    "lambda_away": 1.60697,
+                    "lambda_home": 1.375046,
+                    "last_result_used": "2026-12-05",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-06T20:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.328449,
+                        0.241035,
+                        0.430516
+                    ],
+                    "p_elo": [
+                        0.411585,
+                        0.283436,
+                        0.30498
+                    ],
+                    "p_market": [
+                        0.328663,
+                        0.263698,
+                        0.407639
+                    ],
+                    "p_stat": [
+                        0.371768,
+                        0.261984,
+                        0.366248
+                    ],
+                    "retained_mass": 0.999999999765,
+                    "rho": 0.004581,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-07T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T20:09:26Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6029,
+                    "draw_risk": false,
+                    "over_2_5": 0.5651,
+                    "p": [
+                        0.3718,
+                        0.262,
+                        0.3662
+                    ],
+                    "p_display": [
+                        37.2,
+                        26.2,
+                        36.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1212,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0872,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0795,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0766,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0697,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.29,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Rodez have had 17 rest days against Reims' 9, a small freshness edge for the hosts before both sides play again within 4-5 days.",
+                                "Reims sit 5th in a play-off place but 8 points off automatic promotion, while Rodez are 5 points above relegation and 5 off the play-offs, so both need points.",
+                                "No absences are listed for either side, but the unavailable list could not be read from one source, so no adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Reims are level on points with 6th and need the points to protect their promotion play-off place, while Rodez are only 5 points above the relegation zone, so both sides have something concrete at stake.",
+                                "Rodez have lost 7 of 13 league games and 3 of 6 at home, whereas Reims have lost only 2 of 13 and have the division's better away record, making the visitors the more reliable side.",
+                                "No confirmed absences are listed for either side, but Rodez's unavailable list could not be read by one source, so team news is incomplete rather than clearly clean."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.31,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Reims are holding the final promotion play-off place only on goal difference/level points with sixth, giving them strong incentive to avoid a damaging defeat.",
+                                "Rodez have won their last two league matches, but Reims' 2W-3D-1L away record suggests they are difficult to beat on the road.",
+                                "No absences are listed for either side, but one unavailable-list source could not be read for both clubs, so full availability cannot be assumed."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.32,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Reims sit 5th in the play-off places and are level on points with 6th, so a result matters more for them than for 14th-placed Rodez, who are five points from both the play-offs and the drop.",
+                                "Reims have lost only once in six away league games and concede few, while Rodez have taken just two wins from six at home and have been outscored there, so the visitors are the harder side to beat.",
+                                "No absences are listed for either side, but each unavailable list could not be read from one source, so fitness is not treated as confirmed and neither attack is adjusted."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.359,
+                        0.2701,
+                        0.371
+                    ],
+                    "p_adj": [
+                        0.371768,
+                        0.261984,
+                        0.366248
+                    ],
+                    "p_llm": [
+                        0.309652,
+                        0.302708,
+                        0.38764
+                    ],
+                    "p_shadow": [
+                        0.358953,
+                        0.270066,
+                        0.370981
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "rodez-aveyron-vs-stade-de-reims-2026-12-07"
+            },
+            "sha256": "2ed75a081806b0702b3bc884227e5f9c830c89274ef5ed6dfaabfbdd0129a31e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0011-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "notts-county",
+                "batch_id": "2026-12-01T2211Z-model-predict",
+                "competition": "fa-cup",
+                "cutoff_utc": "2026-12-01T22:11:49Z",
+                "data_status": "limited_context",
+                "fixture_id": "fa-2627-0013",
+                "home": "guiseley",
+                "inputs": {
+                    "elo_away": 1056.8,
+                    "elo_home": 241.5,
+                    "lambda_away": 2.730696,
+                    "lambda_home": 0.158605,
+                    "last_result_used": "2026-12-01",
+                    "outside": {
+                        "club": "guiseley",
+                        "kind": "deep",
+                        "label": "Non-league"
+                    },
+                    "p_dc": [
+                        0.011723,
+                        0.082439,
+                        0.905838
+                    ],
+                    "p_elo": [
+                        0.011723,
+                        0.082439,
+                        0.905838
+                    ],
+                    "p_market": null,
+                    "p_stat": [
+                        0.011723,
+                        0.082439,
+                        0.905838
+                    ],
+                    "retained_mass": 0.999999999879,
+                    "rho": 0,
+                    "score_markets": false,
+                    "small_sample": [
+                        "guiseley"
+                    ],
+                    "weights": {
+                        "temperature": 1,
+                        "w_dc": 0
+                    }
+                },
+                "kickoff_utc": "2026-12-07T19:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T20:09:26Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.1371,
+                    "draw_risk": false,
+                    "over_2_5": 0.5515,
+                    "p": [
+                        0.0117,
+                        0.0825,
+                        0.9058
+                    ],
+                    "p_display": [
+                        1.2,
+                        8.2,
+                        90.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.2073,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1887,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.1519,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1288,
+                            "score": "0-4"
+                        },
+                        {
+                            "p": 0.0704,
+                            "score": "0-5"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "guiseley-vs-notts-county-2026-12-07"
+            },
+            "sha256": "7d7cfc891abf0322fe8823288b930a366f7027a1289fa84a76ecf01dc9567942",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/fa-2627-0013-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "malaga",
+                "batch_id": "2026-12-06T0010Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-12-06T00:10:46Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0130",
+                "home": "sevilla",
+                "inputs": {
+                    "elo_away": 1252.6,
+                    "elo_home": 1426.1,
+                    "lambda_away": 0.879657,
+                    "lambda_home": 2.082608,
+                    "last_result_used": "2026-12-05",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-06T20:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.648756,
+                        0.205435,
+                        0.145809
+                    ],
+                    "p_elo": [
+                        0.599073,
+                        0.244723,
+                        0.156204
+                    ],
+                    "p_market": [
+                        0.669228,
+                        0.203857,
+                        0.126915
+                    ],
+                    "p_stat": [
+                        0.641303,
+                        0.216503,
+                        0.142194
+                    ],
+                    "retained_mass": 0.999999999897,
+                    "rho": -0.030185,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-07T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T20:09:26Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.518,
+                    "draw_risk": false,
+                    "over_2_5": 0.5642,
+                    "p": [
+                        0.6413,
+                        0.2165,
+                        0.1422
+                    ],
+                    "p_display": [
+                        64.1,
+                        21.7,
+                        14.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1108,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1036,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1028,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0975,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0769,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Málaga are without midfielder Carlos Dotor (11 league starts, 17% of their goals, one source), and forward Joaquin Munoz is doubtful (8 starts, one source); Sevilla's doubtful Miguel Sierra scored only 9% of their goals.",
+                                "Málaga are 20th with 5 points, 8 from safety and winless in 14 games, while Sevilla in 5th are 10 points clear of the drop.",
+                                "Málaga have lost 5 of 7 away games, scoring 3 and conceding 12, while Sevilla scored 12 in their last two matches."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.92,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Málaga are missing regular starters Carlos Dotor and possibly Joaquin Munoz, who together account for a large share of their already thin goal output (Dotor has 2 of their 12 league goals), while Sevilla's main doubt Miguel Sierra has only ",
+                                "Málaga are bottom with 5 points and 8 from safety, so they need a result desperately, but that desperation away to a top-five side often leaves space for the home team.",
+                                "Sevilla have won their last two competitive matches 4-2 and 8-1, while Málaga have lost five of their last six league games and have no away league win this season."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.21,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Málaga are without regular-starting midfielder Carlos Dotor, whose two league goals are 17% of their total, while regular forward Joaquín Muñoz is doubtful from one source.",
+                                "Málaga are eight points from safety and need a result, but their winless league start leaves this a difficult away assignment.",
+                                "Sevilla have won their last two matches and Málaga have lost five of their last six league games, reinforcing the home side's edge."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.23,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Málaga are 20th, winless in the league and 8 points from safety, so they need points far more than 5th-placed Sevilla, who are 10 clear of the drop.",
+                                "Málaga have 0 wins from 14 league games and only 2 points from 7 away matches (3 goals scored, 12 conceded), so an away result is a long shot against a side that has taken 11 points from 7 home games.",
+                                "Confirmed absences are mostly non-starters; Málaga’s regular midfielder Carlos Dotor (11 starts, 17% of their league goals) is out on only one source, so neither side’s expected goals is adjusted."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.6453,
+                        0.2176,
+                        0.1371
+                    ],
+                    "p_adj": [
+                        0.646427,
+                        0.21628,
+                        0.137294
+                    ],
+                    "p_llm": [
+                        0.640827,
+                        0.222791,
+                        0.136383
+                    ],
+                    "p_shadow": [
+                        0.645316,
+                        0.217571,
+                        0.137114
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "sevilla-vs-malaga-2026-12-07"
+            },
+            "sha256": "a813a04bf5947ff1638b468c3a03ad758c3166c6e9706c6d86d109e6b671b3ef",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0130-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "cagliari",
+                "batch_id": "2026-12-06T1406Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-06T14:06:06Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0047",
+                "home": "fiorentina",
+                "inputs": {
+                    "elo_away": 1343.1,
+                    "elo_home": 1423.1,
+                    "lambda_away": 1.038469,
+                    "lambda_home": 1.493033,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2026-12-06T20:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.477078,
+                        0.259415,
+                        0.263507
+                    ],
+                    "p_elo": [
+                        0.504721,
+                        0.269849,
+                        0.225429
+                    ],
+                    "p_market": [
+                        0.570846,
+                        0.238238,
+                        0.190916
+                    ],
+                    "p_stat": [
+                        0.495401,
+                        0.262916,
+                        0.241683
+                    ],
+                    "retained_mass": 0.999999999922,
+                    "rho": 0.001357,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-07T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T20:09:26Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5011,
+                    "draw_risk": false,
+                    "over_2_5": 0.4639,
+                    "p": [
+                        0.4954,
+                        0.2629,
+                        0.2417
+                    ],
+                    "p_display": [
+                        49.5,
+                        26.3,
+                        24.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1248,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1235,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0956,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0921,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0804,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Fiorentina are level on 9 points with 18th, the top relegation place, while Cagliari sit 7 points clear, so the home side needs the points more.",
+                                "Fiorentina have doubts over starting goalkeeper De Gea (13 of 13 starts, one source) and Kean, with Viery and Pongracic out; Cagliari's absences are mostly squad players, so little changes for them.",
+                                "Fiorentina have lost 8 of 13 and are winless in 6 home league games, but Cagliari have lost 4 of their last 5 and scored only 10 goals, so a tight, low-scoring game is likely."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.27,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Fiorentina's first-choice goalkeeper David de Gea is doubtful, and defender Pongracic is out; Cagliari's absences are mostly squad players, so the home side's defensive uncertainty is the bigger team-news factor.",
+                                "Fiorentina are level on points with the relegation places and need the points more urgently, while Cagliari sit 7 points clear of the drop zone.",
+                                "Fiorentina have not won at home in Serie A this season (0W 3D 3L), which tempers their home advantage despite the relegation pressure."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1.01,
+                            "m_home": 1.03,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.28,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Cagliari are without defenders Kofler and Mina (seven league starts combined), marginally improving Fiorentina's attacking outlook; Fiorentina's doubts over regular goalkeeper De Gea and Kean are from one source.",
+                                "Fiorentina are level on points with the relegation zone and have greater immediate need for a home result than Cagliari, who are seven points clear.",
+                                "Fiorentina are winless in six home league matches, while Cagliari have already won three away games, which offsets the normal home advantage."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.27,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Fiorentina are level on points with 18th, the top relegation place, so they need points more than Cagliari, who sit 7 points above the drop.",
+                                "Fiorentina are still winless at home (0W 3D 3L, 7-13), so a home win is less likely than the league base rate despite Cagliari’s own away losses.",
+                                "Confirmed absences are squad players; de Gea, a 13-of-13 starter, and Kean are only doubtful on one source, so expected goals are left unchanged."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "3/4",
+                    "ai_combined": [
+                        0.4678,
+                        0.2682,
+                        0.264
+                    ],
+                    "p_adj": [
+                        0.492419,
+                        0.264082,
+                        0.243499
+                    ],
+                    "p_llm": [
+                        0.369546,
+                        0.276503,
+                        0.353951
+                    ],
+                    "p_shadow": [
+                        0.467808,
+                        0.268162,
+                        0.26403
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "fiorentina-vs-cagliari-2026-12-07"
+            },
+            "sha256": "7b924a87a69b15f5d607ed95f7bc567e2aeb1439091b38773175612b26c5233a",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0047-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "rangers",
+                "batch_id": "2026-12-05T2008Z-model-predict",
+                "competition": "scottish-premiership",
+                "cutoff_utc": "2026-12-05T20:08:58Z",
+                "data_status": "limited_context",
+                "fixture_id": "sp-2627-0033",
+                "home": "hibernian",
+                "inputs": {
+                    "elo_away": 1747.6,
+                    "elo_home": 1488.4,
+                    "lambda_away": 1.666759,
+                    "lambda_home": 1.196717,
+                    "last_result_used": "2026-12-05",
+                    "market": {
+                        "books": 17,
+                        "captured_utc": "2026-12-06T20:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.278753,
+                        0.23328,
+                        0.487967
+                    ],
+                    "p_elo": [
+                        0.179634,
+                        0.254956,
+                        0.56541
+                    ],
+                    "p_market": [
+                        0.180204,
+                        0.219895,
+                        0.599901
+                    ],
+                    "p_stat": [
+                        0.224521,
+                        0.244862,
+                        0.530617
+                    ],
+                    "retained_mass": 0.999999999964,
+                    "rho": 0.038082,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9921,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-07T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-06T20:09:26Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5638,
+                    "draw_risk": false,
+                    "over_2_5": 0.5439,
+                    "p": [
+                        0.2245,
+                        0.2449,
+                        0.5306
+                    ],
+                    "p_display": [
+                        22.4,
+                        24.5,
+                        53.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.115,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1081,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1032,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0862,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0596,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.57,
+                                "draw": 0.23,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Rangers have won 8 of their last 10 matches in all competitions and are unbeaten away (5W 3D), while Hibernian have won only 1 of 8 league games at home (goals 7-16).",
+                                "Hibernian lack regular starter Passlack and suspended midfielder Newell, plus several others on single-source injury lists; Rangers' doubts over Gassama (13 starts, 4 assists) and others are also single-source and Shankland is out with only",
+                                "Rangers are 1 point off the leaders and need the points for the title race, while Hibernian sit just 2 points above the relegation zone."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.22,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hibernian are missing regular defender Felix Passlack and midfielder Joe Newell, while forward Nathan Lowe is also out; Rangers' main doubt is regular forward Djeidi Gassama, so the home side's absences look more damaging.",
+                                "Rangers are 1 point behind the leaders and need the win to keep pressure on the title race, while Hibernian are only 2 points above the relegation zone and also need points, but Rangers have far more quality.",
+                                "Hibernian have lost 6 of 8 home league games this season, while Rangers are unbeaten away with 5 wins and 3 draws, which points strongly to an away win."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.94,
+                            "m_home": 0.91,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.64,
+                                "draw": 0.22,
+                                "home": 0.14
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hibernian are without regular-starting defender Felix Passlack and suspended midfielder Joe Newell, while Rangers' confirmed absence of Lawrence Shankland removes 10% of their league goals; several other listings have only one source.",
+                                "Rangers are one point off top spot, whereas Hibernian sit only two points above relegation, adding importance for both but leaving the visitors with the clearer title-level standard.",
+                                "Rangers are unbeaten away in the league (5W, 3D) and Hibernian have lost six of eight home league matches, a strong mismatch at Easter Road."
+                            ],
+                            "score": "0-2"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 0.94,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.24,
+                                "home": 0.16
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Hibs have taken one home league win from eight (7 goals, 16 conceded), while Rangers are unbeaten away (5 wins, 3 draws), so this is far from an even Easter Road contest.",
+                                "Rangers are one point off the leaders and need the result more for the title race, while Hibs sit only two points above the relegation zone.",
+                                "Hibs are without regular starter Felix Passlack and suspended Joe Newell, both single-source, and Rangers miss Lawrence Shankland (10% of their league goals); Djeidi Gassama is only doubtful from one source."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.2084,
+                        0.2436,
+                        0.548
+                    ],
+                    "p_adj": [
+                        0.21915,
+                        0.247132,
+                        0.533718
+                    ],
+                    "p_llm": [
+                        0.168877,
+                        0.227839,
+                        0.603284
+                    ],
+                    "p_shadow": [
+                        0.208412,
+                        0.243604,
+                        0.547985
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "hibernian-vs-rangers-2026-12-07"
+            },
+            "sha256": "ce02cce8e11b17e396d328228ba78149fb41e272d46893d39480ac47a0dd032d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sp-2627-0033-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "sonderjyske",
                 "batch_id": "2026-12-05T1810Z-model-predict",
                 "competition": "danish-superliga",
@@ -3048,8 +4019,12 @@
             "sha256": "02b49f5c2b54685b81d7586fb4e5bbbc270cc758307db0eed4293f955697aea5",
             "commit": "e23efdc5eff545d344209e0cedf72d280ff55951",
             "file": "https://thetouchlineatlas.com/ledger/gr-2627-0020-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.0202
+            }
         },
         {
             "record": {
@@ -3286,8 +4261,12 @@
             "sha256": "fe673b3434d7f6daee86bc2cefe6f66cd47382c1e4a6331b55c493417bd2e914",
             "commit": "e23efdc5eff545d344209e0cedf72d280ff55951",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0128-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-3",
+                "correct": false,
+                "rps": 0.3123
+            }
         },
         {
             "record": {
@@ -3524,8 +4503,12 @@
             "sha256": "b27bfd280c93122b788ba7f199cb0ea382b021495261ede4e2923fa26d8ec9ff",
             "commit": "e23efdc5eff545d344209e0cedf72d280ff55951",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0105-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1406
+            }
         },
         {
             "record": {
@@ -3740,8 +4723,12 @@
             "sha256": "948080946a2fe721d339190e28876276abd4c7e9be591b9618186b6232eeba95",
             "commit": "e23efdc5eff545d344209e0cedf72d280ff55951",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0040-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1387
+            }
         },
         {
             "record": {
@@ -3956,8 +4943,12 @@
             "sha256": "4b99d8fcc2ead82fb6bf0675eef47f47eabd6cc1ae87ada1d4441946d9776654",
             "commit": "e23efdc5eff545d344209e0cedf72d280ff55951",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0041-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1333
+            }
         },
         {
             "record": {
