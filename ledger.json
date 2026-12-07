@@ -7,6 +7,440 @@
     "records": [
         {
             "record": {
+                "away": "feyenoord-rotterdam",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0037",
+                "home": "viking-fk",
+                "inputs": {
+                    "elo_away": 1643.6,
+                    "elo_home": 1673.5,
+                    "lambda_away": 1.584561,
+                    "lambda_home": 2.485758,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T18:10:19Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.575674,
+                        0.1848,
+                        0.239526
+                    ],
+                    "p_elo": [
+                        0.472984,
+                        0.275776,
+                        0.251239
+                    ],
+                    "p_market": [
+                        0.414511,
+                        0.24258,
+                        0.34291
+                    ],
+                    "p_stat": [
+                        0.545216,
+                        0.206995,
+                        0.247789
+                    ],
+                    "retained_mass": 0.999999999804,
+                    "rho": 0.023062,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T17:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T18:16:20Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.733,
+                    "draw_risk": false,
+                    "over_2_5": 0.7657,
+                    "p": [
+                        0.5452,
+                        0.207,
+                        0.2478
+                    ],
+                    "p_display": [
+                        54.5,
+                        20.7,
+                        24.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "2-1",
+                    "top_scores": [
+                        {
+                            "p": 0.0792,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0742,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0736,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0656,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0551,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.2,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Feyenoord have lost 5 of their last 7 games and are winless in the Champions League with 0 goals scored in three matches, while Viking score freely at home (5-3 and 7-2 in their last two wins).",
+                                "Viking miss the suspended Henrik Falchener and injured Bjørshol and Roseth, with D'Agostino doubtful; Feyenoord have four doubtful defenders, all single-source reports, so both sides get a small cut.",
+                                "Viking have 4 rest days against 3 for Feyenoord, a small edge for the home side."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.98,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.22,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Viking are missing suspended Henrik Falchener and injured Sondre Bjørshol and Martin Roseth, but the fact sheet does not identify their roles or starts, so the impact is uncertain and treated as minor.",
+                                "Feyenoord have lost four of their last five matches and have not won in six, while Viking have scored 12 goals in their last two domestic games, suggesting the Norwegian side can trouble a struggling away defence.",
+                                "Champions League matches this season have produced home wins 53% of the time, which supports giving Viking a modest edge despite Feyenoord's stronger league pedigree."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.2,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Viking have a suspension plus two reported injuries, but all are single-source and no player-role data is supplied, so their effect is limited but negative.",
+                                "Feyenoord have lost four of their past six, yet Viking's recent high-scoring wins and home setting make this less one-sided than the clubs' overall stature suggests.",
+                                "Champions League home wins have been common this season, but Feyenoord's stronger established level and 5-1-2 away Eredivisie record keep them narrow favourites."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.23,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Feyenoord are winless in their last eight and have failed to score in three Champions League matches, which undercuts their usual edge despite a strong Eredivisie away record.",
+                                "Listed absences and doubts are single-source only and the sheet gives no positions or league starts, so they do not change either side's expected goals.",
+                                "This season's Champions League has ended in a home win in 53% of matches and a draw in only 12%, which supports a narrow Viking win over a stalemate."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "3/4",
+                    "ai_combined": [
+                        0.5194,
+                        0.2115,
+                        0.269
+                    ],
+                    "p_adj": [
+                        0.542382,
+                        0.209412,
+                        0.248206
+                    ],
+                    "p_llm": [
+                        0.424855,
+                        0.214045,
+                        0.3611
+                    ],
+                    "p_shadow": [
+                        0.519441,
+                        0.211517,
+                        0.269042
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "viking-fk-vs-feyenoord-rotterdam-2026-12-08"
+            },
+            "sha256": "b4b2688fa92df5262264208439695c10cc5e2ba398a82eb78903db353518e690",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0037-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sabah-fk",
+                "batch_id": "2026-12-06T2206Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-06T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0038",
+                "home": "villarreal",
+                "inputs": {
+                    "elo_away": 1426.1,
+                    "elo_home": 1773.3,
+                    "lambda_away": 0.880206,
+                    "lambda_home": 3.079251,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T18:10:19Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.808525,
+                        0.115962,
+                        0.075513
+                    ],
+                    "p_elo": [
+                        0.757886,
+                        0.177303,
+                        0.064811
+                    ],
+                    "p_market": [
+                        0.834702,
+                        0.103173,
+                        0.062125
+                    ],
+                    "p_stat": [
+                        0.784004,
+                        0.135387,
+                        0.08061
+                    ],
+                    "retained_mass": 0.99999999987,
+                    "rho": 0.02304,
+                    "small_sample": [
+                        "sabah-fk"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T17:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T18:16:20Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5643,
+                    "draw_risk": false,
+                    "over_2_5": 0.7473,
+                    "p": [
+                        0.784,
+                        0.1354,
+                        0.0806
+                    ],
+                    "p_display": [
+                        78.4,
+                        13.5,
+                        8.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "3-0",
+                    "top_score_overall": "3-0",
+                    "top_scores": [
+                        {
+                            "p": 0.09,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0877,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0792,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0772,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0693,
+                            "score": "4-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.09,
+                                "draw": 0.13,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Villarreal have won 6 of their last 7 outside the PSG and Barcelona games, while Sabah lost 1-4 to both Viking and Barcelona in this competition.",
+                                "Villarreal are missing Veiga, Saliba and Diatta and Sabah lack the suspended McCarthy; each is listed by one source only, so the effect is small.",
+                                "Home wins are 53% of Champions League matches this season with only 12% draws, and a clear home favourite pushes that higher."
+                            ],
+                            "score": "3-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.15,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Villarreal are missing three players through injury, but none are confirmed regular starters in the fact sheet, so the effect on their expected goals is small.",
+                                "Sabah FK are without suspended Aden McCarthy, but the fact sheet does not identify his role, so the away side's expected goals are only slightly reduced.",
+                                "Villarreal have won five of their last six in all competitions, including a 3-1 home win over Real Sociedad, while Sabah have lost three of their four Champions League matches this season."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.17,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "All listed absences, including Sabah's suspended Aden McCarthy, come from one source and no player-role data is supplied, so no quantified adjustment is made.",
+                                "Villarreal have won five of their last seven matches, while Sabah have lost all three listed Champions League games by a combined 3-10.",
+                                "Champions League home wins have accounted for 53% of matches this season, supporting Villarreal's home edge."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.15,
+                                "home": 0.74
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is not an ordinary Champions League pairing: Sabah have lost all three European games, including 1-4 defeats to Barcelona and Viking, while Villarreal recently won 1-0 at Slavia Prague.",
+                                "Both sides have played four matches in 14 days, and Villarreal have only three rest days before a La Liga game four days later, so congestion does not overturn the quality gap.",
+                                "Listed absences and Sabah's suspension come from one source each, with no roles, starts or goals given, so they are not treated as confirmed starter losses."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.7731,
+                        0.1394,
+                        0.0876
+                    ],
+                    "p_adj": [
+                        0.782311,
+                        0.136612,
+                        0.081076
+                    ],
+                    "p_llm": [
+                        0.731808,
+                        0.149882,
+                        0.11831
+                    ],
+                    "p_shadow": [
+                        0.77306,
+                        0.139371,
+                        0.087569
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "villarreal-vs-sabah-fk-2026-12-08"
+            },
+            "sha256": "4d6101c96517e179a6ae8edbdd56b2a9af182340ab946ceffb0316ca93c9a572",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0038-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "juve-stabia",
                 "batch_id": "2026-12-06T2106Z-model-predict",
                 "competition": "serie-b",
@@ -216,7 +650,7 @@
                 "slug": "ascoli-vs-juve-stabia-2026-12-08"
             },
             "sha256": "76fb005d1f1340d7f14e4c8bcfaf51ee37b21cecb1636e0c5ed48f2d43666a83",
-            "commit": "pending",
+            "commit": "424aeee1f49fb136b610d2f2b0d988ad2396b859",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0044-r1.json",
             "status": "pending",
             "result": null
@@ -3349,8 +3783,12 @@
             "sha256": "e0e647d35d74357e2bbce9d95b76763599a77b3855caeee0c7b338af8d6b3928",
             "commit": "fb91d8fe00281f4ce12663c7ed645abe2dc73959",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0043-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "4-3",
+                "correct": true,
+                "rps": 0.12
+            }
         },
         {
             "record": {
