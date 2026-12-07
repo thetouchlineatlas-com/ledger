@@ -7,6 +7,3248 @@
     "records": [
         {
             "record": {
+                "away": "norwich-city",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0073",
+                "home": "blackburn-rovers",
+                "inputs": {
+                    "elo_away": 1533,
+                    "elo_home": 1464.2,
+                    "lambda_away": 1.348081,
+                    "lambda_home": 1.315255,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.35863,
+                        0.26752,
+                        0.37385
+                    ],
+                    "p_elo": [
+                        0.348093,
+                        0.285648,
+                        0.366259
+                    ],
+                    "p_market": [
+                        0.288036,
+                        0.258978,
+                        0.452986
+                    ],
+                    "p_stat": [
+                        0.351391,
+                        0.282469,
+                        0.36614
+                    ],
+                    "retained_mass": 0.999999999629,
+                    "rho": -0.02962,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5489,
+                    "draw_risk": false,
+                    "over_2_5": 0.4923,
+                    "p": [
+                        0.3514,
+                        0.2825,
+                        0.3661
+                    ],
+                    "p_display": [
+                        35.1,
+                        28.3,
+                        36.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1344,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0884,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0863,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0816,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0797,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.29,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Norwich are missing forwards Toure (5 league goals, 14% of the team's) and Schwartau plus midfielder Mattsson, so their attack is thinner; Blackburn lack defender Carter (10 starts), and most other absences are bit-part players.",
+                                "Blackburn are 4 points off the play-offs and Norwich 5, so both need points but neither is in a title or relegation fight.",
+                                "Three of the last five league meetings were draws or low-scoring and Norwich won the last two, though Blackburn are strong at home with 6 wins in 9."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.93,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.29,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Norwich are missing Mohamed Toure, who has scored 5 of their 37 league goals, plus regular midfield starter Pelle Mattsson and forward Oscar Schwartau, weakening their attack.",
+                                "Blackburn have won 6 of 9 home league games this season, while Norwich have lost 4 of 9 away, making Ewood Park a meaningful advantage.",
+                                "Norwich have won the last two league meetings 2-0, but the three before that were all draws, suggesting a tight contest is likely."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.9,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.28,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Norwich are without Toure (5 league goals) plus forwards Schwartau and regular-starting midfielder Mattsson, reducing their attacking expectation; all three absences have only one source.",
+                                "Norwich are unbeaten in eight and have scored freely, but Blackburn have won six of nine home league matches, making a close game more likely than an away win.",
+                                "The sides drew three of their last five league meetings, although Norwich won the most recent two."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.93,
+                            "m_home": 0.98,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.32,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Norwich are missing Mohamed Toure (5 league goals, 14% of their total), Oscar Schwartau and regular starter Pelle Mattsson, all from one source only, which trims their attack; Blackburn's regular defender Hayden Carter is also out on one so",
+                                "Norwich have won the last two league meetings 2-0, including 2-0 at Ewood Park, so this is not a typical home-favoured meeting of two mid-table sides.",
+                                "Blackburn are 4 points and Norwich 5 points off the play-off places with 27 games left, so both still need points, but neither is in a relegation scrap."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.3623,
+                        0.288,
+                        0.3497
+                    ],
+                    "p_adj": [
+                        0.355903,
+                        0.286065,
+                        0.358032
+                    ],
+                    "p_llm": [
+                        0.387693,
+                        0.294843,
+                        0.317463
+                    ],
+                    "p_shadow": [
+                        0.362275,
+                        0.287981,
+                        0.349744
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "blackburn-rovers-vs-norwich-city-2026-12-08"
+            },
+            "sha256": "652bfac3e4ce51cb5704e2b9bc2ec8a0612f0feaf093d7f5c38992933fddf8ec",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0073-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sheffield-united",
+                "batch_id": "2026-12-06T1406Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-06T14:06:06Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0074",
+                "home": "millwall",
+                "inputs": {
+                    "elo_away": 1539.6,
+                    "elo_home": 1498.5,
+                    "lambda_away": 1.196508,
+                    "lambda_home": 1.259854,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.375028,
+                        0.280363,
+                        0.34461
+                    ],
+                    "p_elo": [
+                        0.376741,
+                        0.285412,
+                        0.337848
+                    ],
+                    "p_market": [
+                        0.38838,
+                        0.278705,
+                        0.332915
+                    ],
+                    "p_stat": [
+                        0.37119,
+                        0.288243,
+                        0.340568
+                    ],
+                    "retained_mass": 0.999999999863,
+                    "rho": -0.029683,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5056,
+                    "draw_risk": false,
+                    "over_2_5": 0.4423,
+                    "p": [
+                        0.3712,
+                        0.2882,
+                        0.3406
+                    ],
+                    "p_display": [
+                        37.1,
+                        28.8,
+                        34.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1368,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1031,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0976,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0921,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0806,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.29,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Sheffield United lose ever-present defender Tanganga to suspension, with Kitching and Donovan doubtful; Millwall are missing backup goalkeeper Marschall and several defenders, all from one source.",
+                                "Millwall are only 6 points above the drop zone after losing 8 of their last 10, while Sheffield United sit 4 points off the play-offs, so both need points.",
+                                "Millwall won three of the last five league meetings and drew the latest 1-1, so Sheffield United have no clear edge."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.92,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.29,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Sheffield United are missing suspended regular starter Japhet Tanganga (18 league starts) and have three other regular starters doubtful, weakening their defence and midfield.",
+                                "Millwall are without several defenders and goalkeeper Filip Marschall, though most absentees are squad players rather than key regulars.",
+                                "Sheffield United sit 4 points off the play-off places and need points more urgently than Millwall, who are 6 points above the relegation zone."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 1.06,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.29,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sheffield United are without 18-start defender Japhet Tanganga, while their other reported absences and doubts are only from one source; this slightly weakens their defensive outlook.",
+                                "Sheffield United are four points off the play-off places, giving them a clearer immediate promotion target than Millwall, who are six points above relegation.",
+                                "Millwall have lost six of their past eight matches despite winning at Watford last time out, whereas Sheffield United are unbeaten in their last four."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.3,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sheffield United are without near ever-present defender Japhet Tanganga (18 of 19 league starts, 7% of their goals), though every absence is only from one source and several others are only doubtful, so the attacking cut is modest.",
+                                "United, 4 points off the play-off places, need the result more than Millwall, who sit 6 points above the relegation zone and 11 off the play-offs.",
+                                "Millwall have lost six of their last eight before a 2-1 win at Watford, while United are unbeaten in four and more stable away (3W 3D 3L)."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "2/4",
+                    "ai_combined": [
+                        0.3681,
+                        0.2908,
+                        0.3411
+                    ],
+                    "p_adj": [
+                        0.373386,
+                        0.290217,
+                        0.336396
+                    ],
+                    "p_llm": [
+                        0.3474,
+                        0.29259,
+                        0.36001
+                    ],
+                    "p_shadow": [
+                        0.368141,
+                        0.290771,
+                        0.341087
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "millwall-vs-sheffield-united-2026-12-08"
+            },
+            "sha256": "b6833202a58d85ea2f147add2e719f661cd64310cb6330b0f22c799c63a68446",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0074-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "wolverhampton-wanderers",
+                "batch_id": "2026-12-06T1406Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-06T14:06:06Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0075",
+                "home": "queens-park-rangers",
+                "inputs": {
+                    "elo_away": 1683.4,
+                    "elo_home": 1479.4,
+                    "lambda_away": 1.485842,
+                    "lambda_home": 1.197633,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.302041,
+                        0.26319,
+                        0.434769
+                    ],
+                    "p_elo": [
+                        0.22213,
+                        0.268973,
+                        0.508897
+                    ],
+                    "p_market": [
+                        0.292974,
+                        0.271567,
+                        0.435459
+                    ],
+                    "p_stat": [
+                        0.268496,
+                        0.274983,
+                        0.456521
+                    ],
+                    "retained_mass": 0.999999999924,
+                    "rho": -0.029683,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5461,
+                    "draw_risk": false,
+                    "over_2_5": 0.4989,
+                    "p": [
+                        0.2685,
+                        0.275,
+                        0.4565
+                    ],
+                    "p_display": [
+                        26.9,
+                        27.5,
+                        45.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1308,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1028,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0948,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0792,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0752,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.94,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "QPR are missing four defenders and a midfielder, including regular starters Jimmy Dunne and Kwame Poku, so their back line is thin; this comes from one source.",
+                                "Wolves lead the table level on points with 2nd and need points to stay in the automatic places, while QPR are 9 points off 2nd and only 3 off the play-offs.",
+                                "Wolves are unbeaten in their last 10 (7W 3D), while QPR have won only one of their last five, so the visitors arrive in better shape."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 0.94,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.3,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "QPR are missing three regular starters in Dunne, Poku and Cirkin, including Dunne's 3 league goals (11% of the team's total), which weakens their defence and midfield.",
+                                "Wolves are top and level on points with 2nd and 3rd, so they need the points to stay in the automatic promotion places, while QPR are 3 points off the play-offs and also have a clear incentive.",
+                                "QPR have won only one of their last five league games, while Wolves have won four of their last five, suggesting the visitors arrive in stronger recent form."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.91,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "QPR are missing regular starters Poku and Dunne plus several defenders, weakening both their midfield options and defensive depth; all listed absences have only one source.",
+                                "Wolves are level on points with second and third at the top, so dropping points would put their automatic-promotion position under immediate pressure.",
+                                "Wolves have won six of their last ten matches and scored 15 goals in that run, while QPR have taken only two points from their last three league games."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 0.96,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "QPR are missing regulars Dunne (14 league starts, 11% of their goals) and Poku plus three other defenders, all from one source only, which cuts into a home side that has conceded just 8 in 9.",
+                                "Wolves are level on points at the top and in the automatic promotion places, so they need the result more than QPR, who are 8th and only 3 points off the play-offs.",
+                                "Wolves have won 7 of their last 10, including 4-1 against Southampton, while QPR have failed to win four of their last five, so the league leaders arrive in clearly better shape."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.2707,
+                        0.2805,
+                        0.4488
+                    ],
+                    "p_adj": [
+                        0.263485,
+                        0.277308,
+                        0.459207
+                    ],
+                    "p_llm": [
+                        0.300016,
+                        0.292484,
+                        0.407499
+                    ],
+                    "p_shadow": [
+                        0.270671,
+                        0.280543,
+                        0.448787
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "queens-park-rangers-vs-wolverhampton-wanderers-2026-12-08"
+            },
+            "sha256": "df6b81c17abff17c765c41c11f24c904d475bcf49597bd2cd27ad85aa52eb095",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0075-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "bolton-wanderers",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0076",
+                "home": "swansea-city",
+                "inputs": {
+                    "elo_away": 1372.1,
+                    "elo_home": 1529.7,
+                    "lambda_away": 1.240123,
+                    "lambda_home": 2.120847,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.572872,
+                        0.212136,
+                        0.214992
+                    ],
+                    "p_elo": [
+                        0.583606,
+                        0.249598,
+                        0.166795
+                    ],
+                    "p_market": [
+                        0.575406,
+                        0.224937,
+                        0.199657
+                    ],
+                    "p_stat": [
+                        0.552193,
+                        0.243263,
+                        0.204544
+                    ],
+                    "retained_mass": 0.999999999864,
+                    "rho": -0.02962,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6357,
+                    "draw_risk": false,
+                    "over_2_5": 0.642,
+                    "p": [
+                        0.5522,
+                        0.2433,
+                        0.2045
+                    ],
+                    "p_display": [
+                        55.2,
+                        24.3,
+                        20.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1078,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0933,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0752,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0688,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0683,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.27,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Bolton are without Sam Dalby, a regular starter who has started 16 of 19 league games and scored 7 goals (24% of the team's), though this is from one source; Swansea miss forward Adam Idah (4 goals, 12%), also one source.",
+                                "Swansea are 5th and 5 points off automatic promotion, so they need points more than 15th-placed Bolton, who sit 8 points off the play-offs and 9 above the drop.",
+                                "Swansea have lost only once at home (5W 3D 1L, 16-5) and home sides win 44% of Championship games this season, which points to a modest home edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.93,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Bolton are missing Sam Dalby, their main scorer with 7 league goals (24% of the team's total), which blunts their attack away from home.",
+                                "Swansea are without Adam Idah, a regular starting forward with 4 league goals, but their home attack has still scored 16 goals in 9 games.",
+                                "Swansea sit 5th and only 2 points clear of 7th, so they need the points to protect a promotion play-off place, while Bolton are 8 points off the top six."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.9,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.27,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are without regular forwards—Idah has 4 Swansea league goals and Dalby 7 of Bolton's 29—but those striker absences are each reported by one source.",
+                                "Swansea are only two points clear of seventh and five off automatic promotion, increasing the value of protecting their home advantage.",
+                                "Swansea's 5-3-1 home record with only five goals conceded should help them contain a Bolton side that has conceded 16 in nine away games."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.91,
+                            "m_home": 0.96,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.28,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both attacks are short of a regular starter: Bolton's Sam Dalby (16 league starts, 7 goals, 24% of their league goals) is out on one source, and Swansea's Adam Idah (13 starts, 4 goals, 12%) is also out on one source, so Bolton lose more of",
+                                "Swansea sit 5th, 5 points off automatic promotion and only 2 clear of 7th, so they need the points more than Bolton, who are 8 off the play-offs and 9 above the drop.",
+                                "Swansea's home games have been tight at the back (16-5 in 9), which still points to a low-scoring home win even after both sides won their last two."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5436,
+                        0.25,
+                        0.2065
+                    ],
+                    "p_adj": [
+                        0.554932,
+                        0.245424,
+                        0.199644
+                    ],
+                    "p_llm": [
+                        0.497655,
+                        0.267558,
+                        0.234787
+                    ],
+                    "p_shadow": [
+                        0.543572,
+                        0.249975,
+                        0.206453
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "swansea-city-vs-bolton-wanderers-2026-12-08"
+            },
+            "sha256": "0770c9dd98149e9e9c94a818afaa5b0130991916b280fade2dd510a2f7c45f0d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0076-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "cardiff-city",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0077",
+                "home": "west-bromwich-albion",
+                "inputs": {
+                    "elo_away": 1353.8,
+                    "elo_home": 1557.6,
+                    "lambda_away": 0.952932,
+                    "lambda_home": 1.905964,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.593694,
+                        0.225619,
+                        0.180687
+                    ],
+                    "p_elo": [
+                        0.6276,
+                        0.234958,
+                        0.137442
+                    ],
+                    "p_market": [
+                        0.593606,
+                        0.213863,
+                        0.192531
+                    ],
+                    "p_stat": [
+                        0.581467,
+                        0.24423,
+                        0.174303
+                    ],
+                    "retained_mass": 0.999999999757,
+                    "rho": -0.02962,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.531,
+                    "draw_risk": false,
+                    "over_2_5": 0.5377,
+                    "p": [
+                        0.5815,
+                        0.2442,
+                        0.1743
+                    ],
+                    "p_display": [
+                        58.2,
+                        24.4,
+                        17.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.116,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.104,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.102,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0972,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0654,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.93,
+                            "m_home": 0.94,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.24,
+                                "home": 0.6
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "West Brom are 2nd, level on points with the leaders and in the automatic promotion places, while Cardiff sit 18th, only 6 points above the relegation zone.",
+                                "West Brom miss Isaac Price (7 league goals, 23% of the team's) plus two regular starters in midfield and defence, while Cardiff lack regular defenders Perry Ng and Gabriel Osho; all from one source only.",
+                                "Cardiff have lost all but two of nine away games (0W 2D 7L, 19 conceded) and face a side with 14 goals at home."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.96,
+                            "m_home": 0.94,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "West Brom are missing three regular starters, including Isaac Price, whose 7 league goals are 23% of their total, which should blunt their attack somewhat.",
+                                "Cardiff are without two first-choice defenders in Perry Ng and Gabriel Osho, weakening a side that has already conceded 38 league goals.",
+                                "Cardiff have lost all 9 away league games this season, while West Brom are unbeaten in 8 of 9 at home, making an away win very unlikely."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.92,
+                            "m_home": 0.97,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both teams have only one-source reports, but Cardiff's two regular starting defenders are out while West Brom miss Price, whose seven league goals are 23% of their total.",
+                                "West Brom are level with both the leaders and third place, so home points carry immediate automatic-promotion value.",
+                                "Cardiff have lost seven of nine away league matches, whereas West Brom have lost only once in nine at The Hawthorns, favouring a controlled home win."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 0.9,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.26,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "What stands out is the absences, all from one source only: West Brom are without regulars Price (7 goals, 23% of the side's, plus 3 assists), Diakite and Pereira, while Cardiff are missing regular defenders Ng and Osho, so Albion's attack i",
+                                "Cardiff have still not won away (0W 2D 7L, 7 goals and 19 conceded in 9), so even with Albion's absences the visitors are unlikely to turn this into an away win.",
+                                "West Brom are level on points with the leaders and sitting in the automatic promotion places, so they need the win more than Cardiff, who are 6 points above the relegation zone and 11 off the play-offs."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5806,
+                        0.2474,
+                        0.172
+                    ],
+                    "p_adj": [
+                        0.575591,
+                        0.249228,
+                        0.175181
+                    ],
+                    "p_llm": [
+                        0.600249,
+                        0.24,
+                        0.159751
+                    ],
+                    "p_shadow": [
+                        0.580571,
+                        0.24741,
+                        0.172019
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "west-bromwich-albion-vs-cardiff-city-2026-12-08"
+            },
+            "sha256": "264cf0c83403851bb6d8d47090413d2ab5cf8787917a45f9a7cb89918a09c498",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0077-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "charlton-athletic",
+                "batch_id": "2026-12-06T1406Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-06T14:06:06Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0078",
+                "home": "wrexham",
+                "inputs": {
+                    "elo_away": 1390.4,
+                    "elo_home": 1499.2,
+                    "lambda_away": 0.907973,
+                    "lambda_home": 1.543547,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.51827,
+                        0.263597,
+                        0.218133
+                    ],
+                    "p_elo": [
+                        0.534635,
+                        0.263085,
+                        0.20228
+                    ],
+                    "p_market": [
+                        0.552649,
+                        0.256783,
+                        0.190568
+                    ],
+                    "p_stat": [
+                        0.504638,
+                        0.272505,
+                        0.222856
+                    ],
+                    "retained_mass": 0.999999999878,
+                    "rho": -0.029683,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4753,
+                    "draw_risk": false,
+                    "over_2_5": 0.4402,
+                    "p": [
+                        0.5046,
+                        0.2725,
+                        0.2229
+                    ],
+                    "p_display": [
+                        50.5,
+                        27.2,
+                        22.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1285,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.126,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0999,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0928,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0907,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.99,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.28,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Charlton have won only 1 of 9 away league games and conceded 19 goals, while Wrexham have lost just 2 of 9 at home.",
+                                "Wrexham lack several squad players and Kabore (11 starts, 2 assists) is doubtful, but the absentees are mostly rotation options and each is listed by one source only.",
+                                "Wrexham are 6 points off the play-offs and 11 clear of the drop, while Charlton are only 8 above the relegation zone and need points more."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Wrexham are missing several squad players, with regular starter Issa Kabore doubtful and forward Sam Smith out, though Smith has only 1 of their 22 league goals; Charlton's absences include backup goalkeeper William Mannion and fringe midfi",
+                                "Wrexham are unbeaten in six league games and have won three of their last four at home, while Charlton have lost six of nine away matches and conceded 19 goals on the road.",
+                                "Wrexham have won the last two league meetings 1-0, including this season's reverse fixture at Charlton."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Both teams have several absences reported by one source; Wrexham lose squad attacking options while Charlton are without goalkeeper Mannion and midfield depth, slightly reducing Charlton's output.",
+                                "Wrexham are unbeaten in five and have won three of their last four home matches, whereas Charlton have lost six of nine league away games.",
+                                "Wrexham won both Championship meetings with Charlton last season, each by a 1-0 scoreline."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.28,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Charlton have only 1 win from 9 away league games and have conceded 19, so Wrexham's solid home record (4W 3D 2L, 14-9) matters more than the narrow mid-table gap.",
+                                "Every absence is from one source: Wrexham's only regular starter listed, defender Issa Kabore, is doubtful, and the confirmed outs are squad players, so neither side's expected goals are adjusted.",
+                                "Both sides have had 3 matches in 14 days and only 3 rest days, with another league game 3-4 days later, so congestion does not favour either side."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5025,
+                        0.2744,
+                        0.2231
+                    ],
+                    "p_adj": [
+                        0.503105,
+                        0.274127,
+                        0.222768
+                    ],
+                    "p_llm": [
+                        0.500095,
+                        0.275257,
+                        0.224649
+                    ],
+                    "p_shadow": [
+                        0.502503,
+                        0.274353,
+                        0.223143
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "wrexham-vs-charlton-athletic-2026-12-08"
+            },
+            "sha256": "c8ac898495e30b095cbe0050876f8673a3f16c28afb284cc11661e2257c5ffe3",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0078-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "watford",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0079",
+                "home": "birmingham-city",
+                "inputs": {
+                    "elo_away": 1384.7,
+                    "elo_home": 1499.9,
+                    "lambda_away": 0.881283,
+                    "lambda_home": 1.634491,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.548001,
+                        0.253345,
+                        0.198654
+                    ],
+                    "p_elo": [
+                        0.541151,
+                        0.261462,
+                        0.197387
+                    ],
+                    "p_market": [
+                        0.657449,
+                        0.203183,
+                        0.139368
+                    ],
+                    "p_stat": [
+                        0.520855,
+                        0.267385,
+                        0.21176
+                    ],
+                    "retained_mass": 0.999999999736,
+                    "rho": -0.02962,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4793,
+                    "draw_risk": false,
+                    "over_2_5": 0.4541,
+                    "p": [
+                        0.5209,
+                        0.2673,
+                        0.2118
+                    ],
+                    "p_display": [
+                        52.1,
+                        26.7,
+                        21.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1264,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1223,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1026,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0904,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0889,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.26,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Birmingham are 6th and 1 point clear of 7th in the play-off places, while Watford are 20th and only 1 point above the relegation zone.",
+                                "Watford are missing Iker Bravo, a regular starter with 17 league starts and 4 assists, plus four other defenders and forwards; team news comes from one source, so it may be incomplete.",
+                                "Birmingham have lost 3 of their last 4 but are strong at home (21 goals in 9 games), while Watford have no away wins and have conceded 18 goals in 9 away games."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Watford are missing regular forward Iker Bravo, who has started 17 of 19 league games and contributed 1 goal and 4 assists, plus three other defenders/midfielders with league starts; their already weak away attack (4 goals in 9 away games) ",
+                                "Watford have not won away all season (0W 2D 7L, 4 goals scored) and have lost 4 of their last 5, while Birmingham have won 4 of their last 6 at home and scored 21 home goals.",
+                                "Birmingham are 6th and only 1 point clear of 7th in the promotion play-off race, so they need the points to protect their play-off place, while Watford are 20th and just 1 point above the relegation zone."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.21,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Watford are without regular-starting forward Iker Bravo (17 starts, four assists), while their other listed absences are also only supported by one source.",
+                                "Birmingham's strong home attack (21 goals in nine matches) meets a Watford side with no away wins and only four away goals in nine.",
+                                "Birmingham need points to protect a one-point play-off-place cushion, while Watford are only one point above relegation."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.92,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.14,
+                                "draw": 0.24,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Birmingham sit in the play-off places, one point above 7th, while Watford are only one point above the relegation zone, so the hosts have more to protect and the visitors cannot afford another away blank.",
+                                "Watford team news is single-source: regular starter Iker Bravo (17 of 19 league starts, four assists) is out, which trims their already thin attack, while Birmingham's listed absence is a low-start defender and Leonard's role is not given.",
+                                "Watford have no away wins in nine (4 goals, 18 conceded), so even a side that needs points looks unlikely to turn this into an away result against a home side averaging more than two goals at St. Andrew's."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5472,
+                        0.2615,
+                        0.1913
+                    ],
+                    "p_adj": [
+                        0.528545,
+                        0.267347,
+                        0.204108
+                    ],
+                    "p_llm": [
+                        0.618976,
+                        0.235528,
+                        0.145496
+                    ],
+                    "p_shadow": [
+                        0.547197,
+                        0.261464,
+                        0.191338
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "birmingham-city-vs-watford-2026-12-08"
+            },
+            "sha256": "b7a87bcc9ef9b95b777be8bc39a15c506ecc31c84633fbe8215478a633514c26",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0079-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "middlesbrough",
+                "batch_id": "2026-12-06T1406Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-06T14:06:06Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0080",
+                "home": "west-ham-united",
+                "inputs": {
+                    "elo_away": 1591.9,
+                    "elo_home": 1714,
+                    "lambda_away": 1.412169,
+                    "lambda_home": 1.833138,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.472173,
+                        0.233204,
+                        0.294623
+                    ],
+                    "p_elo": [
+                        0.548167,
+                        0.259656,
+                        0.192178
+                    ],
+                    "p_market": [
+                        0.410719,
+                        0.255134,
+                        0.334147
+                    ],
+                    "p_stat": [
+                        0.49197,
+                        0.257809,
+                        0.250221
+                    ],
+                    "retained_mass": 0.999999999858,
+                    "rho": -0.029683,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6433,
+                    "draw_risk": false,
+                    "over_2_5": 0.6222,
+                    "p": [
+                        0.492,
+                        0.2578,
+                        0.2502
+                    ],
+                    "p_display": [
+                        49.2,
+                        25.8,
+                        25
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1148,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0963,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0721,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0713,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0682,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.93,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.28,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "West Ham are without Jarrod Bowen (7 goals, 18% of the team's, plus 7 assists), but Middlesbrough are missing midfield regulars McGree, Morris and Ayling; every absence has only one source.",
+                                "Middlesbrough are 2 points off automatic promotion, while West Ham are 4 points off the play-offs and need the win to close the gap.",
+                                "West Ham have won once in their last six games, while Middlesbrough are unbeaten in two draws and one win away from home, so the sides are close despite the table gap."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.94,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.29,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "West Ham are missing Jarrod Bowen, who has 7 goals and 7 assists, removing their main attacking threat, while Middlesbrough are without regular midfielders Aidan Morris and Riley McGree plus defender Luke Ayling.",
+                                "Middlesbrough are 2 points off the top and 5 clear of 7th, so they need the points to protect an automatic-promotion push, while West Ham are 4 points off the play-offs and cannot afford to drop many more home points.",
+                                "West Ham have won only one of their last six league games, while Middlesbrough have lost just one of their last five, suggesting the visitors arrive in slightly better shape despite the away setting."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.91,
+                            "m_home": 0.88,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.29,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "West Ham are without Bowen, whose 7 goals and 7 assists in 18 league starts remove their leading direct attacking contributor; all listed West Ham absences come from one source.",
+                                "Middlesbrough are missing regular midfielders McGree and Morris plus regular defender Ayling, weakening both their ball progression and defensive continuity; most of their absences are listed by one source.",
+                                "Middlesbrough’s stronger league position is tempered by an even 3W-3D-3L away record, while West Ham have scored 20 home goals in nine matches."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.93,
+                            "m_home": 0.92,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.33,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both attacks and midfields are thinner than usual, and every West Ham absence plus most of Middlesbrough’s are from one source: Bowen, a regular starter with 7 goals (18% of West Ham’s) and 7 assists, is out, while Middlesbrough miss regula",
+                                "Middlesbrough, 4th and only 2 points off automatic promotion, need the points more than 9th-placed West Ham, who are 4 points short of the play-off places.",
+                                "West Ham have managed only four goals across their last four matches and Middlesbrough’s away games have been tight (13-12), so this looks closer than the league’s home-win base rate."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "3/4",
+                    "ai_combined": [
+                        0.4586,
+                        0.2718,
+                        0.2697
+                    ],
+                    "p_adj": [
+                        0.485821,
+                        0.263513,
+                        0.250666
+                    ],
+                    "p_llm": [
+                        0.352484,
+                        0.297785,
+                        0.349731
+                    ],
+                    "p_shadow": [
+                        0.458564,
+                        0.271777,
+                        0.269658
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "west-ham-united-vs-middlesbrough-2026-12-08"
+            },
+            "sha256": "8f895a3d8d2ba2a858a605ecaa4705383a87ce785c89b02faa8ada9c78159310",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0080-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "galatasaray",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0039",
+                "home": "aek-athens",
+                "inputs": {
+                    "elo_away": 1781,
+                    "elo_home": 1628.7,
+                    "lambda_away": 1.374903,
+                    "lambda_home": 1.623591,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.436615,
+                        0.235912,
+                        0.327474
+                    ],
+                    "p_elo": [
+                        0.285562,
+                        0.281341,
+                        0.433098
+                    ],
+                    "p_market": [
+                        0.367015,
+                        0.260835,
+                        0.372149
+                    ],
+                    "p_stat": [
+                        0.401066,
+                        0.250202,
+                        0.348732
+                    ],
+                    "retained_mass": 0.999999999734,
+                    "rho": 0.023062,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6014,
+                    "draw_risk": false,
+                    "over_2_5": 0.5715,
+                    "p": [
+                        0.4011,
+                        0.2502,
+                        0.3487
+                    ],
+                    "p_display": [
+                        40.1,
+                        25,
+                        34.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1153,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.083,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0815,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0767,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0757,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.24,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "AEK are missing four players (Koita suspended; Varga, Zubkov and Arriaga injured), all from one source, which thins their attack and midfield, while Galatasaray have Osimhen doubtful and Leão out, also from one source each.",
+                                "Galatasaray lead the Süper Lig with 11 wins in 14 and have won three Champions League games this season, including 4-2 at Lille, so they carry far more quality into this match.",
+                                "Galatasaray have had only 4 rest days and three matches in 14 days, with another game in 4 days, while AEK have had 30 days of rest, which narrows the gap slightly."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.24,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "AEK Athens are missing several regular contributors: Koita is suspended and Varga, Zubkov and Arriaga are out injured, weakening the home side's attacking and midfield options.",
+                                "Galatasaray are without Rafael Leão and have Victor Osimhen doubtful, but their squad depth and strong recent Champions League away wins at Lille and Aston Villa soften the impact.",
+                                "Galatasaray have played three matches in the last 14 days and have only four rest days before this game, while AEK Athens have had 30 days without a competitive match, which could affect sharpness and rhythm."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.94,
+                            "m_home": 0.9,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.24,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "AEK have Koita suspended and Varga, Zubkov and Arriaga listed out, while Galatasaray have Leão out and Osimhen doubtful; all reports are from one source, but AEK's attack appears more depleted.",
+                                "AEK have had 30 days' rest and no match in the previous fortnight, whereas Galatasaray have played three times in 14 days with only four rest days.",
+                                "Galatasaray have won eight of their past ten matches, including Champions League wins over Lille, Stuttgart and Aston Villa, supporting a narrow away edge despite the short turnaround."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 0.94,
+                            "m_home": 0.93,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.24,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "AEK have had 30 days and no match in the last 14, while Galatasaray have played 3 times in 14 days, had only 4 days' rest and face Eyüpspor four days later, so freshness favours the hosts.",
+                                "Every absence is single-source: AEK list Koita suspended and Varga, Zubkov and Arriaga out, while Galatasaray list Leão out and Osimhen only doubtful, so both attacks look thinner without confirmed roles or a second source.",
+                                "Galatasaray's recent run includes Champions League wins at Lille and against Stuttgart and Aston Villa, so they remain the stronger side even away."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.3712,
+                        0.2554,
+                        0.3734
+                    ],
+                    "p_adj": [
+                        0.390906,
+                        0.2578,
+                        0.351294
+                    ],
+                    "p_llm": [
+                        0.294792,
+                        0.240152,
+                        0.465056
+                    ],
+                    "p_shadow": [
+                        0.37124,
+                        0.255398,
+                        0.373363
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "aek-athens-vs-galatasaray-2026-12-08"
+            },
+            "sha256": "9f114a05a18396fd7210d382048180761e6ee8214a9ee02c695ff66bfda78a5d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0039-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sporting-cp",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0040",
+                "home": "roma",
+                "inputs": {
+                    "elo_away": 1868.4,
+                    "elo_home": 1879.4,
+                    "lambda_away": 1.092467,
+                    "lambda_home": 1.878331,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.55965,
+                        0.219584,
+                        0.220766
+                    ],
+                    "p_elo": [
+                        0.452827,
+                        0.278856,
+                        0.268317
+                    ],
+                    "p_market": [
+                        0.657233,
+                        0.193648,
+                        0.149118
+                    ],
+                    "p_stat": [
+                        0.52838,
+                        0.236193,
+                        0.235427
+                    ],
+                    "retained_mass": 0.999999999803,
+                    "rho": 0.023062,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.566,
+                    "draw_risk": false,
+                    "over_2_5": 0.5634,
+                    "p": [
+                        0.5284,
+                        0.2362,
+                        0.2354
+                    ],
+                    "p_display": [
+                        52.9,
+                        23.6,
+                        23.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1105,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0933,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0932,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0854,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0623,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.23,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Roma are 6W 1D at home in Serie A with a 21-5 goal record, while Sporting have lost two of their last four away or neutral league and cup games and conceded 5 in their last two matches.",
+                                "Roma are without Pellegrini, Wesley and Rensch, a small attacking and depth loss, and Sporting are without Ioannidis with Nuno Santos doubtful, though each is listed by only one source.",
+                                "Both sides have four rest days, but Sporting play again four days later at Gil Vicente and Roma face the Lazio derby five days later, so neither has a clear freshness edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.2,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Roma are missing Lorenzo Pellegrini, a regular starter and key midfielder, plus Wesley and Rensch, though the fact sheet gives only one source for each absence; Sporting are without Ioannidis and have Nuno Santos doubtful, also single-sourc",
+                                "Roma have scored 40 goals in 14 Serie A games and are unbeaten at home in the league this season, while Sporting lost their last away league match at Porto and have been less convincing on the road.",
+                                "Champions League matches this season have ended in a home win 53% of the time, supporting Roma's edge at the Olimpico."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.22,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Roma have Wesley, Devyne Rensch and Lorenzo Pellegrini listed out, all by one source, warranting a modest home attacking downgrade.",
+                                "Sporting have Fotis Ioannidis out and Nuno Santos doubtful, both from one source, reducing their expected attacking depth slightly.",
+                                "Roma's 6-1-0 Serie A home record with 21 goals scored and five conceded gives them a strong Olimpico edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.26,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Absences are single-source only: Roma list Wesley, Rensch and Pellegrini out, and Sporting list Ioannidis out with Nuno Santos doubtful, so the sheet does not confirm roles, starts or that anyone is definitely missing.",
+                                "Roma’s domestic scoring (40-12, 21-5 at home) is offset by mixed Champions League results, including a loss at Manchester United and a draw at Paris Saint-Germain, while Sporting drew United and won at Shakhtar.",
+                                "Both sides have four rest days and three matches in the previous 14 days, and each has another league game within five days, so neither has a clear freshness edge."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5243,
+                        0.2373,
+                        0.2384
+                    ],
+                    "p_adj": [
+                        0.524561,
+                        0.239805,
+                        0.235634
+                    ],
+                    "p_llm": [
+                        0.522967,
+                        0.227177,
+                        0.249856
+                    ],
+                    "p_shadow": [
+                        0.524306,
+                        0.237254,
+                        0.238441
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "roma-vs-sporting-cp-2026-12-08"
+            },
+            "sha256": "1aa771ffdb064f285e9d87570e43599ecde5f20142308dbc452f90dce9ec4224",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0040-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "paris-saint-germain",
+                "batch_id": "2026-12-06T2206Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-06T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0041",
+                "home": "aston-villa",
+                "inputs": {
+                    "elo_away": 2015.2,
+                    "elo_home": 1969.5,
+                    "lambda_away": 1.559971,
+                    "lambda_home": 1.460836,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.359972,
+                        0.236606,
+                        0.403423
+                    ],
+                    "p_elo": [
+                        0.392809,
+                        0.284724,
+                        0.322467
+                    ],
+                    "p_market": [
+                        0.261657,
+                        0.234406,
+                        0.503937
+                    ],
+                    "p_stat": [
+                        0.365812,
+                        0.249911,
+                        0.384276
+                    ],
+                    "retained_mass": 0.999999999802,
+                    "rho": 0.02304,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6076,
+                    "draw_risk": false,
+                    "over_2_5": 0.5773,
+                    "p": [
+                        0.3658,
+                        0.2499,
+                        0.3843
+                    ],
+                    "p_display": [
+                        36.6,
+                        25,
+                        38.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1147,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0826,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0825,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.075,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0749,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.53,
+                                "draw": 0.23,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Villa have drawn 7 of 14 league games and conceded 23 goals, while PSG have won 10 of 13 in Ligue 1 and scored 29.",
+                                "PSG are missing Doué and Kvaratskhelia (out) with Fabián Ruiz doubtful, and Villa lack Onana and Ruggeri with Mings doubtful; all single-source, so the effect is modest on both sides.",
+                                "PSG won the 2026 Super Cup 2-1, and the 2025 quarter-finals were high-scoring, which points to goals at both ends."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.22,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "PSG are missing Kvaratskhelia, a key attacking regular, and Doué, while Aston Villa are without Onana and Ruggeri; both attacks are slightly weakened, but PSG's deeper squad absorbs it better.",
+                                "PSG have won 9 of their last 10 in all competitions, including 6-0 and 4-2 Champions League away wins, while Villa have drawn 4 of their last 6 and lost their last two Champions League matches.",
+                                "PSG have won two of the three recent cup meetings, including the Super Cup in August, and Villa's only win came in a tie PSG still progressed from."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.91,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.53,
+                                "draw": 0.23,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Both lists are only from one source, but Villa are without Onana and Ruggeri while PSG's Kvaratskhelia and Doué absences reduce their attacking depth.",
+                                "PSG have won nine of their past ten matches, whereas Villa have drawn four of their last five, giving the visitors the stronger current baseline.",
+                                "Villa have played four matches in 14 days and have one fewer rest day, adding a small fatigue disadvantage against PSG."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 0.93,
+                            "m_home": 0.96,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.26,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Unlike a routine meeting, Villa already beat PSG 3-2 at Villa Park in last season's Champions League quarter-final, after losing 3-1 away and 2-1 in the Super Cup.",
+                                "One source only lists Onana and Ruggeri out and Mings doubtful for Villa, and Kvaratskhelia and Doué out with Ruiz doubtful for PSG, so both attacks and midfields look thinner than full strength but that is not confirmed by a second source.",
+                                "Villa have had four matches in the previous 14 days and only three rest days, a heavier recent load than PSG's three matches and four rest days, with another league game five days later."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.3457,
+                        0.2529,
+                        0.4013
+                    ],
+                    "p_adj": [
+                        0.367104,
+                        0.255753,
+                        0.377143
+                    ],
+                    "p_llm": [
+                        0.264448,
+                        0.235168,
+                        0.500384
+                    ],
+                    "p_shadow": [
+                        0.345739,
+                        0.252919,
+                        0.401342
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "aston-villa-vs-paris-saint-germain-2026-12-08"
+            },
+            "sha256": "3c2b11be76f48651046100befa171e46ea7d614a50361943dc17d941d05663fc",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0041-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "manchester-city",
+                "batch_id": "2026-12-06T2206Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-06T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0042",
+                "home": "barcelona",
+                "inputs": {
+                    "elo_away": 2062.4,
+                    "elo_home": 2044.3,
+                    "lambda_away": 1.582525,
+                    "lambda_home": 2.550257,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.588023,
+                        0.181102,
+                        0.230875
+                    ],
+                    "p_elo": [
+                        0.422031,
+                        0.2825,
+                        0.295469
+                    ],
+                    "p_market": [
+                        0.49283,
+                        0.215003,
+                        0.292167
+                    ],
+                    "p_stat": [
+                        0.54467,
+                        0.205701,
+                        0.249629
+                    ],
+                    "retained_mass": 0.999999999707,
+                    "rho": 0.02304,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.738,
+                    "draw_risk": false,
+                    "over_2_5": 0.7733,
+                    "p": [
+                        0.5447,
+                        0.2057,
+                        0.2496
+                    ],
+                    "p_display": [
+                        54.5,
+                        20.6,
+                        24.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "2-1",
+                    "top_scores": [
+                        {
+                            "p": 0.0765,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0742,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0718,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.065,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0554,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.99,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.2,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Barcelona have Lamine Yamal, Pedri and Frenkie de Jong listed out and Christensen doubtful, which removes key creators, though each report comes from only one source.",
+                                "Barcelona have won eight of their last nine, scoring 62 league goals, while City have drawn four of their last six and conceded in each of their recent matches.",
+                                "Both sides have had 3 rest days and 4 matches in 14 days, with league games on 12 December, so neither has a rest advantage."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.18,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Barcelona are missing several regular starters including Pedri, Frenkie de Jong and Lamine Yamal, which removes a large share of their creative and goalscoring output; Manchester City are only missing Mateo Kovacic.",
+                                "Barcelona have won eight straight matches since late October, scoring 27 goals in that run, while Manchester City have won only two of their last eight in all competitions.",
+                                "Champions League matches this season have produced a home win 53% of the time, supporting a home-leaning forecast at Camp Nou."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 0.9,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.23,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Barcelona have single-source absences including Yamal, Pedri and De Jong, which reduces their attacking creation and midfield control; City have only Kovacic listed out from one source.",
+                                "Barcelona have won eight straight in all competitions, scoring 29 goals, while City have drawn four of their past five matches.",
+                                "Both teams have had three rest days and four games in 14 days, so neither has a material freshness edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 0.98,
+                            "m_home": 0.9,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.26,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Barcelona are listed without Yamal, Pedri and de Jong, all from one source only, so their main wide creator and two first-choice midfielders are missing and their chance creation should drop; City miss only Kovacic, also one source.",
+                                "City have drawn four of their last six in all competitions, while Barcelona have won eight straight, so the visitors look more likely to share the points than to be swept aside.",
+                                "Both sides have had only three rest days and four matches in 14 days, with another league game four days later, which trims the edge of a full-strength home side."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5154,
+                        0.2159,
+                        0.2686
+                    ],
+                    "p_adj": [
+                        0.514824,
+                        0.215669,
+                        0.269508
+                    ],
+                    "p_llm": [
+                        0.517707,
+                        0.217057,
+                        0.265236
+                    ],
+                    "p_shadow": [
+                        0.515403,
+                        0.215947,
+                        0.26865
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "barcelona-vs-manchester-city-2026-12-08"
+            },
+            "sha256": "748a39072e0ddab9cb62fe167da304e7de519e65efc3dbfa6107cd8ed84fed9e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0042-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "slavia-prague",
+                "batch_id": "2026-12-06T1906Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-06T19:06:01Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0043",
+                "home": "bayern-munich",
+                "inputs": {
+                    "elo_away": 1295.3,
+                    "elo_home": 2056.4,
+                    "lambda_away": 0.558427,
+                    "lambda_home": 4.356125,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.946531,
+                        0.038653,
+                        0.014816
+                    ],
+                    "p_elo": [
+                        0.926803,
+                        0.06588,
+                        0.007317
+                    ],
+                    "p_market": [
+                        0.859728,
+                        0.092811,
+                        0.047461
+                    ],
+                    "p_stat": [
+                        0.934932,
+                        0.049411,
+                        0.015658
+                    ],
+                    "retained_mass": 0.999999999697,
+                    "rho": 0.02304,
+                    "small_sample": [
+                        "slavia-prague"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4267,
+                    "draw_risk": false,
+                    "over_2_5": 0.8621,
+                    "p": [
+                        0.9349,
+                        0.0494,
+                        0.0157
+                    ],
+                    "p_display": [
+                        93.5,
+                        4.9,
+                        1.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "4-0",
+                    "top_score_overall": "4-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1088,
+                            "score": "4-0"
+                        },
+                        {
+                            "p": 0.0999,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0948,
+                            "score": "5-0"
+                        },
+                        {
+                            "p": 0.0688,
+                            "score": "6-0"
+                        },
+                        {
+                            "p": 0.0688,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.92,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.14,
+                                "home": 0.74
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Bayern list Kane, Musiala, Gnabry, Davies, Neuer and Laimer as out (one source each), with Urbig and Upamecano doubtful, which removes their main scorer and keeper and trims their expected goals.",
+                                "Slavia are without suspended Chorý and several injured players (one source each), and Diakité is doubtful, which weakens a side already facing a big step up in class.",
+                                "Champions League home wins run at 50-53% and draws are rare at 12-18%, and Bayern's 4W 2D 0L home record with 22 goals scored points well above that base rate."
+                            ],
+                            "score": "3-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.92,
+                            "m_home": 0.88,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.16,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Bayern are missing a huge core: Kane, Musiala, Neuer, Davies, Gnabry, Laimer and Saibari are all out, with Upamecano and Urbig doubtful, so their attack and build-up are far below full strength.",
+                                "Slavia are also weakened, missing suspended Chorý plus injured Provod, Ogbu, Moses, Chaloupek, Šturm and Ouanda, which reduces their ability to threaten Bayern's makeshift defence.",
+                                "Bayern are unbeaten at home in the Bundesliga this season and have scored 22 goals in 6 home league games, while Slavia have lost their last two Champions League matches."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.93,
+                            "m_home": 0.88,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Bayern have Kane, Musiala, Neuer and several others listed out, while Slavia also have Chorý suspended and multiple absentees; all of this team news is from one source.",
+                                "Bayern's Bundesliga home record of 22 goals scored and five conceded in six unbeaten matches still gives them a substantial Allianz Arena edge.",
+                                "Bayern have played four matches in the previous 14 days versus Slavia's three, which slightly limits the home side's margin."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.92,
+                            "m_home": 0.88,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.2,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "What sets this apart is the absence lists: Bayern are without Kane, Musiala, Neuer, Davies, Gnabry and Laimer, and Slavia without suspended Chorý plus Provod and Ogbu, but every name is one source only, so the hit to both attacks is listed ",
+                                "Slavia’s last two Champions League matches were losses to Arsenal and Villarreal, so they have not shown they can take points off a stronger side even if Bayern’s own European form includes a 1-2 loss at Lille.",
+                                "Both sides have four rest days and a league match five days later, so neither is badly short of recovery, though Bayern have already played four matches in the previous 14 days."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.8903,
+                        0.0796,
+                        0.03
+                    ],
+                    "p_adj": [
+                        0.917499,
+                        0.062762,
+                        0.019739
+                    ],
+                    "p_llm": [
+                        0.682292,
+                        0.178284,
+                        0.139424
+                    ],
+                    "p_shadow": [
+                        0.890328,
+                        0.079625,
+                        0.030046
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "bayern-munich-vs-slavia-prague-2026-12-08"
+            },
+            "sha256": "64d5c4a83da337d6ca2c817cfb9d18f1c6d0a3ae9e82c1aae13d1e6851ef289b",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0043-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "rb-leipzig",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0044",
+                "home": "manchester-united",
+                "inputs": {
+                    "elo_away": 1813.5,
+                    "elo_home": 1893.5,
+                    "lambda_away": 1.386768,
+                    "lambda_home": 2.12438,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.546122,
+                        0.204191,
+                        0.249688
+                    ],
+                    "p_elo": [
+                        0.525542,
+                        0.26526,
+                        0.209198
+                    ],
+                    "p_market": [
+                        0.487907,
+                        0.223517,
+                        0.288576
+                    ],
+                    "p_stat": [
+                        0.532743,
+                        0.22102,
+                        0.246236
+                    ],
+                    "retained_mass": 0.999999999861,
+                    "rho": 0.023062,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6629,
+                    "draw_risk": false,
+                    "over_2_5": 0.6761,
+                    "p": [
+                        0.5327,
+                        0.2211,
+                        0.2462
+                    ],
+                    "p_display": [
+                        53.3,
+                        22.1,
+                        24.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.0931,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0912,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0702,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0657,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0645,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.2,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "United are without suspended Tielemans and injured Šeško, Baleba, Ugarte and Yoro, with five more doubtful, which hits midfield and defence; all news is from one source.",
+                                "United have conceded 4 goals three times in their last six league games and sit 19th, while Leipzig have scored 35 in 12 Bundesliga games.",
+                                "Champions League home wins are 50-53% of matches, but United's weakness and depleted squad push this below that rate."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.88,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.22,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Manchester United are missing several regular starters: Šeško, Baleba and Ugarte are out, while Rashford, Mainoo, Martínez and Shaw are doubtful, and Tielemans is suspended; this removes a large share of their goals and midfield control.",
+                                "United have lost four of their last five Premier League games and conceded 13 goals in their last four league matches, while Leipzig have won five of their last seven in all competitions.",
+                                "United sit 19th in the Premier League and are in a relegation fight, so their focus may be split between this Champions League match and the weekend trip to Crystal Palace, whereas Leipzig are 5th in the Bundesliga and chasing a top-four fi"
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 0.9,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.53,
+                                "draw": 0.22,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Manchester United's team news comes from one source, but Šeško, Baleba, Ugarte and Yoro are listed out and Tielemans suspended, reducing their available options.",
+                                "Leipzig have won six of their last ten matches in all competitions, while United have lost six, giving the visitors the stronger current baseline.",
+                                "Champions League home-win rates are high, but United's poor domestic home record and Leipzig's stronger season temper Old Trafford's usual advantage."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.18,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "United have lost five of their last eight listed matches and conceded heavily at home in the league (13-16), so they look weaker than a typical Champions League home side against a Leipzig side that has scored freely.",
+                                "Every listed absence or suspension is from one source only, and starter roles are not in the sheet, so expected goals are left unchanged rather than guessed.",
+                                "Only 12% of Champions League matches this season have been draws, which favours a winner, most plausibly Leipzig given the league records."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.4679,
+                        0.2293,
+                        0.3028
+                    ],
+                    "p_adj": [
+                        0.505815,
+                        0.230453,
+                        0.263733
+                    ],
+                    "p_llm": [
+                        0.313347,
+                        0.205331,
+                        0.481321
+                    ],
+                    "p_shadow": [
+                        0.467917,
+                        0.229259,
+                        0.302823
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "manchester-united-vs-rb-leipzig-2026-12-08"
+            },
+            "sha256": "e911e7443cb0f30a69c6593291b3d8f2d482f1c70d7004748cc05afd5c47b00d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0044-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "club-brugge",
+                "batch_id": "2026-12-06T2206Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-06T22:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0045",
+                "home": "napoli",
+                "inputs": {
+                    "elo_away": 1841.1,
+                    "elo_home": 1800.2,
+                    "lambda_away": 1.503245,
+                    "lambda_home": 1.822813,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-07T20:05:58Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.455942,
+                        0.221785,
+                        0.322273
+                    ],
+                    "p_elo": [
+                        0.397902,
+                        0.284425,
+                        0.317673
+                    ],
+                    "p_market": [
+                        0.536933,
+                        0.223252,
+                        0.239815
+                    ],
+                    "p_stat": [
+                        0.43914,
+                        0.237887,
+                        0.322974
+                    ],
+                    "retained_mass": 0.999999999864,
+                    "rho": 0.02304,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-08T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T20:12:07Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6539,
+                    "draw_risk": false,
+                    "over_2_5": 0.6408,
+                    "p": [
+                        0.4391,
+                        0.2379,
+                        0.323
+                    ],
+                    "p_display": [
+                        43.9,
+                        23.8,
+                        32.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1032,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0864,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0742,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0724,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0653,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.99,
+                            "m_home": 0.95,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.22,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Napoli list Meret and Lobotka as out and Neres, Alisson Santos and Buongiorno as doubtful, all from one source, which thins the goalkeeper, midfield and attack.",
+                                "Napoli have 3 rest days and 3 matches in 14 days, while Club Brugge have had 30 days without a match and could be rusty or fresh.",
+                                "Napoli have won once in their last six games (3 draws, 2 defeats, including the 0-1 home loss to Lecce), so home advantage is less reliable than usual."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.2,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Napoli are missing first-choice goalkeeper Alex Meret and key midfielder Stanislav Lobotka, with David Neres and Alessandro Buongiorno also doubtful, which weakens their spine and likely reduces their expected goals and defensive stability.",
+                                "Club Brugge have had 30 rest days and no matches in the last 14 days, while Napoli have played 3 matches in that period, so Brugge should be fresher despite playing away.",
+                                "Napoli have lost two of their last three matches, including a 0-1 home defeat to Lecce, while Club Brugge are unbeaten in their last five, suggesting Napoli's current form is fragile."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.25,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Napoli list Alex Meret and Stanislav Lobotka out, though all their team-news reports come from one source, slightly weakening the home side.",
+                                "Napoli have had only three rest days and played three times in 14 days, while Brugge have had a 30-day gap between matches.",
+                                "Napoli are winless in their last three matches and have failed to score in their last two, making a clear home win less likely."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Napoli team news is one source only: Meret, Lobotka and Vergara are listed out, with Neres, Alisson and Buongiorno only doubtful, so the home attack and midfield are trimmed but not confirmed gutted; Brugge list only Ordonez as doubtful.",
+                                "Napoli have had 3 rest days and 3 matches in 14 days, with Milan five days later, while Club Brugge have had 30 rest days and no match in the last 14, so freshness favours the visitors.",
+                                "Napoli failed to score in their last two league games and have won only one of their last six, which points to a narrow home edge rather than an open win."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.436,
+                        0.2412,
+                        0.3228
+                    ],
+                    "p_adj": [
+                        0.423519,
+                        0.241617,
+                        0.334864
+                    ],
+                    "p_llm": [
+                        0.485806,
+                        0.237499,
+                        0.276695
+                    ],
+                    "p_shadow": [
+                        0.435993,
+                        0.24117,
+                        0.322837
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "napoli-vs-club-brugge-2026-12-08"
+            },
+            "sha256": "48ce3e90478f5d4874c488980ee80db3b1467d5ad59009d0e50eae79aa00956e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0045-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "modena",
                 "batch_id": "2026-12-06T2106Z-model-predict",
                 "competition": "serie-b",
@@ -216,7 +3458,7 @@
                 "slug": "sampdoria-vs-modena-2026-12-08"
             },
             "sha256": "fac2cc312152deedb3bc06323415c6fb2bb7c1b47fd0c68567008c48b9824a63",
-            "commit": "pending",
+            "commit": "b163b98a70e991898e74dcf3ca255d022bccb026",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0045-r1.json",
             "status": "pending",
             "result": null
@@ -2919,8 +6161,12 @@
             "sha256": "db2286006adb93fa962a552a297a5c64d8cdd3dc9fcaad70b02e072c4311e7c7",
             "commit": "51b77c4481c2f909380380c7f6f39df35a99900c",
             "file": "https://thetouchlineatlas.com/ledger/dk-2627-0018-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.1104
+            }
         },
         {
             "record": {
@@ -3135,8 +6381,12 @@
             "sha256": "122683183556d11f975a5786f24ead5b73c667288c0fa69f45501d02e425e989",
             "commit": "51b77c4481c2f909380380c7f6f39df35a99900c",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0044-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "4-1",
+                "correct": true,
+                "rps": 0.2252
+            }
         },
         {
             "record": {
@@ -3351,8 +6601,12 @@
             "sha256": "17633a4709998ff4c9fd0c70d2c8b914c1c3159f154598d0c4d2fa9d5e9837f8",
             "commit": "51b77c4481c2f909380380c7f6f39df35a99900c",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0046-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-1",
+                "correct": false,
+                "rps": 0.3318
+            }
         },
         {
             "record": {
