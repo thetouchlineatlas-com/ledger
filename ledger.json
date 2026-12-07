@@ -7,6 +7,222 @@
     "records": [
         {
             "record": {
+                "away": "juve-stabia",
+                "batch_id": "2026-12-06T2106Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-06T21:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0044",
+                "home": "ascoli",
+                "inputs": {
+                    "elo_away": 1172.3,
+                    "elo_home": 1152.2,
+                    "lambda_away": 0.964277,
+                    "lambda_home": 1.351906,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-07T17:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.443525,
+                        0.302574,
+                        0.2539
+                    ],
+                    "p_elo": [
+                        0.398756,
+                        0.284371,
+                        0.316872
+                    ],
+                    "p_market": [
+                        0.544654,
+                        0.2445,
+                        0.210846
+                    ],
+                    "p_stat": [
+                        0.423948,
+                        0.292986,
+                        0.283066
+                    ],
+                    "retained_mass": 0.999999999775,
+                    "rho": -0.10428,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T16:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T17:10:41Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4706,
+                    "draw_risk": false,
+                    "over_2_5": 0.4109,
+                    "p": [
+                        0.4239,
+                        0.293,
+                        0.2831
+                    ],
+                    "p_display": [
+                        42.4,
+                        29.3,
+                        28.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1375,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1146,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1085,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0911,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0862,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.28,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juve Stabia are without defender Terrence Douglas (8 league starts, 2 assists) and forward Nicola Patanè, with two more doubtful; all from one source, so the effect is small.",
+                                "Ascoli sit 6 points clear of 9th in the play-off places, while Juve Stabia are only 1 point above the relegation zone and need points badly.",
+                                "Ascoli are unbeaten at home (4W 4D, 13-6), but they have drawn 6 of their last 10 matches, so a draw is a real risk."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.28,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juve Stabia are missing regular starting defender Terrence Douglas and forward Nicola Patanè, while Ascoli's only confirmed absence is midfielder Gennaro Acampora, who has started just 5 of 15 league games.",
+                                "Ascoli are 6 points clear of 9th and pushing to stay in the promotion play-off places, while Juve Stabia sit only 1 point above the relegation zone and need points more urgently.",
+                                "Ascoli are unbeaten at home this season with 4 wins and 4 draws from 8 games, while Juve Stabia have lost 3 of their last 4 away matches."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.29,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Juve Stabia have single-source absences for regular defender Terrence Douglas (8 starts, two assists) and forward Nicola Patanè, reducing their attacking and defensive options.",
+                                "Juve Stabia sit only one point above the relegation zone, while Ascoli can strengthen a promotion play-off position and close the eight-point gap to automatic promotion.",
+                                "Ascoli are unbeaten in eight home league matches (4W, 4D) and have conceded only six goals there, favouring a narrow home result."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.3,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Juve Stabia sit one point above the relegation zone and need points more than Ascoli, who are already in the play-off places and six points clear of 9th.",
+                                "Team news is single-source only: Ascoli miss a non-regular midfielder, while Juve Stabia are without regular starter Douglas plus a part-time forward, a modest cut to their attack.",
+                                "Both sides have only three rest days, three matches in the last 14 days and another Serie B game four days later, so neither has a freshness edge and a low-scoring game is more likely."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.4444,
+                        0.2934,
+                        0.2622
+                    ],
+                    "p_adj": [
+                        0.428315,
+                        0.293757,
+                        0.277928
+                    ],
+                    "p_llm": [
+                        0.507633,
+                        0.287551,
+                        0.204816
+                    ],
+                    "p_shadow": [
+                        0.444412,
+                        0.293358,
+                        0.26223
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "ascoli-vs-juve-stabia-2026-12-08"
+            },
+            "sha256": "76fb005d1f1340d7f14e4c8bcfaf51ee37b21cecb1636e0c5ed48f2d43666a83",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0044-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "pisa",
                 "batch_id": "2026-12-07T0010Z-model-predict",
                 "competition": "serie-b",
