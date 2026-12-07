@@ -7,6 +7,438 @@
     "records": [
         {
             "record": {
+                "away": "pisa",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0042",
+                "home": "carrarese",
+                "inputs": {
+                    "elo_away": 1139,
+                    "elo_home": 1161,
+                    "lambda_away": 1.21523,
+                    "lambda_home": 1.258709,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-07T14:06:12Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.361158,
+                        0.298499,
+                        0.340342
+                    ],
+                    "p_elo": [
+                        0.443381,
+                        0.280112,
+                        0.276507
+                    ],
+                    "p_market": [
+                        0.324755,
+                        0.293475,
+                        0.38177
+                    ],
+                    "p_stat": [
+                        0.403549,
+                        0.289187,
+                        0.307264
+                    ],
+                    "retained_mass": 0.999999999854,
+                    "rho": -0.104222,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T14:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T14:14:15Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5148,
+                    "draw_risk": false,
+                    "over_2_5": 0.453,
+                    "p": [
+                        0.4035,
+                        0.2892,
+                        0.3073
+                    ],
+                    "p_display": [
+                        40.4,
+                        28.9,
+                        30.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1379,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1035,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0946,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0906,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0803,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.3,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Pisa are missing regular starting defender Angori (12 of 15 starts) plus Petagna and Loyola, all from one source, which weakens their back line; Carrarese's only doubt, Bonfanti, has started 0 league games.",
+                                "Carrarese have won five straight, including 2-0 at Cesena on 5 December, while Pisa have won only one of their last five, so the hosts arrive in better shape.",
+                                "Both sides sit in the play-off places, 3 and 4 points clear of 9th, so a point suits each and a draw is plausible."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.31,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Pisa are missing regular starting defender Samuele Angori plus forwards Andrea Petagna and Felipe Loyola, weakening their side; Carrarese's only listed doubt is a forward with zero league starts.",
+                                "Carrarese have won their last four league matches, including three straight home wins, while Pisa have won only one of their last five away league games.",
+                                "Both sides sit in the promotion play-off places, with Carrarese only three points clear of 9th and Pisa four points clear, so the points matter to both."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.95,
+                            "m_home": 1.03,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.31,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Pisa have one-source reports of regular-starting defender Samuele Angori out plus Petagna and Loyola absent, modestly weakening both their defence and attack.",
+                                "Carrarese have won five of their last six matches, including their last four, so their home edge carries more weight than the narrow table gap.",
+                                "Both sides are protecting promotion play-off positions with only three and four points respectively over ninth, making this a high-value direct meeting."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.29,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Pisa are without regular starter Samuele Angori (defender, 12 of 15 league starts) plus Petagna and Loyola, all from one source only, which trims their expected goals slightly; Carrarese's only listed doubt, Bonfanti, has started none of 15",
+                                "Carrarese have won their last four in all competitions, including three 1-0 or 2-0 results, so they arrive sharper than Pisa's mixed run of draws and narrow losses.",
+                                "Both sit in the play-off places only a point apart, so neither can treat this as a dead rubber, but neither is yet chasing automatic promotion or fighting relegation."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.4067,
+                        0.2929,
+                        0.3004
+                    ],
+                    "p_adj": [
+                        0.409607,
+                        0.290557,
+                        0.299836
+                    ],
+                    "p_llm": [
+                        0.394962,
+                        0.302477,
+                        0.302561
+                    ],
+                    "p_shadow": [
+                        0.406669,
+                        0.292927,
+                        0.300404
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "carrarese-vs-pisa-2026-12-08"
+            },
+            "sha256": "32270b5c447d1d4147ce073d6b42b531616d9ec752eede5419588ffb0f4f81d7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0042-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "mantova",
+                "batch_id": "2026-12-06T2106Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-06T21:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0043",
+                "home": "vicenza",
+                "inputs": {
+                    "elo_away": 1182.6,
+                    "elo_home": 1070.6,
+                    "lambda_away": 1.610921,
+                    "lambda_home": 1.382331,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-07T14:06:12Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.317343,
+                        0.264877,
+                        0.41778
+                    ],
+                    "p_elo": [
+                        0.304989,
+                        0.283437,
+                        0.411574
+                    ],
+                    "p_market": [
+                        0.278091,
+                        0.267647,
+                        0.454262
+                    ],
+                    "p_stat": [
+                        0.310501,
+                        0.272579,
+                        0.41692
+                    ],
+                    "retained_mass": 0.999999999756,
+                    "rho": -0.10428,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-08T14:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-07T14:14:15Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6126,
+                    "draw_risk": false,
+                    "over_2_5": 0.5725,
+                    "p": [
+                        0.3105,
+                        0.2726,
+                        0.4169
+                    ],
+                    "p_display": [
+                        31,
+                        27.3,
+                        41.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1269,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0897,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0755,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.069,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0649,
+                            "score": "0-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.32,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Mantova are 3rd with 4W 2D 1L away (11-8), while Vicenza have 1W 2D 4L at home and have conceded 14 goals in 7 home games.",
+                                "Vicenza are in the relegation zone 3 points from safety and need points, while Mantova are 7 points clear of 9th and chasing the top two.",
+                                "Frank Tsadjout is doubtful for Vicenza (one source only), so the small downgrade is cautious; Mantova have no absences listed."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.31,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Vicenza's only listed absence is Frank Tsadjout, doubtful from a single source, so there is no confirmed major team-news edge for either side.",
+                                "Vicenza have won only once in their last ten matches and have the worst home record in the division, while Mantova have won four of seven away games.",
+                                "Mantova are in the promotion play-off places and need points to stay clear of 9th, while Vicenza are in the relegation zone and three points from safety, making this a must-win for the home side."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.51,
+                                "draw": 0.29,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Vicenza's Tsadjout is only doubtful from one source, with no role or appearance data supplied, so no goals adjustment is made.",
+                                "Vicenza are three points from safety and need a result, while Mantova can strengthen their promotion position from third.",
+                                "Mantova's 4-2-1 away record contrasts with Vicenza's 1-2-4 home record, favouring the visitors despite Serie B's home-win base rate."
+                            ],
+                            "score": "0-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.31,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Vicenza are 19th and 3 points from safety, while Mantova are 3rd in the play-off places and 7 points clear of 9th, so the points matter more to the hosts but the visitors are the stronger side.",
+                                "Both sides have had only 3 rest days, played 3 matches in the last 14 days and face another Serie B game on 12 December, so neither has a freshness edge.",
+                                "Frank Tsadjout is only doubtful from one source and his role is not listed, so he is not treated as a confirmed absence; Mantova have no absences listed."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.2899,
+                        0.2805,
+                        0.4296
+                    ],
+                    "p_adj": [
+                        0.308786,
+                        0.272836,
+                        0.418377
+                    ],
+                    "p_llm": [
+                        0.221549,
+                        0.308373,
+                        0.470078
+                    ],
+                    "p_shadow": [
+                        0.289879,
+                        0.2805,
+                        0.429621
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "vicenza-vs-mantova-2026-12-08"
+            },
+            "sha256": "9aa86b2c390bd5ee4a70c468c8dead94c389d245b01921f7747b70213030d85a",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0043-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "padova",
                 "batch_id": "2026-12-06T2106Z-model-predict",
                 "competition": "serie-b",
