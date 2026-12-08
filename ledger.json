@@ -7,6 +7,657 @@
     "records": [
         {
             "record": {
+                "away": "como",
+                "batch_id": "2026-12-08T0010Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-08T00:10:19Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0046",
+                "home": "real-betis",
+                "inputs": {
+                    "elo_away": 1833.1,
+                    "elo_home": 1813.6,
+                    "lambda_away": 1.665985,
+                    "lambda_home": 1.388887,
+                    "last_result_used": "2026-12-07",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-08T18:11:48Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.323227,
+                        0.233013,
+                        0.44376
+                    ],
+                    "p_elo": [
+                        0.420513,
+                        0.282646,
+                        0.296842
+                    ],
+                    "p_market": [
+                        0.367988,
+                        0.248367,
+                        0.383645
+                    ],
+                    "p_stat": [
+                        0.343181,
+                        0.247953,
+                        0.408866
+                    ],
+                    "retained_mass": 0.999999999962,
+                    "rho": 0.023119,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-09T17:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-08T18:17:36Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6106,
+                    "draw_risk": false,
+                    "over_2_5": 0.5838,
+                    "p": [
+                        0.3432,
+                        0.2479,
+                        0.4089
+                    ],
+                    "p_display": [
+                        34.3,
+                        24.8,
+                        40.9
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1133,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0837,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0804,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0747,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0722,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.25,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Como are missing three players (Milla, Kean, Rodríguez), all from one source only, which trims their attack; Betis lose only Lo Celso, also one source.",
+                                "Both sides have a league game on 2026-12-12 three days later, and Betis have one day less rest (3 vs 4), so rotation is possible on both sides.",
+                                "Home wins are 53% of Champions League matches this season, but Como's 12 goals conceded in 14 league games and Betis's 22 in 15 point to a tighter contest."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.91,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.24,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Como are missing Moise Kean, their main attacking threat, plus Luis Milla and Jesús Rodríguez, which weakens an away side already facing a strong home record from Betis.",
+                                "Como have lost their last two matches without scoring, while Betis just won 6-5 at Atlético Madrid, suggesting the home side carries more momentum into this Champions League tie.",
+                                "Champions League matches this season have ended in a home win 53% of the time, so Betis deserve a slight edge despite Como's solid Serie A position."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.95,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.24,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Como list Kean, Milla and Jesús Rodríguez as injured, though each absence has only one source; the cluster slightly reduces their expected output.",
+                                "Como have followed a 3-0 win over Juventus with consecutive 0-2 losses, making Betis more capable of exploiting home advantage.",
+                                "Champions League home wins have accounted for 53% of matches this season, supporting a modest Betis edge."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.93,
+                            "m_home": 0.98,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.2,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Team news is single-source only and does not confirm regular-starter status: Betis list only Lo Celso out, while Como list Milla, Kean and Rodríguez out, a heavier absentee list that slightly cuts the away side.",
+                                "Both sides have played three matches in the last 14 days and each has a league game three days later, so neither has a rest or congestion edge.",
+                                "Champions League matches this season have finished as home wins 53% of the time and draws only 12%, which fits Betis having no home league draws in seven games."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.3707,
+                        0.2498,
+                        0.3795
+                    ],
+                    "p_adj": [
+                        0.350421,
+                        0.25314,
+                        0.396439
+                    ],
+                    "p_llm": [
+                        0.455483,
+                        0.232204,
+                        0.312313
+                    ],
+                    "p_shadow": [
+                        0.370747,
+                        0.24979,
+                        0.379463
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "real-betis-vs-como-2026-12-09"
+            },
+            "sha256": "ef668e74717c47ce8929bdcdc81d0e3414cf0f59cc5d9edf44cebc23719fd8bb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0046-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "shakhtar-donetsk",
+                "batch_id": "2026-12-07T0010Z-model-predict",
+                "competition": "champions-league",
+                "cutoff_utc": "2026-12-07T00:10:11Z",
+                "data_status": "limited_context",
+                "fixture_id": "cl-2627-0047",
+                "home": "slovan-bratislava",
+                "inputs": {
+                    "elo_away": 1449.6,
+                    "elo_home": 1325,
+                    "lambda_away": 1.421276,
+                    "lambda_home": 1.129491,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 23,
+                        "captured_utc": "2026-12-08T18:11:48Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.302476,
+                        0.257687,
+                        0.439837
+                    ],
+                    "p_elo": [
+                        0.312323,
+                        0.284044,
+                        0.403633
+                    ],
+                    "p_market": [
+                        0.181455,
+                        0.226366,
+                        0.592179
+                    ],
+                    "p_stat": [
+                        0.306194,
+                        0.266145,
+                        0.42766
+                    ],
+                    "retained_mass": 0.999999999959,
+                    "rho": 0.023062,
+                    "small_sample": [
+                        "slovan-bratislava",
+                        "shakhtar-donetsk"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-09T17:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-08T18:17:36Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5129,
+                    "draw_risk": false,
+                    "over_2_5": 0.4663,
+                    "p": [
+                        0.3062,
+                        0.2661,
+                        0.4277
+                    ],
+                    "p_display": [
+                        30.6,
+                        26.6,
+                        42.8
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1264,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1106,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0921,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0866,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0776,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.55,
+                                "draw": 0.25,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Shakhtar have Pedrinho, Kauã Elias and Gleiker Mendoza out and Eguinaldo doubtful, though each is listed by one source only, so the attacking loss is a modest trim.",
+                                "Slovan have lost all three Champions League games without scoring (0-4, 0-4, 0-2), while Shakhtar's low-scoring run (four 0-0 draws, three 0-1 league phase losses) points to a tight game.",
+                                "Champions League home wins are 53% this season, but Slovan's weak European results and the class gap mean the home side is less likely to win than usual."
+                            ],
+                            "score": "0-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.3,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Both sides have several injury doubts and absentees, but none are confirmed as regular starters in the fact sheet, so the attacking output is only slightly reduced for each team.",
+                                "Shakhtar have drawn four of their last five matches and scored only once in that run, while Slovan have lost all three Champions League home matches this season, making a low-scoring draw the most likely outcome.",
+                                "Champions League home teams win just over half of matches this season, but Slovan's poor European results and Shakhtar's defensive solidity push this closer to an away or drawn result."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.95,
+                            "m_home": 0.99,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Shakhtar list Mendoza, Kauã Elias and Pedrinho out plus Eguinaldo doubtful, a modest attacking downgrade, though every report is from one source.",
+                                "Slovan have scored none in three Champions League matches, while Shakhtar’s three European defeats have all been by one goal, favouring a tight away-leaning game.",
+                                "Champions League home-win rates are near 50%, but the relatively low draw rate is tempered here by both sides’ recent low-scoring European results."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.52,
+                                "draw": 0.28,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Slovan have failed to score in their last three Champions League matches (0-4, 0-4, 0-2), while Shakhtar's European losses in the same spell were only 0-1 to Inter, Sporting and Fenerbahce.",
+                                "Every listed absence is one source only, and the sheet gives no starts, goals or assists, so neither side's expected goals is cut.",
+                                "Shakhtar have had three matches in 14 days and a league game in three days, against four and five rest days here, which fits a tight, low-scoring away edge rather than a comfortable win."
+                            ],
+                            "score": "0-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.2972,
+                        0.2736,
+                        0.4292
+                    ],
+                    "p_adj": [
+                        0.310475,
+                        0.270849,
+                        0.418676
+                    ],
+                    "p_llm": [
+                        0.247504,
+                        0.282267,
+                        0.470229
+                    ],
+                    "p_shadow": [
+                        0.297213,
+                        0.273554,
+                        0.429233
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "slovan-bratislava-vs-shakhtar-donetsk-2026-12-09"
+            },
+            "sha256": "b405f12b1e8895a7bc0c6b46798ff2a653927329df85a3d63163ad6efdac478b",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/cl-2627-0047-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "us-avellino",
+                "batch_id": "2026-12-06T2106Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-06T21:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0046",
+                "home": "hellas-verona",
+                "inputs": {
+                    "elo_away": 1166.5,
+                    "elo_home": 1112.5,
+                    "lambda_away": 1.255752,
+                    "lambda_home": 1.513788,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-08T18:11:48Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.420214,
+                        0.276849,
+                        0.302937
+                    ],
+                    "p_elo": [
+                        0.363285,
+                        0.285684,
+                        0.351031
+                    ],
+                    "p_market": [
+                        0.551185,
+                        0.247545,
+                        0.201269
+                    ],
+                    "p_stat": [
+                        0.393003,
+                        0.280505,
+                        0.326492
+                    ],
+                    "retained_mass": 0.999999999899,
+                    "rho": -0.10428,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-09T18:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-08T18:17:36Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5715,
+                    "draw_risk": false,
+                    "over_2_5": 0.5215,
+                    "p": [
+                        0.393,
+                        0.2805,
+                        0.3265
+                    ],
+                    "p_display": [
+                        39.3,
+                        28.1,
+                        32.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1333,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0844,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0806,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0771,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0761,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.31,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Verona are 4 points off the play-off places and 4 above the drop, while Avellino in 5th sit 4 clear of 9th, so the home side needs the points a little more.",
+                                "Both injury lists come from one source only and cover mostly rotation players (none started more than 4 of 15 league games), so no adjustment is made.",
+                                "Verona have drawn 5 of their last 7 league games including 2-2 v Palermo, and Avellino have the stronger defence (15 goals conceded), which points to a tight, drawish game."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.33,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Avellino are 5th and defending a promotion play-off place, 4 points clear of 9th, while Verona are 12th and only 4 points above the relegation zone, so both sides have clear incentives to avoid defeat.",
+                                "Team news is limited to single-source doubtful players on both sides, with no confirmed regular starters ruled out, so the expected lineups are largely unchanged.",
+                                "Verona have drawn four of their last five league games and Avellino have drawn three of their last five, pointing to a closely matched contest."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.33,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "All listed injury concerns are from one source and mostly involve non-regular starters, so they do not justify a material goals adjustment.",
+                                "Verona are only four points above relegation and four from the play-offs, giving the home side strong incentive to protect a result.",
+                                "Avellino have lost only one of their last 10 matches, but their 2-3-2 away record suggests a narrow contest rather than clear away superiority."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.35,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Avellino are 5th and 4 points clear of 9th in the play-off places, while Verona are 12th, 4 off the play-offs and only 4 above the drop, so Verona need the points more but Avellino can play a tighter away game.",
+                                "Verona are winless in their last five (three draws, two losses), while Avellino won three of their last five, which offsets Verona's home record of 3 wins and 3 draws from 8.",
+                                "Every listed absence is doubtful and from one source, and none is a regular starter, so neither side's expected goals are cut."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "3/4",
+                    "ai_combined": [
+                        0.3886,
+                        0.2901,
+                        0.3213
+                    ],
+                    "p_adj": [
+                        0.393003,
+                        0.280505,
+                        0.326492
+                    ],
+                    "p_llm": [
+                        0.369747,
+                        0.330075,
+                        0.300178
+                    ],
+                    "p_shadow": [
+                        0.388598,
+                        0.290053,
+                        0.321349
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "hellas-verona-vs-us-avellino-2026-12-09"
+            },
+            "sha256": "342df2cc2de108c941cac996c5eb170cfcfef8bcdedb8ce0f7a721ad6c0f5e69",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0046-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "norwich-city",
                 "batch_id": "2026-12-07T0010Z-model-predict",
                 "competition": "championship",
