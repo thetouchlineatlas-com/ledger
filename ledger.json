@@ -7,6 +7,3914 @@
     "records": [
         {
             "record": {
+                "away": "fc-twente",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "conference-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "ec-2627-0047",
+                "home": "agf",
+                "inputs": {
+                    "elo_away": 1643.4,
+                    "elo_home": 1533.2,
+                    "lambda_away": 1.478365,
+                    "lambda_home": 1.394359,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 15,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.35912,
+                        0.244102,
+                        0.396779
+                    ],
+                    "p_elo": [
+                        0.32652,
+                        0.284944,
+                        0.388535
+                    ],
+                    "p_market": [
+                        0.266802,
+                        0.265054,
+                        0.468144
+                    ],
+                    "p_stat": [
+                        0.351944,
+                        0.255541,
+                        0.392515
+                    ],
+                    "retained_mass": 0.999999999902,
+                    "rho": 0.020403,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5812,
+                    "draw_risk": false,
+                    "over_2_5": 0.5441,
+                    "p": [
+                        0.3519,
+                        0.2556,
+                        0.3925
+                    ],
+                    "p_display": [
+                        35.2,
+                        25.6,
+                        39.2
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1196,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0852,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.085,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0796,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0796,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.26,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "AGF have two players out or doubtful including Poulsen and Tingager, and Twente's Unnerstall is doubtful, but each report comes from one source and the roles are not given, so the adjustments stay small.",
+                                "Twente have lost 3 of their last 4 games including a 2-3 defeat at Go Ahead Eagles, while AGF are unbeaten in 6 with a 4-1 win at Brann.",
+                                "Home sides win 53% of Conference League matches this season, but Twente's stronger away record (21-8 goals) pulls the draw and away chances above the usual rate."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.27,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "AGF are missing regular starters Nicolai Poulsen and Frederik Tingager, while Janni Serra and Kevin Yakob are doubtful, weakening a side that has drawn four of its last five matches.",
+                                "FC Twente have lost their last two matches but their away record in the Eredivisie is strong, with 21 goals scored in 8 away games, suggesting they can outscore an AGF side that has kept only one clean sheet in its last five.",
+                                "FC Twente sit 3rd in the Eredivisie and need European points to keep momentum in a congested schedule, while AGF are mid-table in Denmark and may prioritise their upcoming domestic cup tie."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.25,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides have reported absences and doubts, but every listing is from one source and no starter-role data is supplied to justify a goals adjustment.",
+                                "AGF have a domestic-cup match three days later after four games in 14 days, while Twente have four days' rest and no match for a week afterwards.",
+                                "AGF are unbeaten in their last four matches, whereas Twente enter after consecutive defeats, narrowing the gap implied by Twente's stronger domestic record."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.28,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides have played four matches in the last 14 days, and AGF have a cup tie only three days later, so this is a congested fixture rather than a fresh one.",
+                                "Twente have lost three of their last four while AGF are unbeaten in their last four, including a 4-1 Conference League win at Brann, which narrows the gap for this match.",
+                                "Every listed absence or doubt is from one source only, and starter roles, goals and assists are not given, so they are not treated as confirmed changes."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "2/4",
+                    "ai_combined": [
+                        0.35,
+                        0.2586,
+                        0.3913
+                    ],
+                    "p_adj": [
+                        0.350166,
+                        0.256877,
+                        0.392957
+                    ],
+                    "p_llm": [
+                        0.349469,
+                        0.265783,
+                        0.384748
+                    ],
+                    "p_shadow": [
+                        0.35004,
+                        0.258644,
+                        0.391317
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "agf-vs-fc-twente-2026-12-10"
+            },
+            "sha256": "276f82ff1b3956401a38af5a92fbadf496d6544b2902d1938eca01f9fbc2acca",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ec-2627-0047-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "as-monaco",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "conference-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "ec-2627-0048",
+                "home": "brighton",
+                "inputs": {
+                    "elo_away": 1772.9,
+                    "elo_home": 1945.4,
+                    "lambda_away": 0.772685,
+                    "lambda_home": 1.974816,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 15,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.658077,
+                        0.202162,
+                        0.139762
+                    ],
+                    "p_elo": [
+                        0.617031,
+                        0.238693,
+                        0.144276
+                    ],
+                    "p_market": [
+                        0.655174,
+                        0.200402,
+                        0.144424
+                    ],
+                    "p_stat": [
+                        0.635964,
+                        0.21594,
+                        0.148096
+                    ],
+                    "retained_mass": 0.999999999954,
+                    "rho": 0.020403,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4661,
+                    "draw_risk": false,
+                    "over_2_5": 0.5115,
+                    "p": [
+                        0.636,
+                        0.2159,
+                        0.1481
+                    ],
+                    "p_display": [
+                        63.6,
+                        21.6,
+                        14.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1242,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1208,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1023,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0933,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0795,
+                            "score": "3-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.26,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Brighton list seven injured players, including Dunk, Mitoma, Ferguson and O'Riley, all from one source, so their attack and defence lose depth; Monaco miss four, including Golovin and Fati, also from one source.",
+                                "Brighton have drawn 0-0 in their last two league games and scored 0 in three of their last four, which makes a tight match likely despite their 15-2 home goal record.",
+                                "Both sides have 5 rest days and play again in 3 days (Brighton v Everton, Monaco at Rennes), so rotation is possible and may cap the margin."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.92,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.24,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Brighton are missing several regulars including Kaoru Mitoma, Lewis Dunk, Evan Ferguson and Matt O'Riley, which removes a large share of their usual attacking and defensive output; Monaco's absences include first-choice goalkeeper Philipp K",
+                                "Brighton have failed to score in four of their last five matches, while Monaco have won their last two, including a 3-1 away win at Lyon, suggesting the visitors arrive with more attacking rhythm.",
+                                "Conference League matches this season have produced home wins 53% of the time, supporting Brighton as favourites despite their injury list."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.95,
+                            "m_home": 0.93,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both injury lists come from one source, but Brighton's seven listed absences, including Dunk, Mitoma and Ferguson, are the larger potential disruption.",
+                                "Brighton have played four matches in the previous 14 days versus Monaco's three, with both sides again playing three days later.",
+                                "Brighton have not scored in their last two matches, while Monaco arrive after three consecutive wins."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 0.93,
+                            "m_home": 0.9,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Team news is single-source only: Brighton are listed without Dunk, Mitoma, O'Riley and Ferguson, and Monaco without Golovin and Fati, so both attacks and Brighton's defence are thinner than a full-strength meeting.",
+                                "Both sides play a league match three days later, and Brighton have already played four times in 14 days, which raises the chance of rotation in this Conference League tie.",
+                                "Brighton have failed to score in their last three league games, while Monaco have won three in a row, including a Conference League away win, so a low-scoring home edge is less clear than the table suggests."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5908,
+                        0.2366,
+                        0.1725
+                    ],
+                    "p_adj": [
+                        0.619073,
+                        0.227548,
+                        0.15338
+                    ],
+                    "p_llm": [
+                        0.469922,
+                        0.265209,
+                        0.26487
+                    ],
+                    "p_shadow": [
+                        0.590841,
+                        0.236618,
+                        0.172541
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "brighton-vs-as-monaco-2026-12-10"
+            },
+            "sha256": "64d914c47ba0d6a5f97fb4564df4048cf08fbf4e95b02c741e9abf8ee769faea",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ec-2627-0048-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "kauno-zalgiris",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "conference-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "ec-2627-0049",
+                "home": "egnatia",
+                "inputs": {
+                    "elo_away": 1272.7,
+                    "elo_home": 1363.1,
+                    "lambda_away": 0.899132,
+                    "lambda_home": 1.803785,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 15,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.589371,
+                        0.224119,
+                        0.18651
+                    ],
+                    "p_elo": [
+                        0.536265,
+                        0.262684,
+                        0.201051
+                    ],
+                    "p_market": [
+                        0.540136,
+                        0.252305,
+                        0.207559
+                    ],
+                    "p_stat": [
+                        0.567181,
+                        0.237003,
+                        0.195817
+                    ],
+                    "retained_mass": 0.99999999989,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "egnatia",
+                        "kauno-zalgiris"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4974,
+                    "draw_risk": false,
+                    "over_2_5": 0.5015,
+                    "p": [
+                        0.5672,
+                        0.237,
+                        0.1958
+                    ],
+                    "p_display": [
+                        56.7,
+                        23.7,
+                        19.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1185,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1126,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1049,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0943,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0685,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.25,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Kauno Zalgiris have lost 0-4, 1-4 and 0-3 in three of their Conference League games, while Egnatia beat Lincoln Red Imps 2-1 at home in this competition.",
+                                "Kauno Zalgiris had 14 days of rest against 4 for Egnatia, who play again in 3 days at Vllaznia, so some tiredness or rotation is possible for the hosts.",
+                                "Only one source lists no absences for either side, which does not confirm full squads, so no team news adjustment is made."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.24,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Egnatia have played 4 matches in the last 14 days and have only 4 rest days, while Kauno Zalgiris have had 14 rest days and played just once in that period, so the visitors should be fresher.",
+                                "Egnatia have won 4 of their last 5 home matches across all competitions, including a Conference League win over Lincoln Red Imps, while Kauno Zalgiris have lost 3 of their last 4 away European matches.",
+                                "Conference League matches this season have ended in a home win 53% of the time, supporting a home-leaning forecast."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Egnatia have played four times in 14 days and face Vllaznia three days later, while Kauno Žalgiris have had 14 days' rest.",
+                                "Egnatia have won five of their last seven matches, including their last two home games, giving them a modest home edge.",
+                                "Conference League home wins have accounted for 53% of matches this season, supporting the home side as a narrow favourite."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Egnatia have only 4 rest days, four matches in 14 days and a league game in 3 days, while Kauno Žalgiris have had 14 days’ rest and a week until Freiburg, which trims the usual home edge.",
+                                "Egnatia are unbeaten in their last four, including a 2-1 Conference League win over Lincoln, whereas Kauno Žalgiris’s European results are a 2-0 win over Riga and heavy losses to stronger sides.",
+                                "One source lists no absences for either side, which does not confirm a fully available squad, so expected goals are left unadjusted."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.552,
+                        0.2419,
+                        0.2061
+                    ],
+                    "p_adj": [
+                        0.56718,
+                        0.237003,
+                        0.195817
+                    ],
+                    "p_llm": [
+                        0.490024,
+                        0.259802,
+                        0.250173
+                    ],
+                    "p_shadow": [
+                        0.552004,
+                        0.241909,
+                        0.206087
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "egnatia-vs-kauno-zalgiris-2026-12-10"
+            },
+            "sha256": "584ebc39d3b87dcb238caea5478faf2006c51faf7afb090e746d61c0e6a8abec",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ec-2627-0049-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "kaa-gent",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "conference-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "ec-2627-0050",
+                "home": "fc-thun",
+                "inputs": {
+                    "elo_away": 1599.2,
+                    "elo_home": 1308.3,
+                    "lambda_away": 1.566336,
+                    "lambda_home": 0.904909,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 15,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.220045,
+                        0.249073,
+                        0.530882
+                    ],
+                    "p_elo": [
+                        0.171365,
+                        0.251572,
+                        0.577063
+                    ],
+                    "p_market": [
+                        0.257692,
+                        0.249035,
+                        0.493272
+                    ],
+                    "p_stat": [
+                        0.215164,
+                        0.254408,
+                        0.530427
+                    ],
+                    "retained_mass": 0.999999999852,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "fc-thun"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.47,
+                    "draw_risk": false,
+                    "over_2_5": 0.4472,
+                    "p": [
+                        0.2152,
+                        0.2544,
+                        0.5304
+                    ],
+                    "p_display": [
+                        21.5,
+                        25.5,
+                        53
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1346,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1198,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1035,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0937,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0838,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.25,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Thun list six injured players and Gent two out plus one doubtful, all from one source, with no starter roles given, so the adjustments are small and cautious.",
+                                "Gent have had 11 rest days against Thun's 5, and Thun have played 4 matches in 14 days with an extra-time cup tie on 2 December.",
+                                "Thun's recent games have been very open (3-3 v Luzern, 5-4 at Lausanne, 0-4 at Ajax), while Gent have scored once or not at all in four of their last five, so a close, goal-bearing match is likely."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.27,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "FC Thun list six players out through injury, though all are single-source reports and none are confirmed regular starters in the fact sheet, so the effect is uncertain but likely reduces their depth.",
+                                "FC Thun have played 4 matches in the last 14 days and have a league match 3 days after this one, while Gent have had 11 rest days and only 2 matches in the same period.",
+                                "Thun have been involved in high-scoring games recently, with 3-3 draws in two of their last three matches, while Gent have lost three of their last four away matches in all competitions."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.27,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Thun list six injured players, albeit all from one source, reducing their available depth more than Gent's two confirmed injury listings.",
+                                "Thun have played four times in 14 days and had five rest days, while Gent have played twice and arrive after 11 days' rest.",
+                                "Thun's recent matches have been unusually open, with 16 goals scored and 18 conceded across their last six, giving Gent opportunities despite the home advantage."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.29,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Thun have had only 5 rest days and 4 matches in the last 14 days, with a Super League trip three days later, while Gent had 11 rest days and just 2 matches in that span.",
+                                "Six Thun players are listed out and Gent have two outs plus a doubtful, but every listing is one source and roles, starts and goals are not given, so the effect is not treated as confirmed.",
+                                "Gent’s 21-10 league record and 4th place point to the stronger side, but a mixed away record (3W 1D 3L, 9-8) and Thun’s open recent scoring keep a tight score likely despite the home base rate."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "2/4",
+                    "ai_combined": [
+                        0.2363,
+                        0.2619,
+                        0.5018
+                    ],
+                    "p_adj": [
+                        0.210769,
+                        0.256468,
+                        0.532763
+                    ],
+                    "p_llm": [
+                        0.354236,
+                        0.270675,
+                        0.375088
+                    ],
+                    "p_shadow": [
+                        0.236258,
+                        0.261937,
+                        0.501805
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "fc-thun-vs-kaa-gent-2026-12-10"
+            },
+            "sha256": "7e429cc77c99c5bc4c8548a742e39dd4a828d80abfd9b54ddb0ff70a1f804e6e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ec-2627-0050-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "fc-nordsjlland",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "conference-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "ec-2627-0051",
+                "home": "hajduk-split",
+                "inputs": {
+                    "elo_away": 1575.6,
+                    "elo_home": 1423.7,
+                    "lambda_away": 1.640546,
+                    "lambda_home": 1.094281,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 15,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.256031,
+                        0.240654,
+                        0.503316
+                    ],
+                    "p_elo": [
+                        0.28595,
+                        0.28139,
+                        0.43266
+                    ],
+                    "p_market": [
+                        0.416146,
+                        0.27383,
+                        0.310024
+                    ],
+                    "p_stat": [
+                        0.265818,
+                        0.25279,
+                        0.481392
+                    ],
+                    "retained_mass": 0.999999999972,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "hajduk-split"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5376,
+                    "draw_risk": false,
+                    "over_2_5": 0.5102,
+                    "p": [
+                        0.2658,
+                        0.2528,
+                        0.4814
+                    ],
+                    "p_display": [
+                        26.6,
+                        25.3,
+                        48.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1199,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1041,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0914,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0835,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0762,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.26,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Souleymane Alio is only doubtful from one source, and his role is not given in the fact sheet, so Nordsjælland's attack gets just a small downgrade.",
+                                "Nordsjælland have had 14 rest days against Hajduk's 8, but Hajduk's HNL match against Rijeka comes just 3 days later, so rotation is possible.",
+                                "Conference League home wins are 53% this season, but Nordsjælland's draws in 5 of their last 10 games and Hajduk's 0-2 home loss to Sint-Truidense point to a closer game."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.24,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hajduk Split have no absences listed, while FC Nordsjælland's only team-news item is Souleymane Alio as doubtful from a single source, so neither side is clearly weakened enough to adjust expected goals.",
+                                "FC Nordsjælland have had 14 rest days and only one match in the last 14 days, while Hajduk have played three matches in that period and face HNK Rijeka three days after this game, which may slightly favour the visitors' freshness late on.",
+                                "Hajduk have won seven of their last ten in all competitions and are strong at home, whereas Nordsjælland have drawn five of their last ten and lost their last two away European matches, supporting a home-leaning result."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.25,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Nordsjælland have had 14 rest days and no imminent domestic fixture, while Hajduk face Rijeka three days later.",
+                                "Nordsjælland's only listed issue is Alio as doubtful from one source, with no role data to justify an expected-goals adjustment.",
+                                "Hajduk have won six of their past ten matches and kept five clean sheets, supporting a narrow home edge at Poljud."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.28,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hajduk have played 3 matches in 14 days and face HNK Rijeka in the HNL only 3 days later, while Nordsjælland have had 14 rest days and one match in that span.",
+                                "Hajduk have no absences listed; Nordsjælland’s Souleymane Alio is only doubtful from one source, with no role given, so neither side’s expected goals are adjusted.",
+                                "Hajduk lost their last Conference League home match 0-2, while Nordsjælland won their last European game 3-2, which trims the usual home edge."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.3055,
+                        0.2591,
+                        0.4354
+                    ],
+                    "p_adj": [
+                        0.265818,
+                        0.25279,
+                        0.481392
+                    ],
+                    "p_llm": [
+                        0.479943,
+                        0.257527,
+                        0.26253
+                    ],
+                    "p_shadow": [
+                        0.305482,
+                        0.259091,
+                        0.435427
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "hajduk-split-vs-fc-nordsjlland-2026-12-10"
+            },
+            "sha256": "c194cd5552393e75ec2b87e6a760a29dc3cb7e8f041ac4b70c1db47472ca279c",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ec-2627-0051-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "borac-banja-luka",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "conference-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "ec-2627-0052",
+                "home": "hearts",
+                "inputs": {
+                    "elo_away": 1338.6,
+                    "elo_home": 1404.5,
+                    "lambda_away": 1.113274,
+                    "lambda_home": 1.85609,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 15,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.549489,
+                        0.222231,
+                        0.22828
+                    ],
+                    "p_elo": [
+                        0.51086,
+                        0.268553,
+                        0.220586
+                    ],
+                    "p_market": [
+                        0.669626,
+                        0.193502,
+                        0.136872
+                    ],
+                    "p_stat": [
+                        0.531842,
+                        0.23607,
+                        0.232088
+                    ],
+                    "retained_mass": 0.999999999834,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "borac-banja-luka"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5685,
+                    "draw_risk": false,
+                    "over_2_5": 0.5648,
+                    "p": [
+                        0.5318,
+                        0.2361,
+                        0.2321
+                    ],
+                    "p_display": [
+                        53.2,
+                        23.6,
+                        23.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1104,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0953,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0943,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0856,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0603,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.23,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hearts have seven players out and one doubtful, including Halkett and Kingsley in defence, all from one source, which trims their expected goals a little and weakens the back line.",
+                                "Borac are missing Pascual and Herrera to suspension (one source), a smaller loss that slightly lowers their attacking output.",
+                                "Hearts have scored 20 in their last four domestic wins but lost 2-3 to Monaco and 1-3 at Thun in Europe, so they score freely at home but also concede."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.21,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hearts are missing a long list of defenders through injury, including regular starters Stephen Kingsley and Craig Halkett, which weakens their back line and slightly lowers their expected goals.",
+                                "Borac Banja Luka are without suspended players Abel Pascual and Sebastián Herrera, though their roles are less clear from the available data, so the away side's adjustment is modest.",
+                                "Hearts have scored 20 goals in their last four domestic matches, including wins over Celtic and Aberdeen, suggesting strong attacking form at home despite recent European defeats."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hearts have seven players listed out and Magnússon doubtful, while Borac have Pascual and Herrera suspended; all of this team news is from one source, so it modestly reduces both attacks.",
+                                "Both sides have played four matches in 14 days and have only 5 and 4 rest days respectively, which should limit freshness rather than create a major scheduling edge.",
+                                "Hearts have won four straight matches while scoring 20 goals, and their strong Tynecastle record makes them favourites despite the European absences."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.26,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hearts have a long injury list and Borac two suspensions, but every absence is from one source only and no roles or league starts are given, so neither side’s expected goals is adjusted.",
+                                "Both sides have played four matches in 14 days and have a league game three days later, so this is a squeezed European fixture rather than a fully rested meeting.",
+                                "Hearts’ last three league wins were heavy, but they have lost their last two Conference matches, so domestic scoring does not fully carry over against a side that has already won in this competition."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5279,
+                        0.2413,
+                        0.2307
+                    ],
+                    "p_adj": [
+                        0.521545,
+                        0.242172,
+                        0.236283
+                    ],
+                    "p_llm": [
+                        0.553079,
+                        0.237581,
+                        0.20934
+                    ],
+                    "p_shadow": [
+                        0.527926,
+                        0.241348,
+                        0.230727
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "hearts-vs-borac-banja-luka-2026-12-10"
+            },
+            "sha256": "0a850f2f350906203d7b17792248977fe5f5c73691d387b298a86826fa10e78e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ec-2627-0052-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "pafos",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "conference-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "ec-2627-0053",
+                "home": "mjallby-aif",
+                "inputs": {
+                    "elo_away": 1541.9,
+                    "elo_home": 1363,
+                    "lambda_away": 0.98019,
+                    "lambda_home": 0.928426,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 15,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.330328,
+                        0.311712,
+                        0.35796
+                    ],
+                    "p_elo": [
+                        0.261055,
+                        0.277624,
+                        0.46132
+                    ],
+                    "p_market": [
+                        0.378108,
+                        0.282028,
+                        0.339865
+                    ],
+                    "p_stat": [
+                        0.317164,
+                        0.30703,
+                        0.375807
+                    ],
+                    "retained_mass": 0.999999999924,
+                    "rho": 0.020403,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.374,
+                    "draw_risk": true,
+                    "over_2_5": 0.3,
+                    "p": [
+                        0.3172,
+                        0.307,
+                        0.3758
+                    ],
+                    "p_display": [
+                        31.7,
+                        30.7,
+                        37.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1555,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1433,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1348,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1302,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0748,
+                            "score": "0-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.27,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Mjällby have had 11 days of rest against 4 for Pafos, who have played 4 matches in 14 days, and that favours the hosts.",
+                                "Mjällby are missing Stavitski and Dalsgaard, with Bergström doubtful; each is listed by one source only and their roles are unclear, so the effect is small.",
+                                "Home wins in this season's Conference League come to 53% and draws to 22%, but Mjällby's recent goal drought (2 goals in their last 5 league games) points to a tight game."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Mjällby are missing Timo Stavitski and Villum Dalsgaard, with Jacob Bergström doubtful, though the fact sheet gives only one source for each and does not confirm their roles, so the attacking effect is likely modest.",
+                                "Pafos have played four matches in the last 14 days and have only four rest days before this game, while Mjällby have had 11 rest days and only two matches in the same period.",
+                                "Mjällby have lost three of their last four Conference League away games but won their most recent home European match 2-0, while Pafos have lost their last two Conference League games without scoring."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.29,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Mjällby have had 11 rest days and only two matches in 14 days, while Pafos have four days' rest after four matches in 14 days.",
+                                "Mjällby have three injury listings, but each is supported by only one source and no player-role data is supplied, so no firm goals adjustment is made.",
+                                "Both sides have lost their last two Conference League away fixtures listed, pointing to a tight match rather than a clear visitor edge."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.28,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Mjällby have had 11 days' rest and only two matches in the last 14 days, while Pafos have had four days' rest, four matches in that span and another league game four days later, so the visitors look the more stretched side.",
+                                "Mjällby's last five results include three losses and two draws, with several low-scoring games, so a home win is less secure than the Conference League base rate alone would suggest.",
+                                "Mjällby list Bergström as doubtful and Stavitski and Dalsgaard as out, but only from one source and with no roles given, so those absences are not treated as a clear cut in expected goals."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.335,
+                        0.3035,
+                        0.3615
+                    ],
+                    "p_adj": [
+                        0.313846,
+                        0.307953,
+                        0.378201
+                    ],
+                    "p_llm": [
+                        0.424939,
+                        0.280087,
+                        0.294974
+                    ],
+                    "p_shadow": [
+                        0.334969,
+                        0.303537,
+                        0.361494
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "mjallby-aif-vs-pafos-2026-12-10"
+            },
+            "sha256": "c71ec74a383794202ae431000b8412424409ab2643cbb51349bc2718dfadb084",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ec-2627-0053-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "ajax-amsterdam",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "conference-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "ec-2627-0054",
+                "home": "sint-truidense",
+                "inputs": {
+                    "elo_away": 1713.6,
+                    "elo_home": 1598.6,
+                    "lambda_away": 1.683297,
+                    "lambda_home": 1.547938,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 15,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.357108,
+                        0.228244,
+                        0.414648
+                    ],
+                    "p_elo": [
+                        0.321702,
+                        0.284679,
+                        0.393619
+                    ],
+                    "p_market": [
+                        0.270007,
+                        0.248346,
+                        0.481647
+                    ],
+                    "p_stat": [
+                        0.349759,
+                        0.242963,
+                        0.407278
+                    ],
+                    "retained_mass": 0.999999999947,
+                    "rho": 0.020403,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.6427,
+                    "draw_risk": false,
+                    "over_2_5": 0.6222,
+                    "p": [
+                        0.3498,
+                        0.2429,
+                        0.4073
+                    ],
+                    "p_display": [
+                        35,
+                        24.3,
+                        40.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1073,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0851,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.078,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0714,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0674,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.24,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Ajax have won 8 of their last 10 and scored 4+ goals in four of them, while Sint-Truidense have conceded in 7 of their last 8 matches.",
+                                "Ajax have five players listed out (one source each), including ter Stegen in goal and forwards Dolberg and Marcos Leonardo, which trims their attack slightly; Sint-Truidense list no absences.",
+                                "Both sides play again on 2026-12-13, three days later, with Ajax on 4 rest days against 5 for Sint-Truidense, so a little rotation is possible."
+                            ],
+                            "score": "1-2"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.22,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Ajax are missing several regulars: ter Stegen, Mokio, Marcos Leonardo, Wijndal and Dolberg are all listed out by one source, which should slightly reduce their attacking and defensive depth.",
+                                "Ajax are unbeaten away in the Eredivisie this season and have won all four Conference League matches, while Sint-Truidense have lost three of their last five at home in the league.",
+                                "Conference League matches this season have ended in a home win 53% of the time, but the gap in squad strength between these sides points to an away win."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.97,
+                            "m_home": 1.03,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.25,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Ajax list goalkeeper Marc-André ter Stegen and forwards Marcos Leonardo and Kasper Dolberg among five absences, but each is reported by only one source, modestly reducing their edge.",
+                                "Ajax's unbeaten Eredivisie away record (5W, 2D) with a 21-7 goal difference makes them the stronger side despite the away venue.",
+                                "Ajax have played four matches in the previous 14 days and have one fewer rest day than Sint-Truidense, which slightly narrows the gap."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.56,
+                                "draw": 0.24,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Ajax are second with one league defeat and have won all three Conference League matches by several goals, so they should still control this away game against a mid-table Belgian side.",
+                                "Ajax list ter Stegen, Mokio, Leonardo, Wijndal and Dolberg out, but each absence is only one source and starter status is unknown, so no expected-goals cut is applied.",
+                                "Ajax have played four matches in 14 days and both sides have a league game three days later, which slightly limits how hard either can push."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.3306,
+                        0.2461,
+                        0.4233
+                    ],
+                    "p_adj": [
+                        0.359119,
+                        0.245436,
+                        0.395445
+                    ],
+                    "p_llm": [
+                        0.227753,
+                        0.238728,
+                        0.53352
+                    ],
+                    "p_shadow": [
+                        0.33057,
+                        0.2461,
+                        0.42333
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "sint-truidense-vs-ajax-amsterdam-2026-12-10"
+            },
+            "sha256": "0acfa59e939148336e06a8983a24ea6b195adcfe12c2c5d5abc88b033cfae986",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ec-2627-0054-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sunderland",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0046",
+                "home": "ac-milan",
+                "inputs": {
+                    "elo_away": 1730.7,
+                    "elo_home": 1835.5,
+                    "lambda_away": 0.785286,
+                    "lambda_home": 1.369743,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.509374,
+                        0.273291,
+                        0.217334
+                    ],
+                    "p_elo": [
+                        0.55091,
+                        0.258933,
+                        0.190157
+                    ],
+                    "p_market": [
+                        0.544887,
+                        0.24932,
+                        0.205794
+                    ],
+                    "p_stat": [
+                        0.508736,
+                        0.274163,
+                        0.217102
+                    ],
+                    "retained_mass": 0.999999999976,
+                    "rho": 0.020403,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4034,
+                    "draw_risk": false,
+                    "over_2_5": 0.3649,
+                    "p": [
+                        0.5087,
+                        0.2742,
+                        0.2171
+                    ],
+                    "p_display": [
+                        50.9,
+                        27.4,
+                        21.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1611,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1225,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1137,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1086,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0935,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.93,
+                            "m_home": 0.95,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.23,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Milan are missing Rabiot, Gila, Gabbia, Bondo, Saelemaekers, Chukwueze and first-choice keeper Terracciano, with Loftus-Cheek doubtful, but all from one source; Sunderland lack Xhaka and Le Fee, with Brobbey doubtful, also one source.",
+                                "Milan have won six of their last seven games at home or in Serie A, while Sunderland have scored only 10 league goals in 14 games, so a low-scoring Milan edge is likely.",
+                                "Both sides have four rest days and a league match three days later (Napoli, Nottingham Forest), so rotation is possible for each."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.2,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Sunderland are missing several regular starters including Granit Xhaka and Enzo Le Fee in midfield, plus Daniel Ballard in defence, weakening a side already struggling for goals away from home.",
+                                "AC Milan have won five straight matches in all competitions, scoring 13 goals in that run, while Sunderland have lost three of their last four league games.",
+                                "Sunderland sit 18th in the Premier League and face a relegation battle, so their focus may be on the upcoming Nottingham Forest match rather than this Europa League tie."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.23,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides have lengthy absence lists, but every listed report has only one source and no starter-role data is supplied to justify a goals adjustment.",
+                                "Sunderland have played four matches in the previous 14 days versus Milan's three, with both teams having four days' rest and another league match three days later.",
+                                "Milan have won six of their last seven matches and bring a 6-0-1 Serie A home record, whereas Sunderland have won only once in eight league away games."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.92,
+                            "m_home": 0.95,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.24,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both injury lists come from one source only and starter status is not confirmed, but Milan are without Rabiot plus several wide and defensive options, while Sunderland are without Xhaka, Le Fee and Ballard, so both attacks are trimmed and t",
+                                "Sunderland have played four matches in 14 days and both sides have a league fixture three days later, which can keep this Europa League game from being fully stretched.",
+                                "Milan have won their last five in all competitions, while Sunderland have one away league win in eight, so the home side should still control the match despite mixed European results."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5214,
+                        0.2701,
+                        0.2084
+                    ],
+                    "p_adj": [
+                        0.505775,
+                        0.282076,
+                        0.212149
+                    ],
+                    "p_llm": [
+                        0.582971,
+                        0.224863,
+                        0.192165
+                    ],
+                    "p_shadow": [
+                        0.521437,
+                        0.270136,
+                        0.208427
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "ac-milan-vs-sunderland-2026-12-10"
+            },
+            "sha256": "2f5972236a13c50d31997499daa34ff55940e28736c1443f865f9bc321a1dc67",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0046-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "viktoria-plzen",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0047",
+                "home": "bournemouth",
+                "inputs": {
+                    "elo_away": 1511.9,
+                    "elo_home": 1951.4,
+                    "lambda_away": 0.583979,
+                    "lambda_home": 2.429951,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.783477,
+                        0.144908,
+                        0.071615
+                    ],
+                    "p_elo": [
+                        0.813231,
+                        0.145881,
+                        0.040889
+                    ],
+                    "p_market": [
+                        0.786493,
+                        0.135347,
+                        0.07816
+                    ],
+                    "p_stat": [
+                        0.774785,
+                        0.15439,
+                        0.070826
+                    ],
+                    "retained_mass": 0.999999999863,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "viktoria-plzen"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4049,
+                    "draw_risk": false,
+                    "over_2_5": 0.5757,
+                    "p": [
+                        0.7748,
+                        0.1544,
+                        0.0708
+                    ],
+                    "p_display": [
+                        77.5,
+                        15.4,
+                        7.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1433,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1194,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1161,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0837,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0727,
+                            "score": "1-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.24,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Bournemouth have a suspension (Diakite), three players out and four doubtful, all from one source, so some depth is missing and I trim their goals slightly; Plzen only list two absences.",
+                                "Bournemouth play Arsenal in three days and Plzen have a league match at Zlin in four, so both may rotate a little, with Bournemouth's gap the shorter.",
+                                "Plzen beat Benfica 4-0 at home and won at Lillestrom, but Bournemouth have won both of their away Europa League games, so the visitors are a real threat; Bournemouth's home record of 3W 3D 2L is only modest."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.98,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.21,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Bournemouth are missing several defenders: Diakite is suspended, while Araujo, Aarons and Juanlu Sanchez are out, and Forster is doubtful, weakening their back line and likely forcing rotation.",
+                                "Bournemouth have won 8 of their last 10 in all competitions, including away wins at Sparta Prague and Celta Vigo in this competition, while Plzen lost 3-0 at Zlin in their last away cup match.",
+                                "Europa League matches this season have been unusually balanced at 40% home wins and 42% away wins, but Bournemouth's Premier League home record and overall form support a stronger home lean here."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.25,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Bournemouth have a suspension plus several injury listings, while Plzen have two players out; all team-news listings come from one source, so the impact is kept modest.",
+                                "Bournemouth face Arsenal three days later after four matches in 14 days, a tighter turnaround than Plzen’s four-day break before Zlin.",
+                                "Plzen’s Europa League wins at Lillestrom and 4-0 over Benfica indicate they can compete away from their domestic context."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Bournemouth have played four matches in 14 days and face Arsenal in the Premier League three days later, so this Europa League night is not a normal full-focus home game.",
+                                "Bournemouth have failed to score in their last two matches (0-0 Brighton, 0-2 Hull), while Plzen have already won in this Europa League, including 4-0 against Benfica.",
+                                "Listed Bournemouth and Plzen absences come from one source only, with no league-start or scoring roles in the sheet, so they are not treated as confirmed regular-starter losses."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.7278,
+                        0.1776,
+                        0.0946
+                    ],
+                    "p_adj": [
+                        0.76924,
+                        0.158388,
+                        0.072372
+                    ],
+                    "p_llm": [
+                        0.511159,
+                        0.246161,
+                        0.242681
+                    ],
+                    "p_shadow": [
+                        0.727756,
+                        0.177602,
+                        0.094643
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "bournemouth-vs-viktoria-plzen-2026-12-10"
+            },
+            "sha256": "35038da2a47953d880726567853d3363f00944f79e49870db5894799988bef86",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0047-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "besiktas",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0048",
+                "home": "bayer-leverkusen",
+                "inputs": {
+                    "elo_away": 1648.8,
+                    "elo_home": 1874.8,
+                    "lambda_away": 0.929885,
+                    "lambda_home": 2.519402,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.720502,
+                        0.159921,
+                        0.119577
+                    ],
+                    "p_elo": [
+                        0.665185,
+                        0.220553,
+                        0.114262
+                    ],
+                    "p_market": [
+                        0.650111,
+                        0.19131,
+                        0.158579
+                    ],
+                    "p_stat": [
+                        0.694751,
+                        0.178825,
+                        0.126424
+                    ],
+                    "retained_mass": 0.999999999758,
+                    "rho": 0.020403,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5617,
+                    "draw_risk": false,
+                    "over_2_5": 0.6614,
+                    "p": [
+                        0.6948,
+                        0.1788,
+                        0.1264
+                    ],
+                    "p_display": [
+                        69.5,
+                        17.9,
+                        12.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.0972,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0904,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0817,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0815,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0786,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.22,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Leverkusen are missing Andrich, Terrier and Boniface, with Oermann doubtful, and Beşiktaş lose Vlahović, Agbadou and Murillo; all of it is from one source, so the effect is small on both sides.",
+                                "Leverkusen's 5-1 home record in the Bundesliga with 17 goals scored points to a strong attack at the BayArena, while Beşiktaş have won only 2 of 6 away league games.",
+                                "Beşiktaş have one day less rest (4 against 5) and Leverkusen's cup exit after extra time on 2 December means a heavy recent load, which slightly limits any edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.92,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.2,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Leverkusen are missing Victor Boniface, their main striker, plus Robert Andrich and Martin Terrier, while Beşiktaş are without Dusan Vlahović, their leading attacking reference, and two other regulars; both attacks are weakened, but Beşikta",
+                                "Leverkusen have won four of their last five in all competitions and are very strong at BayArena, while Beşiktaş have lost three of six away league games and have been inconsistent in Europe.",
+                                "Europa League home win rates are around 40-50%, but the gap in squad depth and home strength between a top Bundesliga side and a Süper Lig side points to a higher home-win probability than the league average."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.93,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.24,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Both injury lists have only one source, but Leverkusen are without forwards Victor Boniface and Martin Terrier while Beşiktaş list striker Dušan Vlahović out, reducing both attacks—especially the visitors'.",
+                                "Leverkusen have won five of their past six matches and their strong BayArena league record gives them the clearer route to a narrow home win.",
+                                "Leverkusen have played four matches in 14 days and face Werder Bremen three days later, a slightly heavier schedule that tempers their home advantage."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 0.9,
+                            "m_home": 0.91,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides list several outs from one source only, with no role, starts or goals figures, so expected goals are trimmed modestly rather than treated as confirmed.",
+                                "Leverkusen have played four matches in 14 days and face Werder Bremen three days later, so rotation is more likely than in an ordinary Europa League night.",
+                                "Leverkusen’s 5 wins from 6 Bundesliga home games contrast with Beşiktaş’s 2 wins from 6 away, which points to a home edge even after the absences."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.6646,
+                        0.1933,
+                        0.1421
+                    ],
+                    "p_adj": [
+                        0.692071,
+                        0.183435,
+                        0.124494
+                    ],
+                    "p_llm": [
+                        0.541098,
+                        0.227948,
+                        0.230954
+                    ],
+                    "p_shadow": [
+                        0.664625,
+                        0.193266,
+                        0.14211
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "bayer-leverkusen-vs-besiktas-2026-12-10"
+            },
+            "sha256": "de59781d8f4eaa4da6ba71ce0ecdf0632c9db97c5de6c7afc131005eed1ce354",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0048-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "ofi-crete",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0049",
+                "home": "benfica",
+                "inputs": {
+                    "elo_away": 1427.8,
+                    "elo_home": 1878.5,
+                    "lambda_away": 0.589602,
+                    "lambda_home": 3.165356,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.868611,
+                        0.090428,
+                        0.040961
+                    ],
+                    "p_elo": [
+                        0.81914,
+                        0.142258,
+                        0.038602
+                    ],
+                    "p_market": [
+                        0.864114,
+                        0.091689,
+                        0.044197
+                    ],
+                    "p_stat": [
+                        0.845773,
+                        0.108106,
+                        0.046122
+                    ],
+                    "retained_mass": 0.999999999792,
+                    "rho": 0.020403,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4329,
+                    "draw_risk": false,
+                    "over_2_5": 0.7137,
+                    "p": [
+                        0.8458,
+                        0.1081,
+                        0.0461
+                    ],
+                    "p_display": [
+                        84.6,
+                        10.8,
+                        4.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "3-0",
+                    "top_score_overall": "3-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1204,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.1142,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0953,
+                            "score": "4-0"
+                        },
+                        {
+                            "p": 0.073,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.071,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.92,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.15,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "OFI Crete list seven players out and two doubtful, all from one source, which thins a side that scores only 17 goals in 13 league games; Benfica miss Duran, Barreiro and Barrenechea, also one source, a smaller dent.",
+                                "Benfica scored 38 league goals and are unbeaten at home (5W 1D, 14-4), while OFI Crete have lost 4 of 6 away league games and conceded 11 in them.",
+                                "Both sides have 4 to 5 days of rest and play again on 14 December, so rotation is possible, but the gap in squad depth favours Benfica."
+                            ],
+                            "score": "2-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.88,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.16,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "OFI Crete are missing a large group of players, including regular starters and several squad options, which weakens their ability to compete away from home.",
+                                "Benfica have won nine of their last ten matches and scored four goals in each of their last two, while OFI Crete have lost two of their last three European away games.",
+                                "Europa League matches this season have been unusually balanced, but Benfica's far stronger domestic record and home advantage point to a clear home win."
+                            ],
+                            "score": "3-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.9,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.17,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "OFI have nine players listed out or doubtful versus Benfica's three absences, reducing their depth, though all reports are from one source.",
+                                "Benfica have won nine of their last ten matches and scored four goals in each of their last two league games.",
+                                "OFI have played four matches in the previous 14 days and have one fewer rest day than Benfica."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "OFI have lost 4 of 6 league away games (6 scored, 11 conceded), so they are unlikely to live with Benfica’s home scoring (14 in 6, unbeaten).",
+                                "Every listed absence is one source only and the sheet gives no starts, goals or roles, so expected goals are left unchanged rather than guessed.",
+                                "OFI have played 4 matches in 14 days and both sides have a league match four days later, which slightly limits how open this game should be."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.8234,
+                        0.1212,
+                        0.0554
+                    ],
+                    "p_adj": [
+                        0.845918,
+                        0.109678,
+                        0.044404
+                    ],
+                    "p_llm": [
+                        0.70131,
+                        0.171627,
+                        0.127063
+                    ],
+                    "p_shadow": [
+                        0.823404,
+                        0.121222,
+                        0.055374
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "benfica-vs-ofi-crete-2026-12-10"
+            },
+            "sha256": "9ca01a57ff8e3ed94813b029b396d16811c5a984ce8e8c7422d5fd031817cea3",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0049-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "ferencvaros",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0050",
+                "home": "lech-poznan",
+                "inputs": {
+                    "elo_away": 1728.4,
+                    "elo_home": 1509,
+                    "lambda_away": 1.44653,
+                    "lambda_home": 1.731419,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.446631,
+                        0.228465,
+                        0.324904
+                    ],
+                    "p_elo": [
+                        0.225951,
+                        0.269985,
+                        0.504064
+                    ],
+                    "p_market": [
+                        0.343367,
+                        0.269513,
+                        0.38712
+                    ],
+                    "p_stat": [
+                        0.394471,
+                        0.244868,
+                        0.360661
+                    ],
+                    "retained_mass": 0.999999999934,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "lech-poznan",
+                        "ferencvaros"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.632,
+                    "draw_risk": false,
+                    "over_2_5": 0.6096,
+                    "p": [
+                        0.3945,
+                        0.2448,
+                        0.3607
+                    ],
+                    "p_display": [
+                        39.4,
+                        24.5,
+                        36.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1095,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0838,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0798,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.07,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0693,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.25,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Lech list Ishak, Rodríguez and Jagiełło as doubtful and Moutinho, Gholizadeh and Douglas as out, which likely cuts their attack and midfield; all from one source.",
+                                "Ferencvaros have won 8 of their last 10 including a 2-0 win at AC Milan, while Lech have won only 3 of 10 and conceded 3 in two of their last five.",
+                                "Ferencvaros lose suspended Yusuf and defenders Botka and Pappoe, which weakens their back line, though the news comes from one source."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.25,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Lech Poznan are missing several regulars, including João Moutinho, Alex Douglas, Ali Gholizadeh and Mateusz Pruchniewski, with Mikael Ishak doubtful, which weakens their spine and attack.",
+                                "Ferencvaros have won 7 of their last 10 in all competitions, including a 2-0 win at AC Milan, while Lech Poznan have won only 3 of their last 10 and lost 0-3 at home to Pogon.",
+                                "This season's Europa League has seen away wins (42%) outnumber home wins (40%), so an away result is a strong base expectation."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.93,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.24,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Lech have four players listed out and three doubtful, while Ferencváros have six absences including Yusuf suspended; every listing is from one source, so the scale of the impact remains uncertain.",
+                                "Lech have only three days before an away league match, whereas Ferencváros have four days before their next fixture.",
+                                "Ferencváros have won eight of their last ten matches and conceded only four goals, while Lech have won once in their last five."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.27,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Ferencvaros have won 8 of their last 10, including 2-0 at Milan, while Lech are winless in three Europa League games (two draws and a 1-3 loss at Benfica).",
+                                "Both sides list several absences, all from one source and without roles, starts or goals in the sheet, so the effect on expected goals is left unchanged.",
+                                "Ferencvaros have played four matches in 14 days and Lech three, with Lech's next league match only three days later, which trims the usual home edge."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "1/4",
+                    "ai_combined": [
+                        0.371,
+                        0.2518,
+                        0.3771
+                    ],
+                    "p_adj": [
+                        0.381274,
+                        0.250858,
+                        0.367869
+                    ],
+                    "p_llm": [
+                        0.331129,
+                        0.25455,
+                        0.414321
+                    ],
+                    "p_shadow": [
+                        0.371047,
+                        0.251847,
+                        0.377105
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "lech-poznan-vs-ferencvaros-2026-12-10"
+            },
+            "sha256": "cdd85cb228ba7d12a39337fa8037ed13aae30061fa0839383b419f5dcef808f7",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0050-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "lillestrom",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0051",
+                "home": "levski-sofia",
+                "inputs": {
+                    "elo_away": 1397,
+                    "elo_home": 1475.5,
+                    "lambda_away": 0.69637,
+                    "lambda_home": 1.203142,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.484432,
+                        0.298738,
+                        0.216831
+                    ],
+                    "p_elo": [
+                        0.523972,
+                        0.265625,
+                        0.210403
+                    ],
+                    "p_market": [
+                        0.563533,
+                        0.243851,
+                        0.192616
+                    ],
+                    "p_stat": [
+                        0.484621,
+                        0.294611,
+                        0.220768
+                    ],
+                    "retained_mass": 0.99999999995,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "levski-sofia"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3476,
+                    "draw_risk": false,
+                    "over_2_5": 0.2972,
+                    "p": [
+                        0.4846,
+                        0.2946,
+                        0.2208
+                    ],
+                    "p_display": [
+                        48.5,
+                        29.4,
+                        22.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1827,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.145,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1211,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1087,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1083,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.23,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Levski are missing Sangaré, Kamdem and Kirilov with Hristov doubtful, and Lillestrom lack Gulbrandsen, Bassi and Garnås; all of this comes from one source and no roles are given, so the adjustments are small.",
+                                "Levski won 2-1 at Plzen and 1-0 v Jagiellonia in Europa League, while Lillestrom lost 0-6 to Real Sociedad and 0-1 to Plzen, and just conceded four at Kristiansund.",
+                                "Both sides have 4 rest days, but Lillestrom play Tromso 3 days later and may rotate, while Levski's next match is 5 days later."
+                            ],
+                            "score": "1-0"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.97,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Levski are missing three players listed as out and have one doubtful, but none are confirmed as regular starters in the fact sheet, so the attacking adjustment is only slight.",
+                                "Lillestrom are without Fredrik Gulbrandsen, Daniel Bassi and Espen Garnås; their roles are not confirmed as regular starters, so the away attack is only modestly reduced.",
+                                "Levski have lost their last two home/domestic matches 0-3 and 0-1, while Lillestrom were beaten 0-4 at Kristiansund in their most recent game, suggesting both sides may be vulnerable but Levski's European home edge keeps them favoured."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides have multiple injury listings, but every absence is supported by only one source, so their scoring impact cannot be weighted confidently.",
+                                "Both teams had four rest days and three matches in the previous 14 days, although Lillestrom face another league match three days later.",
+                                "Levski have won two of their four Europa League matches, while Lillestrom have scored only once across their last three in the competition."
+                            ],
+                            "score": "1-0"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.28,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides list several injuries, all from one source and without roles, starts or goals, so the absences are noted but not treated as a confirmed drop in expected goals.",
+                                "Lillestrom have a Norwegian league match only three days later after three games in 14 days, while Levski's next match is a cup tie five days later.",
+                                "Levski have won two of their three Europa League games, while Lillestrom are winless in three, including a 0-6 home loss."
+                            ],
+                            "score": "1-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.4763,
+                        0.2903,
+                        0.2334
+                    ],
+                    "p_adj": [
+                        0.482563,
+                        0.296974,
+                        0.220463
+                    ],
+                    "p_llm": [
+                        0.447502,
+                        0.262439,
+                        0.29006
+                    ],
+                    "p_shadow": [
+                        0.476311,
+                        0.290314,
+                        0.233375
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "levski-sofia-vs-lillestrom-2026-12-10"
+            },
+            "sha256": "dda0225d8f4c6b613000fbf434dcc290f7ea3bb36f4ad81d06235dc524771223",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0051-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "union-st-gilloise",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0052",
+                "home": "lyon",
+                "inputs": {
+                    "elo_away": 1821.2,
+                    "elo_home": 1738.7,
+                    "lambda_away": 1.067823,
+                    "lambda_home": 1.270427,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.412728,
+                        0.273748,
+                        0.313524
+                    ],
+                    "p_elo": [
+                        0.354487,
+                        0.285709,
+                        0.359804
+                    ],
+                    "p_market": [
+                        0.411381,
+                        0.273831,
+                        0.314788
+                    ],
+                    "p_stat": [
+                        0.397572,
+                        0.279072,
+                        0.323356
+                    ],
+                    "retained_mass": 0.999999999889,
+                    "rho": 0.020403,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.4708,
+                    "draw_risk": false,
+                    "over_2_5": 0.4122,
+                    "p": [
+                        0.3976,
+                        0.279,
+                        0.3234
+                    ],
+                    "p_display": [
+                        39.8,
+                        27.9,
+                        32.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1307,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1207,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.109,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0956,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0801,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.24,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Lyon have nine players listed out, including Openda, Sulc and Bidstrup, which cuts their attacking depth; all of it comes from one source and roles are not confirmed.",
+                                "Union are unbeaten in 13 league games with 34 goals scored and a 6-0 away record, so they are a real threat in Lyon, though Europa League sides are a harder test than most of Belgium.",
+                                "Lyon have 4 rest days against 6 for Union, and both play again 3 days later, so rotation is possible on both sides."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.24,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Lyon are missing a long list of players, including regular starters such as Openda, Duranville, Šulc and Mata, which weakens their attack and defence; Union also have absences but fewer key names, with Mac Allister and Ait El Hadj out.",
+                                "Union are unbeaten in the Belgian Pro League and have won all six away league games, while Lyon have lost three of their last five at home in all competitions, suggesting the visitors can match the hosts despite the step up in league qualit",
+                                "This season's Europa League has been unusually balanced, with away wins at 42% and home wins at 40%, so a draw or away result is a strong possibility."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.25,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Both teams have several injury listings, but every absence is supported by only one source and no starter-role data is provided, so the likely XI impact is uncertain.",
+                                "Union are unbeaten in their last 10 matches and have taken seven points from three Europa League games, while Lyon have one point from their last three in the competition.",
+                                "Union have had six rest days versus Lyon's four, although both sides face another domestic match three days later."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.27,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Union are unbeaten in the league with six away wins from six, while Lyon have taken only two points from three Europa League games and failed to score in two of them.",
+                                "Both sides list several absences, all from one source, and starter roles are not given, so no expected-goals adjustment is applied.",
+                                "Lyon have had only four rest days and play Marseille three days later, while Union have six rest days before their next league match."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "2/4",
+                    "ai_combined": [
+                        0.3829,
+                        0.2765,
+                        0.3407
+                    ],
+                    "p_adj": [
+                        0.390899,
+                        0.282679,
+                        0.326422
+                    ],
+                    "p_llm": [
+                        0.349009,
+                        0.250684,
+                        0.400306
+                    ],
+                    "p_shadow": [
+                        0.382855,
+                        0.276488,
+                        0.340657
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "lyon-vs-union-st-gilloise-2026-12-10"
+            },
+            "sha256": "d6a6dbb168f1f52a3cfc6beca679f1040b33551de40dfced4b172c2ce3241c5f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0052-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sparta-prague",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0053",
+                "home": "rb-salzburg",
+                "inputs": {
+                    "elo_away": 1391.1,
+                    "elo_home": 1581.4,
+                    "lambda_away": 1.115157,
+                    "lambda_home": 2.017912,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.584429,
+                        0.208755,
+                        0.206817
+                    ],
+                    "p_elo": [
+                        0.633495,
+                        0.232815,
+                        0.13369
+                    ],
+                    "p_market": [
+                        0.482528,
+                        0.240132,
+                        0.27734
+                    ],
+                    "p_stat": [
+                        0.583383,
+                        0.220041,
+                        0.196576
+                    ],
+                    "retained_mass": 0.999999999936,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "sparta-prague"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5836,
+                    "draw_risk": false,
+                    "over_2_5": 0.6027,
+                    "p": [
+                        0.5834,
+                        0.22,
+                        0.1966
+                    ],
+                    "p_display": [
+                        58.3,
+                        22,
+                        19.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1013,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0988,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0898,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0886,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0664,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.93,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.22,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Salzburg have eight players listed out or doubtful, including striker Haris Tabakovic, though this rests on one source and the fact sheet gives no starter details, so the cut to their expected goals is modest.",
+                                "Sparta have lost three of their last four Europa League games and conceded 3 and 4 in the last two, while Salzburg scored 6 in their latest league game and beat Ararat-Armenia 2-0 at home.",
+                                "Home sides won 50% of Europa League games last season but only 40% this season, so I take a middle figure and lean to Salzburg on home advantage."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.24,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Salzburg list ten players out or doubtful, including regular starters such as Tabakovic, Kitano, Lindstrom and Mellberg, which weakens their attack and defence; Sparta's absences are fewer and mostly doubtful.",
+                                "Salzburg have won four of their last five in all competitions and scored 16 goals in that run, while Sparta have lost four of their last six European matches and conceded 10 goals in their last four Europa League games.",
+                                "Sparta won the only recent meeting 3-0 in the 2024-25 Champions League, but that was over two years ago and Salzburg are at home this time."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.24,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Salzburg have eight players listed out and two doubtful, but every listing has only one source and no role data is provided, so no goals adjustment is applied.",
+                                "Sparta have lost all three Europa League matches in this run, while Salzburg have taken four points from their last two European home fixtures.",
+                                "Europa League away wins have been unusually frequent this season (42%), which keeps Sparta's win probability meaningful despite Salzburg's home edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.25,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Salzburg list many injuries and Sparta a few, but every name is one source only and roles, starts and goals are not given, so expected goals are left unchanged rather than guessed.",
+                                "Salzburg have scored freely in recent league wins and took 4 points from their last two Europa League games, while Sparta have lost all three of their latest European matches.",
+                                "The only listed meeting is Sparta’s 3-0 Champions League win in 2024, which keeps the away side from being written off despite that European run."
+                            ],
+                            "score": "2-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.5524,
+                        0.2283,
+                        0.2192
+                    ],
+                    "p_adj": [
+                        0.573842,
+                        0.224613,
+                        0.201545
+                    ],
+                    "p_llm": [
+                        0.462785,
+                        0.237775,
+                        0.29944
+                    ],
+                    "p_shadow": [
+                        0.552432,
+                        0.228323,
+                        0.219244
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "rb-salzburg-vs-sparta-prague-2026-12-10"
+            },
+            "sha256": "329c111c77797861e1516cf43b79da010214684681eb7c1837cabf4ba5ec0cfd",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0053-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "torreense",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "europa-league",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "el-2627-0054",
+                "home": "real-sociedad",
+                "inputs": {
+                    "elo_away": 1299.1,
+                    "elo_home": 1705.7,
+                    "lambda_away": 0.778215,
+                    "lambda_home": 3.6068,
+                    "last_result_used": "2026-12-08",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.877088,
+                        0.079725,
+                        0.043187
+                    ],
+                    "p_elo": [
+                        0.794972,
+                        0.156741,
+                        0.048287
+                    ],
+                    "p_market": [
+                        0.853149,
+                        0.100252,
+                        0.046599
+                    ],
+                    "p_stat": [
+                        0.849449,
+                        0.100308,
+                        0.050244
+                    ],
+                    "retained_mass": 0.999999999682,
+                    "rho": 0.020403,
+                    "small_sample": [
+                        "torreense"
+                    ],
+                    "weights": {
+                        "temperature": 1.05,
+                        "w_dc": 0.8
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.534,
+                    "draw_risk": false,
+                    "over_2_5": 0.8028,
+                    "p": [
+                        0.8494,
+                        0.1004,
+                        0.0502
+                    ],
+                    "p_display": [
+                        84.9,
+                        10.1,
+                        5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "3-0",
+                    "top_score_overall": "3-0",
+                    "top_scores": [
+                        {
+                            "p": 0.0944,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0851,
+                            "score": "4-0"
+                        },
+                        {
+                            "p": 0.0785,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0735,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0662,
+                            "score": "4-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.99,
+                            "m_home": 0.96,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.2,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Real Sociedad have lost five of their last six games with 17 goals conceded in that run, but Torreense are a second-tier side that lost to Celtic and Benfica.",
+                                "Real Sociedad miss Jon Martín (suspended) plus Barrenetxea, Herrera and Odriozola, so their attack and defence are thinner; all absences come from one source and Torreense have only Jatta out and Baradji doubtful.",
+                                "Home sides win 40% this season and 50% last season in this competition, and the gap in class makes Real Sociedad better than the base rate."
+                            ],
+                            "score": "2-1"
+                        },
+                        "deepseek": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.16,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Real Sociedad are missing four players, including regular starter Ander Barrenetxea and midfielder Yangel Herrera, which slightly reduces their attacking depth, though their squad remains far stronger than Torreense's.",
+                                "Real Sociedad have lost five of their last six matches, but those defeats came against strong La Liga and Europa League opposition, while Torreense compete in Portugal's second tier and have lost four of their six Europa League games.",
+                                "Europa League matches this season have seen away wins at 42%, but that is driven by evenly matched ties; here the gulf in league level between a La Liga side and a Portuguese second-division club points to a comfortable home win."
+                            ],
+                            "score": "3-0",
+                            "served_by": "Together"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.21,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "The listed absences are all supported by one source: Sociedad are without Barrenetxea, Herrera and Odriozola plus suspended Jon Martín, while Torreense list Jatta out and Baradji doubtful.",
+                                "Sociedad have played four matches in 14 days and face Getafe three days later, creating a modest rotation and freshness concern.",
+                                "Sociedad have lost their last five matches in all competitions, but Torreense have taken only three points from four Europa League games."
+                            ],
+                            "score": "2-0"
+                        },
+                        "grok": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Unlike a routine home night for a La Liga side against a Liga Portugal 2 team, Real Sociedad have lost five in a row, including 0-4 to Real Madrid and 1-2 at Crystal Palace.",
+                                "Team news is one source only: Jon Martín is suspended and Barrenetxea, Herrera and Odriozola are out, which trims the home XI, while Torreense have Jatta out and Baradji doubtful.",
+                                "Real Sociedad have played four matches in 14 days and face Getafe in three days, so this Europa League game comes in a crowded run with a short turnaround."
+                            ],
+                            "score": "2-0",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.8111,
+                        0.1223,
+                        0.0666
+                    ],
+                    "p_adj": [
+                        0.840376,
+                        0.106482,
+                        0.053142
+                    ],
+                    "p_llm": [
+                        0.651531,
+                        0.196929,
+                        0.15154
+                    ],
+                    "p_shadow": [
+                        0.811147,
+                        0.122297,
+                        0.066556
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "real-sociedad-vs-torreense-2026-12-10"
+            },
+            "sha256": "f2a0013a17344ed0ead9faad04d5d5228626a6a25ea2edb11e403d85b75f8aa8",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/el-2627-0054-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sheffield-wednesday",
+                "batch_id": "2026-12-09T0010Z-model-predict",
+                "competition": "league-one",
+                "cutoff_utc": "2026-12-09T00:10:47Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0094",
+                "home": "leicester-city",
+                "inputs": {
+                    "elo_away": 1085.7,
+                    "elo_home": 1081,
+                    "lambda_away": 1.402322,
+                    "lambda_home": 1.371214,
+                    "last_result_used": "2026-12-05",
+                    "market": {
+                        "books": 14,
+                        "captured_utc": "2026-12-09T20:08:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.363082,
+                        0.259669,
+                        0.37725
+                    ],
+                    "p_elo": [
+                        0.414961,
+                        0.28315,
+                        0.301888
+                    ],
+                    "p_market": [
+                        0.565553,
+                        0.21952,
+                        0.214928
+                    ],
+                    "p_stat": [
+                        0.390856,
+                        0.270542,
+                        0.338602
+                    ],
+                    "retained_mass": 0.999999999943,
+                    "rho": -0.022941,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-10T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-09T20:12:32Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5681,
+                    "draw_risk": false,
+                    "over_2_5": 0.5205,
+                    "p": [
+                        0.3909,
+                        0.2705,
+                        0.3386
+                    ],
+                    "p_display": [
+                        39.1,
+                        27,
+                        33.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1279,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0892,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0886,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0761,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0756,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Leicester are 1 point off the play-off places while Sheffield Wednesday sit in 6th level with 7th, so both need the points in a tight race.",
+                                "Sheffield Wednesday have had 9 rest days against Leicester's 5, though Leicester played a 5-0 cup win at Dover so fatigue should be limited.",
+                                "No absences are listed for either side, but the unavailable list could not be read from one source, so team news is incomplete and no adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.32,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Sheffield Wednesday have had 9 rest days and only 2 matches in the last 14 days, while Leicester City have had 5 rest days and 3 matches in the same period, so Wednesday's fresher legs could blunt Leicester's home edge.",
+                                "Leicester are 1 point off the promotion play-off places and could overtake Sheffield Wednesday with a win, while Wednesday sit 6th and level on points with 7th, so both sides need the points and a tight match is likely.",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for each team, so lineup risks cannot be fully assessed and no team-news adjustment is applied."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DigitalOcean"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.29,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Sheffield Wednesday have had nine rest days versus Leicester's five, after playing one fewer match in the previous 14 days.",
+                                "Wednesday are only level on points with seventh while Leicester are one point outside the play-offs, so both have a direct incentive to avoid dropping points.",
+                                "No absences are listed, but one team-news source was unavailable for each side, so no personnel-based adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.31,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Leicester are one point outside the play-off places after 17 games, while Wednesday are in them level with 7th, so a home win would put Leicester above them.",
+                                "Leicester have had five days' rest after three matches in 14 days, against nine days for Wednesday since their last match.",
+                                "One source's unavailable list could not be read for either side and no absences are confirmed, so neither side's expected goals are adjusted."
+                            ],
+                            "score": "1-1",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "4/4",
+                    "ai_combined": [
+                        0.395,
+                        0.2764,
+                        0.3286
+                    ],
+                    "p_adj": [
+                        0.390856,
+                        0.270542,
+                        0.338602
+                    ],
+                    "p_llm": [
+                        0.409949,
+                        0.299865,
+                        0.290186
+                    ],
+                    "p_shadow": [
+                        0.394965,
+                        0.276421,
+                        0.328614
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "leicester-city-vs-sheffield-wednesday-2026-12-10"
+            },
+            "sha256": "40a5fa357a258dbd276345c34b5aaeb89b24d98372f0f9c5294507c37338895f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0094-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "fc-lugano",
                 "batch_id": "2026-12-09T0010Z-model-predict",
                 "competition": "conference-league",
@@ -9092,8 +13000,12 @@
             "sha256": "ef668e74717c47ce8929bdcdc81d0e3414cf0f59cc5d9edf44cebc23719fd8bb",
             "commit": "11f4cd41fc6e80d43c9ba0b81c812f77f4707071",
             "file": "https://thetouchlineatlas.com/ledger/cl-2627-0046-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1425
+            }
         },
         {
             "record": {
@@ -9311,8 +13223,12 @@
             "sha256": "b405f12b1e8895a7bc0c6b46798ff2a653927329df85a3d63163ad6efdac478b",
             "commit": "11f4cd41fc6e80d43c9ba0b81c812f77f4707071",
             "file": "https://thetouchlineatlas.com/ledger/cl-2627-0047-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-3",
+                "correct": true,
+                "rps": 0.2106
+            }
         },
         {
             "record": {
@@ -9527,8 +13443,12 @@
             "sha256": "342df2cc2de108c941cac996c5eb170cfcfef8bcdedb8ce0f7a721ad6c0f5e69",
             "commit": "11f4cd41fc6e80d43c9ba0b81c812f77f4707071",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0046-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-0",
+                "correct": true,
+                "rps": 0.2375
+            }
         },
         {
             "record": {
