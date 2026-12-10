@@ -7,6 +7,222 @@
     "records": [
         {
             "record": {
+                "away": "macarthur-fc",
+                "batch_id": "2026-12-08T0010Z-model-predict",
+                "competition": "a-league",
+                "cutoff_utc": "2026-12-08T00:10:19Z",
+                "data_status": "limited_context",
+                "fixture_id": "al-2627-0007",
+                "home": "adelaide-united-fc",
+                "inputs": {
+                    "elo_away": 1445,
+                    "elo_home": 1457.9,
+                    "lambda_away": 1.697636,
+                    "lambda_home": 2.020556,
+                    "last_result_used": "2026-12-06",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-10T09:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.451615,
+                        0.225159,
+                        0.323226
+                    ],
+                    "p_elo": [
+                        0.433694,
+                        0.281274,
+                        0.285032
+                    ],
+                    "p_market": [
+                        0.396745,
+                        0.245729,
+                        0.357526
+                    ],
+                    "p_stat": [
+                        0.430337,
+                        0.261297,
+                        0.308366
+                    ],
+                    "retained_mass": 0.99999999993,
+                    "rho": -0.073578,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.1315,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-11T08:40:00Z",
+                "late": false,
+                "locked_at": "2026-12-10T09:12:10Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.7217,
+                    "draw_risk": false,
+                    "over_2_5": 0.706,
+                    "p": [
+                        0.4303,
+                        0.2613,
+                        0.3084
+                    ],
+                    "p_display": [
+                        43,
+                        26.1,
+                        30.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1038,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0829,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0802,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0674,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.054,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.27,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Adelaide have had 5 rest days against Macarthur's 14 and played a Champions League Two match on 3 December, so their legs are a concern.",
+                                "Macarthur are 3rd and only 2 points off the leaders, while Adelaide are 12th with 1 point from 5 games and are 12 points behind, so Macarthur have more to play for.",
+                                "No absences are listed for either side, but the unavailable lists could only be read from one source, so team news is unconfirmed and no adjustment is made."
+                            ],
+                            "score": "1-1"
+                        },
+                        "deepseek": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "deepseek/deepseek-v4-pro-0813",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.34,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Macarthur have had 14 days of rest compared with Adelaide United's 5 days, which should leave the visitors fresher for this match.",
+                                "Macarthur are 2 points behind the leaders and need points to stay in the title race, while Adelaide are 12th with 1 point and a -8 goal difference, so the away side has both stronger motivation and the stronger current level.",
+                                "No confirmed absences are listed for either side, but one source's availability list could not be read for both clubs, so the team-news picture is incomplete and no adjustment to expected goals has been made."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DigitalOcean"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.31,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Macarthur have had 14 rest days versus Adelaide's five, while Adelaide also face Brisbane Roar four days later.",
+                                "Macarthur are two points off the leaders, whereas Adelaide have taken one point from five matches and are already 12 points behind first.",
+                                "Macarthur's 11 points and 8-5 goal record contrast with Adelaide's four league defeats in five and 6-14 goals, favouring the visitors despite Adelaide's home advantage."
+                            ],
+                            "score": "1-2"
+                        },
+                        "grok": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "x-ai/grok-4.7",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.31,
+                                "home": 0.26
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Adelaide have 1 point from 5 league games and have conceded 14, so this is not a normal Hindmarsh edge against a side with one league defeat in six.",
+                                "Adelaide have only 5 rest days and a league match four days later after two games in 14 days, while Macarthur have had 14 days since their last match.",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for each club, so fitness is not adjusted."
+                            ],
+                            "score": "1-2",
+                            "served_by": "xAI"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.3974,
+                        0.2724,
+                        0.3302
+                    ],
+                    "p_adj": [
+                        0.430337,
+                        0.261297,
+                        0.308366
+                    ],
+                    "p_llm": [
+                        0.276622,
+                        0.307655,
+                        0.415723
+                    ],
+                    "p_shadow": [
+                        0.397408,
+                        0.272354,
+                        0.330238
+                    ],
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": true
+                },
+                "slug": "adelaide-united-fc-vs-macarthur-fc-2026-12-11"
+            },
+            "sha256": "24aa492e041c47dd789344d9a85bf68bbdb6664dc535cfbd9c879554e0d9e1ec",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/al-2627-0007-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "fc-twente",
                 "batch_id": "2026-12-09T0010Z-model-predict",
                 "competition": "conference-league",
