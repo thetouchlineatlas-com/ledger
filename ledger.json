@@ -7,6 +7,167 @@
     "records": [
         {
             "record": {
+                "away": "al-hilal",
+                "batch_id": "2026-12-07T1606Z-model-predict",
+                "competition": "saudi-pro-league",
+                "cutoff_utc": "2026-12-07T16:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "ks-2627-0025",
+                "home": "al-kholood",
+                "inputs": {
+                    "elo_away": 1836.6,
+                    "elo_home": 1378,
+                    "lambda_away": 2.960872,
+                    "lambda_home": 0.919976,
+                    "last_result_used": "2026-12-07",
+                    "market": {
+                        "books": 14,
+                        "captured_utc": "2026-12-10T15:06:05Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.082168,
+                        0.136299,
+                        0.781533
+                    ],
+                    "p_elo": [
+                        0.074413,
+                        0.187487,
+                        0.7381
+                    ],
+                    "p_market": [
+                        0.073561,
+                        0.127383,
+                        0.799055
+                    ],
+                    "p_stat": [
+                        0.066495,
+                        0.144759,
+                        0.788746
+                    ],
+                    "retained_mass": 0.999999999934,
+                    "rho": -0.065829,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9192,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-11T14:50:00Z",
+                "late": false,
+                "locked_at": "2026-12-10T15:11:44Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5743,
+                    "draw_risk": false,
+                    "over_2_5": 0.7419,
+                    "p": [
+                        0.0665,
+                        0.1448,
+                        0.7887
+                    ],
+                    "p_display": [
+                        6.6,
+                        14.5,
+                        78.9
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.0913,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0901,
+                            "score": "0-3"
+                        },
+                        {
+                            "p": 0.084,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0829,
+                            "score": "1-3"
+                        },
+                        {
+                            "p": 0.0667,
+                            "score": "0-4"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.77,
+                                "draw": 0.14,
+                                "home": 0.09
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Al Hilal won all four league meetings and the King's Cup final, scoring 18 goals to 4 in the league games, including 6-0 in April.",
+                                "Al Hilal lead the table by 2 points and need wins to stay top, while Al Kholood sit 10 points clear of relegation with little pressure.",
+                                "Al Hilal are 6-0 away with 22 goals scored, and Al Kholood have conceded 3 or more in four of their last ten matches."
+                            ],
+                            "score": "0-2"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.7,
+                                "draw": 0.18,
+                                "home": 0.12
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Al Hilal have won all five listed meetings with Al Kholood, scoring at least twice in each.",
+                                "Al Hilal are perfect in six league away matches, with a 22-4 goals record, which makes their usual away edge especially large here.",
+                                "Al Hilal are only two points clear at the top, so dropping points would immediately threaten first place."
+                            ],
+                            "score": "0-2"
+                        }
+                    },
+                    "agreement": "2/2",
+                    "ai_combined": null,
+                    "note": "2 of the 3 AI seats needed for the combined panel",
+                    "p_adj": [
+                        0.066495,
+                        0.144759,
+                        0.788746
+                    ],
+                    "p_llm": null,
+                    "p_shadow": null,
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "al-kholood-vs-al-hilal-2026-12-11"
+            },
+            "sha256": "c028349e14a84a4d27ea000b04a11124ec37fa4c8b9534a0882c4e92e8935326",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ks-2627-0025-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "al-fateh",
                 "batch_id": "2026-12-10T0010Z-model-predict",
                 "competition": "saudi-pro-league",
@@ -9227,8 +9388,12 @@
             "sha256": "8a97897096ebf87844e87f40b612d53c4b5d179420002a91d86124ed1e557333",
             "commit": "2be260c853ba5da507761cfc57650b2dd075d527",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0021-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.129
+            }
         },
         {
             "record": {
@@ -12514,8 +12679,12 @@
             "sha256": "4b4c160f27d7b6c7169baf82f708bbf0f27c0f55e1658102c5ae03bf61524dfa",
             "commit": "30c3c155c1aa426b46eaa622c954c9102f2e2bc9",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0131-r1.json",
-            "status": "voided",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-5",
+                "correct": false,
+                "rps": 0.2859
+            }
         },
         {
             "record": {
@@ -28686,8 +28855,12 @@
             "sha256": "8742d591280826c7af06a7537c45e62e913718bbae6d3c28932199f80854ef82",
             "commit": "c54cee21bd5743829c34accf0559a27ce3c0d68c",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0038-r1.json",
-            "status": "voided",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-2",
+                "correct": false,
+                "rps": 0.4452
+            }
         },
         {
             "record": {
@@ -33280,8 +33453,12 @@
             "sha256": "645bf396cb73f42d3b7b92279ca2f2423e13c46216bc88e4f92b30b8541db08c",
             "commit": "f6c8cd8b680bbc0e9f0eae812ba30e198618ee3d",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0036-r1.json",
-            "status": "voided",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.0878
+            }
         },
         {
             "record": {
