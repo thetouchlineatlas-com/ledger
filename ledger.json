@@ -7,6 +7,167 @@
     "records": [
         {
             "record": {
+                "away": "arouca",
+                "batch_id": "2026-12-08T0010Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-08T00:10:19Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0108",
+                "home": "academico-viseu",
+                "inputs": {
+                    "elo_away": 1454.8,
+                    "elo_home": 1326.2,
+                    "lambda_away": 1.239585,
+                    "lambda_home": 1.388964,
+                    "last_result_used": "2026-12-07",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-10T21:05:52Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.412862,
+                        0.24387,
+                        0.343268
+                    ],
+                    "p_elo": [
+                        0.289112,
+                        0.281778,
+                        0.42911
+                    ],
+                    "p_market": [
+                        0.355461,
+                        0.283821,
+                        0.360719
+                    ],
+                    "p_stat": [
+                        0.349907,
+                        0.255909,
+                        0.394184
+                    ],
+                    "retained_mass": 0.999999999965,
+                    "rho": 0.070418,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-11T20:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-10T21:12:03Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5284,
+                    "draw_risk": false,
+                    "over_2_5": 0.4843,
+                    "p": [
+                        0.3499,
+                        0.2559,
+                        0.3942
+                    ],
+                    "p_display": [
+                        35,
+                        25.6,
+                        39.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1212,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1128,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0924,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0885,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0731,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.28,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Arouca have two doubtful players: Pedro Santos (one source, started only 1 of 13 league games) and Miguel Puche (two sources, role not listed), so the effect on their goals is small; Viseu list no absences.",
+                                "Viseu have lost 4 of their last 5 games, including 1-3 at Famalicão, while Arouca have also lost 3 of their last 4 and conceded 3 at Braga, so neither side arrives in good shape.",
+                                "Viseu and Arouca are 12 and 13 points above the relegation zone and level within a point of each other, so both are playing for mid-table position more than survival and a draw suits both."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.29,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Arouca's Pedro Santos is only a single-source doubtful and has started just one league match, while Miguel Puche is doubtful, so no material goals adjustment is warranted.",
+                                "Académico have lost their past two league matches, while Arouca have taken only one point from their last three league fixtures, pointing to a tight, low-confidence contest.",
+                                "Primeira Liga results this season have been relatively balanced, with 41% home wins, 22% draws and 37% away wins."
+                            ],
+                            "score": "1-1"
+                        }
+                    },
+                    "agreement": "0/2",
+                    "ai_combined": null,
+                    "note": "2 of the 3 AI seats needed for the combined panel",
+                    "p_adj": [
+                        0.351374,
+                        0.256349,
+                        0.392277
+                    ],
+                    "p_llm": null,
+                    "p_shadow": null,
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "academico-viseu-vs-arouca-2026-12-11"
+            },
+            "sha256": "37fab614bac1223e434b58bd514b98dec4c075c28319de83022bb15e886f7206",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0108-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "oh-leuven",
                 "batch_id": "2026-12-01T0010Z-model-predict",
                 "competition": "belgian-pro-league",
@@ -161,7 +322,7 @@
                 "slug": "racing-genk-vs-oh-leuven-2026-12-11"
             },
             "sha256": "8b2a102b477c03a663b5d9d809f8a610e86c34a7136ff932285146ef2949f03f",
-            "commit": "pending",
+            "commit": "247a7af788a09a08c3d38077ea4b6de92079865d",
             "file": "https://thetouchlineatlas.com/ledger/be-2627-0019-r1.json",
             "status": "pending",
             "result": null
@@ -322,7 +483,7 @@
                 "slug": "hamburger-sv-vs-schalke-04-2026-12-11"
             },
             "sha256": "76273afd00361e517835f165f527bc90194ae75779524f4c700104ec0365237b",
-            "commit": "pending",
+            "commit": "247a7af788a09a08c3d38077ea4b6de92079865d",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0113-r1.json",
             "status": "pending",
             "result": null
@@ -483,7 +644,7 @@
                 "slug": "bolton-wanderers-vs-wrexham-2026-12-11"
             },
             "sha256": "2de66fa4e4444a0f850b902d94892eb4418a0bb173b00fa06969872913b35320",
-            "commit": "pending",
+            "commit": "247a7af788a09a08c3d38077ea4b6de92079865d",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0085-r1.json",
             "status": "pending",
             "result": null
@@ -644,7 +805,7 @@
                 "slug": "aj-auxerre-vs-toulouse-2026-12-11"
             },
             "sha256": "0d59c2ea6e5069604eed129c4a4ddcf20bb0f89e33757f052054ccaa3414cc41",
-            "commit": "pending",
+            "commit": "247a7af788a09a08c3d38077ea4b6de92079865d",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0095-r1.json",
             "status": "pending",
             "result": null
@@ -805,7 +966,7 @@
                 "slug": "elche-vs-sevilla-2026-12-11"
             },
             "sha256": "bbcb75c88343bf0cc6bea2e28f6fdb8c1d4ec62ea05978df1c9a54043508bdc0",
-            "commit": "pending",
+            "commit": "247a7af788a09a08c3d38077ea4b6de92079865d",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0132-r1.json",
             "status": "pending",
             "result": null
@@ -966,7 +1127,7 @@
                 "slug": "almeria-vs-albacete-2026-12-11"
             },
             "sha256": "3eb6802e42939a1ef660bb3a13d5d2414d50a955de5fd167c6c889b8c48398cf",
-            "commit": "pending",
+            "commit": "247a7af788a09a08c3d38077ea4b6de92079865d",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0048-r1.json",
             "status": "pending",
             "result": null
@@ -1127,7 +1288,7 @@
                 "slug": "udinese-vs-frosinone-2026-12-11"
             },
             "sha256": "458b086d0f25af8d5db781ff1234102ccfb7820a4d032efbfae461d351b20c7e",
-            "commit": "pending",
+            "commit": "247a7af788a09a08c3d38077ea4b6de92079865d",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0048-r1.json",
             "status": "pending",
             "result": null
