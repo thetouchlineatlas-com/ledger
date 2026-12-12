@@ -7,6 +7,146 @@
     "records": [
         {
             "record": {
+                "away": "genclerbirligi",
+                "batch_id": "2026-12-11T1905Z-model-predict",
+                "competition": "super-lig",
+                "cutoff_utc": "2026-12-11T19:05:58Z",
+                "data_status": "limited_context",
+                "fixture_id": "sl-2627-0045",
+                "home": "kocaelispor",
+                "inputs": {
+                    "elo_away": 1328.3,
+                    "elo_home": 1388.4,
+                    "lambda_away": 0.744908,
+                    "lambda_home": 1.183169,
+                    "last_result_used": "2026-12-11",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-12T11:05:51Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.452449,
+                        0.325892,
+                        0.221658
+                    ],
+                    "p_elo": [
+                        0.483749,
+                        0.273912,
+                        0.242339
+                    ],
+                    "p_market": [
+                        0.546143,
+                        0.249569,
+                        0.204288
+                    ],
+                    "p_stat": [
+                        0.474689,
+                        0.297262,
+                        0.228049
+                    ],
+                    "retained_mass": 0.99999999996,
+                    "rho": -0.082416,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9581,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-13T10:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-12T11:14:54Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.3686,
+                    "draw_risk": false,
+                    "over_2_5": 0.3128,
+                    "p": [
+                        0.4747,
+                        0.2973,
+                        0.228
+                    ],
+                    "p_display": [
+                        47.5,
+                        29.7,
+                        22.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1694,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1423,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.1266,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1068,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1006,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.97,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.26,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Gençlerbirliği have lost 5 of 6 away league games and conceded 17 goals, while Kocaelispor have lost only once in 6 at home (8-4).",
+                                "Kocaelispor miss defenders Bingöl (suspended) and Haidara (out, one source), thinning the back line; Gençlerbirliği lack regular starter Goutas, who started 9 of 14.",
+                                "Gençlerbirliği are only 5 points above the relegation zone and need points, while Kocaelispor sit 8th with 20 games left and no pressure."
+                            ],
+                            "score": "1-0"
+                        }
+                    },
+                    "agreement": "1/1",
+                    "ai_combined": null,
+                    "note": "1 of the 3 AI seats needed for the combined panel",
+                    "p_adj": [
+                        0.472115,
+                        0.300287,
+                        0.227599
+                    ],
+                    "p_llm": null,
+                    "p_shadow": null,
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "kocaelispor-vs-genclerbirligi-2026-12-13"
+            },
+            "sha256": "a047121becda0b4089fb206a994cf5db8718e709d916b0a08bf6bf70ccf3be12",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sl-2627-0045-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "wellington-phoenix",
                 "batch_id": "2026-12-11T1306Z-model-predict",
                 "competition": "a-league",
@@ -14555,8 +14695,12 @@
             "sha256": "77699d57ed187a55de61fe60eed45140483713183cee37429ed3c4e5f0bebf29",
             "commit": "054c24761101e74fd98353cb768de304bf23658c",
             "file": "https://thetouchlineatlas.com/ledger/al-2627-0011-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.189
+            }
         },
         {
             "record": {
