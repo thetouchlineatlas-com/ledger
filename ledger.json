@@ -7,6 +7,146 @@
     "records": [
         {
             "record": {
+                "away": "wellington-phoenix",
+                "batch_id": "2026-12-11T1306Z-model-predict",
+                "competition": "a-league",
+                "cutoff_utc": "2026-12-11T13:06:06Z",
+                "data_status": "limited_context",
+                "fixture_id": "al-2627-0012",
+                "home": "western-sydney-wanderers-fc",
+                "inputs": {
+                    "elo_away": 1464,
+                    "elo_home": 1459.7,
+                    "lambda_away": 1.28704,
+                    "lambda_home": 1.649271,
+                    "last_result_used": "2026-12-11",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-12T08:05:52Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.453505,
+                        0.253012,
+                        0.293483
+                    ],
+                    "p_elo": [
+                        0.415408,
+                        0.283111,
+                        0.30148
+                    ],
+                    "p_market": [
+                        0.507584,
+                        0.242211,
+                        0.250205
+                    ],
+                    "p_stat": [
+                        0.422235,
+                        0.275409,
+                        0.302356
+                    ],
+                    "retained_mass": 0.999999999969,
+                    "rho": -0.050667,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.1315,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-13T08:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-12T08:13:51Z",
+                "model_version": "v1.7-2026-11",
+                "published": {
+                    "btts": 0.5962,
+                    "draw_risk": false,
+                    "over_2_5": 0.5541,
+                    "p": [
+                        0.4222,
+                        0.2754,
+                        0.3024
+                    ],
+                    "p_display": [
+                        42.2,
+                        27.5,
+                        30.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1288,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0865,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0762,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0747,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0672,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.27,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Western Sydney have won all 3 home league games, scoring 10, while Wellington have not conceded in 2 away league games, so it is a clash of attack against defence.",
+                                "Wellington are 2nd, 1 point off the leaders, and Western Sydney are 3rd, 3 points back, so both want the points to stay in the title race.",
+                                "No absences are listed for either side, but one source's list could not be read, so the fitness picture is incomplete and the adjustments stay at 1.0."
+                            ],
+                            "score": "2-1"
+                        }
+                    },
+                    "agreement": "1/1",
+                    "ai_combined": null,
+                    "note": "1 of the 3 AI seats needed for the combined panel",
+                    "p_adj": [
+                        0.422235,
+                        0.275409,
+                        0.302356
+                    ],
+                    "p_llm": null,
+                    "p_shadow": null,
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "western-sydney-wanderers-fc-vs-wellington-phoenix-2026-12-13"
+            },
+            "sha256": "a99bb0090a92164e0c6fc6b8d8f26ac15b01ef5dba4865f13121abc8aa8177d0",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/al-2627-0012-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "fc-tokyo",
                 "batch_id": "2026-12-12T0010Z-model-predict",
                 "competition": "j1-league",
@@ -14737,8 +14877,12 @@
             "sha256": "bd3664a1a8bcd0d8d75e9fd9d4b2fd7108a9a0c4e25748cb696ffdd252307ce3",
             "commit": "f36aea98ae657f70ad5fb5981673f7646da3d67d",
             "file": "https://thetouchlineatlas.com/ledger/al-2627-0010-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-1",
+                "correct": false,
+                "rps": 0.3567
+            }
         },
         {
             "record": {
