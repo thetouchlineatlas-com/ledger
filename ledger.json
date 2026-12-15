@@ -7,6 +7,146 @@
     "records": [
         {
             "record": {
+                "away": "aek-athens-gr",
+                "batch_id": "2026-12-15T0328Z-model-predict",
+                "competition": "greek-super-league",
+                "cutoff_utc": "2026-12-15T03:28:12Z",
+                "data_status": "limited_context",
+                "fixture_id": "gr-2627-0029",
+                "home": "atromitos",
+                "inputs": {
+                    "elo_away": 1768,
+                    "elo_home": 1424,
+                    "lambda_away": 1.721661,
+                    "lambda_home": 0.809745,
+                    "last_result_used": "2026-12-14",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-15T17:06:02Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.155909,
+                        0.271075,
+                        0.573016
+                    ],
+                    "p_elo": [
+                        0.12596,
+                        0.228179,
+                        0.645861
+                    ],
+                    "p_market": [
+                        0.139641,
+                        0.20906,
+                        0.651299
+                    ],
+                    "p_stat": [
+                        0.136824,
+                        0.246423,
+                        0.616754
+                    ],
+                    "retained_mass": 0.999999999943,
+                    "rho": -0.159795,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-16T17:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-15T17:14:14Z",
+                "model_version": "v1.8-2026-12",
+                "published": {
+                    "btts": 0.4658,
+                    "draw_risk": false,
+                    "over_2_5": 0.4756,
+                    "p": [
+                        0.1368,
+                        0.2464,
+                        0.6168
+                    ],
+                    "p_display": [
+                        13.7,
+                        24.6,
+                        61.7
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1283,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1269,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1169,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1028,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0884,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "claude-sonnet-5-5",
+                            "p": {
+                                "away": 0.65,
+                                "draw": 0.2,
+                                "home": 0.15
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "AEK have scored 31 and conceded 8 in 12 league games, while Atromitos have 12 goals for and 21 against and have lost 4 of 6 at home.",
+                                "Barnabas Varga is doubtful (one source), and he has 6 of AEK's 31 league goals (19%), so a small cut to AEK's expected goals; Atromitos list no absences.",
+                                "Atromitos sit in the relegation zone, 1 point from safety, so they need points more, but AEK are 10 points off the leaders and still have a lot to play for."
+                            ],
+                            "score": "0-2"
+                        }
+                    },
+                    "agreement": "1/1",
+                    "ai_combined": null,
+                    "note": "1 of the 3 AI seats needed for the combined panel",
+                    "p_adj": [
+                        0.139668,
+                        0.249855,
+                        0.610477
+                    ],
+                    "p_llm": null,
+                    "p_shadow": null,
+                    "protocol": "panel-v3-2026-11",
+                    "upset_watch": false
+                },
+                "slug": "atromitos-vs-aek-athens-gr-2026-12-16"
+            },
+            "sha256": "07ac1d31e8d1b933e524d1b32800010f8acbb61220f9c1ca57cb37af24fff09b",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/gr-2627-0029-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "al-nassr",
                 "batch_id": "2026-12-15T0328Z-model-predict",
                 "competition": "saudi-pro-league",
@@ -131,7 +271,7 @@
                 "slug": "al-fayha-vs-al-nassr-2026-12-16"
             },
             "sha256": "d8cef9d8cb6c17a7c4ebf027e785a25c923f700a78da43735a1c95afcd5354cf",
-            "commit": "pending",
+            "commit": "27b778ac76c5cad3248433d3e7c1838c72c77402",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0034-r1.json",
             "status": "pending",
             "result": null
@@ -2192,8 +2332,12 @@
             "sha256": "5d85e669b99d6e0e45f8c900bed7fda3d1b67ddeef9359df0db2af8eb5a91bdb",
             "commit": "98a97a676f480c4ee4e731f756e4f6469e0fd714",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0030-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-6",
+                "correct": true,
+                "rps": 0.0606
+            }
         },
         {
             "record": {
