@@ -7,6 +7,114 @@
     "records": [
         {
             "record": {
+                "away": "porto",
+                "batch_id": "2026-12-20T2106Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-20T21:06:12Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0123",
+                "home": "famalicao",
+                "inputs": {
+                    "elo_away": 1826.1,
+                    "elo_home": 1509.5,
+                    "lambda_away": 1.55663,
+                    "lambda_home": 0.838631,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-20T21:06:10Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.209079,
+                        0.241146,
+                        0.549775
+                    ],
+                    "p_elo": [
+                        0.141787,
+                        0.237358,
+                        0.620855
+                    ],
+                    "p_market": [
+                        0.112139,
+                        0.198255,
+                        0.689607
+                    ],
+                    "p_stat": [
+                        0.155173,
+                        0.225272,
+                        0.619554
+                    ],
+                    "retained_mass": 0.999999999864,
+                    "rho": 0.058586,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-21T20:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-20T21:08:12Z",
+                "model_version": "v1.8-2026-12",
+                "published": {
+                    "btts": 0.435,
+                    "draw_risk": false,
+                    "over_2_5": 0.4388,
+                    "p": [
+                        0.1552,
+                        0.2252,
+                        0.6196
+                    ],
+                    "p_display": [
+                        15.5,
+                        22.5,
+                        62
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1678,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1245,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1046,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1044,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0786,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": [],
+                    "ai_combined": null,
+                    "note": "AI layer not run for this fixture"
+                },
+                "slug": "famalicao-vs-porto-2026-12-21"
+            },
+            "sha256": "1e7eea282c7edc329c5dd50906af67c12056b46cc8cc58fab411685408cff49a",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0123-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "real-betis",
                 "batch_id": "2026-12-20T2006Z-model-predict",
                 "competition": "la-liga",
@@ -108,7 +216,7 @@
                 "slug": "athletic-club-vs-real-betis-2026-12-21"
             },
             "sha256": "93789cd443a6deeaa26ba0c323918e41630ebd07cb4d6b9160900ba9f7a6e447",
-            "commit": "pending",
+            "commit": "dad98ade20cd6240d4e2d0b79f52025570d72cc7",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0151-r1.json",
             "status": "pending",
             "result": null
@@ -216,7 +324,7 @@
                 "slug": "chelsea-vs-aston-villa-2026-12-21"
             },
             "sha256": "b0327aa5ae2514e9fa206309c73029e0584a72c0977e6a390b4f9f00af85e5cb",
-            "commit": "pending",
+            "commit": "dad98ade20cd6240d4e2d0b79f52025570d72cc7",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0156-r1.json",
             "status": "pending",
             "result": null
@@ -324,7 +432,7 @@
                 "slug": "rc-celta-fortuna-vs-eldense-2026-12-21"
             },
             "sha256": "52b919476f2593690188f4acfde4a7512d612912549cacb30e5b2e1c9312f407",
-            "commit": "pending",
+            "commit": "dad98ade20cd6240d4e2d0b79f52025570d72cc7",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0069-r1.json",
             "status": "pending",
             "result": null
@@ -1513,8 +1621,12 @@
             "sha256": "630ed3895860ea60e7512a815cd4afea3cb64c26c53e3e80377179a363789c76",
             "commit": "f5f938cac26e32af8c66e7581e9dfc1e0d46f051",
             "file": "https://thetouchlineatlas.com/ledger/be-2627-0036-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "3-2",
+                "correct": false,
+                "rps": 0.3038
+            }
         },
         {
             "record": {
@@ -1621,8 +1733,12 @@
             "sha256": "f838e0be465cef9205c9ac64b55097888aa9d4b6377b84f3641ab73099902473",
             "commit": "f5f938cac26e32af8c66e7581e9dfc1e0d46f051",
             "file": "https://thetouchlineatlas.com/ledger/bl-2627-0130-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-1",
+                "correct": false,
+                "rps": 0.3008
+            }
         },
         {
             "record": {
@@ -1729,8 +1845,12 @@
             "sha256": "70c02e6c726082ea2db30b68d29aab54e9ba7d3a6d582f7e5218c00dc17b7ac0",
             "commit": "f5f938cac26e32af8c66e7581e9dfc1e0d46f051",
             "file": "https://thetouchlineatlas.com/ledger/ed-2627-0056-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-0",
+                "correct": true,
+                "rps": 0.0122
+            }
         },
         {
             "record": {
