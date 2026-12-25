@@ -7,6 +7,1002 @@
     "records": [
         {
             "record": {
+                "away": "waasland-beveren",
+                "batch_id": "2026-12-25T0010Z-model-predict",
+                "competition": "belgian-pro-league",
+                "cutoff_utc": "2026-12-25T00:10:32Z",
+                "data_status": "limited_context",
+                "fixture_id": "be-2627-0040",
+                "home": "raal-la-louviere",
+                "inputs": {
+                    "elo_away": 1337.1,
+                    "elo_home": 1312.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.518384,
+                            1.232365
+                        ],
+                        "league_total": 2.86893
+                    },
+                    "lambda_away": 1.28611,
+                    "lambda_home": 1.584603,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-25T20:05:51Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.436812,
+                        0.256679,
+                        0.306508
+                    ],
+                    "p_elo": [
+                        0.393978,
+                        0.284659,
+                        0.321363
+                    ],
+                    "p_market": [
+                        0.336591,
+                        0.274706,
+                        0.388703
+                    ],
+                    "p_stat": [
+                        0.417427,
+                        0.26902,
+                        0.313552
+                    ],
+                    "retained_mass": 0.999999999817,
+                    "rho": -0.017806,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-26T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-25T20:08:10Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5823,
+                    "draw_risk": false,
+                    "over_2_5": 0.5406,
+                    "p": [
+                        0.4174,
+                        0.269,
+                        0.3136
+                    ],
+                    "p_display": [
+                        41.7,
+                        26.9,
+                        31.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1263,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0865,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0829,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0756,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0721,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.27,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Joel Ito is out, but he started only 2 of 15 league games, and Mouhamed Belkheir is doubtful; both rely on one source, so the impact is small and unconfirmed.",
+                                "RAAL La Louvière sit in the relegation zone, 1 point from safety, so they need points more urgently than Waasland-Beveren, who are 6 points clear of the drop.",
+                                "Home sides win 48% of league games this season, but La Louvière have only 2 wins from 7 home games, so their home edge is weak here."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Only one source lists RAAL's Ito out and Belkheir doubtful, while Beveren's two doubts have no league starts, so no material goals adjustment is warranted.",
+                                "Beveren are winless in seven league away matches and have scored only five away goals, favouring RAAL despite the hosts' low league position.",
+                                "RAAL are one point from safety and therefore have immediate incentive to turn home performances into points."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.28,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "RAAL La Louvière is in the relegation zone and just one point from safety, increasing their motivation to fight hard for points at home against Waasland-Beveren, who have a safer mid-table position.",
+                                "Waasland-Beveren have been steadily picking up points recently with wins and draws, but struggle away and are still without an away win this season, favoring the home side.",
+                                "The Belgian Pro League typically has a strong home advantage, with about 48% home wins this season, supporting a home win probability above average."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.27,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "RAAL are in the relegation zone and only 1 point from safety, while Waasland-Beveren are 6 points clear, so the home side needs the result more.",
+                                "Waasland-Beveren are 0W-2D-5L away with 18 goals conceded on the road, which keeps this leaning toward the home side despite the table gap.",
+                                "Only one source lists absences, and none look like key regular starters; Ito has just 2 league starts and the Waasland doubts have 0, so the injury impact should be small."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.25,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "La Louvière are in the relegation zone and only 1 point from safety, so they need this home game more than Waasland-Beveren, who are 6 points clear.",
+                                "Waasland-Beveren have improved recently with three wins and two draws in their last five, but their away league record remains poor at 0 wins and 18 goals conceded in 7 matches.",
+                                "Team news is only single-source and involves non-regular players, so there is no meaningful attack adjustment for either side."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.25,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "RAAL La Louvière sits one point from safety in 17th, while Waasland-Beveren is 6 points clear of the drop zone, so both need points but RAAL needs them more.",
+                                "Waasland-Beveren is winless away (0W, 5L, 5 goals from 7 games) while RAAL stays competitive at home (2W 2D 3L, 12 goals), which tilts this toward the hosts despite RAAL's weak overall table position.",
+                                "Pro League base rates are 48% home / 22% draw / 30% away, and the one single-source injury downside on each side involves limited or unknown involvement (Ito: 2 starts; Najim/Kuavita: 0 starts), so little team-news adjustment."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.26,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "RAAL are 17th, 1 point from safety, so they need the points more than Waasland-Beveren, who sit 6 points above the relegation zone.",
+                                "Waasland-Beveren have 0 wins in 7 away league games (5-18 goals), which undercuts their recent home form and keeps this close despite their higher table position.",
+                                "RAAL lose Joel Ito (midfielder, 2 league starts) and have Mouhamed Belkheir doubtful — team news comes from one source only — while Waasland-Beveren's doubts (Najim, Kuavita) have 0 league starts, so the home side is affected more."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.31,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Waasland-Beveren has won 3 of their last 5 matches and scores 2.1 goals per game on average in their recent form, contrasting with their poor away record this season (0 wins, 5 losses).",
+                                "RAAL La Louvière is in the relegation zone, just 1 point from safety, which raises the stakes and urgency for the home side compared to Waasland-Beveren who are 6 points above the drop zone.",
+                                "The Belgian Pro League this season shows a 48% home win rate, which slightly favors RAAL La Louvière despite their lower league standing."
+                            ],
+                            "score": "1-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.23,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "RAAL La Louvière is 1 point below the relegation zone, needing critical points to avoid dropping further.",
+                                "RAAL La Louvière has gained points in 3 of its last 4 league matches, showing improved recent form.",
+                                "This season's Belgian Pro League has a 48% home win rate, higher than last season, supporting the home side's edge."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "8/9",
+                    "ai_combined": [
+                        0.4211,
+                        0.2686,
+                        0.3103
+                    ],
+                    "p_adj": [
+                        0.417427,
+                        0.269021,
+                        0.313552
+                    ],
+                    "p_llm": [
+                        0.435607,
+                        0.266738,
+                        0.297655
+                    ],
+                    "p_shadow": [
+                        0.421056,
+                        0.268597,
+                        0.310346
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "raal-la-louviere-vs-waasland-beveren-2026-12-26"
+            },
+            "sha256": "07a5feb2bc7e6d7b40759b8d9d061d8bc6a5dc66a313c6f767683a7dd702916f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/be-2627-0040-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "union-st-gilloise-be",
+                "batch_id": "2026-12-25T0010Z-model-predict",
+                "competition": "belgian-pro-league",
+                "cutoff_utc": "2026-12-25T00:10:32Z",
+                "data_status": "limited_context",
+                "fixture_id": "be-2627-0041",
+                "home": "standard-liege",
+                "inputs": {
+                    "elo_away": 1800.3,
+                    "elo_home": 1462.7,
+                    "goals": {
+                        "lambda_raw": [
+                            0.754772,
+                            1.593838
+                        ],
+                        "league_total": 2.86893
+                    },
+                    "lambda_away": 1.779646,
+                    "lambda_home": 0.842762,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-25T20:05:51Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.173974,
+                        0.254015,
+                        0.572011
+                    ],
+                    "p_elo": [
+                        0.129523,
+                        0.230354,
+                        0.640124
+                    ],
+                    "p_market": [
+                        0.14681,
+                        0.20697,
+                        0.646219
+                    ],
+                    "p_stat": [
+                        0.146864,
+                        0.239575,
+                        0.613561
+                    ],
+                    "retained_mass": 0.999999999909,
+                    "rho": -0.017806,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-26T19:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-25T20:08:10Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4756,
+                    "draw_risk": false,
+                    "over_2_5": 0.4871,
+                    "p": [
+                        0.1469,
+                        0.2395,
+                        0.6136
+                    ],
+                    "p_display": [
+                        14.7,
+                        23.9,
+                        61.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1315,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1188,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1136,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1001,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0764,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.93,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.25,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Union Saint-Gilloise lead the table by 4 points on 39 and have 19 games left, while Standard Liège are 7th on 21, 9 points above the relegation zone, so the visitors have far more to play for in terms of the title race.",
+                                "Standard Liège are missing Marlon Fossey, a regular defender who started 9 of 15 league games, plus Dennis Eckert and Josue Homawoo, all from one source, which weakens their back line; Union's Kevin Mac Allister (one league goal, one source",
+                                "Both sides have had 6 rest days and two matches in the last 14 days, so fatigue is roughly even, though Standard's recent run of four defeats in five games (including a Cup loss) points to a team in poor form."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.97,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.59,
+                                "draw": 0.23,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Standard are without regular-starting defender Marlon Fossey, while all listed availability information is from one source.",
+                                "Union’s perfect 7-0-0 away league record, with 20 scored and four conceded, makes them clear favourites despite Standard’s home advantage.",
+                                "Union lead the league by four points and can reinforce their title position, whereas Standard sit nine points clear of relegation."
+                            ],
+                            "score": "0-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.95,
+                            "m_home": 0.93,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.25,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Standard Liège has three confirmed absences including a regular defender, diminishing their defensive strength, while Union Saint-Gilloise are missing a defender and have a doubtful forward but these are less impactful.",
+                                "Union Saint-Gilloise leads the league by 4 points and remain unbeaten, pushing for the title, while Standard Liège is mid-table with safety but little immediate pressure.",
+                                "Union Saint-Gilloise is in strong form, undefeated in the league with many wins away, contrasting Standard Liège's inconsistent recent results including losses."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.97,
+                            "m_home": 1.02,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.58,
+                                "draw": 0.24,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Union are 1st and 4 points clear at the top, while Standard are 7th and only 9 points above the drop, so the visitors have the stronger incentive to keep control of the title race.",
+                                "Team news is from one source: Standard miss regular starter Marlon Fossey, while Union are without defender Kevin Mac Allister and may also miss Biondic and Chambaere, so both defences are a bit thinner.",
+                                "Union have won three of the last five league meetings and kept Standard out in both 3-0 wins, which points to another tight game with the visitors on top."
+                            ],
+                            "score": "0-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.27,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is a big gap in ambition: Union are top and 4 points clear, while Standard are 9 points above relegation and need distance from the drop.",
+                                "Union have won all 7 league away games with 20-4 goals, while Standard have lost 3 of their last 4 league matches.",
+                                "Team news is single-source: Standard lose regular defender Marlon Fossey, while Union's main listed attacking doubt Biondic has 2 goals and 4 assists."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.24,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Standard Liège is missing regular-starter defender Marlon Fossey plus other injured players, while Union Saint-Gilloise is also missing defender Kevin Mac Allister and forward Mateo Biondic is doubtful.",
+                                "Union Saint-Gilloise is top on 39 points with a 4-point lead, while Standard Liège sits 9 points clear of relegation and has lost form.",
+                                "Saint-Gilloise is unbeaten away (7W, 20-4) and leads the head-to-head run decisively, while Liège has lost three straight including 2-4 at Zulte-Waregem and 0-2 to Anderlecht."
+                            ],
+                            "score": "1-3",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.62,
+                                "draw": 0.21,
+                                "home": 0.17
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Union are first with 12W 3D 0L and a perfect 7W 0D 0D away record (20-4 goals), while Standard have lost their last two league matches 2-4 and 0-2, pointing strongly to an away win here.",
+                                "Union lead by 4 points and need the win to keep 2nd at arm's length, whereas Standard are 9 points clear of relegation with less urgent pressure.",
+                                "Standard lose regular-starter defender Marlon Fossey (9 of 15 starts) plus Eckert and Homawoo, weakening a back line that has conceded 24 in 15; Union's absences are lighter, mainly backup keeper Chambaere and Mac Allister (6 starts)."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.7,
+                                "draw": 0.22,
+                                "home": 0.08
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Union Saint-Gilloise are unbeaten on the season (12W 3D 0L) and have won all 7 of their away league matches, while Standard Liège have lost 4 of their last 5 games.",
+                                "Standard Liège are missing regular defender Marlon Fossey (9 starts) to injury, slightly weakening their defensive structure, whereas Union Saint-Gilloise's only relevant absentee is non-starting defender Kevin Mac Allister.",
+                                "Union Saint-Gilloise are chasing the title at the top of the table, while Standard Liège are mid-table and 9 points clear of the relegation zone, reducing the immediate stakes for the home side."
+                            ],
+                            "score": "0-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.2,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Union Saint-Gilloise has an undefeated away record this season with 7 consecutive league wins, making them formidable on the road.",
+                                "Union Saint-Gilloise sits 4 points clear at the top of the table, needing points to maintain their lead, so they will prioritize this match.",
+                                "Standard Liège's regular starting defender Marlon Fossey is out injured, reducing their defensive stability at home."
+                            ],
+                            "score": "0-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.1581,
+                        0.2424,
+                        0.5995
+                    ],
+                    "p_adj": [
+                        0.145303,
+                        0.242278,
+                        0.612419
+                    ],
+                    "p_llm": [
+                        0.218137,
+                        0.23951,
+                        0.542353
+                    ],
+                    "p_shadow": [
+                        0.158071,
+                        0.242439,
+                        0.59949
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "standard-liege-vs-union-st-gilloise-be-2026-12-26"
+            },
+            "sha256": "47aef77add72bb80471caf7523a482ee749e0937ec49bbe596c5cd96f37fdc9b",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/be-2627-0041-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "manchester-city",
+                "batch_id": "2026-12-22T0418Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-22T04:18:31Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0163",
+                "home": "newcastle-united",
+                "inputs": {
+                    "elo_away": 1775.4,
+                    "elo_home": 1578.8,
+                    "goals": {
+                        "lambda_raw": [
+                            1.356634,
+                            1.734345
+                        ],
+                        "league_total": 2.830518
+                    },
+                    "lambda_away": 1.712046,
+                    "lambda_home": 1.339191,
+                    "last_result_used": "2026-12-21",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-12-25T20:05:51Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.292108,
+                        0.252759,
+                        0.455133
+                    ],
+                    "p_elo": [
+                        0.228296,
+                        0.270588,
+                        0.501117
+                    ],
+                    "p_market": [
+                        0.2485,
+                        0.232574,
+                        0.518926
+                    ],
+                    "p_stat": [
+                        0.258284,
+                        0.261596,
+                        0.480121
+                    ],
+                    "retained_mass": 0.999999999946,
+                    "rho": -0.085662,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-26T20:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-25T20:08:10Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6147,
+                    "draw_risk": false,
+                    "over_2_5": 0.5863,
+                    "p": [
+                        0.2583,
+                        0.2616,
+                        0.4801
+                    ],
+                    "p_display": [
+                        25.8,
+                        26.2,
+                        48
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1209,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0983,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0759,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0734,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0643,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.27,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Newcastle are missing goalkeeper Ewen Jaouen (out, two sources) and Wissa, their forward with 1 league goal and 1 assist, who is suspended, while defenders Burn and Dedic are doubtful and Tino Livramento is out.",
+                                "Newcastle sit 8th on 25 points, 12 behind the leaders, while City are 2nd on 31 points, 6 behind, so City have the stronger push for the title and Newcastle play for a better finish.",
+                                "Newcastle have 2 matches in the 14 days before this one and City 3, with City's next league game at Everton coming 3 days later against Newcastle's 4 days later at home to Nottingham Forest."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 1.03,
+                            "m_home": 0.97,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.27,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Newcastle are without suspended regular forward Yoane Wissa and have defensive uncertainty around Burn and Dedic, while City's only confirmed absence is limited-start midfielder Kovacic.",
+                                "City are six points off the leaders, so the second-placed side have a strong incentive to turn their superior league position into an away win.",
+                                "Newcastle's home league record is only 2 wins from 8, whereas City have taken 11 points from 7 away matches and scored 13 times."
+                            ],
+                            "score": "1-2"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.29,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Newcastle has multiple defenders doubtful or out and their main forward suspended, likely reducing their defensive solidity and attacking options.",
+                                "Manchester City, 2nd and 6 points behind the leaders, will push for a win to close the gap, while Newcastle, mid-table and further behind, have less pressure.",
+                                "Newcastle's recent large home wins and consistent form contrast with Manchester City's mixed but strong away performances, suggesting a competitive match."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "This is a tougher-than-usual City visit: Newcastle won the last league meeting at St. James' Park 2-1, and the recent league games between them have been tight.",
+                                "Newcastle are without suspended forward Yoane Wissa, a regular starter, so their goal threat is slightly reduced.",
+                                "City are 6 points behind the leaders with 22 matches left, so dropped points matter more to their title chase than Newcastle's."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.98,
+                            "m_home": 0.92,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.25,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Newcastle are without suspended regular starter Yoane Wissa and may also miss regular defenders Dan Burn and Amar Dedic, weakening their attack and back line.",
+                                "Newcastle arrive with momentum from wins at Ipswich and Brentford, while City have drawn four of their last six league matches.",
+                                "The league base rate leans home/draw, but City's stronger table position and superior away scoring justify shifting probability toward the away win."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.29,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Newcastle have Wissa suspended and Burn and Dedic doubtful (defenders started 9/16, Dedic with 2 assists), while City are only missing one low-role midfielder.",
+                                "Newcastle need points to close a 12-point gap to the leaders; City need to keep pace only 6 behind, with both returning very soon (Newcastle 4 days, City 3 days).",
+                                "Newcastle have won four of their last five and City have drawn/lost away, though City are the stronger side on paper and Newcastle are poor at home (2W 3D 3L)."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.25,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Newcastle are missing suspended regular forward Wissa (8 starts, 4% of goals) plus doubtful regular defenders Burn and Dedic and defender Livramento, cutting their attack and back-line depth; City only lose squad midfielder Kovacic (2 start",
+                                "Newcastle's home record of 2W-3D-3L with 10-11 goals shows they haven't turned St. James' Park into a fortress, while City's recent 5-0 and 2-1 wins signal a return to scoring form after a run of draws.",
+                                "City sit 2nd, 6 points behind the leaders and need the win to stay in the title race, whereas Newcastle are 12 points back in 8th with less riding on this fixture."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 0.93,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.35,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Manchester City is chasing the leaders with real urgency (6 points behind) whereas Newcastle plays with less pressure, affecting the game's intensity and stakes.",
+                                "Newcastle lacks their main forward, Yoane Wissa, due to suspension, directly reducing their attacking xG potential against a high-pressure opponent.",
+                                "Newcastle's home form is weak this season (only 2 wins in 8 matches), indicating they struggle to convert home advantage into points effectively."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.3,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Newcastle United's regular forward Yoane Wissa is suspended, reducing their attacking output",
+                                "Manchester City has played 3 matches in the 14 days before this fixture, more than Newcastle's 2, leading to potential fatigue",
+                                "Newcastle United won their most recent home league meeting against Manchester City with a 2-1 result"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/9",
+                    "ai_combined": [
+                        0.2631,
+                        0.2672,
+                        0.4697
+                    ],
+                    "p_adj": [
+                        0.250705,
+                        0.26202,
+                        0.487275
+                    ],
+                    "p_llm": [
+                        0.314849,
+                        0.28496,
+                        0.400191
+                    ],
+                    "p_shadow": [
+                        0.263101,
+                        0.267175,
+                        0.469724
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "newcastle-united-vs-manchester-city-2026-12-26"
+            },
+            "sha256": "4ca024fd2808e402ed8cdcb031b0e9e3559a04f73d381108c530faf907370207",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0163-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "kvc-westerlo",
                 "batch_id": "2026-12-25T0010Z-model-predict",
                 "competition": "belgian-pro-league",
