@@ -7,6 +7,338 @@
     "records": [
         {
             "record": {
+                "away": "juve-stabia",
+                "batch_id": "2026-12-22T0418Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-22T04:18:31Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0071",
+                "home": "us-avellino",
+                "inputs": {
+                    "elo_away": 1352.4,
+                    "elo_home": 1346.6,
+                    "goals": {
+                        "lambda_raw": [
+                            1.401668,
+                            1.047794
+                        ],
+                        "league_total": 2.575419
+                    },
+                    "lambda_away": 1.097273,
+                    "lambda_home": 1.467858,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-25T17:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.439987,
+                        0.289254,
+                        0.270759
+                    ],
+                    "p_elo": [
+                        0.413771,
+                        0.283253,
+                        0.302976
+                    ],
+                    "p_market": [
+                        0.514738,
+                        0.255306,
+                        0.229957
+                    ],
+                    "p_stat": [
+                        0.423026,
+                        0.288401,
+                        0.288573
+                    ],
+                    "retained_mass": 0.999999999938,
+                    "rho": -0.083648,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0421,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-26T16:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-25T17:11:19Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5252,
+                    "draw_risk": false,
+                    "over_2_5": 0.4697,
+                    "p": [
+                        0.423,
+                        0.2884,
+                        0.2886
+                    ],
+                    "p_display": [
+                        42.3,
+                        28.8,
+                        28.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1376,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0972,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0895,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0862,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0785,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Avellino lose defender Filippo Missori, a regular starter in 13 of 18 league games, and Juve Stabia have four doubtful players, including forward Romeo Sandrucci with 5% of the team's league goals; all team news comes from one source.",
+                                "Juve Stabia are 17th on 19 points, only 5 above the relegation zone, while Avellino sit 5th in the play-off places, 3 clear of 9th, so Juve need the points more.",
+                                "This season's Serie B home win rate is 42%, and Avellino's home record of 5W 2D 2L with 20 goals scored supports a home edge over a Juve Stabia side with 4 draws and 3 losses away."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.28,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Avellino's regular-starting defender Filippo Missori is out, but the other listed concerns on both sides are only doubtful from one source.",
+                                "Avellino need points to protect a narrow three-point cushion in the play-off places, while Juve Stabia are five points above relegation.",
+                                "Avellino's 5-2-2 home record and 20 home goals give them a meaningful edge over a Juve Stabia side with only two away wins."
+                            ],
+                            "score": "2-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "US Avellino has one key defender definitely out and a forward doubtful, slightly weakening their lineup compared to Juve Stabia's mostly doubtful minor players.",
+                                "US Avellino is competing for promotion play-off places well above Juve Stabia near the relegation zone, so they need the points more and are likely motivated to win.",
+                                "US Avellino has shown slightly better recent form at home with more wins and higher scoring, while Juve Stabia struggles with inconsistent away results."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 0.99,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.29,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Avellino are in the play-off places and only 3 points clear of 9th, while Juve Stabia are 5 above the relegation zone, so the hosts have the stronger need for points.",
+                                "Avellino are missing regular starter Filippo Missori (13 league starts); the other listed issues are doubtful and come from one source, so I only make a small team-news adjustment.",
+                                "Avellino's 5W-2D-2L home record and Juve Stabia's 2W-4D-3L away record point to a narrow home edge rather than a comfortable win."
+                            ],
+                            "score": "1-0"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.28,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "US Avellino lose regular defender Filippo Missori, 13 league starts, while Juve Stabia's listed doubts are mostly non-regulars or role players; all team news is single-source.",
+                                "Avellino are 3 points clear of the play-off cutoff and 12 off automatic promotion, while Juve Stabia are 5 points above relegation, so the hosts have more to gain from pushing on.",
+                                "Avellino have scored 20 goals in 9 home matches and Juve Stabia have conceded 14 in 9 away matches, pointing to a home scoring edge."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.96,
+                            "m_home": 0.94,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.28,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Avellino have Missori out, a defender who started 13 of 18 league games, reducing their defensive stability.",
+                                "Avellino remain in the promotion play-off places and 3 points clear of 9th, while Stabia are 5 above relegation with play-offs still 7 points away, so the result matters to both.",
+                                "Avellino are 5W 2D 2L at home (20-10) while Stabia are 2W 4D 3L away (11-14); recent form is mixed, and head-to-head is one away win and one draw."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 0.93,
+                            "m_home": 0.96,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides' news is single-source; Avellino miss regular-starting defender Missori (13 league starts) while Juve Stabia have four players doubtful including Douglas (8 starts, 2 assists) and Patanè (5 starts), weakening both defences but hi",
+                                "Avellino are 5th and 3 points clear of 9th in the play-off places, while Stabia sit 7 points off the play-off line and only 5 above relegation, so the home side has more to protect and Stabia must chase.",
+                                "Avellino's home record of 5W 2D 2L with 20 goals in 9 games contrasts with Stabia's away return of 2W 4D 3L and 11 goals, meaning Stabia's away attacking output is too thin to likely overturn the gap."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.26,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "US Avellino's strong home record (5 wins, 2 draws) contrasts with Juve Stabia's poor away form (2 wins, 3 losses), suggesting a clear advantage for the home side.",
+                                "US Avellino is missing regular starter Filippo Missori (13 starts), which moderately weakens their defense, while Juve Stabia's doubtfuls are mostly backups without significant impact.",
+                                "Juve Stabia is 5 points above relegation and needs points more urgently, but US Avellino is pushing for promotion playoffs, making the stakes high for both in a tight match."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.32,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "US Avellino is in the Serie B play-off positions requiring points to maintain its spot",
+                                "Their last league home fixture against Juve Stabia ended 0-0",
+                                "US Avellino misses regular starting defender Filippo Missori due to injury from one source"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.4353,
+                        0.2894,
+                        0.2753
+                    ],
+                    "p_adj": [
+                        0.415694,
+                        0.290891,
+                        0.293415
+                    ],
+                    "p_llm": [
+                        0.512774,
+                        0.278023,
+                        0.209203
+                    ],
+                    "p_shadow": [
+                        0.435253,
+                        0.289427,
+                        0.27532
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "us-avellino-vs-juve-stabia-2026-12-26"
+            },
+            "sha256": "53d3088950adba739ab561d0f9ad7afdd302e9d1a3932ba8b31925be9e2e6360",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0071-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "cercle-brugge-ksv",
                 "batch_id": "2026-12-23T0010Z-model-predict",
                 "competition": "belgian-pro-league",
