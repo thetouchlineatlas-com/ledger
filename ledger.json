@@ -7,6 +7,1002 @@
     "records": [
         {
             "record": {
+                "away": "kvc-westerlo",
+                "batch_id": "2026-12-25T0010Z-model-predict",
+                "competition": "belgian-pro-league",
+                "cutoff_utc": "2026-12-25T00:10:32Z",
+                "data_status": "limited_context",
+                "fixture_id": "be-2627-0039",
+                "home": "oh-leuven",
+                "inputs": {
+                    "elo_away": 1432.4,
+                    "elo_home": 1394.8,
+                    "goals": {
+                        "lambda_raw": [
+                            1.498274,
+                            1.377721
+                        ],
+                        "league_total": 2.86893
+                    },
+                    "lambda_away": 1.41069,
+                    "lambda_home": 1.534128,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-25T18:10:12Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.400709,
+                        0.25258,
+                        0.346711
+                    ],
+                    "p_elo": [
+                        0.380393,
+                        0.28529,
+                        0.334318
+                    ],
+                    "p_market": [
+                        0.483372,
+                        0.243184,
+                        0.273444
+                    ],
+                    "p_stat": [
+                        0.392162,
+                        0.267058,
+                        0.34078
+                    ],
+                    "retained_mass": 0.999999999852,
+                    "rho": -0.017806,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-26T17:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-25T18:15:16Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5994,
+                    "draw_risk": false,
+                    "over_2_5": 0.5584,
+                    "p": [
+                        0.3922,
+                        0.267,
+                        0.3408
+                    ],
+                    "p_display": [
+                        39.2,
+                        26.7,
+                        34.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1242,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.085,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0786,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0766,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0707,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.24,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Both sides sit close to the relegation line, with Leuven 4 points above 17th and Westerlo 5 points above, so neither can afford a slip with 19 league games left.",
+                                "Westerlo are missing regular starting defender Dylan Ourega (9 of 15 league starts, one league goal and one assist), reported by one source only, which slightly trims their expected goals.",
+                                "Westerlo have won four of the last five league meetings, but Westerlo's away record this season is 2W 0D 5L, so the head-to-head edge is weaker than it looks."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.26,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Westerlo are without regular-starting defender Dylan Ourega, while Leuven's listed doubts are each supported by only one source and have limited documented starting roles.",
+                                "Both sides sit only four and five points above relegation respectively, making this a direct lower-table points contest.",
+                                "Leuven's recent run includes wins over Genk and in the cup at Antwerp, whereas Westerlo had lost six of seven before beating Gent."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.3,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "KVC Westerlo will miss Dylan Ourega, a regular starter who contributed to 3% of their goals, slightly weakening their defense.",
+                                "OH Leuven has more rest before this match (8 days vs 6) and fewer recent matches (1 vs 2), giving them a freshness advantage.",
+                                "OH Leuven has a slightly better recent run, with wins including a 2-0 away win at Racing Genk, contrasting with Westerlo's struggle of mostly losses before a recent home win."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 1.03,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.3,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides are only 4-5 points above the relegation zone, so this is a six-pointer where the table pressure changes how much a draw is worth.",
+                                "Westerlo have won four of the last five league meetings, so Leuven do not get a normal home-edge in this matchup.",
+                                "Leuven's listed injuries are only single-source doubts, while Westerlo definitely miss regular starter Dylan Ourega (9 starts, 1 goal, 1 assist)."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.25,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Westerlo lose regular starter Dylan Ourega, who has started 9 of 15 league games and contributed 1 goal and 1 assist; the absence is single-source.",
+                                "OH Leuven have won 3 of their last 5 matches and beat Genk away 2-0, while Westerlo had lost 6 straight before beating Gent 3-2.",
+                                "Both sides are close to the relegation zone, with Leuven 4 points and Westerlo 5 points above it, so this is a six-point-style game."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.88,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.24,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Leuven have several single-source injury doubts (only Teklab has known starts, 2/15), while Westerlo's regular defender Ourega is out (9/15 starts), so Leuven's attack is shorthanded more mildly than Westerlo's defense.",
+                                "Westerlo has won 4 of the last 5 league meetings with Leuven (0-2, 2-0, 0-1, 0-2, 3-3), so the head-to-head edge leans a bit against the home side despite Leuven's better rest.",
+                                "Leuven are 4 points off relegation and Westerlo 5, so both need points, but Leuven's recent line has mixed away results and a 0-1 loss to Antwerp while Westerlo's away form is still poor (2W 0D 5L)."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Westerlo have won four of the last five league meetings and beaten Leuven to nil in three of them, the outlier being a 3-3 draw, so this fixture has consistently gone against the home side.",
+                                "Westerlo lose regular starter Dylan Ourega (9 of 15 league starts at defender, 1 goal and 1 assist), a confirmed absence from one source, while Leuven's four doubtful players are each single-source and three are unquantified, so only Wester",
+                                "Leuven have won four of their last five league games including 2-0 at Genk, whereas Westerlo had lost five straight before beating Gent, meaning Leuven arrives with far more stable confidence despite sitting only a point behind."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.29,
+                                "home": 0.23
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "KVC Westerlo has won three of the last five league meetings against OH Leuven, holding a dominant recent record in this fixture.",
+                                "OH Leuven's strong home form this season (2 wins, 3 draws) contrasts with Westerlo's fragile away record (5 losses in 7 games), creating a specific tactical battle.",
+                                "Westerlo is missing regular starting defender Dylan Ourega, who accounts for 3% of the team's goals and 1 assist, slightly reducing their defensive solidity."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.18,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "OH Leuven has 8 rest days before the match, more than KVC Westerlo's 6, leaving them fresher",
+                                "KVC Westerlo is missing regular starting defender Dylan Ourega, reducing their defensive strength",
+                                "OH Leuven has won 2 of their last 3 matches, while KVC Westerlo has only 1 win in their last 6"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "8/9",
+                    "ai_combined": [
+                        0.4018,
+                        0.2669,
+                        0.3314
+                    ],
+                    "p_adj": [
+                        0.399393,
+                        0.268595,
+                        0.332012
+                    ],
+                    "p_llm": [
+                        0.411211,
+                        0.260013,
+                        0.328776
+                    ],
+                    "p_shadow": [
+                        0.40175,
+                        0.26687,
+                        0.331379
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "oh-leuven-vs-kvc-westerlo-2026-12-26"
+            },
+            "sha256": "9300f07f00c1bcf78dbe88e667e23280fc2bf2f3ca6de93c65562964d0c3d95f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/be-2627-0039-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "liverpool",
+                "batch_id": "2026-12-25T0010Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-25T00:10:32Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0162",
+                "home": "hull-city",
+                "inputs": {
+                    "elo_away": 1692.6,
+                    "elo_home": 1398.1,
+                    "goals": {
+                        "lambda_raw": [
+                            1.259266,
+                            1.29626
+                        ],
+                        "league_total": 2.830617
+                    },
+                    "lambda_away": 1.388049,
+                    "lambda_home": 1.348436,
+                    "last_result_used": "2026-12-21",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-12-25T18:10:12Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.347152,
+                        0.288233,
+                        0.364615
+                    ],
+                    "p_elo": [
+                        0.155585,
+                        0.244425,
+                        0.59999
+                    ],
+                    "p_market": [
+                        0.149573,
+                        0.197964,
+                        0.652463
+                    ],
+                    "p_stat": [
+                        0.239939,
+                        0.274337,
+                        0.485724
+                    ],
+                    "retained_mass": 0.999999999952,
+                    "rho": -0.085593,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-26T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-25T18:15:16Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5651,
+                    "draw_risk": false,
+                    "over_2_5": 0.5165,
+                    "p": [
+                        0.2399,
+                        0.2744,
+                        0.4857
+                    ],
+                    "p_display": [
+                        24,
+                        27.4,
+                        48.6
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1305,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1103,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.1043,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0818,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0745,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.26,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Hull are missing Oliver McBurnie, their top scorer with 7 league goals (32% of the team's), plus regular starters Lewie Coyle and Elliot Stroud, while Liverpool lose Hugo Ekitiké and Ronald Araújo (suspended) and have van Dijk and Gravenber",
+                                "Liverpool are 4th on 29 points, 8 behind the leaders, so they need the points, whereas Hull sit 12 points clear of the relegation zone and have less pressure.",
+                                "This season 43% of Premier League matches have ended in a home win, 29% in a draw and 28% in an away win, and I have shaded well away from the home-win rate given Hull's injury list."
+                            ],
+                            "score": "1-2"
+                        },
+                        "gpt": {
+                            "m_away": 0.96,
+                            "m_home": 0.87,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.28,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hull are without regular starter Oliver McBurnie, whose seven league goals account for 32% of their total, as well as regular-starting defender Lewie Coyle.",
+                                "Liverpool have regular-starting defender Ronald Araújo suspended, while Virgil van Dijk is doubtful but listed by only one source, which weakens defensive certainty.",
+                                "Hull are unbeaten in eight home league matches but have drawn five, whereas Liverpool have won four of seven away league games."
+                            ],
+                            "score": "0-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.3,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Hull City is missing its main scorer McBurnie who has 7 of their 22 league goals and several regular starters; Liverpool miss key defender Araújo to suspension and have several doubtfuls including Van Dijk.",
+                                "Liverpool have been generally strong recently including wins against Tottenham and Manchester United, but Hull City has been resilient at home with no losses and multiple draws.",
+                                "Liverpool are pushing for top spots needing points to challenge the leaders while Hull City is comfortably mid-table, reducing pressure on the home side."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.96,
+                            "m_home": 0.9,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.31,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Hull are without McBurnie, their regular starter with 7 league goals and 3 assists, so their main source of goals is missing.",
+                                "Liverpool have played three matches in the last 14 days and have Aston Villa next, so fatigue or rotation could trim their edge.",
+                                "Liverpool are only 8 points behind the leaders, so they need to keep pushing for wins, while Hull's 12-point cushion above the relegation zone reduces urgency."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.93,
+                            "m_home": 0.85,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.28,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hull are without regular starter Oliver McBurnie, whose 7 league goals are 32% of their total, plus regulars Coyle and Stroud.",
+                                "Liverpool lose regular defender Araújo to suspension and have Van Dijk listed doubtful from one source, while team news is otherwise well sourced.",
+                                "Hull are unbeaten at home in the league but Liverpool have won 4 of 7 away and have the stronger recent winning sequence."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.85,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.32,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hull City are missing their main scorer Oliver McBurnie (32% of league goals, 7 goals) plus Coyle and Stroud, weakening their home attack.",
+                                "Liverpool are missing suspended Ronald Araújo (regular starter) with Virgil van Dijk doubtful (one source) and Hugo Ekitiké out, but their form still outweighs Hull's missing stars.",
+                                "Hull are unbeaten at home (3W 5D, 12-6) while Liverpool have played 3 matches in 14 days and lost 2 of their last 4, though both sides have 7 days rest."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 0.94,
+                            "m_home": 0.9,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.26,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hull are missing McBurnie (7 league goals, 32% of their total, plus 3 assists) and regular starters Coyle and Stroud — one source lists only a doubt for Giles — cutting a big share of their attack and right side.",
+                                "Liverpool lose suspended regular starter Araújo (13 league starts) with van Dijk, Gravenberch and Bradley only doubtful on single-source or short evidence, weakening but not gutting their defence.",
+                                "Hull are unbeaten at home (3W 5D, 12-6) while Liverpool's away form is strong (4W 2D 1L, 11-8) but they drew 0-0 at Leeds and lost 0-3 at Chelsea in their last two away league trips, so their edge travels less cleanly than the table suggest"
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.95,
+                            "m_home": 0.85,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.25,
+                                "home": 0.15
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Hull City is without main scorer Oliver McBurnie (7 goals) and regular defender Lewie Coyle, significantly weakening their attack and defensive structure.",
+                                "Liverpool has won their last two league matches, including against Tottenham, showing they have recovered from the recent slump at Chelsea.",
+                                "The Premier League base rate for away wins is 28%, and Liverpool's strong squad depth allows them to absorb injuries better than Hull."
+                            ],
+                            "score": "1-3",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.97,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.35,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hull City is missing regular forward Oliver McBurnie, who contributes 32% of their league goals",
+                                "Liverpool has played 3 matches in the 14 days before this match, one more than Hull City, leading to fatigue",
+                                "Hull's unbeaten home record (3W 5D in 8 games) matches Liverpool's strong away form (4W 2D in7 games) for a tight contest"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "7/9",
+                    "ai_combined": [
+                        0.2377,
+                        0.2821,
+                        0.4802
+                    ],
+                    "p_adj": [
+                        0.231286,
+                        0.279233,
+                        0.489481
+                    ],
+                    "p_llm": [
+                        0.264162,
+                        0.292708,
+                        0.44313
+                    ],
+                    "p_shadow": [
+                        0.237699,
+                        0.282094,
+                        0.480207
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "hull-city-vs-liverpool-2026-12-26"
+            },
+            "sha256": "f9d5c4763fa76ce3529b6be465b8d0f80172c3851059e6c3615d2c6f0e1aa282",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0162-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "rangers",
+                "batch_id": "2026-12-22T0418Z-model-predict",
+                "competition": "scottish-premiership",
+                "cutoff_utc": "2026-12-22T04:18:31Z",
+                "data_status": "limited_context",
+                "fixture_id": "sp-2627-0048",
+                "home": "kilmarnock",
+                "inputs": {
+                    "elo_away": 1761,
+                    "elo_home": 1364.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.08663,
+                            2.271167
+                        ],
+                        "league_total": 2.964867
+                    },
+                    "lambda_away": 2.207317,
+                    "lambda_home": 1.056081,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2026-12-25T18:10:12Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.172106,
+                        0.184916,
+                        0.642978
+                    ],
+                    "p_elo": [
+                        0.099535,
+                        0.209761,
+                        0.690704
+                    ],
+                    "p_market": [
+                        0.096302,
+                        0.151128,
+                        0.75257
+                    ],
+                    "p_stat": [
+                        0.130417,
+                        0.196884,
+                        0.672699
+                    ],
+                    "retained_mass": 0.999999999753,
+                    "rho": 0.033929,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9921,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-26T17:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-25T18:15:16Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5773,
+                    "draw_risk": false,
+                    "over_2_5": 0.6342,
+                    "p": [
+                        0.1304,
+                        0.1969,
+                        0.6727
+                    ],
+                    "p_display": [
+                        13,
+                        19.7,
+                        67.3
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1038,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0983,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0923,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0898,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0764,
+                            "score": "1-3"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.93,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.61,
+                                "draw": 0.19,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Rangers sit top on 45 points, two clear of second, while Kilmarnock are 12th on 18 points and level with the relegation places on goal difference, so the home side needs the points more.",
+                                "Kilmarnock are missing Joe Hugill, a regular forward who scored 3 league goals (12% of the team's), and George Stanger is doubtful, with the Stryjek absence from one-source-or-two-source reports adding to the depletion.",
+                                "Rangers have won the last three meetings against Kilmarnock, including 5-1 and 3-1 in this season's fixtures."
+                            ],
+                            "score": "0-2"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.91,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.7,
+                                "draw": 0.19,
+                                "home": 0.11
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Kilmarnock are without regular forward Joe Hugill (3 goals, 2 assists) and may also miss ever-present defender George Stanger; the latter report has one source.",
+                                "Kilmarnock are in the relegation zone on goal difference, while Rangers need points to protect a two-point lead at the top.",
+                                "Rangers are unbeaten away in the league (6 wins, 3 draws) and have won their last nine matches in all competitions."
+                            ],
+                            "score": "0-2"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 0.89,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.61,
+                                "draw": 0.21,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Kilmarnock is missing key starters including their main scorer and important defender, reducing their goal threat and defensive solidity.",
+                                "Kilmarnock is in relegation danger needing points, but Rangers leads the league with a narrow margin and will push for a win to maintain top spot.",
+                                "Rangers is in excellent form with consistent wins and no losses away, while Kilmarnock has mixed recent results with defensive struggles."
+                            ],
+                            "score": "0-2",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1.02,
+                            "m_home": 0.94,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.64,
+                                "draw": 0.21,
+                                "home": 0.15
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Kilmarnock miss Joe Hugill, who has 3 league goals and 2 assists from 18 starts, and George Stanger is doubtful, so their attack and back line are weakened.",
+                                "Kilmarnock are in the relegation zone on goal difference, while Rangers are top but only 2 points clear, so the points matter more to the hosts.",
+                                "Rangers have won all five last league meetings, which fits the quality gap shown in this fixture."
+                            ],
+                            "score": "0-2"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.98,
+                            "m_home": 0.88,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.66,
+                                "draw": 0.21,
+                                "home": 0.13
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Kilmarnock lose regular starter Joe Hugill, who started 18 of 19 league games and contributed 3 goals and 2 assists, with one-source doubtful defender George Stanger also a concern.",
+                                "Kilmarnock are in the relegation zone level on points with 11th, while Rangers are top but only 2 points clear, so the visitors have more to protect and the hosts need points more urgently.",
+                                "Rangers have won their last eight matches in all competitions and remain unbeaten away in the league, while Kilmarnock have lost 5 of 9 home league games."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.95,
+                            "m_home": 0.88,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.7,
+                                "draw": 0.17,
+                                "home": 0.13
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Kilmarnock are missing Joe Hugill (regular starter, 3 league goals and 2 assists) plus Maksymilian Stryjek, with George Stanger doubtful at defender; Rangers' listed absences are mostly low-minutes or doubtful, so the penalty is much bigger",
+                                "Rangers are top on 45 points and only 2 clear, while Kilmarnock are 12th, level with 11th and in a relegation-zone position on goal difference, so both sides have something at stake but the stronger side can press.",
+                                "Kilmarnock are 2W-2D-5L at home and have lost their last opening/away league-ish results, Rangers are unbeaten away (6W-3D-0L, 15-8), and the last five meetings have all gone Rangers' way."
+                            ],
+                            "score": "1-3",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 0.97,
+                            "m_home": 0.86,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.68,
+                                "draw": 0.2,
+                                "home": 0.12
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Rangers lead by 2 points and need the win to keep 2nd at bay, while Kilmarnock sit in the relegation zone on goal difference — an unusually high-stakes meeting for both.",
+                                "Kilmarnock lose forward Joe Hugill (12% of league goals, 18 starts) and possibly defender George Stanger (18 starts), plus keeper Stryjek is out — one source only for each absence; Rangers' absentees (Neil, Yokota, Chermiti) are mostly squa",
+                                "Rangers have won all five of the last league meetings, by scores of 4-2, 3-1, 3-0, 5-1 and 3-1, indicating a persistent mismatch regardless of venue."
+                            ],
+                            "score": "0-3",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.8,
+                                "draw": 0.15,
+                                "home": 0.05
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Kilmarnock are missing regular main scorer Joe Hugill and defender George Stanger, significantly weakening their defense and attack, while Rangers' absences (Dan Neil, Yokota, Chermiti) are largely squad players.",
+                                "Rangers have won 7 of their last 8 matches in all competitions, contrasting with Kilmarnock's inconsistency which includes recent losses to inferior sides like Dundee United.",
+                                "Rangers have dominated recent meetings, winning the last 5 consecutive official encounters against Kilmarnock."
+                            ],
+                            "score": "0-3",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.65,
+                                "draw": 0.2,
+                                "home": 0.15
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "The last five league meetings between Kilmarnock and Rangers have all been wins for Rangers, including a 3-1 result in October 2026.",
+                                "Kilmarnock is missing two regular starters: top scorer Joe Hugill and defender George Stanger, impacting their attack and defense.",
+                                "Rangers hold an undefeated away record this season, while Kilmarnock has only two home wins in nine matches."
+                            ],
+                            "score": "1-3",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.1234,
+                        0.1939,
+                        0.6826
+                    ],
+                    "p_adj": [
+                        0.122032,
+                        0.194073,
+                        0.683895
+                    ],
+                    "p_llm": [
+                        0.129134,
+                        0.193306,
+                        0.67756
+                    ],
+                    "p_shadow": [
+                        0.123425,
+                        0.193926,
+                        0.682648
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "kilmarnock-vs-rangers-2026-12-26"
+            },
+            "sha256": "6fe63cf36947894afdf140f07b2c396cbf0872868c17e399740e6ec9afbe3263",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sp-2627-0048-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "juve-stabia",
                 "batch_id": "2026-12-22T0418Z-model-predict",
                 "competition": "serie-b",
@@ -332,7 +1328,7 @@
                 "slug": "us-avellino-vs-juve-stabia-2026-12-26"
             },
             "sha256": "53d3088950adba739ab561d0f9ad7afdd302e9d1a3932ba8b31925be9e2e6360",
-            "commit": "pending",
+            "commit": "e39a38c7704c58ace53687fd8b513e7aa41d311a",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0071-r1.json",
             "status": "pending",
             "result": null
