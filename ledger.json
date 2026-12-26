@@ -7,6 +7,316 @@
     "records": [
         {
             "record": {
+                "away": "estrela-amadora",
+                "batch_id": "2026-12-22T2305Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-22T23:05:59Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0126",
+                "home": "santa-clara",
+                "inputs": {
+                    "elo_away": 1328.1,
+                    "elo_home": 1450.4,
+                    "goals": {
+                        "lambda_raw": [
+                            1.434696,
+                            0.874576
+                        ],
+                        "league_total": 2.70366
+                    },
+                    "lambda_away": 0.958971,
+                    "lambda_home": 1.573142,
+                    "last_result_used": "2026-12-22",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-26T16:06:03Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.508307,
+                        0.255709,
+                        0.235984
+                    ],
+                    "p_elo": [
+                        0.548384,
+                        0.259599,
+                        0.192017
+                    ],
+                    "p_market": [
+                        0.50493,
+                        0.266016,
+                        0.229054
+                    ],
+                    "p_stat": [
+                        0.555309,
+                        0.246302,
+                        0.198389
+                    ],
+                    "retained_mass": 0.999999999843,
+                    "rho": 0.053202,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T15:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T16:08:58Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4832,
+                    "draw_risk": false,
+                    "over_2_5": 0.4648,
+                    "p": [
+                        0.5553,
+                        0.2463,
+                        0.1984
+                    ],
+                    "p_display": [
+                        55.5,
+                        24.6,
+                        19.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1395,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1164,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1044,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1001,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.075,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.9,
+                            "m_home": 0.97,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.27,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Estrela da Amadora are without Abraham Marcus, their top scorer with 4 of 22 league goals and a regular starter, plus regular starter Max Scholze, so their attack is weakened on the road.",
+                                "Santa Clara sit 4th, 17 points above the relegation zone, while Estrela da Amadora are 14th, only 6 points clear of the drop, so the visitors need the points more.",
+                                "This season's Primeira Liga home win rate is 40% against 37% away, so the home edge is modest and draws (24%) remain a real outcome."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt": {
+                            "m_away": 0.89,
+                            "m_home": 1.04,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.29,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Estrela are without regular forward Abraham Marcus (4 league goals, 18% of their total) and regular defender Max Scholze, reducing their attack and defensive depth.",
+                                "Estrela sit only six points above relegation, so the visitors have a stronger immediate need to protect or gain points.",
+                                "Santa Clara have drawn four of eight home league matches, while Estrela have won only one of seven away, pointing to a tight home-edge contest."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Estrela da Amadora are missing two regular starters, including a key forward with 18% of the team's league goals, lowering their expected attack impact.",
+                                "Santa Clara is safely positioned 17 points above relegation and fighting for 4th place, while Estrela da Amadora is close to the relegation zone and needs points, creating a competitive match dynamic.",
+                                "Santa Clara has a strong home record but mixed recent results; Estrela da Amadora has struggled away but managed a recent draw, indicating a challenging match for the visitors."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.91,
+                            "m_home": 1,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.32,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Estrela are without Abraham Marcus, a regular starter with 4 league goals (18% of their total), so their attack takes the biggest hit here.",
+                                "Santa Clara are 4th and 17 points clear of the relegation zone, while Estrela are only 6 points above it, so the visitors need the result more.",
+                                "The last four league meetings were all tight, with three 1-0s and two 0-0s, which points to another narrow game."
+                            ],
+                            "score": "1-0"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.88,
+                            "m_home": 0.97,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.28,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Estrela lose regular forward Abraham Marcus, who started 12 league games and scored 18% of their league goals, plus regular defender Max Scholze.",
+                                "Santa Clara also miss regular defender Lucas Soares, but their attacking core is unaffected; one-source doubts are not treated as confirmed absences.",
+                                "Estrela are only 6 points above the relegation zone and have a cup match four days later, while Santa Clara are comfortably clear and host a stronger side next."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Pearl Research"
+                        },
+                        "mimo": {
+                            "m_away": 0.87,
+                            "m_home": 0.97,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.29,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Estrela are missing forward Abraham Marcus (4 league goals, 18% of team's scoring) and defender Max Scholze (11 of 15 starts), cutting their attacking and defensive output, while Santa Clara only lose defender Lucas Soares (9 starts) with M",
+                                "Santa Clara have drawn 4 of 8 home league games and Estrela have won only 1 of 7 away, so this matchup of a mid-table home side against a struggling traveller points to a tight, low-margin game rather than a Santa Clara rout.",
+                                "Santa Clara sit 4th and 17 points clear of relegation chasing a European place, while Estrela are only 6 points above the drop zone, so Estrela have more at stake but face a side with far more quality to hold."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Estrela da Amadora are missing key attack and defense options in Abraham Marcus and Max Scholze, while Santa Clara lack starter Lucas Soares, slightly favoring the home side. The fact sheet notes these absences are supported by two sources.",
+                                "Santa Clara are unbeaten in their last three league matches at home against top-half opposition, whereas Estrela da Amadora have only won once in their last six away games.",
+                                "Estrela da Amadora are fighting relegation with only 6 points of safety, making them more likely to sit deep and aim for a draw than Santa Clara, who are comfortably 17 points clear."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.96,
+                            "m_home": 0.98,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.26,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Estrela da Amadora has played 2 matches in the 14 days before this fixture, one more than Santa Clara, leading to greater match fatigue.",
+                                "Estrela da Amadora is missing their regular top scorer Abraham Marcus, who accounts for 18% of their league goals, reducing away attacking threat.",
+                                "Recent head-to-head meetings between the two sides have been low-scoring, with only one goal difference in the last four league matches."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "8/8",
+                    "ai_combined": [
+                        0.5415,
+                        0.2563,
+                        0.2021
+                    ],
+                    "p_adj": [
+                        0.561988,
+                        0.248927,
+                        0.189085
+                    ],
+                    "p_llm": [
+                        0.458149,
+                        0.28291,
+                        0.258941
+                    ],
+                    "p_shadow": [
+                        0.541534,
+                        0.256347,
+                        0.202119
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "santa-clara-vs-estrela-amadora-2026-12-27"
+            },
+            "sha256": "d5bf6e3edaa1225c49c4c3ab0a9115c9d1cbf10a07b622eea70b07d8be3b814c",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0126-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "lommel-sk",
                 "batch_id": "2026-12-26T0010Z-model-predict",
                 "competition": "belgian-pro-league",
@@ -310,7 +620,7 @@
                 "slug": "racing-genk-vs-lommel-sk-2026-12-27"
             },
             "sha256": "90b4fe19fee8b48c839beebb4f8ac520bf27e2614563167310ddd1f955dc1f86",
-            "commit": "pending",
+            "commit": "aa27a59aa85a78c8851f0e9c0940a74d29ca340b",
             "file": "https://thetouchlineatlas.com/ledger/be-2627-0043-r1.json",
             "status": "pending",
             "result": null
