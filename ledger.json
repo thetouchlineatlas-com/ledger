@@ -7,6 +7,338 @@
     "records": [
         {
             "record": {
+                "away": "antwerp",
+                "batch_id": "2026-12-26T0010Z-model-predict",
+                "competition": "belgian-pro-league",
+                "cutoff_utc": "2026-12-26T00:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "be-2627-0044",
+                "home": "kaa-gent-be",
+                "inputs": {
+                    "elo_away": 1457.2,
+                    "elo_home": 1533.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.540925,
+                            1.077971
+                        ],
+                        "league_total": 2.869264
+                    },
+                    "lambda_away": 1.14892,
+                    "lambda_home": 1.642343,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-26T18:10:41Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.477712,
+                        0.258862,
+                        0.263426
+                    ],
+                    "p_elo": [
+                        0.500871,
+                        0.270637,
+                        0.228491
+                    ],
+                    "p_market": [
+                        0.596485,
+                        0.226187,
+                        0.177329
+                    ],
+                    "p_stat": [
+                        0.493727,
+                        0.262985,
+                        0.243288
+                    ],
+                    "retained_mass": 0.999999999971,
+                    "rho": -0.017887,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T17:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T18:14:43Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5561,
+                    "draw_risk": false,
+                    "over_2_5": 0.5242,
+                    "p": [
+                        0.4937,
+                        0.263,
+                        0.2433
+                    ],
+                    "p_display": [
+                        49.4,
+                        26.3,
+                        24.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1246,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1001,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0964,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0839,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.067,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.94,
+                            "m_home": 0.97,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.24,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Gent are missing regular starter Christian Burgess (9 of 15 league starts) and Mouhamed Ngom, both listed out from one source, while Tibe De Vlieger and Michel-Ange Balikwisha are doubtful, so the defence is weakened.",
+                                "Antwerp sit 14th on 16 points, just 4 above the relegation zone, so they need the points more than Gent, who are 4th and 10 behind the leaders.",
+                                "This season's league home win rate of 48% is above last season's 41%, which supports a home edge against a side that has won only 1 of 7 away league games."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt": {
+                            "m_away": 1.06,
+                            "m_home": 1.01,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.24,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Gent are without regular-starting defender Christian Burgess and Mouhamed Ngom, while Antwerp miss defender Daam Foulon; all listed news is from one source, but Gent's defensive losses raise Antwerp's scoring chance.",
+                                "Antwerp are only four points above the relegation zone, giving them a strong incentive to pursue a result despite their away record.",
+                                "Gent's 6W-1D-0L home league record versus Antwerp's 1W-2D-4L away return creates a substantial home advantage."
+                            ],
+                            "score": "2-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.2,
+                                "home": 0.65
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "KAA Gent are pushing to close a 10-point gap to the leaders, while Antwerp fight just to stay clear of relegation, increasing Gent's motivation for a home win.",
+                                "KAA Gent miss two regular starting defenders and have doubtful injuries including a forward and midfielder, slightly weakening their lineup.",
+                                "Gent's strong home form (6W 1D) contrasts with Antwerp's poor away record (1W 2D 4L), favoring a home win in this match."
+                            ],
+                            "score": "2-0",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.99,
+                            "m_home": 0.99,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.23,
+                                "home": 0.56
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Gent are 4th and 10 points off the leaders, while Antwerp are only 4 points above the relegation zone, so the pressure and incentive are very different.",
+                                "Gent's 6-1-0 home record and Antwerp's 1-2-4 away record point to a strong home edge here.",
+                                "The injury list comes from one source; Gent miss regular defenders Burgess and Ngom, with Balikwisha and De Vlieger doubtful, and Antwerp are also without Foulon."
+                            ],
+                            "score": "2-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.99,
+                            "m_home": 0.95,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.23,
+                                "home": 0.54
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Gent's team news is single-source and includes two defenders who started 9 and 7 league games, reducing their edge slightly.",
+                                "Gent have been dominant at home at 6 wins and 1 draw from 7, while Antwerp have only 1 away win from 7.",
+                                "Antwerp are only 4 points above the relegation zone, so they need points more urgently than Gent, who are 10 off the lead."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.23,
+                                "home": 0.6
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "All listed absences are single-source; Gent is missing regular defender Burgess (9/15 starts) and Ngom (7/15), with De Vlieger and Balikwisha doubtful, while Antwerp is missing Foulon but Hamdaoui had 0 league starts.",
+                                "Gent is 10 points behind the leaders and unbeaten at home (6W 1D 0L, 14-4), while Antwerp is only 4 points above the relegation zone and poor away (1W 2D 4L, 10-15).",
+                                "The last five league meetings are 3 Gent wins to 2 Antwerp wins, including Gent winning both recent encounters on the road, though the overall margins are tight."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 0.92,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "KAA Gent lose regular starter Christian Burgess plus defender Ngom (one source each), cutting into a defence that has conceded only 4 in 7 home games; Antwerp's absences are lighter (Foulon a starter, Hamdaoui 0 starts, Zinchenko doubtful).",
+                                "Gent's home form (6W 1D 0L, 14-4) contrasts with Antwerp's away record (1W 2D 4L, 10-15), and Antwerp's last away league win came long before this run — it points to a home edge despite Gent's mixed recent results.",
+                                "League base rates favour the home side (48% home wins this season), and Gent are 4th vs Antwerp 14th, though Antwerp's need to stay 4 points clear of the relegation zone keeps the away threat real."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.21,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Antwerp is only 4 points above the relegation zone, creating a high-stakes environment that contrasts with KAA Gent's comfortable mid-table position 10 points behind the leaders.",
+                                "KAA Gent is missing regular defender Christian Burgess and has several key contributors including midfielder Tibe De Vlieger and forward Michel-Ange Balikwisha listed as doubtful.",
+                                "KAA Gent has an impenetrable home record (6 wins, 0 losses) while Antwerp travels with a poor away form of 1 win and 4 losses in their last 7."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.2,
+                                "home": 0.6
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "KAA Gent has played 3 matches in the 14 days before this match, which may affect their match readiness due to fatigue.",
+                                "KAA Gent has won 6 out of their 7 home matches this season in the Belgian Pro League, creating a strong home advantage.",
+                                "Recent home league meetings between KAA Gent and Antwerp have ended with Gent winning three times in five encounters."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.5022,
+                        0.2589,
+                        0.239
+                    ],
+                    "p_adj": [
+                        0.484797,
+                        0.266987,
+                        0.248216
+                    ],
+                    "p_llm": [
+                        0.571143,
+                        0.225996,
+                        0.202861
+                    ],
+                    "p_shadow": [
+                        0.502166,
+                        0.258858,
+                        0.238976
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "kaa-gent-be-vs-antwerp-2026-12-27"
+            },
+            "sha256": "6ca0ecb0e54ca79014a04f8aa6a2da54ca32de9bb2c9e87ad63238645be7342e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/be-2627-0044-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "nottingham-forest",
                 "batch_id": "2026-12-22T0418Z-model-predict",
                 "competition": "premier-league",
@@ -332,7 +664,7 @@
                 "slug": "manchester-united-vs-nottingham-forest-2026-12-27"
             },
             "sha256": "5e42b80920dcae9a5b5ddaa836bf61303736b5e7d9529a3b2f9b5096f1f7de12",
-            "commit": "pending",
+            "commit": "d4385c0eae54bebd5b86fc1ecb071ec3d207c8c0",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0165-r1.json",
             "status": "pending",
             "result": null
@@ -664,7 +996,7 @@
                 "slug": "cesena-vs-pisa-2026-12-27"
             },
             "sha256": "153feeec4a8373e8858553f95cef59b2cdaf0287891390b44ac0392f2245aeff",
-            "commit": "pending",
+            "commit": "d4385c0eae54bebd5b86fc1ecb071ec3d207c8c0",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0079-r1.json",
             "status": "pending",
             "result": null
