@@ -7,6 +7,670 @@
     "records": [
         {
             "record": {
+                "away": "palermo",
+                "batch_id": "2026-12-23T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-23T00:10:22Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0072",
+                "home": "modena",
+                "inputs": {
+                    "elo_away": 1531.6,
+                    "elo_home": 1454,
+                    "goals": {
+                        "lambda_raw": [
+                            1.347115,
+                            1.201315
+                        ],
+                        "league_total": 2.575549
+                    },
+                    "lambda_away": 1.236943,
+                    "lambda_home": 1.387067,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-26T12:11:27Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.390756,
+                        0.287341,
+                        0.321903
+                    ],
+                    "p_elo": [
+                        0.339241,
+                        0.285454,
+                        0.375305
+                    ],
+                    "p_market": [
+                        0.417061,
+                        0.287711,
+                        0.295228
+                    ],
+                    "p_stat": [
+                        0.36354,
+                        0.288751,
+                        0.347708
+                    ],
+                    "retained_mass": 0.999999999966,
+                    "rho": -0.083651,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0421,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T11:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T12:19:56Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5446,
+                    "draw_risk": false,
+                    "over_2_5": 0.485,
+                    "p": [
+                        0.3635,
+                        0.2888,
+                        0.3477
+                    ],
+                    "p_display": [
+                        36.3,
+                        28.9,
+                        34.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1379,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0851,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0848,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0832,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0826,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.29,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Palermo lead the table on 41 points, 2 clear of Modena in 2nd, so a Modena win would close the gap to the top while a Palermo win would extend their lead over the chasing pack.",
+                                "All seven doubtful players come from one source; Palermo's Mattia Bani (8 of 18 league starts) and Niccolò Pierozzi (4 of 18) are not regular starters, so their absence is a small adjustment only.",
+                                "In five recent league meetings Palermo have won twice, with three draws and no Modena win, which supports a slight edge to the away side."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.3,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is a first-versus-second meeting, with Modena able to overtake Palermo with a home win.",
+                                "Modena’s 7-1-1 home record and only five home goals conceded make Palermo’s away attack likely to face its toughest recent test.",
+                                "All reported injury doubts are from one source, so neither side’s expected-goals level is adjusted for unconfirmed absences."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.29,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both teams are fighting for top spots in Serie B, with Palermo 2 points ahead of Modena and both in automatic promotion places, increasing the stakes for this match.",
+                                "Modena has strong recent form with multiple wins and good home records, while Palermo has a solid but slightly mixed away form, indicating a likely competitive match.",
+                                "Both sides have some doubtful players but no confirmed absences impacting key starters significantly, making the team strengths relatively balanced."
+                            ],
+                            "score": "2-2",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.98,
+                            "m_home": 0.99,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.31,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "This is 1st v 2nd, with Palermo two points clear and Modena only two points behind, so it is a direct six-pointer in the automatic-promotion race.",
+                                "Palermo's doubts are the more relevant ones: Bani has 8 league starts and Joronen is also doubtful, though the injury list is from one source.",
+                                "The recent league meetings have been tight, with three of the last five ending level, including 1-1 and 0-0."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.98,
+                            "m_home": 0.98,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.29,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is a top-two promotion six-pointer: Palermo lead Modena by 2 points, while Modena are 6 points clear of 3rd.",
+                                "Modena's 7-1-1 home record with 18-5 goals gives them a strong platform despite Palermo's league-leading attack.",
+                                "Team news is thin and single-source for both sides; Modena have four doubtfuls with unclear roles, while Palermo's Mattia Bani started 8 league games."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Team news is only single-source doubts, not confirmed absences; Modena's doubts are injury-listed and Palermo's main name is Bani (defender, 8/18 starts, 1 assist), so neither side is materially down.",
+                                "Modena are in the automatic places 2 points behind the leaders with home form of 7W-1D-1L (18-5), while Palermo's away record is 4W-4D-1L (18-14), suggesting an open but edged home contest.",
+                                "Both sides are in the automatic promotion places (Modena 6 clear of 3rd, Palermo 8 clear) with a 2-point gap, so the match is tight and evenly motivated; rest days are similar (8 vs 7)."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 0.97,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.3,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is 1st v 2nd with only 2 points separating them, so both sides need the win to keep or take the automatic promotion places.",
+                                "Modena have won 7 of 9 at home with just 5 goals conceded, while Palermo have drawn 4 of 9 away, which makes a tight, low-scoring contest more likely than an away romp.",
+                                "Both sides have four or three doubtful players from a single source; Palermo's doubts include defender Bani (8 league starts) and keeper Joronen, while Modena lose no proven starter, so team news leans slightly against Palermo."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.3,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "base_rate",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Palermo faces several doubtful defenders, including frequent starter Mattia Bani, cited by a single source, which could weaken their defensive structure in a tight away contest.",
+                                "Serie B data indicates a strong home advantage (42% home wins, 30% draws) that favors Modena in this competitive top-two clash.",
+                                "Modena is chasing Palermo for the title and must close the 2-point gap, increasing the intensity of an already high-stakes match."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Modena (2nd, 39 points) and Palermo (1st, 41 points) are separated by 2 points, both competing for Serie B's automatic promotion places",
+                                "Modena has won 8 of its last 10 all-competition matches, showing strong current momentum",
+                                "The most recent league meeting between these sides ended in a 0-0 draw"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "8/9",
+                    "ai_combined": [
+                        0.3725,
+                        0.2909,
+                        0.3366
+                    ],
+                    "p_adj": [
+                        0.366017,
+                        0.289482,
+                        0.344501
+                    ],
+                    "p_llm": [
+                        0.39861,
+                        0.295627,
+                        0.305762
+                    ],
+                    "p_shadow": [
+                        0.372541,
+                        0.290876,
+                        0.336583
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "modena-vs-palermo-2026-12-27"
+            },
+            "sha256": "36524ea3d60ed22e942422357a80838ea00469a969c2d47b30292798ce7137d5",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0072-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "hibernian",
+                "batch_id": "2026-12-26T0010Z-model-predict",
+                "competition": "scottish-premiership",
+                "cutoff_utc": "2026-12-26T00:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "sp-2627-0049",
+                "home": "hearts",
+                "inputs": {
+                    "elo_away": 1480.9,
+                    "elo_home": 1634.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.99879,
+                            1.114381
+                        ],
+                        "league_total": 2.964733
+                    },
+                    "lambda_away": 1.118634,
+                    "lambda_home": 2.006419,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2026-12-26T12:11:27Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.581884,
+                        0.207643,
+                        0.210473
+                    ],
+                    "p_elo": [
+                        0.579642,
+                        0.250801,
+                        0.169558
+                    ],
+                    "p_market": [
+                        0.610589,
+                        0.213241,
+                        0.17617
+                    ],
+                    "p_stat": [
+                        0.583972,
+                        0.227765,
+                        0.188264
+                    ],
+                    "retained_mass": 0.999999999941,
+                    "rho": 0.033931,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9921,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T12:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T12:19:56Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5845,
+                    "draw_risk": false,
+                    "over_2_5": 0.5987,
+                    "p": [
+                        0.584,
+                        0.2277,
+                        0.1883
+                    ],
+                    "p_display": [
+                        58.4,
+                        22.8,
+                        18.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1047,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0992,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0917,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0887,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0663,
+                            "score": "3-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.22,
+                                "home": 0.6
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Hearts are missing Calvin Miller, a regular starter who scored 5 of the team's 50 league goals, and Stephen Kingsley, while Hibernian lose Felix Passlack, a regular starter with 2 assists, and Nathan Lowe, who has 1 goal and 1 assist.",
+                                "Hibernian are 10th on 18 points, level with 12th, the top relegation place, so they need points from this match more urgently than Hearts, who are 3rd and 10 points off the lead.",
+                                "This season 43% of league matches have ended in a home win and 19% in a draw, and Hearts' 7 home wins from 9 games make a home win the clear lead over the base rate."
+                            ],
+                            "score": "2-0"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.21,
+                                "home": 0.61
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hearts are without five-goal forward Calvin Miller, while Hibernian miss regular-starting defender Felix Passlack; both listings have only one source.",
+                                "Hibernian are level on points with the relegation place, adding urgency to their need for a result.",
+                                "Hearts' 7 wins and 27 goals in 9 home league matches give them a substantial Tynecastle edge despite Hibernian's respectable away record."
+                            ],
+                            "score": "2-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.18,
+                                "home": 0.65
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hearts miss a key forward Calvin Miller contributing 10% of their league goals, reducing their attacking strength slightly.",
+                                "Hearts fight for a top-three spot needing points despite being 10 behind the leaders; Hibernian battle relegation danger at 10th needing points more urgently.",
+                                "Hearts are in strong recent form with solid home wins, while Hibernian have mixed results and only one away win in eight attempts."
+                            ],
+                            "score": "3-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.91,
+                            "m_home": 0.94,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.23,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "This derby carries very different stakes: Hearts are 10 points off the leaders, while Hibs are level with the top relegation place, so the home side should have the stronger incentive to force the game.",
+                                "Hearts are missing Calvin Miller, a regular starter with 5 league goals, while Hibs are without regular starter Felix Passlack and forward Nathan Lowe, which trims both sides' attacking options.",
+                                "Hearts have won four of the last five league meetings, so the recent derby pattern still leans toward a narrow home edge."
+                            ],
+                            "score": "2-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.93,
+                            "m_home": 0.94,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.22,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hibernian are level with the relegation-place club on 18 points, while Hearts are 10 points off the leaders with 20 games left, so the visitors need this more.",
+                                "Hearts lose regular starter Calvin Miller, who has 5 league goals, while Hibernian miss regular starter Felix Passlack plus two forwards; several absences are single-source.",
+                                "Hearts have won six of their last eight matches all competitions, including home wins over Celtic and Aberdeen, while Hibernian have lost four of their last seven."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.92,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.2,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Hearts are missing Calvin Miller, a regular starter/forward with 5 league goals (10% of the team's), while Hibernian are missing regular defender Felix Passlack (11 starts, 2 assists) plus Nathan Lowe (1 goal); Hibernian have more listed ab",
+                                "Hibernian are level on points with the top relegation place with 20 games left, so they need points, but Hearts are also only 10 behind the leaders and enter with strong home form (7W-1D-1L), while Hibernian away form has been mixed (4W-1D-",
+                                "Hearts played 3 matches in the last 14 days and face St Johnstone in 3 days, so there is some rotation risk, but they have 7 rest days; recent results are not as raw a form signal as the table and Tynecastle home record."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Inworld"
+                        },
+                        "mimo": {
+                            "m_away": 0.88,
+                            "m_home": 0.92,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.23,
+                                "home": 0.57
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Hearts lose regular-starter forward Calvin Miller (5 league goals, 10% of team's) plus four defenders (Kingsley, Milne, Halkett, Ageu), thinning both attack and back line, while Hibs are without regular starter Felix Passlack (11 starts) an",
+                                "Hibernian sit 10th, level on points with the top relegation place with 20 games left, so they need the points more urgently, but Hearts are 3rd and 10 off the leaders, fighting to stay in the European places.",
+                                "Hearts have won four of the last five league meetings (including 3-1 and 1-0 away), with Hibs' only league win in that run a 3-2 home victory."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.24,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Hibernian is level on points with the top relegation place (12th), meaning they need points more desperately for survival compared to Hearts, who are comfortable in 3rd.",
+                                "Hibernian is missing several injured players including defender Felix Passlack and forwards who have contributed to their scarce goal record.",
+                                "Hearts have won 7 of their last 8 home league matches and have outscored Hibernian in the last three league meetings between the sides."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.23,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Hibernian are level on points with the 12th-placed relegation spot, creating urgency for vital points.",
+                                "Hearts have won 6 of their last 9 all-competition matches, showing consistent recent form.",
+                                "Hearts won their most recent league meeting against Hibernian 3-2 in September 2026."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.5821,
+                        0.2287,
+                        0.1893
+                    ],
+                    "p_adj": [
+                        0.583317,
+                        0.231401,
+                        0.185282
+                    ],
+                    "p_llm": [
+                        0.576356,
+                        0.217782,
+                        0.205862
+                    ],
+                    "p_shadow": [
+                        0.582061,
+                        0.228667,
+                        0.189272
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "hearts-vs-hibernian-2026-12-27"
+            },
+            "sha256": "4bf2b9b157d8672f278249912c1467428214e9c63466e614d1701ba18a6d4c39",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sp-2627-0049-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "central-coast-mariners-fc",
                 "batch_id": "2026-12-22T0418Z-model-predict",
                 "competition": "a-league",
