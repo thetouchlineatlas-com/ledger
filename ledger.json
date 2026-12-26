@@ -7,6 +7,670 @@
     "records": [
         {
             "record": {
+                "away": "nottingham-forest",
+                "batch_id": "2026-12-22T0418Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-22T04:18:31Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0165",
+                "home": "manchester-united",
+                "inputs": {
+                    "elo_away": 1510.7,
+                    "elo_home": 1536.3,
+                    "goals": {
+                        "lambda_raw": [
+                            1.562397,
+                            1.279631
+                        ],
+                        "league_total": 2.830518
+                    },
+                    "lambda_away": 1.309357,
+                    "lambda_home": 1.598692,
+                    "last_result_used": "2026-12-21",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-12-26T17:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.429588,
+                        0.267816,
+                        0.302596
+                    ],
+                    "p_elo": [
+                        0.447227,
+                        0.279615,
+                        0.273158
+                    ],
+                    "p_market": [
+                        0.468924,
+                        0.252542,
+                        0.278535
+                    ],
+                    "p_stat": [
+                        0.43947,
+                        0.273291,
+                        0.287239
+                    ],
+                    "retained_mass": 0.999999999792,
+                    "rho": -0.085662,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T16:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T17:08:14Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.594,
+                    "draw_risk": false,
+                    "over_2_5": 0.5527,
+                    "p": [
+                        0.4395,
+                        0.2733,
+                        0.2872
+                    ],
+                    "p_display": [
+                        44,
+                        27.3,
+                        28.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1284,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0929,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0788,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0709,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0707,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.28,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Manchester United are missing regular starter Leny Yoro, midfielder Carlos Baleba and Manuel Ugarte, with Lisandro Martínez doubtful, so their defensive and midfield depth is reduced.",
+                                "United sit 20th on 11 points, 2 below safety, so they need the points more, while Forest are 6 points clear of the relegation zone.",
+                                "Both sides have 7 rest days and play again on 2026-12-30 (United v Sunderland, Forest at Newcastle), so neither is especially fatigued for this match."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 1.05,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.29,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "United are without regular-starting defender Leny Yoro (9 starts) and Lisandro Martínez (10) is doubtful, modestly improving Forest's scoring outlook; Forest's James McAtee (13 starts) is also doubtful.",
+                                "Bottom-side United are two points from safety, so the home side have greater immediate need for a result than Forest, who are six points clear of the relegation zone.",
+                                "United have lost four of their past five matches and conceded 15 goals in that run, while Forest are unbeaten in their past four."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Manchester United misses key defenders including regular starter Leny Yoro, reducing their defensive solidity with a total start share of 19 games missed.",
+                                "Manchester United fights relegation being 2 points from safety, making this match crucial to them, whereas Nottingham Forest is more comfortable 6 points above the zone.",
+                                "Manchester United's recent matches show a poor defensive record with heavy defeats impacting confidence, while Nottingham Forest has steadied with recent wins and draws."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.96,
+                            "m_home": 0.97,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.3,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "United are 2 points from safety, so this is a relegation-pressure game rather than a normal home fixture.",
+                                "United miss Yoro and Sesko and may lose Martínez, while Forest's main absence is McAtee; the bigger hit is to United's back line.",
+                                "Forest have won three of the last five league meetings, so this is not a comfortable matchup for United."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.94,
+                            "m_home": 0.92,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "This is a relegation-pressure match for Manchester United, who are 20th and 2 points from safety, while Forest are 6 points above the drop zone.",
+                                "United lose regular starters Leny Yoro and likely Lisandro Martínez in defence, while Forest’s regular starter James McAtee is doubtful.",
+                                "United have lost 4 of their last 5 league matches, while Forest have won 2 of their last 4 and drawn the other two."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.85,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.31,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "United missing Yoro, with Martinez and de Ligt doubtful and Ugarte out, cuts into their defence/midfield; Forest has Mcatee doubtful but few listed regular starters out.",
+                                "United are 20th and only 2 points off safety, so they need points, while Forest at 13th sit 6 above the relegation line.",
+                                "United have lost six of their last ten including 2-3 at Arsenal, while Forest have been steadier in the form with wins over City/Chelsea/Everton."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.27,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "One source reports Manchester United missing regular starters Leny Yoro (9 league starts) and Lisandro Martínez (doubtful, 10 starts) plus Manuel Ugarte in a defence already having conceded 35 goals, cutting their attacking and defensive ed",
+                                "United sit 20th, 2 points from safety, so this is a must-win relegation six-pointer at Old Trafford against a Forest side 6 points clear of the drop.",
+                                "Forest are unbeaten in four league matches (2W 2D) including a 2-1 win over Everton, while United have lost four of their last five league games, so Forest arrive with the steadier momentum."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.3,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Nottingham Forest has won or drawn the last two meetings at Old Trafford, including a 2-2 draw in November, indicating they are competitive in this fixture despite United's home record.",
+                                "Manchester United has lost 5 of their last 6 league matches, whereas Nottingham Forest has won 2 of their last 3, suggesting Forest enters this match with better recent momentum.",
+                                "Manchester United are only 2 points from safety, making this a high-stakes encounter against a side that is 6 points above the relegation zone and more stable."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.98,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.32,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Manchester United is 2 points from Premier League relegation safety, needing this match far more than Nottingham Forest who are 6 points above the drop zone",
+                                "Manchester United has two regular starting defenders (Lisandro Martínez, Leny Yoro) doubtful, reducing their line-up strength",
+                                "Nottingham Forest has won 3 of the last 5 league matches against Manchester United"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/9",
+                    "ai_combined": [
+                        0.4185,
+                        0.2818,
+                        0.2998
+                    ],
+                    "p_adj": [
+                        0.42945,
+                        0.278491,
+                        0.29206
+                    ],
+                    "p_llm": [
+                        0.375393,
+                        0.29365,
+                        0.330957
+                    ],
+                    "p_shadow": [
+                        0.418483,
+                        0.281751,
+                        0.299766
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "manchester-united-vs-nottingham-forest-2026-12-27"
+            },
+            "sha256": "5e42b80920dcae9a5b5ddaa836bf61303736b5e7d9529a3b2f9b5096f1f7de12",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0165-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "pisa",
+                "batch_id": "2026-12-26T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-26T00:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0079",
+                "home": "cesena",
+                "inputs": {
+                    "elo_away": 1385.4,
+                    "elo_home": 1306.2,
+                    "goals": {
+                        "lambda_raw": [
+                            1.372849,
+                            1.259219
+                        ],
+                        "league_total": 2.575403
+                    },
+                    "lambda_away": 1.278753,
+                    "lambda_home": 1.394146,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-26T17:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.385315,
+                        0.2823,
+                        0.332385
+                    ],
+                    "p_elo": [
+                        0.337601,
+                        0.285404,
+                        0.376995
+                    ],
+                    "p_market": [
+                        0.288181,
+                        0.275896,
+                        0.435923
+                    ],
+                    "p_stat": [
+                        0.360118,
+                        0.286169,
+                        0.353713
+                    ],
+                    "retained_mass": 0.99999999996,
+                    "rho": -0.083504,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0421,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T16:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T17:08:14Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5546,
+                    "draw_risk": false,
+                    "over_2_5": 0.4972,
+                    "p": [
+                        0.3601,
+                        0.2862,
+                        0.3537
+                    ],
+                    "p_display": [
+                        36,
+                        28.6,
+                        35.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1365,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0835,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0828,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0812,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.08,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.31,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Cesena's Jonathan Klinsmann and Pisa's Mateus Lusuardi are both doubtful, each from one source only, and the fact sheet gives no role or starter data for either, so I left both multipliers at 1.0.",
+                                "Pisa are only 2 points off the promotion play-off places and need points to close the gap, while Cesena are 4 points off the play-offs and 8 points above the relegation zone, so the pressure is on Pisa to push for a win.",
+                                "This season's Serie B home win rate of 42% is above the away win rate of 28%, but Pisa's stronger table position and better away record offset Cesena's home advantage, so I put the match close to even."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.31,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Klinsmann and Lusuardi are only listed as doubtful by one source each, so no confirmed availability adjustment is made.",
+                                "Pisa are two points from the play-off places and Cesena four points back, giving both sides a direct incentive to avoid dropping ground.",
+                                "Cesena's four-match losing run tempers their home advantage, while Pisa have taken only one point from their past three matches."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.33,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Both teams are close to the promotion play-off places, with Pisa needing points slightly more as they are 2 points off compared to Cesena's 4.",
+                                "Both teams have struggled recently and have multiple losses in their last matches, indicating a competitive but possibly low-scoring match.",
+                                "Serie B matches often have a high home win rate (around 42%) but also a significant draw rate (around 30%), supporting a balanced outcome here."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.33,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Both sides are within reach of the promotion play-off places, so this is a points-race game rather than a routine mid-table meeting.",
+                                "Cesena have lost four straight and Pisa have been inconsistent away, which points to a cautious, low-scoring contest rather than a clear edge.",
+                                "Serie B still leans slightly toward home wins overall, but the league’s draw rate keeps a stalemate very live here."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.3,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Cesena have lost four straight matches and scored only twice in that run, while Pisa also arrive off a 1-4 defeat.",
+                                "Pisa are 2 points off the play-off places and Cesena 4 points adrift, so the visitors need the points slightly more.",
+                                "Both injury doubts, Jonathan Klinsmann for Cesena and Mateus Lusuardi for Pisa, are listed by one source with no confirmed absence or role impact, so no attacking adjustment is made."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.31,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sit just outside the play-off places (Cesena 4 pts back, Pisa 2), so the match is more open than a mid-table clash.",
+                                "Cesena has lost four straight (0-2, 1-2, 0-1, 0-2) while Pisa also faded late-season (0-2, 1-1, 1-4), pointing to a tight, low-scoring game rather than a blowout.",
+                                "Both sides have one doubtful listed player (Cesena: Klinsmann; Pisa: Lusuardi), each from a single source with no role/impact detail, so no meaningful adjustment."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.3,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Jonathan Klinsmann (Cesena) is doubtful per one source — single-source doubt, so his absence is not confirmed and only a small downgrade is applied to Cesena's attack.",
+                                "Cesena have lost four straight league matches (0-2, 1-2, 0-1, 0-2) scoring just one goal, while Pisa were hammered 1-4 at Benevento — both attacks are misfiring ahead of this.",
+                                "Pisa sit 2 points off the play-off places versus Cesena's 4, so Pisa has slightly more to play for, but both are comfortable above relegation."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.3,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Pisa is in stronger form entering this match, securing a point against Ascoli after a poor result, whereas Cesena has lost their last three consecutive league games.",
+                                "The stakes are higher for Pisa as they sit just 2 points off the promotion play-off positions, compared to Cesena who are 4 points away but also closer to a relegation battle.",
+                                "The historical head-to-head record shows Cesena holding a advantage at the Dino Manuzzi, having won the last two league meetings in the stadium 2-0 and 1-0."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.31,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Cesena and Pisa are within two points of Serie B's promotion play-off places, creating high stakes for this match.",
+                                "Cesena has lost three consecutive matches, while Pisa has two losses in their last three outings.",
+                                "Cesena has won two of the last four league meetings with Pisa, giving them a recent competitive edge."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "8/9",
+                    "ai_combined": [
+                        0.3652,
+                        0.2914,
+                        0.3434
+                    ],
+                    "p_adj": [
+                        0.360118,
+                        0.286169,
+                        0.353713
+                    ],
+                    "p_llm": [
+                        0.38444,
+                        0.311937,
+                        0.303623
+                    ],
+                    "p_shadow": [
+                        0.365193,
+                        0.291416,
+                        0.343391
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "cesena-vs-pisa-2026-12-27"
+            },
+            "sha256": "153feeec4a8373e8858553f95cef59b2cdaf0287891390b44ac0392f2245aeff",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0079-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "estrela-amadora",
                 "batch_id": "2026-12-22T2305Z-model-predict",
                 "competition": "primeira-liga",
@@ -310,7 +974,7 @@
                 "slug": "santa-clara-vs-estrela-amadora-2026-12-27"
             },
             "sha256": "d5bf6e3edaa1225c49c4c3ab0a9115c9d1cbf10a07b622eea70b07d8be3b814c",
-            "commit": "pending",
+            "commit": "05d69545a154c5ecd9c6d1e0db2dc005d22ebeb1",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0126-r1.json",
             "status": "pending",
             "result": null
@@ -7086,8 +7750,12 @@
             "sha256": "28cc699dfbc93f6c70be8fecf629518610db992171b9fab13a8c7fe860de0dc6",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/be-2627-0038-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-1",
+                "correct": true,
+                "rps": 0.1733
+            }
         },
         {
             "record": {
@@ -7418,8 +8086,12 @@
             "sha256": "c1b43d800cbec5a612e88857f9056e04afc811102b4bc0abba7f93108fd832ff",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0111-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-2",
+                "correct": true,
+                "rps": 0.2677
+            }
         },
         {
             "record": {
@@ -7750,8 +8422,12 @@
             "sha256": "7b70dced733b106bd6ea5fffca570a175b60f14811a3121d2b5185c393dbfb66",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0112-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-1",
+                "correct": false,
+                "rps": 0.2724
+            }
         },
         {
             "record": {
@@ -8082,8 +8758,12 @@
             "sha256": "47320766274413f1795756e464dbf6da8a6267b0342659db328ae8f8d3a931cd",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0113-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-1",
+                "correct": false,
+                "rps": 0.4148
+            }
         },
         {
             "record": {
@@ -8414,8 +9094,12 @@
             "sha256": "bd761ad9f2642ceb39a1dafeab4a00a1c8c951e461ca0354b88dd5946d49b150",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0114-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1346
+            }
         },
         {
             "record": {
@@ -8746,8 +9430,12 @@
             "sha256": "7770d087a50c4e13b7429cbb013030d4e02cc7de477cf7738560e8e76cd3c148",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0115-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "4-4",
+                "correct": false,
+                "rps": 0.1391
+            }
         },
         {
             "record": {
@@ -9078,8 +9766,12 @@
             "sha256": "23e9e0975d39e687aba51b125fa40028fd37189258feecf074193db63f134360",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0116-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1273
+            }
         },
         {
             "record": {
@@ -9410,8 +10102,12 @@
             "sha256": "a7f0f9f23b65952eed1a559dd5105855b013573f4c4783912b64a51d3a2349bb",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0117-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1438
+            }
         },
         {
             "record": {
@@ -9742,8 +10438,12 @@
             "sha256": "52a973cd3b0e65e1717e76859263c8c41ab2de84f92a5b889ccd6a3b38512524",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0118-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-2",
+                "correct": false,
+                "rps": 0.3182
+            }
         },
         {
             "record": {
@@ -10074,8 +10774,12 @@
             "sha256": "bdfd55c548195c6ab7ff8f9147504931f908d8e2d448a186f545bc2cfedc945d",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0119-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1593
+            }
         },
         {
             "record": {
@@ -10406,8 +11110,12 @@
             "sha256": "a08c4373f4d406ab6d532c38c1fa43aabd99245ab47310e2621f564c47a8461a",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0120-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.1522
+            }
         },
         {
             "record": {
@@ -10738,8 +11446,12 @@
             "sha256": "2c36b4a33c06507de8c8d60b23f78f9d0ae4d33f6a49f9aebe0d89ba531a36d7",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0131-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-2",
+                "correct": true,
+                "rps": 0.2314
+            }
         },
         {
             "record": {
@@ -11070,8 +11782,12 @@
             "sha256": "f7289ffa684e2061d59876d0efe96a2f62b91785791539a9d26ad837b5b4e264",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0132-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1362
+            }
         },
         {
             "record": {
@@ -11402,8 +12118,12 @@
             "sha256": "a69e6f002cf6d3d55dfdfbf570fa85b01b858e8f0e38ff7a9c83ece768bcfcfe",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0133-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.2535
+            }
         },
         {
             "record": {
@@ -11734,8 +12454,12 @@
             "sha256": "55f59e3f07eb6c7de902be0fa9ef9bcb860d58412290b9306db3a8e0bab8f384",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0134-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1836
+            }
         },
         {
             "record": {
@@ -12066,8 +12790,12 @@
             "sha256": "6100c4af37ec274bddd4101bb280c5f7592e5bdf234d56d3bc23545702898a05",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0135-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "4-1",
+                "correct": true,
+                "rps": 0.0542
+            }
         },
         {
             "record": {
@@ -12398,8 +13126,12 @@
             "sha256": "54776f591102f498c8719bbabf1f604e116f7ee56638578985251c485ccaa30c",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0136-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "5-0",
+                "correct": true,
+                "rps": 0.0328
+            }
         },
         {
             "record": {
@@ -12730,8 +13462,12 @@
             "sha256": "0bc0d91aca25f17bbacb769ec1fd04a93695605f56ad9a662058cf5747eb2057",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0137-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-3",
+                "correct": false,
+                "rps": 0.4092
+            }
         },
         {
             "record": {
@@ -13060,8 +13796,12 @@
             "sha256": "6496df2ab37e1ed2fe3226c2c01bf9c2f7da23062c6f8d09f8266642b61189e3",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0138-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-1",
+                "correct": true,
+                "rps": 0.2552
+            }
         },
         {
             "record": {
@@ -13392,8 +14132,12 @@
             "sha256": "b4358878621b9b0d7b786478440fd3aa5c3a6acb24de5df2cac6034d18c3ddb1",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0139-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.1724
+            }
         },
         {
             "record": {
@@ -13724,8 +14468,12 @@
             "sha256": "50417021ad02882dd96d5dd12e1e230924ef56c0067929e123ab653500d7f20a",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0140-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-2",
+                "correct": false,
+                "rps": 0.4747
+            }
         },
         {
             "record": {
@@ -14056,8 +14804,12 @@
             "sha256": "d6d7568ef78448bdb9662e95950ae2b7d3423678b5386997381a735b91b28183",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0141-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-1",
+                "correct": false,
+                "rps": 0.3151
+            }
         },
         {
             "record": {
@@ -14388,8 +15140,12 @@
             "sha256": "dbe50a62e4c0ffae40051d96496a75bde0dee9de0cd47214dd8816094f4b4cf3",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0142-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-3",
+                "correct": false,
+                "rps": 0.2766
+            }
         },
         {
             "record": {
@@ -14720,8 +15476,12 @@
             "sha256": "a79750d2bd3edc5ffda471b21cf98eeceefef2e04df0c82a763c25283202c023",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0158-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-2",
+                "correct": false,
+                "rps": 0.3993
+            }
         },
         {
             "record": {
@@ -15052,8 +15812,12 @@
             "sha256": "4a42106bf17122954e776f45c68926377eeeef750ea74f2c562d68d72ce01092",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0159-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-4",
+                "correct": true,
+                "rps": 0.2045
+            }
         },
         {
             "record": {
@@ -15384,8 +16148,12 @@
             "sha256": "9ac11c3bf522a2ef4188369ded8b0f34066bcf3de8391f3dd6923a5384282d7d",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0160-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-0",
+                "correct": false,
+                "rps": 0.1732
+            }
         },
         {
             "record": {
@@ -15716,8 +16484,12 @@
             "sha256": "bca1cf317cbd5947c2dde1851d35f12921f2c42221df543ae3c58a47d1d78baa",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0161-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-0",
+                "correct": true,
+                "rps": 0.2676
+            }
         },
         {
             "record": {
@@ -16048,8 +16820,12 @@
             "sha256": "418855bdbae3a7d9cae7bc389e7265e1ccea2b2b35aa4c68b83620315ddc9ed8",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0044-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.2515
+            }
         },
         {
             "record": {
@@ -16380,8 +17156,12 @@
             "sha256": "11c179f5fc6ea2a78aaebf64929e038eca501b5970a8bfdac82d3cadc1a8588d",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0045-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-2",
+                "correct": true,
+                "rps": 0.2092
+            }
         },
         {
             "record": {
@@ -16712,8 +17492,12 @@
             "sha256": "3e0f010a172012cd525ed55db1f4ec3bd29aff4ba9353e86083aad016edbb17a",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0046-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-1",
+                "correct": false,
+                "rps": 0.3764
+            }
         },
         {
             "record": {
@@ -17044,8 +17828,12 @@
             "sha256": "dda0a151ed422a87f6819a39b6953dfd530adf6886183e9fe83369d0f6c3c953",
             "commit": "5c467b57552ad49f350b884160fdbd20a8f81331",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0047-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-3",
+                "correct": false,
+                "rps": 0.299
+            }
         },
         {
             "record": {
