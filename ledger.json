@@ -7,6 +7,1002 @@
     "records": [
         {
             "record": {
+                "away": "zulte-waregem",
+                "batch_id": "2026-12-26T0010Z-model-predict",
+                "competition": "belgian-pro-league",
+                "cutoff_utc": "2026-12-26T00:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "be-2627-0045",
+                "home": "kv-mechelen",
+                "inputs": {
+                    "elo_away": 1392.6,
+                    "elo_home": 1412.3,
+                    "goals": {
+                        "lambda_raw": [
+                            1.664885,
+                            1.523123
+                        ],
+                        "league_total": 2.869264
+                    },
+                    "lambda_away": 1.49245,
+                    "lambda_home": 1.631357,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-26T19:05:53Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.411363,
+                        0.2379,
+                        0.350738
+                    ],
+                    "p_elo": [
+                        0.440866,
+                        0.280426,
+                        0.278709
+                    ],
+                    "p_market": [
+                        0.320809,
+                        0.270983,
+                        0.408208
+                    ],
+                    "p_stat": [
+                        0.429706,
+                        0.257303,
+                        0.312991
+                    ],
+                    "retained_mass": 0.999999999666,
+                    "rho": -0.017887,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T18:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T19:08:04Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6292,
+                    "draw_risk": false,
+                    "over_2_5": 0.5988,
+                    "p": [
+                        0.4297,
+                        0.2573,
+                        0.313
+                    ],
+                    "p_display": [
+                        43,
+                        25.7,
+                        31.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1165,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0916,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0733,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0715,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0697,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.93,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.24,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Mechelen are missing four players listed as out, including forward Benito Raman and defender Kobe Corbanie, and three more are doubtful; this comes from one source only, so the absences are not fully confirmed.",
+                                "Mechelen sit 16th on 13 points, just 1 point above the relegation zone, so they need points more urgently than Zulte-Waregem, who are 8th and 7 points clear of relegation.",
+                                "Mechelen have played 2 matches in the 14 days before this one against Zulte-Waregem's 1, although both sides have had 8 rest days."
+                            ],
+                            "score": "1-2"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.94,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.25,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Mechelen have several injuries including six-start forward Benito Raman and defensive regular Kobe Corbanie, though all listed absences are supported by only one source.",
+                                "Mechelen are only one point above relegation and therefore have greater urgency, but their underlying results leave that pressure difficult to convert.",
+                                "Zulte-Waregem are unbeaten in their last four matches and scored 11 goals in them, while Mechelen have won none of their last six."
+                            ],
+                            "score": "1-2"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 0.92,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.26,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "KV Mechelen has multiple confirmed absences including a forward and key midfielders, reducing their potential goals by roughly 10-15%.",
+                                "KV Mechelen is just 1 point above relegation and needs points more urgently than 8th-placed Zulte-Waregem, who have a safer gap.",
+                                "Despite recent losses, KV Mechelen has shown some cup success and competitive fights, while Zulte-Waregem's form includes a few strong wins and draws indicating competitive resilience."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1.03,
+                            "m_home": 0.94,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Team news is from one source: Mechelen are missing Raman plus several regular starters, so a scorer and some depth are out and their attack is thinner.",
+                                "Mechelen are only 1 point above the relegation zone, while Zulte-Waregem are 7 points clear, so the home side need the result more urgently.",
+                                "Mechelen have lost four of their last five matches, while Zulte-Waregem arrive with a much steadier recent run, which nudges the edge toward the away side."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 0.91,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.25,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "This is a relegation-pressure game for KV Mechelen, only 1 point above the drop zone, while Zulte-Waregem are 7 points clearer.",
+                                "Mechelen's attacking depth is hit by Raman, a forward with 1 league goal, plus several single-source injury doubts and absences; Zulte's listed doubts are fringe players.",
+                                "The league profile favours home sides historically, but Mechelen's weak home defence, 20 goals conceded in 7 home league games, makes a draw or away goal likely."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.26,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "KV Mechelen lists Raman, Corbanie and Decherf out (single source, modest starts/goals/assists) plus doubtful forward Boersma, so home expected goals are trimmed.",
+                                "Mechelen sits one point above the relegation zone with 19 left, while Zulte-Waregem is 7 points clear at 8th, making this more urgent for the home side.",
+                                "Mechelen has lost four of five recent matches and is 2W-1D-4L at home, while Zulte-Waregem is 2W-3D-3L away with a run of late wins."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 0.92,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.26,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "KV Mechelen are missing four confirmed injured players including regular starters Benito Raman (6 of 15 starts, 1 goal), Kobe Corbanie (7 starts) and Marco Decherf (5 starts), with three more doubtful, from one source only — Zulte-Waregem's",
+                                "Mechelen have lost five of their last six in all competitions including 0-4 and 1-5 home heavy defeats, while Zulte-Waregem are unbeaten in four (2W 2D) with 10 goals scored — a sharp contrast in how each side arrives at this match.",
+                                "Mechelen sit 16th, only 1 point above the relegation zone, so despite the desperation they must lean on a depleted squad, whereas Zulte-Waregem in 8th are 7 points clear of trouble and can play with more freedom."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.99,
+                            "m_home": 0.89,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.28,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "KV Mechelen faces significant defensive and midfield absences with Kobe Corbanie and Marco Decherf out, impacting a side that has already conceded 33 goals this season.",
+                                "Zulte-Waregem enters this match in emphatic form, having won their last two league matches with 7 goals scored, while KV Mechelen has failed to win in their last four league appearances.",
+                                "KV Mechelen is in a relegation dogfight, sitting just 1 point above the drop zone, which adds pressure that historically hurts bottom-placed teams in the Belgian Pro League."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.25,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "KV Mechelen is just 1 point above the relegation zone and needs home points to avoid dropping out of the Belgian Pro League",
+                                "Zulte-Waregem has played 1 match in the last 14 days compared to KV Mechelen's 2, giving them better match freshness",
+                                "Zulte-Waregem has earned more points in recent matches, with 3 wins in their last 5 fixtures versus KV Mechelen's 1 win"
+                            ],
+                            "score": "1-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "3/9",
+                    "ai_combined": [
+                        0.3985,
+                        0.2622,
+                        0.3393
+                    ],
+                    "p_adj": [
+                        0.413375,
+                        0.261531,
+                        0.325094
+                    ],
+                    "p_llm": [
+                        0.34026,
+                        0.261994,
+                        0.397746
+                    ],
+                    "p_shadow": [
+                        0.398512,
+                        0.262229,
+                        0.339259
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "kv-mechelen-vs-zulte-waregem-2026-12-27"
+            },
+            "sha256": "be5f2ca73b6cef660fcb5a791589de75170dca9e0072d812ae0d0e5d71733d00",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/be-2627-0045-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "arsenal",
+                "batch_id": "2026-12-26T0010Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-26T00:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0166",
+                "home": "crystal-palace",
+                "inputs": {
+                    "elo_away": 1806.3,
+                    "elo_home": 1457.2,
+                    "goals": {
+                        "lambda_raw": [
+                            0.895022,
+                            1.903257
+                        ],
+                        "league_total": 2.830466
+                    },
+                    "lambda_away": 1.960417,
+                    "lambda_home": 0.921901,
+                    "last_result_used": "2026-12-21",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-12-26T19:05:53Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.162527,
+                        0.235974,
+                        0.601499
+                    ],
+                    "p_elo": [
+                        0.12314,
+                        0.226411,
+                        0.650449
+                    ],
+                    "p_market": [
+                        0.118461,
+                        0.18628,
+                        0.695259
+                    ],
+                    "p_stat": [
+                        0.140502,
+                        0.230506,
+                        0.628992
+                    ],
+                    "retained_mass": 0.999999999959,
+                    "rho": -0.085699,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T19:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T19:08:04Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5244,
+                    "draw_risk": false,
+                    "over_2_5": 0.5514,
+                    "p": [
+                        0.1405,
+                        0.2305,
+                        0.629
+                    ],
+                    "p_display": [
+                        14.1,
+                        23,
+                        62.9
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-2",
+                    "top_score_overall": "0-2",
+                    "top_scores": [
+                        {
+                            "p": 0.1114,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.1098,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1047,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1027,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0728,
+                            "score": "0-3"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.9,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.56,
+                                "draw": 0.24,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Crystal Palace are missing Jean-Philippe Mateta, who scored 5 of their 22 league goals, and Ismaila Sarr, with Tyrick Mitchell and Jørgen Strand Larsen doubtful, so their attack loses its main scorer.",
+                                "Palace sit 18th, one point below safety, so a result matters more to them, while Arsenal lead the table by 6 points and can afford to rotate.",
+                                "This season 43% of Premier League matches have ended in a home win, 29% in a draw and 28% in an away win, and Arsenal's 6-point lead over the rest of the table makes an away win the likeliest outcome here."
+                            ],
+                            "score": "1-2"
+                        },
+                        "gpt": {
+                            "m_away": 0.98,
+                            "m_home": 0.86,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.24,
+                                "home": 0.16
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Palace are without Mateta (five league goals) and several defensive options, while doubtful Strand Larsen could remove another three-goal regular forward.",
+                                "Palace are one point from safety and need a result, but Arsenal's 11 wins from 16 and six-point lead reflect a substantial underlying gap.",
+                                "Arsenal are unbeaten in the last seven meetings and have won five, including each of the last two at Selhurst Park."
+                            ],
+                            "score": "0-2"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.57,
+                                "draw": 0.25,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Crystal Palace has multiple key absences including their top scorer Mateta (23% of goals) and important defenders, weakening their chances further.",
+                                "Crystal Palace is fighting relegation just 1 point from safety, needing points badly; Arsenal leads the league by 6 points and can afford a cautious away approach.",
+                                "Crystal Palace's recent mixed results include a win over Manchester United but inconsistent form; Arsenal has been strong and consistent in recent matches."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1.05,
+                            "m_home": 0.9,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.58,
+                                "draw": 0.23,
+                                "home": 0.19
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Palace are without Mateta, who has 5 league goals (23% of their total), plus Chilwell and Doucoure, so their attack is weakened more than Arsenal's.",
+                                "Palace are 18th and 1 point from safety, while Arsenal are top and 6 clear, so the points pressure sits far more on the home side.",
+                                "Arsenal have won four of the last five league meetings and the last two at Selhurst Park ended 1-0 and 2-1, pointing to another narrow away win."
+                            ],
+                            "score": "0-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.97,
+                            "m_home": 0.85,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.52,
+                                "draw": 0.28,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Palace are without Mateta, their main scorer with 23% of their league goals, plus regular starters Mitchell and Strand Larsen are doubtful.",
+                                "Palace are 18th and only 1 point from safety, so they need the points more than Arsenal, who are 6 points clear at the top.",
+                                "Arsenal have won their last two league matches and remained unbeaten in eight away league games, while Palace have lost five of seven home league matches."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.95,
+                            "m_home": 0.85,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.69,
+                                "draw": 0.21,
+                                "home": 0.1
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Crystal Palace are missing Mateta (out, 5 league goals / 23% of goals) and have Strand Larsen doubtful (3 goals / 14%), plus Chilwell out; Arsenal are only missing doubtful Saka (3 goals / 11%).",
+                                "Palace are 1 point from safety with 22 games left, while Arsenal are top and 6 points clear, so the home side's priority is a result but the away side can afford pressure.",
+                                "Palace are poor at home (2W 0D 5L, 11-17) with recent mixed results, while Arsenal are in strong form away (4W 3D 1L, 9-7) and have lost few meetings."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.97,
+                            "m_home": 0.85,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.26,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Crystal Palace are missing Mateta (23% of their league goals), Strand Larsen (14%, doubtful) plus Doucoure, Timber and several defenders — a severe blow to a side with only 22 goals in 16 games; Arsenal's only issue is Saka (doubtful, 11% o",
+                                "Palace's home record of 2W 0D 5L (11-17) and Arsenal's away 4W 3D 1L (9-7) show a leaky Palace defence against a side that rarely loses on the road, with Arsenal coming off wins over Bournemouth and Manchester United.",
+                                "Arsenal have won four of the last five league meetings (including 5-0 and 1-5 scorelines), and Palace sit 18th, 1 point from safety, while Arsenal lead by 6 — a large quality gap reflected in the head-to-head."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.95,
+                            "m_home": 0.85,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.28,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Crystal Palace are without 23% of their league goals due to Jean-Philippe Mateta's injury, compounded by the uncertainty over Tyrick Mitchell and Jørgen Strand Larsen.",
+                                "Arsenal have gone unbeaten in their last four league matches against Crystal Palace, including a 2-1 win at home earlier this season.",
+                                "While away wins are less common than home wins or draws in this league, Arsenal's status as league leaders at a struggling 18th-place opposition elevates their chance of an away victory above base rates."
+                            ],
+                            "score": "0-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.55,
+                                "draw": 0.27,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Crystal Palace is 1 point from relegation needing points, while Arsenal aim to extend their lead at the top of the Premier League.",
+                                "Crystal Palace is missing their top scorer Jean-Philippe Mateta (23% of league goals) and regular defender Tyrick Mitchell.",
+                                "Arsenal have won 4 of the last 5 league meetings with Crystal Palace, mostly by multiple goals."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.1398,
+                        0.2357,
+                        0.6245
+                    ],
+                    "p_adj": [
+                        0.130794,
+                        0.231199,
+                        0.638006
+                    ],
+                    "p_llm": [
+                        0.180468,
+                        0.25208,
+                        0.567453
+                    ],
+                    "p_shadow": [
+                        0.139779,
+                        0.235715,
+                        0.624506
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "crystal-palace-vs-arsenal-2026-12-27"
+            },
+            "sha256": "4d9b49ab025d337d9d80f50d13d8e1151e14080c9d844c99a7f2d1c6985b730d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0166-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "hellas-verona",
+                "batch_id": "2026-12-26T0010Z-model-predict",
+                "competition": "serie-b",
+                "cutoff_utc": "2026-12-26T00:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "sb-2627-0080",
+                "home": "sampdoria",
+                "inputs": {
+                    "elo_away": 1406.7,
+                    "elo_home": 1323.2,
+                    "goals": {
+                        "lambda_raw": [
+                            1.286941,
+                            1.143846
+                        ],
+                        "league_total": 2.575403
+                    },
+                    "lambda_away": 1.201785,
+                    "lambda_home": 1.352128,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2026-12-26T19:05:53Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.386837,
+                        0.295299,
+                        0.317864
+                    ],
+                    "p_elo": [
+                        0.333228,
+                        0.285248,
+                        0.381524
+                    ],
+                    "p_market": [
+                        0.324027,
+                        0.304044,
+                        0.371929
+                    ],
+                    "p_stat": [
+                        0.358875,
+                        0.292606,
+                        0.348518
+                    ],
+                    "retained_mass": 0.999999999728,
+                    "rho": -0.083504,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0421,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-27T18:30:00Z",
+                "late": false,
+                "locked_at": "2026-12-26T19:08:04Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5306,
+                    "draw_risk": false,
+                    "over_2_5": 0.4676,
+                    "p": [
+                        0.3589,
+                        0.2926,
+                        0.3485
+                    ],
+                    "p_display": [
+                        35.9,
+                        29.3,
+                        34.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1397,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0901,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.09,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0866,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0824,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.93,
+                            "m_home": 0.92,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.29,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Sampdoria are missing suspended defender Gartenmann and injured regulars Cicconi and Di Pardo, and Verona's leading scorer Amin Sarr (4 league goals, 15% of the team's) is out, all from a single source each.",
+                                "Both sides are mid-table with 20 league games left, Sampdoria 3 points off the play-off places and Verona 4 points off, so neither is under heavy pressure and the match is likely to be cautious.",
+                                "This season 42% of Serie B matches have ended in home wins, 30% in draws and 28% in away wins, so the home side is a modest favourite before team news."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 0.88,
+                            "m_home": 0.93,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.31,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Verona are without Sarr, their 14-start forward with four goals and four assists, while Sampdoria have three absent regular starters; all listed news is from one source.",
+                                "Sampdoria's five wins in their last seven home league matches contrast with Verona's one away win in eight, strengthening the home edge despite Sampdoria's absences.",
+                                "Both are within four points of the play-off places, so this is a direct chance for Sampdoria to open a gap over a nearby rival."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.91,
+                            "m_home": 0.93,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.29,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both teams have several key players out, significantly weakening their squads with Sampdoria missing multiple starters including defenders and midfielders, and Hellas Verona missing their main forward and other starters.",
+                                "Both teams sit just outside promotion play-off places and need points to close the gap, making this a keenly contested match between mid-table sides.",
+                                "Sampdoria has a stronger recent form with several wins in their last ten matches, while Verona has more draws and losses, suggesting home advantage might be decisive."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.91,
+                            "m_home": 0.97,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "The team-news list is single-source, but Verona’s biggest loss is Amin Sarr, a regular starter with 4 goals and 4 assists, while Sampdoria also miss several regulars in defense and midfield.",
+                                "Both sides are only 3-4 points off the promotion play-off places, so a win would matter more than settling for a draw.",
+                                "Sampdoria’s 5 home wins in 8 and Verona’s 1 away win in 8 point to a narrow home lean rather than a clear gap."
+                            ],
+                            "score": "1-0"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.92,
+                            "m_home": 0.94,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Both sides lose meaningful attackers or regulars: Sampdoria miss Gartenmann, Cicconi and Di Pardo, while Verona lose Amin Sarr, who started 14 games and produced 4 goals and 4 assists; all team-news items are one-source.",
+                                "Sampdoria’s home record is strong at 5 wins from 8, while Verona have just 1 away win in 8, which offsets Verona’s slightly better overall attacking output.",
+                                "This is a tight mid-table play-off chase: Sampdoria are 3 points off 8th and Verona 4 points off it, so neither can treat the match as low-stakes."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.88,
+                            "m_home": 0.92,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.29,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are missing regular starters; Hellas have lost Sarr (4 goals, 15% of team output) and Bradarić, while Sampdoria are without Gartenmann, Di Pardo, Verschaeren and Cicconi, with one-source injury reports.",
+                                "Both sit near the promotion play-off places (3 and 4 points behind 8th), so this is a points-swing match rather than a routine league fixture.",
+                                "Home Sampdoria have been solid at Ferraris (5W 0D 3L, 13-9) while away Verona are weaker (1W 3D 4L, 8-12), though both sides are on mixed recent runs."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.92,
+                            "m_home": 0.9,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.3,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Sampdoria lose three regular starters (Gartenmann suspended, Cicconi and Di Pardo out) plus Verschaeren, cutting roughly a third of their usual starting XI, while Verona's main scorer Sarr (4 goals, 4 assists) is out — both attacks weakened",
+                                "Sampdoria's home form (5W 0D 3L, 13-9) is decisive in all-or-nothing fashion, while Verona's away record is 1W 3D 4L with only 8 goals — a draw-prone visitor meeting an all-or-nothing home side.",
+                                "Serie B base rates this season are 42% home win, 30% draw, 28% away win, and both sides sit mid-table with only 3-4 points separating them from the play-offs."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.35,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Sampdoria is missing three regular starters including defenders Gartenmann and Di Pardo, significantly weakening their defensive stability at home.",
+                                "Sampdoria is in strong form with four wins in their last five league matches, while Hellas Verona has won only one of their last five.",
+                                "Sampdoria is only 3 points away from the promotion play-off spots (8th), making motivation for a home win high despite their high away loss record."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.32,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Hellas Verona is missing regular starting forward Amin Sarr, who contributes 15% of the team's league goals, reducing their attacking options",
+                                "Sampdoria has won 4 of their last 5 home Serie B matches, showing strong recent home form",
+                                "Both sides are within 4 points of the promotion play-off places, making this a critical match for gaining ground"
+                            ],
+                            "score": "1-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.3716,
+                        0.3011,
+                        0.3273
+                    ],
+                    "p_adj": [
+                        0.357939,
+                        0.299432,
+                        0.342629
+                    ],
+                    "p_llm": [
+                        0.426676,
+                        0.303996,
+                        0.269328
+                    ],
+                    "p_shadow": [
+                        0.371629,
+                        0.301062,
+                        0.32731
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "sampdoria-vs-hellas-verona-2026-12-27"
+            },
+            "sha256": "814e8f00c010f6923a9fac0e79296f58377fcc58988df20bdc4015d7d3782717",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sb-2627-0080-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "antwerp",
                 "batch_id": "2026-12-26T0010Z-model-predict",
                 "competition": "belgian-pro-league",
@@ -332,7 +1328,7 @@
                 "slug": "kaa-gent-be-vs-antwerp-2026-12-27"
             },
             "sha256": "6ca0ecb0e54ca79014a04f8aa6a2da54ca32de9bb2c9e87ad63238645be7342e",
-            "commit": "pending",
+            "commit": "c8aab549be874bd3d81c5d1964109042cbaf5418",
             "file": "https://thetouchlineatlas.com/ledger/be-2627-0044-r1.json",
             "status": "pending",
             "result": null
@@ -7750,8 +8746,12 @@
             "sha256": "53d3088950adba739ab561d0f9ad7afdd302e9d1a3932ba8b31925be9e2e6360",
             "commit": "e39a38c7704c58ace53687fd8b513e7aa41d311a",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0071-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "6-0",
+                "correct": true,
+                "rps": 0.2081
+            }
         },
         {
             "record": {
