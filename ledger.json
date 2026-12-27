@@ -7,6 +7,338 @@
     "records": [
         {
             "record": {
+                "away": "arouca",
+                "batch_id": "2026-12-25T0010Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-25T00:10:32Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0128",
+                "home": "gil-vicente",
+                "inputs": {
+                    "elo_away": 1451.3,
+                    "elo_home": 1469.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.297293,
+                            1.017092
+                        ],
+                        "league_total": 2.70368
+                    },
+                    "lambda_away": 1.114189,
+                    "lambda_home": 1.421139,
+                    "last_result_used": "2026-12-22",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-27T19:05:56Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.436162,
+                        0.26524,
+                        0.298598
+                    ],
+                    "p_elo": [
+                        0.439238,
+                        0.280624,
+                        0.280137
+                    ],
+                    "p_market": [
+                        0.457463,
+                        0.283417,
+                        0.259121
+                    ],
+                    "p_stat": [
+                        0.452365,
+                        0.264767,
+                        0.282869
+                    ],
+                    "retained_mass": 0.999999999959,
+                    "rho": 0.053123,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-28T18:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-27T19:08:06Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5067,
+                    "draw_risk": false,
+                    "over_2_5": 0.4614,
+                    "p": [
+                        0.4524,
+                        0.2647,
+                        0.2829
+                    ],
+                    "p_display": [
+                        45.2,
+                        26.5,
+                        28.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1254,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1207,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0902,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0889,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.081,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.99,
+                            "m_home": 0.97,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.27,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Gil Vicente's doubtful list includes Marvin Elimbi, a regular defender who started 9 of 15 league games, but it is single-source, so I have only applied a small reduction.",
+                                "Both sides are sixth and seventh on 23-24 points, 14-15 above the relegation zone, so neither side is under pressure and a cautious draw-leaning match is plausible.",
+                                "The last five league meetings were all low-scoring or split, with four of five ending level or with a single-goal margin, which supports a close result."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.29,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Gil Vicente's regular-starting defender Marvin Elimbi is only doubtful and listed by one source, so there is no confirmed team-news downgrade.",
+                                "Four of the last five league meetings were draws, including three consecutive draws before Arouca's 3-1 win here in May.",
+                                "Gil Vicente have won two of their past three league matches, but their even home record (3W-2D-3L, 8-8 goals) keeps this close."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.3,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Gil Vicente has three doubtful regular starters in defense, potentially weakening their lineup, while Arouca's doubtful players are less regularly started.",
+                                "Gil Vicente and Arouca have mixed recent results, but Gil Vicente's home form is balanced and Arouca's away record is slightly weaker, suggesting a tight match.",
+                                "Recent meetings have been close with draws dominant, supporting a likely evenly contested game."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.33,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "The last five league meetings produced four draws and one Arouca win, so these sides have recently been hard to separate.",
+                                "One source lists Marvin Elimbi doubtful for Gil Vicente; as a regular-starter defender, his absence would matter more than the other doubts.",
+                                "Primeira Liga results this season are fairly balanced (40% home wins, 37% away), which fits a close match and keeps the draw very live."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.28,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "These sides have drawn four of their last five league meetings, with Arouca winning the other.",
+                                "Gil Vicente have more recent wins but also heavy home losses, while Arouca arrive on three straight draws.",
+                                "Gil Vicente have several doubts, including regular defender Marvin Elimbi from one source, so their backline may be slightly weakened."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.28,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Gil Vicente have multiple injury doubts, including regular starter defender Marvin Elimbi (9/15 league starts, one source), plus Tchaptchet and Gilbert; Arouca's doubts are less significant (Pedro Santos only 1/15).",
+                                "Recent league meetings were narrow and often level: 2-2, 1-1, 1-1, 2-2 and 1-3, supporting a low-scoring, draw-leaning match.",
+                                "Gil Vicente (6th) and Arouca (7th) are nearly level on points and both well clear of relegation, with equal rest days, so neither side has a desperate push."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.26,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Gil Vicente lose defender Marvin Elimbi, a regular starter with 9 of 15 league starts, plus two other doubtful defenders (one source each for two of them), weakening their back line more than Arouca's doubts, where Pedro Santos has started ",
+                                "The last five league meetings produced four draws and Arouca won the most recent 3-1, and the cup meeting also went to Arouca 4-1, so these sides historically cancel each other out or edge to the visitors.",
+                                "With the sides level on 24 and 23 points and both solid mid-table, the league's 40/24/37 home-win split and Arouca's 2W 3D 3L away record point to a tight, low-scoring draw as the likeliest outcome."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.28,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Gil Vicente faces the doubtful status of regular starter Marvin Elimbi, a 9-start defender, while Arouca's squad notes cite no similar regular starters.",
+                                "The last five league meetings between these sides went to the scoreline only once, with the other four finishing in draws and the two most recent all ending 2-2 or 1-1.",
+                                "Gil Vicente's recent home form is inconsistent (3W 2D 3L), while Arouca's away record (2W 3D 3L) suggests they are capable of earning points on the road."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.26,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Five of the last six league matches between Gil Vicente and Arouca have ended in draws",
+                                "Gil Vicente has won 5 of its last 10 matches while Arouca has won only 3 in the same period",
+                                "Gil Vicente has a doubtful regular defender from one source, potentially limiting its defensive options"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "8/9",
+                    "ai_combined": [
+                        0.433,
+                        0.2705,
+                        0.2965
+                    ],
+                    "p_adj": [
+                        0.446167,
+                        0.266939,
+                        0.286895
+                    ],
+                    "p_llm": [
+                        0.381343,
+                        0.283086,
+                        0.335571
+                    ],
+                    "p_shadow": [
+                        0.433026,
+                        0.270499,
+                        0.296475
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "gil-vicente-vs-arouca-2026-12-28"
+            },
+            "sha256": "d4d124b677e62ee79bb997e3a87dca5f1191f462024df237a9a671b958e4025f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0128-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "braga",
                 "batch_id": "2026-12-27T0010Z-model-predict",
                 "competition": "primeira-liga",
@@ -332,7 +664,7 @@
                 "slug": "maritimo-vs-braga-2026-12-28"
             },
             "sha256": "c5d68dc679d200c44b63dbafc761762e335e612c39627794316d69b39302efd6",
-            "commit": "pending",
+            "commit": "7f7c8d3d05d7a6ddbba0a0cb5105247dcd120bda",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0127-r1.json",
             "status": "pending",
             "result": null
@@ -2326,8 +2658,12 @@
             "sha256": "5e42b80920dcae9a5b5ddaa836bf61303736b5e7d9529a3b2f9b5096f1f7de12",
             "commit": "d4385c0eae54bebd5b86fc1ecb071ec3d207c8c0",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0165-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.1983
+            }
         },
         {
             "record": {
@@ -2658,8 +2994,12 @@
             "sha256": "153feeec4a8373e8858553f95cef59b2cdaf0287891390b44ac0392f2245aeff",
             "commit": "d4385c0eae54bebd5b86fc1ecb071ec3d207c8c0",
             "file": "https://thetouchlineatlas.com/ledger/sb-2627-0079-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-0",
+                "correct": true,
+                "rps": 0.2673
+            }
         },
         {
             "record": {
