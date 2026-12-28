@@ -7,6 +7,338 @@
     "records": [
         {
             "record": {
+                "away": "famalicao",
+                "batch_id": "2026-12-27T1810Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-27T18:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0130",
+                "home": "casa-pia",
+                "inputs": {
+                    "elo_away": 1505.6,
+                    "elo_home": 1350.2,
+                    "goals": {
+                        "lambda_raw": [
+                            0.955484,
+                            1.343013
+                        ],
+                        "league_total": 2.708447
+                    },
+                    "lambda_away": 1.476675,
+                    "lambda_home": 1.050578,
+                    "last_result_used": "2026-12-27",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-28T19:05:55Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.273223,
+                        0.263362,
+                        0.463414
+                    ],
+                    "p_elo": [
+                        0.264215,
+                        0.278174,
+                        0.457611
+                    ],
+                    "p_market": [
+                        0.327415,
+                        0.285484,
+                        0.387102
+                    ],
+                    "p_stat": [
+                        0.259754,
+                        0.261931,
+                        0.478315
+                    ],
+                    "retained_mass": 0.999999999933,
+                    "rho": 0.052864,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-29T18:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-28T19:08:26Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4989,
+                    "draw_risk": false,
+                    "over_2_5": 0.4593,
+                    "p": [
+                        0.2598,
+                        0.2619,
+                        0.4783
+                    ],
+                    "p_display": [
+                        26,
+                        26.2,
+                        47.8
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "0-1",
+                    "top_scores": [
+                        {
+                            "p": 0.125,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.124,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0919,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0875,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0852,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.27,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Casa Pia sit 16th on 11 points, only 2 above the relegation zone with 19 games left, so they need points more urgently than 10th-placed Famalicão, who are 8 points clear of danger.",
+                                "Famalicão lose regular starting defender Finn van Breemen (10 of 15 league starts) and Otar Mamageishvili, while Leny Meyer is doubtful with no league starts; Casa Pia's Ricardo Batista is doubtful on one source only, so his status is uncon",
+                                "This season 40% of Primeira Liga matches have ended in a home win, but Casa Pia have won none of their 7 home league games, so the league base rate is a weak guide here."
+                            ],
+                            "score": "0-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1.04,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.51,
+                                "draw": 0.27,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Famalicão are without regular-starting defender Finn van Breemen, modestly improving Casa Pia's attacking outlook; Ricardo Batista and Otar Mamageishvili are listed by one source only, so no further effect is assumed.",
+                                "Casa Pia are only two points above the relegation zone, increasing the importance of avoiding another home defeat.",
+                                "Casa Pia have lost six of seven league home matches and scored only two home league goals, which strongly limits their home-win case despite Famalicão's defensive absence."
+                            ],
+                            "score": "0-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.27,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Famalicão's regular starter defender Finn van Breemen is out, slightly weakening their defense.",
+                                "Casa Pia are just 2 points above relegation and urgently need points more than mid-table Famalicão.",
+                                "Casa Pia's poor home record (0W in 7) contrasts with Famalicão's better away form (2W, 3D, 3L), favoring Famalicão."
+                            ],
+                            "score": "0-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 1.03,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.31,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Famalicão are without regular starter Finn van Breemen (10 of 15 league starts), which slightly weakens their defence; Casa Pia's Ricardo Batista is only a one-source doubt, so I weight that lightly.",
+                                "Casa Pia are only 2 points above the relegation zone, so they need the result more than Famalicão, who are 8 points clear.",
+                                "Casa Pia's 0W1D6L home record with just 2 goals in 7 is the biggest on-field difference, while Famalicão have been more competitive away at 2W3D3L."
+                            ],
+                            "score": "0-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.96,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.29,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Casa Pia are only 2 points above the relegation zone, so this is a much bigger pressure match for them than for Famalicão, who are 8 points clear.",
+                                "Casa Pia have scored only 2 goals in 7 home league games and conceded 17, making their home attack the clearest weakness in this match.",
+                                "Famalicão lose regular defender Finn van Breemen, a 10-game starter, while several other listed injuries are single-source or non-regular cases."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1.08,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Famalicão is missing Finn van Breemen (regular-starter defender, 1 goal) and Otar Mamageishvili (out, expected back 2027-03-01); Casa Pia only have Ricardo Batista doubtful, single-source.",
+                                "Casa Pia are 0W 1D 6L at home this season with just 2 goals in 7 home games, versus Famalicão away at 2W 3D 3L with 13 scored.",
+                                "Casa Pia sit only 2 points above the relegation zone and need points from a poor home run, while Famalicão (8 above) can be more patient."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.26,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Casa Pia sit 16th, only 2 points above the relegation zone, so they need points but have won none of 7 at home (0W 1D 6L, 2-17 goals).",
+                                "Famalicão lose Finn van Breemen, a regular starter defender who started 10 of 15 league games (2 sources), weakening their back line, with Leny Meyer also doubtful.",
+                                "Famalicão's away form is solid (2W 3D 3L, 13-13) and they beat Casa Pia 2-0 in the last meeting, while Casa Pia have scored just 10 goals in 15 games."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.29,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Casa Pia has won just one of their last five matches and holds a dire 0-win home record this season, suggesting they are well below full strength against a superior side.",
+                                "Famalicão are without regular starter defender Finn van Breemen due to injury, a minor loss that reduces their defensive output slightly but does not significantly impact their goal threat.",
+                                "Head-to-head meetings are closely contested, with the previous two encounters ending 1-1 and 2-1 respectively, indicating a high likelihood of low-scoring outcomes."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.28,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Famalicão is missing regular defender Finn van Breemen (10 league starts), impacting their defensive unit",
+                                "Casa Pia is 2 points above relegation, needing points to avoid dropping out of the top flight",
+                                "Casa Pia has failed to win any of their 7 home league matches this season, scoring only 2 goals in those games"
+                            ],
+                            "score": "0-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.2663,
+                        0.2677,
+                        0.466
+                    ],
+                    "p_adj": [
+                        0.263677,
+                        0.264353,
+                        0.471969
+                    ],
+                    "p_llm": [
+                        0.276579,
+                        0.280981,
+                        0.44244
+                    ],
+                    "p_shadow": [
+                        0.266284,
+                        0.267674,
+                        0.466042
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "casa-pia-vs-famalicao-2026-12-29"
+            },
+            "sha256": "56ce3a69437348ab4794794b78565f0c49ca4d171855f8c9cc87b2a677f39789",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0130-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "blackburn-rovers",
                 "batch_id": "2026-12-26T1705Z-model-predict",
                 "competition": "championship",
@@ -332,7 +664,7 @@
                 "slug": "wrexham-vs-blackburn-rovers-2026-12-29"
             },
             "sha256": "529e4934490ba671ca60e9a6ecf4019db0e2e57696b1c9974cc97ed1ffecc6d3",
-            "commit": "pending",
+            "commit": "d5b385d2847ef6b8d2f696fd09e2451eb979cfcc",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0121-r1.json",
             "status": "pending",
             "result": null
