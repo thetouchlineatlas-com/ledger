@@ -7,6 +7,338 @@
     "records": [
         {
             "record": {
+                "away": "wellington-phoenix",
+                "batch_id": "2026-12-27T1105Z-model-predict",
+                "competition": "a-league",
+                "cutoff_utc": "2026-12-27T11:05:57Z",
+                "data_status": "limited_context",
+                "fixture_id": "al-2627-0024",
+                "home": "melbourne-victory",
+                "inputs": {
+                    "elo_away": 1469.3,
+                    "elo_home": 1528.9,
+                    "goals": {
+                        "lambda_raw": [
+                            1.650173,
+                            1.185161
+                        ],
+                        "league_total": 2.939597
+                    },
+                    "lambda_away": 1.233703,
+                    "lambda_home": 1.717762,
+                    "last_result_used": "2026-12-27",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-28T09:05:50Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.478304,
+                        0.251305,
+                        0.270391
+                    ],
+                    "p_elo": [
+                        0.483243,
+                        0.274003,
+                        0.242754
+                    ],
+                    "p_market": [
+                        0.419482,
+                        0.263076,
+                        0.317442
+                    ],
+                    "p_stat": [
+                        0.463189,
+                        0.271245,
+                        0.265566
+                    ],
+                    "retained_mass": 0.999999999945,
+                    "rho": -0.034266,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.1315,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-29T08:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-28T09:08:00Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5919,
+                    "draw_risk": false,
+                    "over_2_5": 0.5567,
+                    "p": [
+                        0.4632,
+                        0.2712,
+                        0.2656
+                    ],
+                    "p_display": [
+                        46.3,
+                        27.1,
+                        26.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1267,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0911,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0823,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0738,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0669,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.27,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "base_rate",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wellington Phoenix are 2nd, one point off the leaders, while Melbourne Victory are 8th and eight points off the leaders, so Wellington have more to chase and Melbourne are playing for a stronger finish.",
+                                "This season's league base rates are 43% home, 31% draw and 27% away, but Wellington's 5W 1D 2L start and 9-1 away goal record push the away win above that reference.",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for both teams, so no team news adjustment has been applied."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.29,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wellington are one point off the lead, giving the second-placed visitors a clear incentive to sustain their early title challenge.",
+                                "Wellington's unbeaten away record (2W, 1D, 9-1 goals) contrasts with Victory drawing six of their eight league matches, though Victory remain unbeaten at home.",
+                                "One source's unavailable list could not be read for both teams, so no absence-based goal adjustment is applied."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.31,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Wellington Phoenix is 1 point behind the leaders and in 2nd place, needing points to challenge for the title, while Melbourne Victory is 8 points behind and mid-table, so Phoenix may be more motivated.",
+                                "Melbourne Victory has been drawing many recent matches and won only once in their last 10, while Wellington Phoenix's recent form includes more wins but a loss in their previous game.",
+                                "The A-League Men home win probability this season is 43%, draw 31%, and away win 27%, closely matching this forecast."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.33,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wellington Phoenix are 1 point off the leaders, while Melbourne Victory are 8 points back, so the visitors have more to gain from a win.",
+                                "Victory are unbeaten at home but have drawn 2 of 3 there, and Phoenix are 2W1D away with 9 goals scored, which points to a tight game with an away edge.",
+                                "No absences are listed for either side, and with one source unavailable I keep the team-news impact neutral at 1.00."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.29,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Wellington are 1 point behind the leaders while Melbourne Victory are 8 points back, so the visitors need the points more.",
+                                "Wellington have scored 9 goals in 3 away league games and won 2 of them, while Victory have drawn 6 of 8 league matches.",
+                                "No absences are listed, but one source for each team was unavailable, so the empty lists do not confirm full fitness."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.3,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Wellington Phoenix sit 1 point behind the leaders on 16 points, so every point matters, while Melbourne Victory are 8 points behind on 9.",
+                                "Wellington have won 2 of 3 away league matches (9-1) but lost 1-3 to Auckland recently; Melbourne Victory have only 1 league win from 8 games and are deep in a flat home record (1W 2D).",
+                                "A-League base rates this season are 43% home win / 31% draw / 27% away win, but Wellington's table position and stronger goal difference argue for a small shift toward the visitors."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.27,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Wellington Phoenix sit 2nd on 16 points, just 1 behind the leaders, so they need the points to stay in the title race, while Victory are 8th and 8 points adrift.",
+                                "Victory have drawn 6 of 8 league games and 7 of their last 8 in all competitions, showing they keep matches tight but struggle to convert them into wins.",
+                                "Wellington won the last two league meetings (2-1 in Oct 2026) after Victory took the three before that, and Phoenix's away record is 2W 1D with 9 goals scored and only 1 conceded."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.55,
+                                "draw": 0.26,
+                                "home": 0.19
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Wellington Phoenix are chasing the leaders for the title (1 point gap) while Melbourne Victory are 8th and 8 points behind, raising the stakes for the visitors.",
+                                "Wellington Phoenix have won 2 of their last 3 away games and conceded only 1 goal on the road this season, contrasting with Melbourne Victory's 7-match winless run in all competitions.",
+                                "While A-League home wins are common (43% this season), the 7-point gap in current form and the 5-4 head-to-head record favor the superior visiting team."
+                            ],
+                            "score": "0-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.32,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Wellington Phoenix is 1 point behind the A-League Men leaders, needing away points to remain in title contention.",
+                                "Wellington Phoenix has an excellent away record this season, with 2 wins, 1 draw, 0 losses and only 1 goal conceded in 3 matches.",
+                                "Wellington Phoenix won the most recent league meeting with Melbourne Victory, a 2-1 victory in October 2026."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "2/9",
+                    "ai_combined": [
+                        0.4325,
+                        0.2784,
+                        0.2891
+                    ],
+                    "p_adj": [
+                        0.463189,
+                        0.271245,
+                        0.265566
+                    ],
+                    "p_llm": [
+                        0.315014,
+                        0.296285,
+                        0.388701
+                    ],
+                    "p_shadow": [
+                        0.4325,
+                        0.278449,
+                        0.289051
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "melbourne-victory-vs-wellington-phoenix-2026-12-29"
+            },
+            "sha256": "d188a21100494172a90e578403f60ae4dc37a2ede66d88a0c3788adf48397da8",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/al-2627-0024-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "nacional",
                 "batch_id": "2026-12-27T0010Z-model-predict",
                 "competition": "primeira-liga",
