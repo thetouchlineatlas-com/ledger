@@ -7,6 +7,1002 @@
     "records": [
         {
             "record": {
+                "away": "west-ham-united",
+                "batch_id": "2026-12-28T0010Z-model-predict",
+                "competition": "championship",
+                "cutoff_utc": "2026-12-28T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "ch-2627-0132",
+                "home": "southampton",
+                "inputs": {
+                    "elo_away": 1583.7,
+                    "elo_home": 1539.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.836616,
+                            1.470877
+                        ],
+                        "league_total": 2.685501
+                    },
+                    "lambda_away": 1.379167,
+                    "lambda_home": 1.722102,
+                    "last_result_used": "2026-12-26",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2026-12-28T21:05:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.460554,
+                        0.232083,
+                        0.307363
+                    ],
+                    "p_elo": [
+                        0.37345,
+                        0.285504,
+                        0.341045
+                    ],
+                    "p_market": [
+                        0.365679,
+                        0.250723,
+                        0.383598
+                    ],
+                    "p_stat": [
+                        0.40708,
+                        0.266319,
+                        0.326601
+                    ],
+                    "retained_mass": 0.999999999941,
+                    "rho": -0.030161,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.124,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-29T20:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-28T21:08:04Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6244,
+                    "draw_risk": false,
+                    "over_2_5": 0.59,
+                    "p": [
+                        0.4071,
+                        0.2663,
+                        0.3266
+                    ],
+                    "p_display": [
+                        40.7,
+                        26.6,
+                        32.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1215,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0826,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0788,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.07,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0667,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.85,
+                            "m_home": 0.95,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.28,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "West Ham are missing Jarrod Bowen, who has scored 7 league goals (16% of the team's) and assisted 7, and Manor Solomon, a regular starter with 4 assists, both out injured.",
+                                "Both sides are 8 points off automatic promotion and 1 point off the play-off places, so a win would move either side closer to the top six.",
+                                "This season 43% of Championship matches have been home wins and 29% draws, and Southampton have won 9 of 11 home games, so the home side is the modest favourite."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 0.86,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.27,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "West Ham are without Bowen (7 goals, 7 assists) plus regular forward Solomon and Austbo, materially reducing their attacking output; Southampton’s regulars Bree and Downes are also out, while Archer is doubtful from one source.",
+                                "Both sides are one point outside the play-off places, so this is a high-value direct meeting for their promotion pushes.",
+                                "Southampton’s unbeaten 9W-2D home league record, with only eight goals conceded in 11 matches, gives them a substantial St. Mary’s edge."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.85,
+                            "m_home": 0.91,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.24,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "West Ham United are missing their main scorer and key attackers totaling about 22% of their goals, while Southampton also miss important defenders and a midfielder.",
+                                "Both sides are tied on points and close to the promotion play-off places, increasing the stakes for this match.",
+                                "Southampton have been strong at home with 9 wins and 2 draws, while West Ham's away form is more mixed with 4 wins, 5 draws and 2 losses."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.9,
+                            "m_home": 0.98,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are on 35 points and only one point outside the play-off places, so this is a direct top-six race game rather than a routine league fixture.",
+                                "West Ham miss Jarrod Bowen, who has 7 goals and 7 assists, while Southampton only lose regular starters Bree and Downes, so the biggest attacking absence is on the away side.",
+                                "Southampton are 9W2D0L at home, so St Mary's gives them a stronger edge than their mixed recent results suggest."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.86,
+                            "m_home": 0.94,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "West Ham lose first-choice forward Jarrod Bowen, who started 18 league games and produced 7 goals and 7 assists, plus regular starter Manor Solomon.",
+                                "Southampton’s home record is unusually strong at 9 wins from 11 with 28-8 goals, while West Ham are more draw-prone away with 5 draws in 11.",
+                                "Both sides are level on 35 points and only one point off the play-off places, so neither can afford to drop this six-pointer."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.88,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.28,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "West Ham are missing Bowen (16% of goals), Solomon and Austbo, while Southampton lack Bree and Downes but fewer direct scorers.",
+                                "Both clubs are 8-10 points off title/promotion and 1 point off play-off places with 23 games left, so this is a must-win-ish swing match.",
+                                "Southampton are unbeaten at home (9W 2D all season) while West Ham are less dominant away (4W 5D 2L), though both have mixed recent results."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.85,
+                            "m_home": 0.96,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "West Ham lose Jarrod Bowen (7 goals, 7 assists, 16% of team goals) plus Solomon and Austbo, removing roughly a quarter of their attacking output, while Southampton miss Bree and Downes but keep a settled core.",
+                                "Southampton are unbeaten in 11 home league games (9W 2D, 28-8 goals), a run that makes them clear favourites against a West Ham side with only 4 wins from 11 away.",
+                                "Championship base rates favour the home side (43% home wins this season) and both clubs sit level on 35 points, just 1 point off the play-off places, so neither can settle for a draw."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.28,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "West Ham's absence of Jarrod Bowen, who accounts for 14% of their goals and assists, significantly weakens their attack, lowering their expected goals.",
+                                "Southampton's exceptional home record of 9 wins in 11 league matches provides a strong advantage over West Ham's mixed away form of 4 wins in 11.",
+                                "Both teams are in a direct race for the promotion play-off spots, making the stakes high for securing points in this top-half clash."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Southampton have an exceptional home record this Championship season, winning 9 of 11 home matches without defeat",
+                                "West Ham United are missing their regular starting forward Jarrod Bowen, the team's top scorer with 7 league goals, due to injury",
+                                "Both sides are 1 point outside the Championship play-off places, making this a high-stakes match for promotion points"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.4294,
+                        0.2715,
+                        0.2991
+                    ],
+                    "p_adj": [
+                        0.416903,
+                        0.271739,
+                        0.311358
+                    ],
+                    "p_llm": [
+                        0.479135,
+                        0.268477,
+                        0.252388
+                    ],
+                    "p_shadow": [
+                        0.429395,
+                        0.271544,
+                        0.299061
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "southampton-vs-west-ham-united-2026-12-29"
+            },
+            "sha256": "35e71bce8220b42175d218941dc0bee090556039ac0fb51c0727be1caa16a9aa",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ch-2627-0132-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "manchester-city",
+                "batch_id": "2026-12-28T0010Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-28T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0169",
+                "home": "everton",
+                "inputs": {
+                    "elo_away": 1780.9,
+                    "elo_home": 1482.5,
+                    "goals": {
+                        "lambda_raw": [
+                            0.978162,
+                            1.710737
+                        ],
+                        "league_total": 2.813996
+                    },
+                    "lambda_away": 1.787948,
+                    "lambda_home": 1.02231,
+                    "last_result_used": "2026-12-27",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-12-28T21:05:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.20445,
+                        0.260324,
+                        0.535226
+                    ],
+                    "p_elo": [
+                        0.153097,
+                        0.24321,
+                        0.603694
+                    ],
+                    "p_market": [
+                        0.181791,
+                        0.219145,
+                        0.599064
+                    ],
+                    "p_stat": [
+                        0.176339,
+                        0.251536,
+                        0.572125
+                    ],
+                    "retained_mass": 0.999999999903,
+                    "rho": -0.093414,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-29T20:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-28T21:08:04Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5415,
+                    "draw_risk": false,
+                    "over_2_5": 0.5347,
+                    "p": [
+                        0.1763,
+                        0.2516,
+                        0.5721
+                    ],
+                    "p_display": [
+                        17.6,
+                        25.2,
+                        57.2
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1199,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1036,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.1025,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1014,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0702,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.98,
+                            "m_home": 0.98,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.24,
+                                "home": 0.22
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Everton are missing Christian Norgaard (Achilles, 0 league starts) and Jack Grealish is doubtful after 8 league starts, while City lose Mateo Kovacic (2 starts) and Rayan Ait Nouri, who has one source only, so the effect on both sides is sm",
+                                "Everton sit 5 points above the relegation zone and need points, while City are 4 points behind the leaders and still chasing the title.",
+                                "This season away teams have won 28% of Premier League matches, against 42% home wins, and City's away record of 4W 2D 2L fits a side that should be strong favourites here."
+                            ],
+                            "score": "1-2"
+                        },
+                        "gpt": {
+                            "m_away": 0.99,
+                            "m_home": 0.96,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.57,
+                                "draw": 0.25,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Everton's doubtful Jack Grealish has started 8 league matches and his potential absence slightly reduces their attacking options, while City's listed absences are fringe starters; Ait Nouri is reported by one source.",
+                                "Manchester City are four points off the leaders, giving their superior side a strong incentive to press for an away win.",
+                                "Everton have lost four of their last six competitive matches, including a 0-2 home defeat to Sunderland three days ago, whereas City arrive on three straight wins."
+                            ],
+                            "score": "0-2"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.55,
+                                "draw": 0.25,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Manchester City are second, 4 points behind the leaders and more motivated than Everton, who are 5 points above relegation, fighting to avoid the drop zone.",
+                                "Everton have struggled recently with 3 losses in their last 4 matches while Manchester City have won 3 of their last 4, showing better recent form.",
+                                "Premier League matches this season have a base away win rate of 28%, but Manchester City's strength and Everton's struggles increase away win chances here."
+                            ],
+                            "score": "0-2",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.99,
+                            "m_home": 0.98,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.57,
+                                "draw": 0.24,
+                                "home": 0.19
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "City are four points off the top, while Everton are only five above the relegation zone, so the visitors need the result more and have the stronger overall quality edge.",
+                                "Everton may miss Grealish, who has 8 league starts and 2 goals, while City's Kovacic absence is smaller and Ait-Nouri is only a one-source absentee with no league starts.",
+                                "City have won four of the last five league meetings with Everton, which points to an away edge again."
+                            ],
+                            "score": "0-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.99,
+                            "m_home": 0.97,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.49,
+                                "draw": 0.27,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "This matters more for City, who are 4 points behind the leaders, while Everton are 5 points above the relegation zone.",
+                                "Everton may miss Jack Grealish, a regular midfielder with 8 league starts, while City's absences are mostly non-regulars and one is single-source.",
+                                "Everton have lost their last three league games, while City have won three of their last four league matches."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.56,
+                                "draw": 0.27,
+                                "home": 0.17
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Everton need points with only ~5 above the relegation line, while City are 4 behind the leaders and chasing Champions League/top-four positioning.",
+                                "Everton’s doubtful midfielder Grealish started 8/17 league games (two sources); City’s Kovacic has only 2 starts/1 assist and Ait Nouri is a single-source zero-start absence, so neither is a major attack-wide loss.",
+                                "Everton have lost/drawn poorly recently (final three all losses/draws with no wins since the Fleetwood cup win), while City have won three straight across competitions and sit 2nd with better goals."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.51,
+                                "draw": 0.25,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Everton lose midfielder Jack Grealish (doubtful, 8 of 17 league starts) and Christian Norgaard (out, no starts), thinning a midfield that has produced their 18 goals; City's absentees — Kovacic (2 starts) and Ait-Nouri (0 starts) — are far ",
+                                "City sit 2nd, 4 points behind the leaders, so they need the win to keep the title race alive, while Everton are 5 points above relegation and less desperate.",
+                                "Everton have lost 4 of their last 5 league matches (0-2 vs Sunderland most recently), while City arrive unbeaten in 3 with a 2-1 away win at Newcastle on 26 December."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.54,
+                                "draw": 0.27,
+                                "home": 0.19
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Manchester City are chasing the leaders for the title with only 4 points to make up, while Everton are sitting 5 points above the relegation zone, giving City a clear motivation edge.",
+                                "Everton have lost their last four league matches, whereas Manchester City have won their last two league games, indicating a significant disparity in current form.",
+                                "Manchester City are missing a solid rotation option in Mateo Kovacic, though his absence is minor as he has started only 2 league games this season."
+                            ],
+                            "score": "0-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.28,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Manchester City is 4 points behind the Premier League leaders and needs a win to reduce the title gap",
+                                "Recent league meetings between Everton and Manchester City show City with 4 wins and 1 draw in the last 5 fixtures",
+                                "This season's Premier League base rate gives home wins a 42% occurrence rate, a reference for the fixture outcome"
+                            ],
+                            "score": "1-2",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.1818,
+                        0.2532,
+                        0.5651
+                    ],
+                    "p_adj": [
+                        0.174214,
+                        0.251348,
+                        0.574438
+                    ],
+                    "p_llm": [
+                        0.214325,
+                        0.259212,
+                        0.526463
+                    ],
+                    "p_shadow": [
+                        0.181769,
+                        0.253156,
+                        0.565075
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "everton-vs-manchester-city-2026-12-29"
+            },
+            "sha256": "d5d255cd29acec34495759371576808ada52de54089b4f92537a952123ea63b6",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0169-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sporting-cp",
+                "batch_id": "2026-12-27T1810Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-27T18:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0131",
+                "home": "benfica",
+                "inputs": {
+                    "elo_away": 1829.3,
+                    "elo_home": 1837.7,
+                    "goals": {
+                        "lambda_raw": [
+                            1.833499,
+                            1.490242
+                        ],
+                        "league_total": 2.708447
+                    },
+                    "lambda_away": 1.399482,
+                    "lambda_home": 1.721833,
+                    "last_result_used": "2026-12-27",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-28T21:05:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.463991,
+                        0.215558,
+                        0.320451
+                    ],
+                    "p_elo": [
+                        0.428915,
+                        0.281799,
+                        0.289286
+                    ],
+                    "p_market": [
+                        0.597515,
+                        0.220552,
+                        0.181933
+                    ],
+                    "p_stat": [
+                        0.463142,
+                        0.236437,
+                        0.300421
+                    ],
+                    "retained_mass": 0.999999999941,
+                    "rho": 0.052864,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-29T20:45:00Z",
+                "late": false,
+                "locked_at": "2026-12-28T21:08:04Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6165,
+                    "draw_risk": false,
+                    "over_2_5": 0.5999,
+                    "p": [
+                        0.4631,
+                        0.2365,
+                        0.3004
+                    ],
+                    "p_display": [
+                        46.3,
+                        23.7,
+                        30
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1067,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0925,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0825,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.07,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0679,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.26,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Benfica are missing midfielder Leandro Barreiro (injury), who started 7 of 15 league games and scored 2 league goals, so the effect on Benfica's expected goals is modest, and the absence rests on two sources.",
+                                "Benfica are only 3 points behind the leaders with 19 league games left, while Sporting CP are 10 points back in 3rd, so Sporting need a result here to stay in the title race.",
+                                "In the last five league meetings Sporting CP have won twice, Benfica once and two ended 1-1, so the rivalry has been close and low-scoring."
+                            ],
+                            "score": "2-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.27,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica are without Leandro Barreiro, a midfielder with seven league starts and two league goals, slightly reducing their attacking midfield depth.",
+                                "Benfica are only three points off the lead, while Sporting are 10 behind, making the home side's title chase especially urgent.",
+                                "Benfica have won nine of their past 10 matches and scored 35 goals in that run, but Sporting arrive after four wins in five."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica have an injury to a regular midfielder who contributed 4% of their league goals.",
+                                "Benfica are narrowly behind the leaders and need the points more than Sporting, who are 10 points behind.",
+                                "Benfica have a very strong home record and recent winning streak, enhancing their advantage at Estádio da Luz."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.29,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Benfica are 3 points off the leaders while Sporting are 10 behind, so the home side have more immediate title pressure.",
+                                "Benfica miss Leandro Barreiro, a regular midfield starter with 2 league goals and 1 assist, which slightly weakens their midfield support.",
+                                "The last five league meetings were tight, including two 1-1 draws at the Luz and only one game decided by more than one goal."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.25,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica are 3 points from the leaders while Sporting are 10 back, so Benfica need this points swing more.",
+                                "Benfica are without Leandro Barreiro, a midfielder who started 7 league games and scored 2 goals; Sporting have no absences listed.",
+                                "Benfica have won 7 of 8 home league games and scored 17 goals, while Sporting's away record is strong but less dominant."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.24,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica is missing Leandro Barreiro (single source, injury; midfielder, 7 league starts, 2 goals ~4% of team goals, 1 assist), a small drag rather than a roster collapse.",
+                                "Benfica are only 3 points behind the leaders at home and need the points more urgently than Sporting, who are 10 behind and have a league match four days later.",
+                                "Benfica have been on a long winning run and look very strong at home (6W-1D), while Sporting away form (4W-2D-1L) is solid but slightly less decisive."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 0.97,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.25,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Benfica are without midfielder Leandro Barreiro (7 league starts, 2 goals and 1 assist, confirmed by two sources), trimming their central options slightly; Sporting list no absences.",
+                                "Benfica sit 3 points behind the leaders and need a win to stay in the title race, while Sporting are 10 points adrift with the same number of games left, so the hosts have far more at stake.",
+                                "League base rates (40% home, 24% draw, 36% away this season) combined with Benfica's unbeaten 6W 1D home record and Sporting's strong 4W 2D 1L away form point to a tight, slightly home-leaning contest."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.23,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica are missing midfielder Leandro Barreiro, who started 7 of 15 league games and provided 2 goals and 1 assist, but this is not a massive hole given his low goal share.",
+                                "Sporting CP are 10 points behind the leaders and playing for the title, whereas Benfica are only 3 points back, making this a two-horse chase that raises the stakes for the visitors.",
+                                "Benfica at home is nearly perfect (6 wins in 7 league matches), which offsets Sporting CP's decent away record of 4 wins in 7 games."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.98,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.23,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Benfica is 3 points behind the league leaders at home, needing maximum points to close the title gap",
+                                "Benfica is missing starting midfielder Leandro Barreiro, who contributes 4% of their league goals",
+                                "Benfica has won 9 of their last 10 matches across all competitions, showing strong recent momentum"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.4618,
+                        0.2419,
+                        0.2963
+                    ],
+                    "p_adj": [
+                        0.45621,
+                        0.238252,
+                        0.305538
+                    ],
+                    "p_llm": [
+                        0.483049,
+                        0.255894,
+                        0.261057
+                    ],
+                    "p_shadow": [
+                        0.461821,
+                        0.241872,
+                        0.296307
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "benfica-vs-sporting-cp-2026-12-29"
+            },
+            "sha256": "199e32dee5158035d2c92b660c27c2a2b31202d351f68c983c209354f2559841",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0131-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "stoke-city",
                 "batch_id": "2026-12-27T0010Z-model-predict",
                 "competition": "championship",
@@ -332,7 +1328,7 @@
                 "slug": "bristol-city-vs-stoke-city-2026-12-29"
             },
             "sha256": "8cac40cf6ab312035d4c24051f55c6a0c9fd1b0ab8eb6ab478e16a74f0634306",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0122-r1.json",
             "status": "pending",
             "result": null
@@ -664,7 +1660,7 @@
                 "slug": "burnley-vs-lincoln-city-2026-12-29"
             },
             "sha256": "2a09a517bd1ddcabaef5f89ee45e08a3d4fbfb96f0d0fb22c0ac9a7f9d890980",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0123-r1.json",
             "status": "pending",
             "result": null
@@ -996,7 +1992,7 @@
                 "slug": "derby-county-vs-sheffield-united-2026-12-29"
             },
             "sha256": "cba7c1eb3bb8f2b342da6f15e98571dc29d9f19b3d1186b535814b70a3ebeeb9",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0124-r1.json",
             "status": "pending",
             "result": null
@@ -1328,7 +2324,7 @@
                 "slug": "middlesbrough-vs-bolton-wanderers-2026-12-29"
             },
             "sha256": "b765d91b24286a1c62dfe289ec3f4040825144df948a44d47a46a76eda7224c9",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0125-r1.json",
             "status": "pending",
             "result": null
@@ -1660,7 +2656,7 @@
                 "slug": "millwall-vs-portsmouth-2026-12-29"
             },
             "sha256": "7a8aba3f7980dbb602343e4d26b329d56d86b0a55a75537db9149269182d55e5",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0126-r1.json",
             "status": "pending",
             "result": null
@@ -1992,7 +2988,7 @@
                 "slug": "norwich-city-vs-charlton-athletic-2026-12-29"
             },
             "sha256": "efbcbb56008313aa2440d1637c0da60fd26e5660222dc39f7d9eae8e5394cebd",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0127-r1.json",
             "status": "pending",
             "result": null
@@ -2324,7 +3320,7 @@
                 "slug": "swansea-city-vs-queens-park-rangers-2026-12-29"
             },
             "sha256": "8004b350f2730218c7b5f00411122d6cc3bf79118e2905cfa924a5f988cc8d49",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0128-r1.json",
             "status": "pending",
             "result": null
@@ -2656,7 +3652,7 @@
                 "slug": "watford-vs-wolverhampton-wanderers-2026-12-29"
             },
             "sha256": "8b025078483618056bf3823aa85b7e9daaadb95cb209c5ca3bf073a7a6a97b75",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0129-r1.json",
             "status": "pending",
             "result": null
@@ -2988,7 +3984,7 @@
                 "slug": "west-bromwich-albion-vs-preston-north-end-2026-12-29"
             },
             "sha256": "b0face6b2d948667eff3cfd6bb67e1684af7fa9265e6af645d91d07015a36b4e",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0130-r1.json",
             "status": "pending",
             "result": null
@@ -3320,7 +4316,7 @@
                 "slug": "birmingham-city-vs-cardiff-city-2026-12-29"
             },
             "sha256": "e60c4ba4e5ecd4400cbdba7a28b5061ce4f05dd901ffaadf0293971c2f1d7eb8",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0131-r1.json",
             "status": "pending",
             "result": null
@@ -3652,7 +4648,7 @@
                 "slug": "afc-wimbledon-vs-luton-town-2026-12-29"
             },
             "sha256": "697b18bdbdda42f4ac44bd9dfb5690bc3e88a032a16edd6f029b56b65c22262f",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0143-r1.json",
             "status": "pending",
             "result": null
@@ -3984,7 +4980,7 @@
                 "slug": "barnsley-vs-burton-albion-2026-12-29"
             },
             "sha256": "e38bea6d9e5e97cb3ed159e849e4ef33df78c4efe2e0a9ba8b0f4c6f2b80a356",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0144-r1.json",
             "status": "pending",
             "result": null
@@ -4316,7 +5312,7 @@
                 "slug": "blackpool-vs-bradford-city-2026-12-29"
             },
             "sha256": "e0ceba8050f88717daba50d153052f52d98bc7d7f49e30951b15c9a6b90af077",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0145-r1.json",
             "status": "pending",
             "result": null
@@ -4648,7 +5644,7 @@
                 "slug": "bromley-vs-oxford-united-2026-12-29"
             },
             "sha256": "6f94925c28c0922ab73aa9378301e58f948fd9c3ce270b248ad408193656def6",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0146-r1.json",
             "status": "pending",
             "result": null
@@ -4980,7 +5976,7 @@
                 "slug": "cambridge-united-vs-doncaster-rovers-2026-12-29"
             },
             "sha256": "5e2ca69ab99e0fdee4bae251399df8fe7fbc2ce3c4860d61ecdd57614ecc4a11",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0147-r1.json",
             "status": "pending",
             "result": null
@@ -5312,7 +6308,7 @@
                 "slug": "leyton-orient-vs-leicester-city-2026-12-29"
             },
             "sha256": "acf09ea2fd6a36d6b17f4440e4e4afceb9cd47df66309cf2f130ac1b0fe32820",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0148-r1.json",
             "status": "pending",
             "result": null
@@ -5644,7 +6640,7 @@
                 "slug": "plymouth-argyle-vs-milton-keynes-dons-2026-12-29"
             },
             "sha256": "900e8e1921f19ba8d125fea2a7d9943a0ba7f8dba0c3faac09d61985db8f4daf",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0149-r1.json",
             "status": "pending",
             "result": null
@@ -5976,7 +6972,7 @@
                 "slug": "sheffield-wednesday-vs-mansfield-town-2026-12-29"
             },
             "sha256": "501c8e8681bd033f6d3ab06f62117c082074e54cb029d6b59acda46009755adc",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0150-r1.json",
             "status": "pending",
             "result": null
@@ -6308,7 +7304,7 @@
                 "slug": "stockport-county-vs-huddersfield-town-2026-12-29"
             },
             "sha256": "acfa5bd3c7efb4a42cdb70e0001b006bfbab23c4ff335ddeefb52fbfc34f13d9",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0151-r1.json",
             "status": "pending",
             "result": null
@@ -6640,7 +7636,7 @@
                 "slug": "wigan-athletic-vs-notts-county-2026-12-29"
             },
             "sha256": "e59fd8cd3f635314e4bc4e60db579c242370be56c2a0a32b79f10cbd04760e8a",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0152-r1.json",
             "status": "pending",
             "result": null
@@ -6972,7 +7968,7 @@
                 "slug": "wycombe-wanderers-vs-stevenage-2026-12-29"
             },
             "sha256": "1df820882a3c3c4da9356da5a5f465b37ea5f6661ed37bc11b51b8038e6c5a2c",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0153-r1.json",
             "status": "pending",
             "result": null
@@ -7304,7 +8300,7 @@
                 "slug": "reading-vs-peterborough-united-2026-12-29"
             },
             "sha256": "d20fb582c3368721eaa54624dedfcb26b9e3c4c57bd9bcc264c4c8af9203b602",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0154-r1.json",
             "status": "pending",
             "result": null
@@ -7636,7 +8632,7 @@
                 "slug": "hull-city-vs-leeds-united-2026-12-29"
             },
             "sha256": "0ce9e4940a68680ada24b512cacaf5ab73f0343abdb832f2373794075d6af142",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0167-r1.json",
             "status": "pending",
             "result": null
@@ -7968,7 +8964,7 @@
                 "slug": "tottenham-hotspur-vs-brighton-2026-12-29"
             },
             "sha256": "345f9dab153646f49317b1234f4c031a3745ffba1470e25d42cc1d3e5da22722",
-            "commit": "pending",
+            "commit": "4e022905f35c8e512e849e512896e8615abd2052",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0168-r1.json",
             "status": "pending",
             "result": null
@@ -9630,8 +10626,12 @@
             "sha256": "d4d124b677e62ee79bb997e3a87dca5f1191f462024df237a9a671b958e4025f",
             "commit": "3a8f1a604a6d459f9dffff0d604d28a21dadd770",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0128-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1423
+            }
         },
         {
             "record": {
