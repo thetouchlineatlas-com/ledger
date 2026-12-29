@@ -7,6 +7,1002 @@
     "records": [
         {
             "record": {
+                "away": "liverpool",
+                "batch_id": "2026-12-29T0011Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-29T00:11:05Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0175",
+                "home": "aston-villa",
+                "inputs": {
+                    "elo_away": 1689.2,
+                    "elo_home": 1627.8,
+                    "goals": {
+                        "lambda_raw": [
+                            1.526743,
+                            1.522498
+                        ],
+                        "league_total": 2.814233
+                    },
+                    "lambda_away": 1.50796,
+                    "lambda_home": 1.512164,
+                    "last_result_used": "2026-12-27",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-12-29T21:06:00Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.37026,
+                        0.261333,
+                        0.368407
+                    ],
+                    "p_elo": [
+                        0.355672,
+                        0.285713,
+                        0.358616
+                    ],
+                    "p_market": [
+                        0.382267,
+                        0.242746,
+                        0.374987
+                    ],
+                    "p_stat": [
+                        0.363264,
+                        0.272882,
+                        0.363855
+                    ],
+                    "retained_mass": 0.999999999819,
+                    "rho": -0.09338,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-30T20:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-29T21:08:28Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6195,
+                    "draw_risk": false,
+                    "over_2_5": 0.5777,
+                    "p": [
+                        0.3633,
+                        0.2728,
+                        0.3639
+                    ],
+                    "p_display": [
+                        36.3,
+                        27.3,
+                        36.4
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1263,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.083,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0827,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0658,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0625,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.27,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Aston Villa lose suspended midfielder João Gomes (2 goals, 1 assist, 9 of 17 starts) and Leon Goretzka is out, while Liverpool are without Hugo Ekitiké and Wataru Endo and have several doubtful starters including Gakpo, Van Dijk and Barcola",
+                                "Liverpool have played 3 matches in the 14 days before this one, against Aston Villa's 2, and both sides face Premier League games on 2027-01-02, so fatigue is a modest factor for both.",
+                                "Liverpool sit 4th on 30 points, 8 behind the leaders, and Aston Villa 5th on 28, 10 behind, so both sides are pushing for a top-four place and neither can afford to drop points cheaply."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt": {
+                            "m_away": 0.93,
+                            "m_home": 1.03,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.29,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Liverpool are without regular-starting defender Milos Kerkez and striker Hugo Ekitiké, while Barcola and Gakpo are only doubtful from one source, reducing their attacking certainty.",
+                                "Villa lose suspended midfielder João Gomes and Onana, but Liverpool's confirmed defensive absence gives Villa a small attacking uplift.",
+                                "Villa have won their last two league matches without conceding, whereas Liverpool drew 1-1 at Hull in their latest away league game."
+                            ],
+                            "score": "1-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.93,
+                            "m_home": 0.9,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.32,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both teams have multiple absences including key midfielders and defenders, reducing overall expected goals with Villa missing 8% of their goals and Liverpool 12%.",
+                                "Both sides are close in the table near the Champions League spots, making points here crucial for their top-four ambitions.",
+                                "Aston Villa have won their last three matches, including a confidence-boosting 2-0 win at Chelsea and Leeds, while Liverpool have a mixed recent record with two losses and a draw in their last three."
+                            ],
+                            "score": "2-2",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.9,
+                            "m_home": 1.03,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.29,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Liverpool's absences hit both ends, with Kerkez suspended and Ekitiké out plus several key doubts including van Dijk and Gakpo, while Villa only definitely lose João Gomes.",
+                                "This is a top-four six-pointer: Villa are 5th and Liverpool 4th, only 10 and 8 points off the leaders with 21 games left.",
+                                "Villa have won three of their last four in all competitions, including two clean-sheet league wins, so they come in with strong momentum at home."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.86,
+                            "m_home": 0.92,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.28,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are weakened: Villa lose regular midfielder João Gomes and likely defender Victor Lindelof, while Liverpool are without regular defender Milos Kerkez and may miss Van Dijk, Gakpo and Barcola.",
+                                "Liverpool's attacking doubt is especially relevant because Gakpo's 3 goals are 12% of their league goals and Barcola has 5 assists, but both are listed by only one source.",
+                                "Villa arrive in stronger recent form with four wins in their last five matches, while Liverpool have won two of their last five and drew 1-1 at Hull last time out."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.87,
+                            "m_home": 0.94,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.3,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Villa are without suspended regular starter João Gomes and have Lindelöf/Alysson doubtful; only minor/mid-level impact.",
+                                "Liverpool are missing out-injured Hugo Ekitiké plus suspended regular starter Milos Kerkez, with van Dijk also doubtful, cutting attacking and back-line depth.",
+                                "Both sides are 4th/5th with 8-10 points to leaders and 21 games left, so this intermediate league clash is effectively a top-four battle."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.27,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Villa lose regular starter João Gomes to suspension plus Goretzka, Onana and doubtful Lindelof, thinning midfield and defence; Liverpool miss suspended Kerkez (15 of 17 starts) with Endo, Ekitiké out and Barcola, Gakpo, van Dijk, Gravenberc",
+                                "Villa are unbeaten in four with three straight wins (6-0, 2-0, 2-0) while Liverpool drew 1-1 at Hull and lost 0-3 at Chelsea, so Villa's momentum offsets Liverpool's superior away record (4W 3D 1L).",
+                                "Recent meetings are high-scoring and volatile — 4-2 Villa in May 2026 after two 2-0 Liverpool wins and two draws — pointing to a close game rather than a clear favourite."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.88,
+                            "m_home": 0.92,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.3,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Liverpool has a significant defensive absence with Virgil van Dijk and Milos Kerkez out, costing them their primary center-back pairing.",
+                                "Aston Villa, sitting 10 points behind the leaders, is under less pressure than Liverpool, who are only 8 points back and seeking to close the gap.",
+                                "Aston Villa has recorded four wins in their last five matches across all competitions, indicating a surge in form approaching this fixture."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.32,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Liverpool has two regular central defenders (Milos Kerkez and Virgil van Dijk) either suspended or doubtful, impacting their defensive strength",
+                                "The most recent league meeting between the sides ended in a 4-2 win for Aston Villa, giving Villa recent head-to-head advantage",
+                                "Aston Villa has won 3 of their last 4 matches across all competitions, showing strong recent momentum"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "2/9",
+                    "ai_combined": [
+                        0.3678,
+                        0.2829,
+                        0.3493
+                    ],
+                    "p_adj": [
+                        0.364792,
+                        0.280214,
+                        0.354994
+                    ],
+                    "p_llm": [
+                        0.379316,
+                        0.293546,
+                        0.327138
+                    ],
+                    "p_shadow": [
+                        0.367754,
+                        0.28291,
+                        0.349336
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "aston-villa-vs-liverpool-2026-12-30"
+            },
+            "sha256": "eab3c0b09f28fad9721512e5d8d3de683abbd5faab6edffd85f5eb3448b89f71",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0175-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "chelsea",
+                "batch_id": "2026-12-29T0011Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2026-12-29T00:11:05Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0176",
+                "home": "ipswich-town",
+                "inputs": {
+                    "elo_away": 1577.5,
+                    "elo_home": 1371.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.266425,
+                            2.120429
+                        ],
+                        "league_total": 2.814233
+                    },
+                    "lambda_away": 2.007965,
+                    "lambda_home": 1.199256,
+                    "last_result_used": "2026-12-27",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2026-12-29T21:06:00Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.214715,
+                        0.224136,
+                        0.561149
+                    ],
+                    "p_elo": [
+                        0.220465,
+                        0.26852,
+                        0.511015
+                    ],
+                    "p_market": [
+                        0.188796,
+                        0.21921,
+                        0.591994
+                    ],
+                    "p_stat": [
+                        0.216987,
+                        0.244914,
+                        0.5381
+                    ],
+                    "retained_mass": 0.99999999994,
+                    "rho": -0.09338,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-30T20:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-29T21:08:28Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6169,
+                    "draw_risk": false,
+                    "over_2_5": 0.6169,
+                    "p": [
+                        0.217,
+                        0.2449,
+                        0.5381
+                    ],
+                    "p_display": [
+                        21.7,
+                        24.5,
+                        53.8
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1119,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0954,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0795,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0704,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0638,
+                            "score": "1-3"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.52,
+                                "draw": 0.24,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Chelsea are missing Emegha, who scored 4 league goals, and João Pedro (8 goals, 24% of the team's) is only doubtful, while Ipswich lose Palacios, a regular starter in midfield, for the match.",
+                                "Ipswich are 20th on 13 points, one point below safety, so they need points badly, while Chelsea sit 8th and are 12 points behind the leaders with no pressure to take risks.",
+                                "Ipswich have had 4 rest days against Chelsea's 3, and Ipswich face Arsenal only 3 days later, which could affect their intensity."
+                            ],
+                            "score": "1-2"
+                        },
+                        "gpt": {
+                            "m_away": 0.9,
+                            "m_home": 0.97,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.29,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Chelsea have Emegha out and João Pedro doubtful—the pair have 12 league goals—while Ipswich miss regular-starting midfielder Palacios; Emersonn and Chelsea's Palestra are listed by one source only.",
+                                "Ipswich are one point from safety, adding urgency to a home match against a higher-ranked opponent.",
+                                "Ipswich are winless in their last 10 matches and have scored once across their last five, supporting a low-scoring Chelsea edge."
+                            ],
+                            "score": "0-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.33,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Chelsea has key absences including forwards who contribute to 36% of their league goals, reducing their attacking threat.",
+                                "Ipswich is just 1 point from safety and fighting relegation, motivating them strongly at home against mid-table Chelsea.",
+                                "Ipswich has struggled heavily with 6 defeats in last 7 matches but managed a goalless draw last time, showing some resilience at home."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.95,
+                            "m_home": 0.98,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.46,
+                                "draw": 0.28,
+                                "home": 0.26
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Ipswich are 20th and one point from safety, so their relegation pressure makes this more urgent than an ordinary home game.",
+                                "Chelsea are missing Emegha, a 4-goal forward, and João Pedro is doubtful, while Ipswich only lose regular midfielder Palacios, so the visitors' attack is the main adjustment.",
+                                "Ipswich have lost five of their last six in all competitions and have struggled to score, which fits a narrow Chelsea win more than an open match."
+                            ],
+                            "score": "0-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.9,
+                            "m_home": 0.93,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.29,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Ipswich are bottom and only 1 point from safety, so they need points urgently despite facing a stronger Chelsea side.",
+                                "Chelsea may be without João Pedro, who has 8 league goals and 24% of their league goals, and also lack several defenders.",
+                                "Ipswich have lost 5 of their last 6 league matches and conceded 10 goals in their last three, while Chelsea won at Coventry last time out."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.92,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.29,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Ipswich lose Exequiel Palacios, a regular midfield starter (10 league starts), though Emersonn is a single-source absence.",
+                                "Chelsea are missing Emegha (4 league goals) and have João Pedro only doubtful (8 league goals) plus several absent defenders.",
+                                "Ipswich need points to stay one place from safety, while Chelsea sit mid-table with a Newcastle match next."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.51,
+                                "draw": 0.25,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Chelsea lose João Pedro (24% of goals, 3 assists, doubtful) plus Emegha (4 goals), Hato, James and Palestra from defence — a substantial cut to their scoring and back line, while Ipswich are missing regular midfielder Palacios (10 of 17 sta",
+                                "Ipswich are 20th and only 1 point from safety, so they must chase points at home; Chelsea sit 12 points off the leaders and are chasing the top-four places rather than the title.",
+                                "Ipswich have no win in their last six league matches (0-0 v Brentford latest) and have scored just 8 goals in 8 home games, whereas Chelsea won 3-1 at Coventry in their last outing."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.6,
+                                "draw": 0.22,
+                                "home": 0.18
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Ipswich Town are in the relegation zone, needing points to move away from the drop zone, whereas Chelsea are comfortably placed 8th.",
+                                "The absence of regular starter Exequiel Palacios (10 starts) for Ipswich Town significantly reduces their midfield stability against a stronger Chelsea side.",
+                                "Ipswich have lost five of their last six league matches, highlighting a fragility that makes them vulnerable to Chelsea's squad depth despite Chelsea's own recent inconsistency."
+                            ],
+                            "score": "0-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Ipswich Town is 1 point from relegation safety, requiring these points to secure top-flight status",
+                                "Chelsea's top scorer João Pedro is doubtful, responsible for 24% of their league goals this season",
+                                "Recent league meetings include an Ipswich Town home win over Chelsea 2-0 last season, boosting their home confidence"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "7/9",
+                    "ai_combined": [
+                        0.2356,
+                        0.2603,
+                        0.5041
+                    ],
+                    "p_adj": [
+                        0.224073,
+                        0.254253,
+                        0.521674
+                    ],
+                    "p_llm": [
+                        0.28425,
+                        0.282089,
+                        0.433661
+                    ],
+                    "p_shadow": [
+                        0.235621,
+                        0.260287,
+                        0.504093
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "ipswich-town-vs-chelsea-2026-12-30"
+            },
+            "sha256": "f1041cef581c715bc307736639c5bc8712acafa2e674825ca85330e78cca48e5",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0176-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "alverca",
+                "batch_id": "2026-12-28T2305Z-model-predict",
+                "competition": "primeira-liga",
+                "cutoff_utc": "2026-12-28T23:05:57Z",
+                "data_status": "limited_context",
+                "fixture_id": "pt-2627-0132",
+                "home": "estoril-praia",
+                "inputs": {
+                    "elo_away": 1371,
+                    "elo_home": 1363.8,
+                    "goals": {
+                        "lambda_raw": [
+                            1.450233,
+                            1.348204
+                        ],
+                        "league_total": 2.704941
+                    },
+                    "lambda_away": 1.361985,
+                    "lambda_home": 1.465056,
+                    "last_result_used": "2026-12-28",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2026-12-29T21:06:00Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.402553,
+                        0.241161,
+                        0.356286
+                    ],
+                    "p_elo": [
+                        0.412371,
+                        0.283371,
+                        0.304258
+                    ],
+                    "p_market": [
+                        0.37111,
+                        0.278084,
+                        0.350805
+                    ],
+                    "p_stat": [
+                        0.418357,
+                        0.253024,
+                        0.328618
+                    ],
+                    "retained_mass": 0.999999999918,
+                    "rho": 0.047668,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.8825,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2026-12-30T20:15:00Z",
+                "late": false,
+                "locked_at": "2026-12-29T21:08:28Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5699,
+                    "draw_risk": false,
+                    "over_2_5": 0.5332,
+                    "p": [
+                        0.4184,
+                        0.253,
+                        0.3286
+                    ],
+                    "p_display": [
+                        41.8,
+                        25.3,
+                        32.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1187,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0958,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0897,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0794,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0741,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.26,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Alverca's regular starting midfielder Davy Gui is suspended, having started 13 of 15 league games, which takes away one of their most consistent midfield starters.",
+                                "Estoril Praia sit 18th on 6 points, 5 behind 16th place, so they need points more urgently than Alverca, who are 9th and 9 points clear of the relegation zone.",
+                                "Estoril Praia have had 8 rest days against Alverca's 11, and their next match is only 5 days later, so their squad is under slightly more strain."
+                            ],
+                            "score": "0-1"
+                        },
+                        "gpt": {
+                            "m_away": 0.97,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.44,
+                                "draw": 0.29,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Alverca are without Davy Gui, a midfielder who has started 13 of 15 league matches, slightly reducing their attacking expectation; Touaizi's doubt is listed by one source.",
+                                "Estoril's one win and nine goals in 14 league matches point to another difficult evening for a side that has struggled to create enough scoring.",
+                                "Estoril are five points from safety, so the hosts have a strong need to turn a tight home match into points."
+                            ],
+                            "score": "0-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.29,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Estoril Praia is in the relegation zone and needs points to close a 5-point gap to safety, adding pressure to perform at home.",
+                                "Alverca’s regular starter midfielder Davy Gui is suspended, likely weakening their midfield despite other doubtful players mostly being less regular starters.",
+                                "Recent results show Estoril Praia winning only 1 of their last 10 matches, while Alverca is mid-table with a mixed but slightly stronger record away."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 0.95,
+                            "m_home": 1.03,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.3,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Estoril are 5 points from safety, so the relegation pressure makes this much more urgent for the home side than for 9th-placed Alverca.",
+                                "Alverca miss suspended regular starter Davy Gui (13 of 15 league starts), which weakens their midfield and trims their away edge.",
+                                "Estoril have lost four of their last five league games, so they come in less likely to turn home advantage into a win."
+                            ],
+                            "score": "0-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 0.94,
+                            "m_home": 0.97,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.25,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Estoril are 5 points from safety and need this badly, while Alverca are 9 points above the drop zone.",
+                                "Alverca lose regular midfielder Davy Gui, who started 13 of 15 league games, while Estoril have several doubts but no listed regular starter.",
+                                "Estoril remain very weak overall but have just beaten Santa Clara and drew Vitória SC in their last two home league games."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.41,
+                                "draw": 0.25,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Alverca's Davy Gui (regular starter, midfielder, 13 of 15 league starts) is suspended, removing a key midfield presence; Estoril's absences are only doubtful/injury-related with no confirmed out.",
+                                "Estoril is poor at home (1W 3D 3L, 5-8 goals) and has lost in the last two all-competition matches, including a 1-3 away to Sporting, while Alverca plays away with 3 wins but 4 losses.",
+                                "Estoril is 18th and only 5 points from safety with 20 games left, but Alverca sits 9 points above the relegation zone (9th), so motivation is higher on the home side's side but not enough to overcome form gap."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.26,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Alverca lose suspended regular starter Davy Gui (midfielder, 13 of 15 league starts), plus several doubts including forward Touaizi (5 starts), cutting into their attacking output.",
+                                "Estoril sit 18th, 5 points from safety with 20 left, so this is a near-must-win for the relegation side against an Alverca side 9 points clear of danger.",
+                                "Alverca have won only 1 of their last 5 in all competitions while Estoril beat Santa Clara 2-0 recently, but Estoril's home record (1W 3D 3L) still offers little edge."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.3,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Estoril Praia sits in the relegation zone, 5 points from safety, making this match critical for their survival compared to Alverca, who are 9 points above the automatic promotion zone.",
+                                "Alverca's loss of regular starter Davy Gui to suspension is the most significant news, although other absences for both sides are uncertain or involve squad players.",
+                                "Estoril Praia has lost their last three league matches, while Alverca has won two of their last four, suggesting Alverca may have the edge in recent momentum."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.25,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Estoril Praia is 5 points from the relegation zone and needs home points to close the gap to safety.",
+                                "Alverca is missing regular starting midfielder Davy Gui, who started 13 of their 15 league games this season.",
+                                "The last two league meetings between these sides include an Estoril Praia win 4-1 and a 1-1 draw, giving them recent success against Alverca."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "3/9",
+                    "ai_combined": [
+                        0.4083,
+                        0.2588,
+                        0.3329
+                    ],
+                    "p_adj": [
+                        0.426302,
+                        0.254386,
+                        0.319312
+                    ],
+                    "p_llm": [
+                        0.33871,
+                        0.273577,
+                        0.387713
+                    ],
+                    "p_shadow": [
+                        0.408279,
+                        0.258838,
+                        0.332883
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "estoril-praia-vs-alverca-2026-12-30"
+            },
+            "sha256": "1afd9f4ada0421c5eae9b90582c8c1afcab9febd4baf72732e582eca120c4139",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pt-2627-0132-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "brentford",
                 "batch_id": "2026-12-29T0011Z-model-predict",
                 "competition": "premier-league",
@@ -332,7 +1328,7 @@
                 "slug": "coventry-city-vs-brentford-2026-12-30"
             },
             "sha256": "c3ab999121c93dcd2e1b4d74a1849dd85ded92f909c62981e2527ff1d07c78b8",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0170-r1.json",
             "status": "pending",
             "result": null
@@ -664,7 +1660,7 @@
                 "slug": "crystal-palace-vs-bournemouth-2026-12-30"
             },
             "sha256": "6aabde095743b05f091304299be64837893f7d4013c76ba174386ca783563abd",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0171-r1.json",
             "status": "pending",
             "result": null
@@ -996,7 +1992,7 @@
                 "slug": "fulham-vs-arsenal-2026-12-30"
             },
             "sha256": "382b75dee4785b730e4de8d2a9b33d251e08099dc23e3c490eecb24d9e11bdf0",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0172-r1.json",
             "status": "pending",
             "result": null
@@ -1328,7 +2324,7 @@
                 "slug": "manchester-united-vs-sunderland-2026-12-30"
             },
             "sha256": "fca025fed6f307cac8d4a9d3d9f3fa97eb6692afa79951c940d73ed54715de27",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0173-r1.json",
             "status": "pending",
             "result": null
@@ -1660,7 +2656,7 @@
                 "slug": "newcastle-united-vs-nottingham-forest-2026-12-30"
             },
             "sha256": "704c461a8c088c557e002cb7c8684bebba6a1f9f9e5464502453d8a700a835c2",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0174-r1.json",
             "status": "pending",
             "result": null
@@ -1992,7 +2988,7 @@
                 "slug": "aberdeen-vs-motherwell-2026-12-30"
             },
             "sha256": "0d8cc52af3cd672d8675c03c6d92fa3d90b0a161255c453e92927428adb919e4",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0050-r1.json",
             "status": "pending",
             "result": null
@@ -2324,7 +3320,7 @@
                 "slug": "dundee-united-vs-celtic-2026-12-30"
             },
             "sha256": "66d31c71053a9b6a98becfd505487f50056e8af43e7a7ac5c55c16e2a7194bd7",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0051-r1.json",
             "status": "pending",
             "result": null
@@ -2656,7 +3652,7 @@
                 "slug": "hibernian-vs-st-mirren-2026-12-30"
             },
             "sha256": "8534148214b5d4461f26918fd82397a5f24d3c4bc1da7d1cf52f097db9c8009e",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0052-r1.json",
             "status": "pending",
             "result": null
@@ -2988,7 +3984,7 @@
                 "slug": "kilmarnock-vs-falkirk-2026-12-30"
             },
             "sha256": "844d2c72fb9f2722930ad9683d984a37d8ee54c04bcde674109ccfdea26591ff",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0053-r1.json",
             "status": "pending",
             "result": null
@@ -3320,7 +4316,7 @@
                 "slug": "rangers-vs-dundee-2026-12-30"
             },
             "sha256": "ba8d2b1c321c1b740acd281c6b07c38f598ea98740b1bee33ee6f3f7a8b86ac4",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0054-r1.json",
             "status": "pending",
             "result": null
@@ -3652,7 +4648,7 @@
                 "slug": "st-johnstone-vs-hearts-2026-12-30"
             },
             "sha256": "8ee94a25a834104928278b583f0eebffe1711567393e4c2f266efbdc99141f92",
-            "commit": "pending",
+            "commit": "f2d33fbfd3124431611a549f94e43710f028a3d5",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0055-r1.json",
             "status": "pending",
             "result": null
@@ -13260,8 +14256,12 @@
             "sha256": "56ce3a69437348ab4794794b78565f0c49ca4d171855f8c9cc87b2a677f39789",
             "commit": "2d10a8e3dc45de412b4fab3aa9781d85a98184c7",
             "file": "https://thetouchlineatlas.com/ledger/pt-2627-0130-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.1481
+            }
         },
         {
             "record": {
