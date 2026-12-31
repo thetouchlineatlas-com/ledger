@@ -7,6 +7,338 @@
     "records": [
         {
             "record": {
+                "away": "adelaide-united-fc",
+                "batch_id": "2026-12-30T1106Z-model-predict",
+                "competition": "a-league",
+                "cutoff_utc": "2026-12-30T11:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "al-2627-0027",
+                "home": "auckland-fc",
+                "inputs": {
+                    "elo_away": 1450.9,
+                    "elo_home": 1534.2,
+                    "goals": {
+                        "lambda_raw": [
+                            1.958726,
+                            1.298832
+                        ],
+                        "league_total": 2.944591
+                    },
+                    "lambda_away": 1.275036,
+                    "lambda_home": 1.92284,
+                    "last_result_used": "2026-12-30",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-31T04:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.523972,
+                        0.227279,
+                        0.248749
+                    ],
+                    "p_elo": [
+                        0.508166,
+                        0.269128,
+                        0.222706
+                    ],
+                    "p_market": [
+                        0.470227,
+                        0.244915,
+                        0.284859
+                    ],
+                    "p_stat": [
+                        0.494618,
+                        0.258221,
+                        0.247161
+                    ],
+                    "retained_mass": 0.999999999724,
+                    "rho": -0.040467,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.1315,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-01T04:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-31T04:08:15Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6264,
+                    "draw_risk": false,
+                    "over_2_5": 0.6096,
+                    "p": [
+                        0.4946,
+                        0.2582,
+                        0.2472
+                    ],
+                    "p_display": [
+                        49.5,
+                        25.8,
+                        24.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.117,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0914,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0717,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0707,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0689,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Neither side has absences listed, but the team-news list could not be read from one source for either club, so no adjustment is made for team news.",
+                                "Adelaide United sit 11th, 14 points behind the leaders with 17 games left, so they need points more urgently, while Auckland are 7th and 7 points off the leaders.",
+                                "Adelaide have lost all four away league games this season (4-12 on goals), which makes an away win harder to expect despite Auckland's mixed home record of 1W 2D 1L."
+                            ],
+                            "score": "2-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.29,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Adelaide have lost all four league away matches, conceding 12 goals, which gives Auckland a meaningful home-edge despite their modest home scoring record.",
+                                "No absences are listed for either side, but one unavailable-list source could not be read for both clubs, so team-news certainty is limited.",
+                                "Auckland are unbeaten in five league meetings with Adelaide, winning three, including their last two home meetings."
+                            ],
+                            "score": "1-0"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Auckland FC is closer to the league leaders and so needs points more than Adelaide United FC, who are 14 points behind.",
+                                "Auckland FC has a mixed but slightly better recent form, including a win at Wellington Phoenix after previous draws, while Adelaide United FC endured a poor run with many losses but ended with a win.",
+                                "The league's home win rate this season is 40%, somewhat favoring the home side in this match."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.25,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Auckland have taken 11 of the last 15 league points in this fixture and won the latest meeting 3-0 away.",
+                                "Adelaide's four away league losses and 12 goals conceded on the road make them vulnerable if Auckland score first.",
+                                "No absences are listed for either side, and one source was unavailable, so I keep both team-news multipliers at 1.0."
+                            ],
+                            "score": "1-0"
+                        },
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Adelaide have lost all four league away games, conceding 12 goals, while Auckland are unbeaten in three of their last four league home matches.",
+                                "Auckland are 7 points behind the leaders with a game in hand, while Adelaide are 14 points back and need points more urgently to avoid falling further adrift.",
+                                "No absences are listed for either side, but one source's unavailable list could not be read for each team, so fitness is not fully confirmed."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "No absences are listed; one source per side was unavailable, so no confirmed player impact is added or removed.",
+                                "Auckland are competitive at home (1W 2D 1L, 4-3) while Adelaide have lost all four away games (0W 0D 4L, 4-12).",
+                                "Auckland sit 7 points behind leaders with 17 games left, while Adelaide are 14 points behind and desperate to avoid a slide."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.27,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Auckland sit 7th on 12 points, 7 behind the leaders, while Adelaide are 11th on 5 points, 14 behind — a mid-table side facing one near the relegation end with more to play for.",
+                                "Adelaide have yet to win or draw away (0W 0D 4L, 4-12) and have lost 5 of their last 7 league games, so their away win chance is thin despite a 3-0 home win last time out.",
+                                "Auckland are unbeaten in the last four league meetings (2W 2D) including a 3-0 win at Adelaide in May 2026, and the only home meeting since was a 2-1 Auckland win."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "form",
+                                "base_rate",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Adelaide United has lost all four of their away league matches this season, conceding three goals per game, while Auckland is significantly stronger at home.",
+                                "The A-League Men has a strong home win bias this season at 40%, favoring the higher-ranked Auckland side.",
+                                "Auckland needs to win to stay within striking distance of the top 6, whereas Adelaide is already 14 points behind the leaders with minimal incentive or form to chase them."
+                            ],
+                            "score": "1-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.27,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "form",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Adelaide United has not won any of their 4 away matches in the A-League Men this season.",
+                                "Auckland FC defeated Adelaide United 3-0 in their most recent league meeting.",
+                                "Adelaide United sits in 11th place, needing points to move up from the lower end of the table."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "9/9",
+                    "ai_combined": [
+                        0.4974,
+                        0.2596,
+                        0.2431
+                    ],
+                    "p_adj": [
+                        0.494618,
+                        0.258221,
+                        0.247161
+                    ],
+                    "p_llm": [
+                        0.508068,
+                        0.264836,
+                        0.227096
+                    ],
+                    "p_shadow": [
+                        0.497369,
+                        0.259577,
+                        0.243054
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "auckland-fc-vs-adelaide-united-fc-2027-01-01"
+            },
+            "sha256": "ac90547759600d497070f0c1fdaba9a99cbe0b93764f11fe999e16d45df87aba",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/al-2627-0027-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "al-taawoun",
                 "batch_id": "2026-12-27T0010Z-model-predict",
                 "competition": "saudi-pro-league",
