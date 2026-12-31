@@ -7,6 +7,316 @@
     "records": [
         {
             "record": {
+                "away": "macarthur-fc",
+                "batch_id": "2026-12-30T1106Z-model-predict",
+                "competition": "a-league",
+                "cutoff_utc": "2026-12-30T11:06:02Z",
+                "data_status": "limited_context",
+                "fixture_id": "al-2627-0028",
+                "home": "western-sydney-wanderers-fc",
+                "inputs": {
+                    "elo_away": 1447,
+                    "elo_home": 1466.8,
+                    "goals": {
+                        "lambda_raw": [
+                            1.823822,
+                            1.527772
+                        ],
+                        "league_total": 2.944591
+                    },
+                    "lambda_away": 1.481642,
+                    "lambda_home": 1.768752,
+                    "last_result_used": "2026-12-30",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2026-12-31T08:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.444896,
+                        0.233678,
+                        0.321427
+                    ],
+                    "p_elo": [
+                        0.440967,
+                        0.280413,
+                        0.278619
+                    ],
+                    "p_market": [
+                        0.602671,
+                        0.204678,
+                        0.192651
+                    ],
+                    "p_stat": [
+                        0.43046,
+                        0.265145,
+                        0.304395
+                    ],
+                    "retained_mass": 0.99999999991,
+                    "rho": -0.040467,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.1315,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-01T08:00:00Z",
+                "late": false,
+                "locked_at": "2026-12-31T08:09:22Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6512,
+                    "draw_risk": false,
+                    "over_2_5": 0.6215,
+                    "p": [
+                        0.4305,
+                        0.2651,
+                        0.3044
+                    ],
+                    "p_display": [
+                        43.1,
+                        26.5,
+                        30.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1177,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0875,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0741,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0715,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0628,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "claude": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "claude-haiku-5-5",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Western Sydney Wanderers are 2nd on 17 points, only 2 behind the leaders, while Macarthur are 4th, 4 points back, so the home side has slightly more to gain from a win.",
+                                "Western Sydney Wanderers had 6 rest days before this match against Macarthur's 4, and both sides play again 7 days later, so fatigue should not be a major factor.",
+                                "Neither side has absences listed, but one source's unavailable list could not be read for either team, so full fitness cannot be confirmed and the multipliers stay at 1.0."
+                            ],
+                            "score": "2-1"
+                        },
+                        "gpt": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.6-terra",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.29,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "form",
+                                "schedule",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Western Sydney have scored 11 goals in their past three league wins, while Macarthur are unbeaten away but have drawn two of four road matches.",
+                                "Both sides have had only two matches in 14 days and seven days until their next fixture, though Western Sydney have two extra rest days.",
+                                "No absences are listed for either side, but one unavailable-list source could not be read for each club, so fitness information is incomplete."
+                            ],
+                            "score": "2-1"
+                        },
+                        "gpt41mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-4.1-mini-2025-04-14",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides are near the top of the table and close to the leaders, so this match has high importance for maintaining or improving position.",
+                                "Western Sydney Wanderers FC have a strong recent home form with 4 wins in 5 games and a recent high-scoring victory, while Macarthur FC are unbeaten away with 2 wins and 2 draws.",
+                                "There are no confirmed absences affecting either team, but one source for absences is unavailable for both teams this time."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.openai.com"
+                        },
+                        "gpt54mini": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "gpt-5.4-mini-2026-03-17",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.29,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "This is not a routine league game: Western Sydney are 2 points off first and Macarthur are 4 points back, so both are playing to stay in touch with the leaders.",
+                                "Western Sydney have been strong at home, but Macarthur are unbeaten away in the league, which points to a tight match rather than a clear home win.",
+                                "The A-League's base rates still lean home this season, but draws remain common, which suits a narrow 1-1 type game."
+                            ],
+                            "score": "1-1"
+                        },
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.28,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "No absences are listed for either side, but one source was unavailable for each team, so full fitness is not confirmed.",
+                                "Both are close to the leaders, with Western Sydney 2 points back and Macarthur 4 back, so this is a top-of-table six-pointer.",
+                                "Western Sydney have won 4 of 5 home league games with 15 goals, while Macarthur remain unbeaten away but have scored only 5 in 4 road matches."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.3,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "No confirmed absences listed, but each side's absence list could not be read from one source, so fitting players are not verified.",
+                                "Both sides have played twice in 14 days and meet again in 7 days; Western Sydney has 6 rest days versus Macarthur's 4.",
+                                "Western Sydney is 2 points behind the leaders and Macarthur 4 points behind, with balanced recent runs, so both need points rather than sitting out."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "form",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Wanderers' home record shows high-variance games (15 scored, 12 conceded in 5) with four wins, pointing to an open, winnable home match against a side that has drawn its last two away-adjacent fixtures.",
+                                "Wanderers have won 3 of the last 5 league meetings including a 4-0 away rout, and the two sides drew 0-0 last time out in October.",
+                                "Both sides are inside the top four and chasing the leaders (Wanderers 2 points back, Macarthur 4 back), so this is a direct six-pointer near the top of the table."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.3,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Western Sydney Wanderers have 6 rest days before the match, more than Macarthur FC's 4, giving a slight fitness edge.",
+                                "Western Sydney Wanderers are 2 points behind the league leaders, with higher stakes than Macarthur FC who are 4 points back.",
+                                "The most recent league meeting between the sides ended in a 0-0 draw, indicating a close contest."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "8/8",
+                    "ai_combined": [
+                        0.4334,
+                        0.2699,
+                        0.2968
+                    ],
+                    "p_adj": [
+                        0.43046,
+                        0.265145,
+                        0.304395
+                    ],
+                    "p_llm": [
+                        0.44393,
+                        0.288727,
+                        0.267343
+                    ],
+                    "p_shadow": [
+                        0.433373,
+                        0.269859,
+                        0.296768
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "western-sydney-wanderers-fc-vs-macarthur-fc-2027-01-01"
+            },
+            "sha256": "7bc4acc68eba278235d8861dd5fb36f0b31a50d8dcad5dbfe176d5d6bea09e00",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/al-2627-0028-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "adelaide-united-fc",
                 "batch_id": "2026-12-30T1106Z-model-predict",
                 "competition": "a-league",
