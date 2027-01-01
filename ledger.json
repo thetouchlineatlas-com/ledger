@@ -7,6 +7,253 @@
     "records": [
         {
             "record": {
+                "away": "genoa",
+                "batch_id": "2026-12-26T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-26T00:10:17Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0068",
+                "home": "cagliari",
+                "inputs": {
+                    "elo_away": 1423.3,
+                    "elo_home": 1384.9,
+                    "goals": {
+                        "lambda_raw": [
+                            1.087422,
+                            1.049659
+                        ],
+                        "league_total": 2.723848
+                    },
+                    "lambda_away": 1.193516,
+                    "lambda_home": 1.236453,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2027-01-01T12:10:59Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.362398,
+                        0.294446,
+                        0.343157
+                    ],
+                    "p_elo": [
+                        0.379468,
+                        0.285322,
+                        0.33521
+                    ],
+                    "p_market": [
+                        0.353341,
+                        0.314864,
+                        0.331795
+                    ],
+                    "p_stat": [
+                        0.37186,
+                        0.288819,
+                        0.33932
+                    ],
+                    "retained_mass": 0.999999999884,
+                    "rho": 0.007096,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T11:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T12:18:47Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4977,
+                    "draw_risk": false,
+                    "over_2_5": 0.433,
+                    "p": [
+                        0.3719,
+                        0.2888,
+                        0.3393
+                    ],
+                    "p_display": [
+                        37.2,
+                        28.9,
+                        33.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1366,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1092,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1018,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0923,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0799,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.93,
+                            "m_home": 0.97,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.26,
+                                "home": 0.39
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Genoa lose regular forward Junior Messias, who started 11 of 16 league games and scored 20% of the team's league goals, while Cagliari's absences are mostly non-regulars.",
+                                "Both sides are in poor runs, but Cagliari have scored only 3 home league goals in 7 matches, making a low-scoring home approach likely.",
+                                "Serie A this season is home-leaning at 46% home wins versus 34% away wins, though last season was more balanced."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.88,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.26,
+                                "home": 0.41
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Genoa are missing regular starter Junior Messias (11/16 starts, ~20% of team goals, 1 assist) plus Colombo with 2 assists, a real attacking loss.",
+                                "Both sides sit 5 points above the relegation zone on 17 points, so this is a points-critical mid-table/bottom-half six-pointer rather than a settled table position.",
+                                "Both clubs are poor recently, with Cagliari weak at home (2-2-3, 3-5) and Genoa worse on the road (2-0-5, 5-13), but Genoa's away record is hit harder by the missing attacker."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Genoa lose Junior Messias (11 starts, 3 goals = 20% of team goals) plus Colombo, cutting their attacking output; Cagliari miss Mina and Kofler in defence but their absentees are mostly squad players with few starts.",
+                                "Cagliari have won just 1 of their last 10 matches and only scored 3 goals in 7 home games, so their home advantage is weak despite Genoa's 0-0-5 away record.",
+                                "Serie A this season ends in a home win 46% of the time, but these are 13th vs 14th on identical points (17 from 16), pushing the draw probability above the league's 19%."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.25,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Genoa loses key forward Junior Messias, who has contributed 20% of their league goals, significantly reducing their offensive output in this match.",
+                                "Cagliari have lost or drawn their last 9 matches in all competitions, failing to score in 5 of them, indicating a severe downturn in form compared to Genoa's more recent consistency.",
+                                "With both teams 5 points above the relegation zone after 16 games, this is a pivotal six-pointer where avoiding defeat is more critical than securing a victory for either side."
+                            ],
+                            "score": "0-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.23,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Genoa is missing Junior Messias, their regular forward who scored 20% of the team's league goals, limiting their attacking output",
+                                "Cagliari has won only 1 of their last 10 matches across all competitions, showing poor recent form",
+                                "Genoa has won 3 of the last 5 league meetings against Cagliari, including two lopsided 3-0 wins"
+                            ],
+                            "score": "1-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.3831,
+                        0.2866,
+                        0.3303
+                    ],
+                    "p_adj": [
+                        0.378918,
+                        0.294612,
+                        0.32647
+                    ],
+                    "p_llm": [
+                        0.399047,
+                        0.255934,
+                        0.345019
+                    ],
+                    "p_shadow": [
+                        0.383093,
+                        0.286609,
+                        0.330298
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "cagliari-vs-genoa-2027-01-02"
+            },
+            "sha256": "fedd5de3296086ff569e5e15c7c6605b636d54a3936cacdd80ee290ffd64aa3c",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0068-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "brisbane-roar-fc",
                 "batch_id": "2027-01-01T0010Z-model-predict",
                 "competition": "a-league",
