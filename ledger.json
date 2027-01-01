@@ -7,6 +7,2185 @@
     "records": [
         {
             "record": {
+                "away": "pau",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0021",
+                "home": "clermont-foot",
+                "inputs": {
+                    "elo_away": 1410.3,
+                    "elo_home": 1386.2,
+                    "goals": {
+                        "lambda_raw": [
+                            1.431609,
+                            1.391734
+                        ],
+                        "league_total": 2.578487
+                    },
+                    "lambda_away": 1.37226,
+                    "lambda_home": 1.411577,
+                    "last_result_used": "2026-12-14",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.384858,
+                        0.248301,
+                        0.366841
+                    ],
+                    "p_elo": [
+                        0.394468,
+                        0.284631,
+                        0.320901
+                    ],
+                    "p_market": [
+                        0.341168,
+                        0.277989,
+                        0.380843
+                    ],
+                    "p_stat": [
+                        0.391642,
+                        0.26461,
+                        0.343749
+                    ],
+                    "retained_mass": 0.99999999994,
+                    "rho": 0.013693,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5666,
+                    "draw_risk": false,
+                    "over_2_5": 0.5222,
+                    "p": [
+                        0.3916,
+                        0.2647,
+                        0.3437
+                    ],
+                    "p_display": [
+                        39.1,
+                        26.5,
+                        34.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1249,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0907,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0862,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0812,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0772,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.29,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Clermont are 1 point from safety and under more pressure than Pau, who are 9 points above the drop and 3 points from the play-off places.",
+                                "Clermont have scored only 4 home league goals in 8 matches, while Pau have scored 12 away league goals in 7.",
+                                "Pau have won 3 of the last 5 league meetings, including the last two."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.28,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Clermont Foot are 1 point above safety and must protect against relegation, while Pau are 3 points off play-off places and 9 clear of the drop zone.",
+                                "Recent meetings lean Pau: they beat Clermont 3-1 in Oct 2025 and 1-0 in Mar 2026, with the other meetings draws or Pau wins.",
+                                "Clermont are poor at home (1W 4D 3L, 4-9) while Pau away are solid (3W 1D 3L, 12-11), though Clermont have extra motivation."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.27,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Pau have won the last two league meetings (3-1 in Oct 2026, 1-0 in Mar 2026) and are unbeaten in five against Clermont, so the matchup has tilted the away side's way.",
+                                "Clermont are 17th and only 1 point from safety, so they need points to escape relegation, while Pau sit 3 points off the play-offs and have more to play for at the top end.",
+                                "Clermont's home record is 1W 4D 3L with just 4 goals in 8 games, an attack too blunt to convert their draw-heavy form into wins against a Pau away side averaging 12 goals in 7 trips."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.3,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Pau's away record of 3 wins in 7 matches contrasts sharply with Clermont's home struggle of only 1 win in 8, suggesting the visitors are significantly more dangerous on the road.",
+                                "Clermont is in the relegation zone, just 1 point from safety, which raises the psychological stakes but may result in a more cautious approach than Pau, who are fighting for promotion places.",
+                                "Team news is unavailable for both sides due to data source issues, so no specific absences can be factored into the injury-adjusted expected goals."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.29,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Clermont Foot is just 1 point above Ligue 2's relegation zone, requiring critical points from this home match.",
+                                "Recent Ligue 2 head-to-heads show Pau has won three of the last five meetings, including a 1-0 away win against Clermont last season.",
+                                "Clermont Foot has a poor home record with only 1 win in 8 Ligue 2 matches this season."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "0/5",
+                    "ai_combined": [
+                        0.374,
+                        0.2696,
+                        0.3564
+                    ],
+                    "p_adj": [
+                        0.391642,
+                        0.26461,
+                        0.343748
+                    ],
+                    "p_llm": [
+                        0.307023,
+                        0.286671,
+                        0.406306
+                    ],
+                    "p_shadow": [
+                        0.374022,
+                        0.269596,
+                        0.356382
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "clermont-foot-vs-pau-2027-01-02"
+            },
+            "sha256": "cc988554caf59f85d966ad2969c9f86faa859bcb4ff3bbfc43bd44045306a0cb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0021-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "nantes",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0022",
+                "home": "dijon-fco",
+                "inputs": {
+                    "elo_away": 1535.9,
+                    "elo_home": 1365.2,
+                    "goals": {
+                        "lambda_raw": [
+                            1.38249,
+                            1.134487
+                        ],
+                        "league_total": 2.578487
+                    },
+                    "lambda_away": 1.174925,
+                    "lambda_home": 1.431768,
+                    "last_result_used": "2026-12-14",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.427275,
+                        0.262997,
+                        0.309729
+                    ],
+                    "p_elo": [
+                        0.250584,
+                        0.275645,
+                        0.47377
+                    ],
+                    "p_market": [
+                        0.337599,
+                        0.281446,
+                        0.380955
+                    ],
+                    "p_stat": [
+                        0.333981,
+                        0.273445,
+                        0.392574
+                    ],
+                    "retained_mass": 0.999999999953,
+                    "rho": 0.013693,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5297,
+                    "draw_risk": false,
+                    "over_2_5": 0.4761,
+                    "p": [
+                        0.334,
+                        0.2734,
+                        0.3926
+                    ],
+                    "p_display": [
+                        33.4,
+                        27.3,
+                        39.3
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.13,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1115,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.092,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0831,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0765,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.28,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Dijon are only 2 points off the promotion play-off places, while Nantes are 5 points above the relegation zone, so the hosts have more to gain from winning.",
+                                "Dijon ended a mixed run with a 1-0 win at Guingamp, whereas Nantes were beaten 0-3 at Versailles in their last cup match.",
+                                "Ligue 2 has leaned home this season at 39% home wins versus 33% away wins, supporting a narrow Dijon edge."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.27,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Dijon sits 2 points off the play-off places while Nantes is 7 off, so Dijon has the stronger incentive despite both being chasing Europe-type spots.",
+                                "Dijon has 22 rest days versus Nantes' 15, with no matches in the prior 14 days for either side.",
+                                "Dijon's home record (3W 1D 3L, 11-10) is broadly similar to Nantes away (2W 2D 3L, 9-9), but Dijon's slightly better league position makes it the modest favourite."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "base_rate",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "League base rates this season favour a home win (39%) but with a high 27% draw share, and this is a mid-table meeting with modest stakes for both.",
+                                "Dijon are 2 points off the promotion play-off places while Nantes are 7 points off them, so Dijon have more to play for and should push the game.",
+                                "Dijon beat Guingamp 1-0 last time out and drew 0-0 with Sochaux, while Nantes lost 0-3 at Versailles in the cup, showing Nantes' recent form is creaking away from home."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.3,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Dijon has 22 rest days before the match, more than Nantes, giving a fitness advantage",
+                                "Dijon is 2 points from Ligue 2 promotion play-off places, closer than Nantes' 7-point gap, increasing their motivation",
+                                "Dijon has won 2 of their last 3 home Ligue 2 matches, outperforming Nantes' away form this season"
+                            ],
+                            "score": "1-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "0/4",
+                    "ai_combined": [
+                        0.3519,
+                        0.2764,
+                        0.3717
+                    ],
+                    "p_adj": [
+                        0.333981,
+                        0.273445,
+                        0.392574
+                    ],
+                    "p_llm": [
+                        0.424918,
+                        0.282493,
+                        0.292589
+                    ],
+                    "p_shadow": [
+                        0.35192,
+                        0.276378,
+                        0.371701
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "dijon-fco-vs-nantes-2027-01-02"
+            },
+            "sha256": "231374c9537a7011c1aa4a3e45300754e6d3671ed3e3d395e55a4a8e251d0647",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0022-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "boulogne",
+                "batch_id": "2026-12-28T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-28T00:10:20Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0023",
+                "home": "dunkerque",
+                "inputs": {
+                    "elo_away": 1378.2,
+                    "elo_home": 1466.4,
+                    "goals": {
+                        "lambda_raw": [
+                            1.556935,
+                            1.125246
+                        ],
+                        "league_total": 2.578469
+                    },
+                    "lambda_away": 1.1341,
+                    "lambda_home": 1.569186,
+                    "last_result_used": "2026-12-14",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.47456,
+                        0.24887,
+                        0.27657
+                    ],
+                    "p_elo": [
+                        0.513223,
+                        0.268042,
+                        0.218735
+                    ],
+                    "p_market": [
+                        0.386006,
+                        0.278908,
+                        0.335086
+                    ],
+                    "p_stat": [
+                        0.49893,
+                        0.256813,
+                        0.244257
+                    ],
+                    "retained_mass": 0.999999999846,
+                    "rho": 0.013831,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5372,
+                    "draw_risk": false,
+                    "over_2_5": 0.5053,
+                    "p": [
+                        0.4989,
+                        0.2568,
+                        0.2443
+                    ],
+                    "p_display": [
+                        49.9,
+                        25.7,
+                        24.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1219,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.112,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0981,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0865,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0685,
+                            "score": "0-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.27,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Dunkerque are only 1 point clear of the play-off places cutline, so they need the points more than Boulogne, who are 5 points off the play-offs.",
+                                "Dunkerque have won four of their last five league matches and scored 14 goals in that run, while Boulogne have won two of their last three.",
+                                "Ligue 2 home wins are about 38-39% over the last two seasons, supporting a home edge but not a heavy one."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.27,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Dunkerque are in the play-off places (3rd-5th), 1 point clear of 6th, and need points with 19 left; Boulogne are 5 points off the play-off line, so both sides have motivation but Dunkerque have more to protect.",
+                                "Dunkerque have been strong recently (W 3-2, W 3-2, W 4-2) and are unbeaten at home in the goals sense (14-9), while Boulogne's away record is poor (1W 3D 3L, 4-5).",
+                                "No absences are listed for either side, but the one source for the absence list could not be read, so fitness evidence is limited rather than fully confirmed."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.27,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Team news comes from only one source per club (both unavailable lists unreadable), so no absences can be confirmed and both sides are treated at full strength.",
+                                "Dunkerque have won their last three league games, scoring 3, 3 and 4, so their attack is currently firing in a way Boulogne's inconsistent form (2 wins, 2 losses in the last four) has not matched.",
+                                "Dunkerque thrashed Boulogne 6-2 in the last league meeting between these sides in April 2026, and Boulogne's away record of 1 win in 7 (4 goals scored) points to a blunt road attack."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.26,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Dunkerque sits in the promotion play-off spots, 1 point clear of 6th, whereas Boulogne is 5 points adrift, making the stakes higher for the home side to secure points to distance themselves from the chasing pack.",
+                                "Dunkerque has won their last four league matches, whereas Boulogne's defensive record is poor away from home with only one win and five goals conceded in seven games.",
+                                "Specific team news details are unavailable from one source for both clubs, so no definitive adjustments are made for absences."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.28,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Dunkerque is 1 point clear of 6th in the promotion play-off spots, needing home points to secure its position",
+                                "Dunkerque has won 4 of its last 5 all-competition matches, showing strong recent momentum",
+                                "Dunkerque won the most recent away meeting with Boulogne 6-2, giving it H2H confidence"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4944,
+                        0.2595,
+                        0.2462
+                    ],
+                    "p_adj": [
+                        0.49893,
+                        0.256813,
+                        0.244257
+                    ],
+                    "p_llm": [
+                        0.476067,
+                        0.270122,
+                        0.253811
+                    ],
+                    "p_shadow": [
+                        0.494354,
+                        0.259465,
+                        0.24618
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "dunkerque-vs-boulogne-2027-01-02"
+            },
+            "sha256": "49ac612097793ce1931df1f5b7819e601ad0698713ff15289f0b36e54c3f563c",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0023-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "sochaux",
+                "batch_id": "2026-12-29T0011Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-29T00:11:05Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0024",
+                "home": "grenoble",
+                "inputs": {
+                    "elo_away": 1316.3,
+                    "elo_home": 1371.9,
+                    "goals": {
+                        "lambda_raw": [
+                            1.082417,
+                            0.835224
+                        ],
+                        "league_total": 2.578422
+                    },
+                    "lambda_away": 0.971658,
+                    "lambda_home": 1.259231,
+                    "last_result_used": "2026-12-14",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.410978,
+                        0.309359,
+                        0.279663
+                    ],
+                    "p_elo": [
+                        0.478928,
+                        0.274766,
+                        0.246306
+                    ],
+                    "p_market": [
+                        0.384317,
+                        0.303106,
+                        0.312577
+                    ],
+                    "p_stat": [
+                        0.44767,
+                        0.291039,
+                        0.26129
+                    ],
+                    "retained_mass": 0.999999999907,
+                    "rho": 0.013808,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4454,
+                    "draw_risk": false,
+                    "over_2_5": 0.3833,
+                    "p": [
+                        0.4477,
+                        0.291,
+                        0.2613
+                    ],
+                    "p_display": [
+                        44.8,
+                        29.1,
+                        26.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1424,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1341,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1092,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.0965,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0885,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.34,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "This is a relegation six-pointer: Grenoble are 2 points from safety and Sochaux only 1 point above the drop zone, so both need points.",
+                                "Grenoble have lost 10 of 15 league games and scored only 7 home goals, while Sochaux have drawn 7 league matches and scored just 10 overall.",
+                                "Ligue 2 base rates are close to 39% home wins, 27% draws and 33% away wins, but the low-scoring profiles lift the draw here."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.35,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Both sides are fighting relegation: Grenoble sits 2 points from safety and Sochaux only 1 point above the relegation line, so a draw is highly attractive.",
+                                "Grenoble has lost most recent matches (only 2 wins in 10), while Sochaux is also poor away but takes many draws, fitting a low-scoring stalemate.",
+                                "No confirmed absences are listed, but one source is unavailable for both sides, so no adjustment is applied and adj remains 1.0."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.31,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Both sides' absence lists were unreadable this round (one source unavailable for each), so no team-news adjustment is applied rather than guessing.",
+                                "Sochaux have drawn their last three league matches 0-0, 0-0 and their away record is 0W 5D 3L with only 4 goals in 8 games, pointing to another low-scoring, tight contest.",
+                                "Grenoble sit in the relegation zone 2 points from safety and Sochaux only 1 point above 17th, so both need the points and neither can afford to open up."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.37,
+                                "home": 0.31
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Sochaux have won only once in their last 13 matches across all competitions and scored just 4 goals in their 8 away league games, indicating low offensive output despite a defensive 0-0 tendency in recent fixtures.",
+                                "Grenoble are in the relegation zone and need a home win against a fellow lower-table side to create breathing room, while Sochaux have secured 7 draws and are only 1 point above the drop zone themselves.",
+                                "No absences are listed for either side, though team news sources were unavailable for both, meaning we cannot confirm full fitness but assume no major squad gaps."
+                            ],
+                            "score": "0-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.35,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Grenoble is 2 points from Ligue 2 relegation, needing home points to avoid the drop zone",
+                                "Grenoble had 21 rest days before this match, far more than Sochaux's 13 rest days",
+                                "Sochaux has recorded no away wins in 8 Ligue 2 matches this season, with majority draws"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "3/5",
+                    "ai_combined": [
+                        0.4245,
+                        0.3022,
+                        0.2733
+                    ],
+                    "p_adj": [
+                        0.44767,
+                        0.291039,
+                        0.26129
+                    ],
+                    "p_llm": [
+                        0.33574,
+                        0.343989,
+                        0.320272
+                    ],
+                    "p_shadow": [
+                        0.424455,
+                        0.302228,
+                        0.273317
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "grenoble-vs-sochaux-2027-01-02"
+            },
+            "sha256": "090a6b3ff95ca64149e8986c691f788e11ce7e52ee11a26494fc8a9e7f5c78af",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0024-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "guingamp",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0025",
+                "home": "montpellier",
+                "inputs": {
+                    "elo_away": 1417.3,
+                    "elo_home": 1544.2,
+                    "goals": {
+                        "lambda_raw": [
+                            1.399946,
+                            0.844632
+                        ],
+                        "league_total": 2.578487
+                    },
+                    "lambda_away": 0.918647,
+                    "lambda_home": 1.522624,
+                    "last_result_used": "2026-12-14",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.50157,
+                        0.270132,
+                        0.228298
+                    ],
+                    "p_elo": [
+                        0.553092,
+                        0.258351,
+                        0.188557
+                    ],
+                    "p_market": [
+                        0.485872,
+                        0.263062,
+                        0.251066
+                    ],
+                    "p_stat": [
+                        0.532654,
+                        0.262476,
+                        0.20487
+                    ],
+                    "retained_mass": 0.999999999899,
+                    "rho": 0.013693,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4694,
+                    "draw_risk": false,
+                    "over_2_5": 0.44,
+                    "p": [
+                        0.5327,
+                        0.2624,
+                        0.2049
+                    ],
+                    "p_display": [
+                        53.3,
+                        26.2,
+                        20.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1387,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1234,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1043,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0958,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0878,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.27,
+                                "home": 0.49
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Montpellier are only 3 points clear of 6th while Guingamp are 5 points above the drop, so the home side need the points more.",
+                                "Montpellier have won four of their last seven league matches, while Guingamp have lost four of theirs, giving the hosts a clear momentum edge.",
+                                "Ligue 2 home wins are running at 39% this season and 38% last season, supporting a home-leaning forecast."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.26,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Montpellier are in promotion play-off places (4th, 4 points off 2nd) while Guingamp are 13th, 7 points off the play-offs and only 5 clear of relegation.",
+                                "Montpellier are in good form (7W 5D 3L, home 3W-3D-1L) and beat Guingamp 3-1 last season, while Guingamp's away record is poor (2W-1D-4L).",
+                                "No absences listed for either side, but one source is unavailable for each; no reliable adjustment made (adj 1.0/1.0)."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.26,
+                                "draw": 0.27,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "No absences are confirmed for either side; one source's unavailable list could not be read for Montpellier and one for Guingamp, so team news is incomplete and both multipliers stay at 1.0.",
+                                "Montpellier are unbeaten in their last four league matches (W, D, D, W) with a strong home record of 3W 3D 1L and only 6 goals conceded in 7 at the Mosson, while Guingamp have lost 6 of their last 9 matches in all competitions.",
+                                "Montpellier (4th) are 3 points clear of 6th and chasing automatic promotion, whereas Guingamp (13th) sit 7 points off the play-offs and only 5 above relegation, giving the home side the clearer and more urgent target."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.25,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Montpellier is chasing promotion and sitting 4th, while Guingamp is in mid-table safety, giving Montpellier higher motivation and a need for points.",
+                                "Montpellier's home record (3W 3D 1L) is strong enough to overcome Guingamp's poor away form (2W 1D 4L).",
+                                "Guingamp has had 22 days' rest compared to Montpellier's 14, a factor that minimally favors the home side's match sharpness."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.27,
+                                "home": 0.46
+                            },
+                            "reason_types": [
+                                "targets",
+                                "schedule",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Montpellier is in the Ligue 2 promotion play-off places, needing points to retain their spot, while Guingamp is far from promotion/relegation battles.",
+                                "Montpellier has 14 rest days before this match, versus Guingamp's 22, giving them more match freshness.",
+                                "Montserrat beat Guingamp 3-1 at home in the most recent Ligue 2 meeting between the two sides."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5263,
+                        0.2631,
+                        0.2105
+                    ],
+                    "p_adj": [
+                        0.532654,
+                        0.262476,
+                        0.20487
+                    ],
+                    "p_llm": [
+                        0.500691,
+                        0.265144,
+                        0.234165
+                    ],
+                    "p_shadow": [
+                        0.52635,
+                        0.263131,
+                        0.210519
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "montpellier-vs-guingamp-2027-01-02"
+            },
+            "sha256": "ae5da356c21ba6678ea358eb6c3318b8959f8ae6e7a9321226fd060a7168b11f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0025-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "red-star-fc-93",
+                "batch_id": "2026-12-23T0010Z-model-predict",
+                "competition": "ligue-2",
+                "cutoff_utc": "2026-12-23T00:10:22Z",
+                "data_status": "limited_context",
+                "fixture_id": "f2-2627-0026",
+                "home": "rodez-aveyron",
+                "inputs": {
+                    "elo_away": 1440.2,
+                    "elo_home": 1468.3,
+                    "goals": {
+                        "lambda_raw": [
+                            1.52123,
+                            1.286269
+                        ],
+                        "league_total": 2.578352
+                    },
+                    "lambda_away": 1.271298,
+                    "lambda_home": 1.503524,
+                    "last_result_used": "2026-12-14",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.429515,
+                        0.247171,
+                        0.323314
+                    ],
+                    "p_elo": [
+                        0.44987,
+                        0.279262,
+                        0.270868
+                    ],
+                    "p_market": [
+                        0.366658,
+                        0.268764,
+                        0.364578
+                    ],
+                    "p_stat": [
+                        0.443208,
+                        0.261426,
+                        0.295366
+                    ],
+                    "retained_mass": 0.999999999906,
+                    "rho": 0.013877,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T18:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5609,
+                    "draw_risk": false,
+                    "over_2_5": 0.5209,
+                    "p": [
+                        0.4432,
+                        0.2614,
+                        0.2954
+                    ],
+                    "p_display": [
+                        44.3,
+                        26.2,
+                        29.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1235,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0987,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0927,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0741,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0729,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.38,
+                                "draw": 0.28,
+                                "home": 0.34
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Red Star are only 1 point off the promotion play-off places, while Rodez are only 4 points above the relegation zone, so the visitors need the points more.",
+                                "Rodez have lost four of their last five league matches, while Red Star won two of their last three league games before the break.",
+                                "No absences are listed for either side, but one source was unavailable for both teams, so the empty lists are not a full fitness guarantee."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.42,
+                                "draw": 0.3,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Red Star are just 1 point off the promotion play-off places while Rodez are 8 points off them and only 4 above relegation, so both sides have a strong need to avoid a loss.",
+                                "Rodez are poor at home (2W-1D-4L, 9-12) and have lost their last two, while Red Star are 4W-1D-3L away with 13-11 conceded few goals.",
+                                "No confirmed absences are listed for either side, but one team-news source was unreadable for each, so no absence-based goal adjustment is applied."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.27,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Red Star sit 1 point off the play-off places (5th) while Rodez are 8 points back and only 4 above relegation, so Red Star have more to play for but Rodez are not yet safe.",
+                                "Rodez have lost 4 of their last 6 in all competitions and Red Star lost 1-6 in their last outing, so both arrive short of reliable form despite the table gap.",
+                                "The last four league meetings produced three draws and a Red Star win, with the two most recent all ending 1-1, pointing to a tight contest."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.3,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Recent Ligue 2 meetings between Rodez and Red Star have produced two away wins for Red Star and two draws",
+                                "Rodez is 4 points above the relegation zone and Red Star is 1 point off the promotion play-offs, creating tight competitive stakes",
+                                "Rodez has lost three of its last four matches, contrasting with Red Star's mixed recent form"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "1/4",
+                    "ai_combined": [
+                        0.4202,
+                        0.2677,
+                        0.3121
+                    ],
+                    "p_adj": [
+                        0.443208,
+                        0.261426,
+                        0.295366
+                    ],
+                    "p_llm": [
+                        0.331835,
+                        0.287979,
+                        0.380186
+                    ],
+                    "p_shadow": [
+                        0.420183,
+                        0.267744,
+                        0.312073
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "rodez-aveyron-vs-red-star-fc-93-2027-01-02"
+            },
+            "sha256": "6b3ee9672ff4da5990e861ddc929039fb51609e4e4c7aba1c9ce7782c3898c09",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/f2-2627-0026-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "osasuna",
+                "batch_id": "2026-12-23T0010Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-12-23T00:10:22Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0154",
+                "home": "real-sociedad",
+                "inputs": {
+                    "elo_away": 1375.1,
+                    "elo_home": 1428.9,
+                    "goals": {
+                        "lambda_raw": [
+                            1.715498,
+                            1.130506
+                        ],
+                        "league_total": 2.857022
+                    },
+                    "lambda_away": 1.160693,
+                    "lambda_home": 1.761306,
+                    "last_result_used": "2026-12-21",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.505682,
+                        0.248446,
+                        0.245872
+                    ],
+                    "p_elo": [
+                        0.47703,
+                        0.275094,
+                        0.247876
+                    ],
+                    "p_market": [
+                        0.593305,
+                        0.221113,
+                        0.185582
+                    ],
+                    "p_stat": [
+                        0.501607,
+                        0.256776,
+                        0.241618
+                    ],
+                    "retained_mass": 0.999999999921,
+                    "rho": -0.043591,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T17:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5766,
+                    "draw_risk": false,
+                    "over_2_5": 0.5547,
+                    "p": [
+                        0.5016,
+                        0.2568,
+                        0.2416
+                    ],
+                    "p_display": [
+                        50.2,
+                        25.7,
+                        24.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1207,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0954,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0886,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0822,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0627,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.9,
+                            "m_home": 0.91,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.26,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Real Sociedad lose regular midfielder Carlos Soler plus forwards Barrenetxea and Ochieng, who together account for 5 of their 28 league goals.",
+                                "Osasuna are also weakened by regular starters Jon Moncayola and Enzo Boyomo, with Moncayola suspended after 16 of 17 league starts.",
+                                "Real Sociedad have won three of their last five matches, while Osasuna have lost three of their last five and conceded 10 goals in those defeats."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.87,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.35,
+                                "draw": 0.27,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Real Sociedad is missing Soler (13 starts, 2 goals), Barrenetxea and Ochieng, plus doubtful/single-source Odriozola and Gorrotxategi; Osasuna is missing suspended Boyomo and Moncayola (16 starts), with Fernandez single-source.",
+                                "Osasuna is only 6 points above the drop zone versus 12 for Real Sociedad, so they need points more even though their away record is poor.",
+                                "Both sides have struggled recently, and Real Sociedad are poor over the last several matches despite decent cup/league league-adjacent wins; Osasuna away is bad (1W-1D-6L)."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.87,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.25,
+                                "home": 0.54
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Both sides are missing regulars: Real Sociedad lose Soler, Barrenetxea and possibly Gorrotxategi in midfield/attack, while Osasuna are without suspended starters Moncayola (16 of 17 starts) and Boyomo plus first-choice keeper Aitor Fernande",
+                                "Osasuna's away record is 1W 1D 6L with 8 goals scored and 25 conceded in 8 games, so their poor road form makes them vulnerable even against a Real Sociedad side that lost 0-3 at Barcelona last time out.",
+                                "Real Sociedad have won the last two league meetings (3-1 away in Nov 2026, 3-1 at home in Mar 2026) after Osasuna took three straight wins in this fixture."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 0.9,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.27,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Osasuna's midfield and defense are significantly weakened by the suspensions of regular starters Jon Moncayola (16 starts) and Enzo Boyomo, reducing their structural stability away from home.",
+                                "Real Sociedad's recent defensive vulnerability is highlighted by conceding 4 goals in each of their last two home matches (vs Sevilla and Real Madrid), despite their 5 wins in 9 home games this season.",
+                                "The league's base rate of 25% draws supports a high probability of a stalemate given the attacking deficiencies of both sides, with Osasuna having won only 1 of their last 8 away matches."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.25,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Osasuna has two regular starters (Jon Moncayola and Enzo Boyomo) suspended, reducing their away strength.",
+                                "Real Sociedad won the last two league matches against Osasuna, including a 3-1 home win in 2025-26.",
+                                "Real Sociedad's home form (5 wins in 9) is much better than Osasuna's away form (1 win in 8) this La Liga season."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4885,
+                        0.2647,
+                        0.2468
+                    ],
+                    "p_adj": [
+                        0.495408,
+                        0.265201,
+                        0.239391
+                    ],
+                    "p_llm": [
+                        0.460198,
+                        0.261876,
+                        0.277926
+                    ],
+                    "p_shadow": [
+                        0.488482,
+                        0.264709,
+                        0.246809
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "real-sociedad-vs-osasuna-2027-01-02"
+            },
+            "sha256": "6b1b900d72ae01b4b3a055145f54d89d6c1e0284751b6fd8cea74239ae208e5f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0154-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "aston-villa",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0184",
+                "home": "bournemouth",
+                "inputs": {
+                    "elo_away": 1614.7,
+                    "elo_home": 1576.9,
+                    "goals": {
+                        "lambda_raw": [
+                            1.528961,
+                            1.444431
+                        ],
+                        "league_total": 2.836961
+                    },
+                    "lambda_away": 1.451113,
+                    "lambda_home": 1.536035,
+                    "last_result_used": "2026-12-30",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.385096,
+                        0.267124,
+                        0.34778
+                    ],
+                    "p_elo": [
+                        0.380091,
+                        0.2853,
+                        0.334608
+                    ],
+                    "p_market": [
+                        0.431664,
+                        0.25796,
+                        0.310376
+                    ],
+                    "p_stat": [
+                        0.383084,
+                        0.275669,
+                        0.341247
+                    ],
+                    "retained_mass": 0.999999999834,
+                    "rho": -0.102387,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T17:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6144,
+                    "draw_risk": false,
+                    "over_2_5": 0.5705,
+                    "p": [
+                        0.3831,
+                        0.2757,
+                        0.3412
+                    ],
+                    "p_display": [
+                        38.3,
+                        27.6,
+                        34.1
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1283,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0858,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0799,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0655,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0648,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.94,
+                            "m_home": 0.93,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.29,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Bournemouth lose ever-present defender James Hill and midfielder Ryan Christie, while Villa may be without regular defender Victor Lindelof plus suspended Tyrone Mings.",
+                                "Villa have won four of their last six matches and scored 12 goals in their last three away league games, while Bournemouth have lost four of their last seven.",
+                                "Premier League home wins are around 41-43%, but Villa's stronger attacking record and Bournemouth's absences make the away win marginally more likely than the home win."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.92,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.3,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Bournemouth miss suspended Ryan Christie and doubtful regular starter James Hill; Villa miss suspended Tyrone Mings and doubtful regular starter Victor Lindelof, with some injured players single-source.",
+                                "Both sides have 3 matches in the last 14 days and a Premier League trip 3 days later, so this is a mid-week rhythm fixture rather than a rehearsed chance.",
+                                "Villa are strong away (4W/3D/1L, 18-12) and have beaten Bournemouth in recent head-to-heads, while Bournemouth have been inconsistent at home (3W/4D/2L)."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.95,
+                            "m_home": 0.92,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.27,
+                                "home": 0.36
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Both sides are missing regular starters: Bournemouth lose suspended midfielder Ryan Christie (8 of 18 league starts) and are without Ben Doak, while Aston Villa are without suspended Tyrone Mings (7 starts) and doubt over regular starter Li",
+                                "Villa's 2-5 home loss to Liverpool on 30 Dec ended a run of three straight league wins, while Bournemouth's 2-0 win at Crystal Palace on the same day ended a poor run — neither side arrives in settled form.",
+                                "Villa won three of the last five league meetings (including 4-0 in Nov 2025) with two draws and no Bournemouth league win, though Bournemouth won 3-0 when they met in the Carabao Cup in Oct 2026."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.97,
+                            "m_home": 0.92,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.28,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Bournemouth is missing first-choice defender James Hill (doubtful) and midfielder Ryan Christie (suspended), a significant drain on their defensive solidity and midfield depth considering Hull City and Liverpool victories in recent rounds.",
+                                "Aston Villa's recent form is superior, having won five of their last seven competitive fixtures across all competitions, compared to Bournemouth's irregularity with only two wins in the same span.",
+                                "Aston Villa has won three of the last four Premier League meetings against Bournemouth, indicating a tactical and psychological edge in this specific fixture."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.96,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.32,
+                                "home": 0.38
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Bournemouth have regular defender James Hill doubtful and starting midfielder Ryan Christie suspended; Aston Villa have regular defender Victor Lindelof doubtful and suspended defender Tyrone Mings",
+                                "Aston Villa secured 3 wins in their last 4 matches across competitions including away victories at Chelsea and Coventry",
+                                "Recent league meetings have favored Aston Villa, though Bournemouth beat them in a prior Carabao Cup fixture"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "2/5",
+                    "ai_combined": [
+                        0.371,
+                        0.2837,
+                        0.3453
+                    ],
+                    "p_adj": [
+                        0.374727,
+                        0.281481,
+                        0.343792
+                    ],
+                    "p_llm": [
+                        0.356389,
+                        0.292322,
+                        0.351288
+                    ],
+                    "p_shadow": [
+                        0.37103,
+                        0.28365,
+                        0.34532
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "bournemouth-vs-aston-villa-2027-01-02"
+            },
+            "sha256": "690cd279a013bd187c32181abd2f6c9ff11ae701cf85b6f3dd279972d86744a5",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0184-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "burgos",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0072",
+                "home": "real-valladolid",
+                "inputs": {
+                    "elo_away": 1557.4,
+                    "elo_home": 1483.1,
+                    "goals": {
+                        "lambda_raw": [
+                            1.217816,
+                            1.031196
+                        ],
+                        "league_total": 2.510235
+                    },
+                    "lambda_away": 1.107833,
+                    "lambda_home": 1.308323,
+                    "last_result_used": "2026-12-21",
+                    "market": {
+                        "books": 21,
+                        "captured_utc": "2027-01-01T18:10:22Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.400318,
+                        0.292289,
+                        0.307393
+                    ],
+                    "p_elo": [
+                        0.342495,
+                        0.285541,
+                        0.371965
+                    ],
+                    "p_market": [
+                        0.522917,
+                        0.263712,
+                        0.213372
+                    ],
+                    "p_stat": [
+                        0.372254,
+                        0.288593,
+                        0.339153
+                    ],
+                    "retained_mass": 0.999999999837,
+                    "rho": -0.024206,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T17:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T18:15:35Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4943,
+                    "draw_risk": false,
+                    "over_2_5": 0.4312,
+                    "p": [
+                        0.3723,
+                        0.2885,
+                        0.3392
+                    ],
+                    "p_display": [
+                        37.2,
+                        28.9,
+                        33.9
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1365,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1043,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1036,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0952,
+                            "score": "0-0"
+                        },
+                        {
+                            "p": 0.078,
+                            "score": "1-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.9,
+                            "m_home": 0.97,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.25,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Burgos are without three regular starters, including two midfield regulars and a defender, while Valladolid miss only forward Ivan Alejo; team news is single-source for both sides.",
+                                "Valladolid have won five of their last seven league matches and score strongly at home, while Burgos have lost five of eight league away games.",
+                                "Burgos are in the play-off places but only 2 points clear of 7th, while Valladolid are 4 points off the play-offs, so both need points but the visitors have more immediate pressure."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.25,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Burgos have three regular starters suspended (defender Lizancos 11 starts; midfielders Galdames 11 starts with 1 goal/4% of team goals and Vencedor 15 starts with 1 assist), all single-source, while Valladolid miss only forward Alejo (16 st",
+                                "Both sides are in promotion/play-off contention: Valladolid 4 points off the play-off places and Burgos in the play-off places, so neither can afford a dull second-place result.",
+                                "Valladolid are strong at home (6W 0D 3L, 20-13) while Burgos travel poorly (away 2W 1D 5L, 7-13), with both missing form since their last matches."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.26,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Burgos lose three regular starters to suspension (Lizancos defender, Galdames and Vencedor midfielders), thinning the spine of a side 3rd in the table, while Valladolid only miss forward Alejo.",
+                                "Valladolid's 6-0-3 home record with 20 goals scored contrasts with Burgos' 2-1-5 away record and just 7 goals scored on the road, so Burgos' 3rd-place standing is built largely at home.",
+                                "Burgos are 6 points off automatic promotion and only 2 clear of 7th, so they need points, but Valladolid sit 4 points off the play-offs and can close that gap with a home win."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.27,
+                                "home": 0.51
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Burgos is missing three regular starters, including two midfielders and a defender, which significantly weakens their defense and midfield stability compared to Valladolid's single absence.",
+                                "Burgos has lost 5 of their last 8 away games in La Liga 2, while Real Valladolid has won 6 of their last 9 home matches, indicating a strong advantage for the home side on this pitch.",
+                                "As a 3rd-place team, Burgos requires points more urgently to consolidate their promotion spot, but their poor away record suggests they struggle to convert this motivation into results against strong home sides."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.87,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.26,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Burgos has three regular starters (defender Lizancos, midfielders Galdames and Vencedor) suspended, weakening their core units.",
+                                "Real Valladolid has won 6 of 9 home La Liga 2 matches this season with no draws, demonstrating strong home performance.",
+                                "Burgos sits 3rd, just 6 points from automatic promotion, so they are highly motivated to gain points."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3938,
+                        0.2883,
+                        0.3179
+                    ],
+                    "p_adj": [
+                        0.375731,
+                        0.29523,
+                        0.329039
+                    ],
+                    "p_llm": [
+                        0.468454,
+                        0.258649,
+                        0.272897
+                    ],
+                    "p_shadow": [
+                        0.393798,
+                        0.288342,
+                        0.31786
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "real-valladolid-vs-burgos-2027-01-02"
+            },
+            "sha256": "cc211b6da49236db0ed215c3d8cc1707729654260fe02428a36abe1c1b0beddc",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0072-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "al-khaleej",
                 "batch_id": "2027-01-01T0010Z-model-predict",
                 "competition": "saudi-pro-league",
@@ -247,7 +2426,7 @@
                 "slug": "al-qadsiah-vs-al-khaleej-2027-01-02"
             },
             "sha256": "e0675f1aa1aedeedce8f2301c60554dec9761062d430e5e492ae3f49b066387e",
-            "commit": "pending",
+            "commit": "5c1f24f232ba3b439ba3397268a1da3bf3ec5963",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0049-r1.json",
             "status": "pending",
             "result": null
@@ -494,7 +2673,7 @@
                 "slug": "roma-vs-frosinone-2027-01-02"
             },
             "sha256": "19acf01c9eefc89d267e92176e699aad928181bd1c39c6e24cb471258bff4180",
-            "commit": "pending",
+            "commit": "5c1f24f232ba3b439ba3397268a1da3bf3ec5963",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0071-r1.json",
             "status": "pending",
             "result": null
@@ -7800,8 +9979,12 @@
             "sha256": "3dcfe1cd9c9202d790008a6385f22e860054b3af894146484c9d3770b52b715a",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0134-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.162
+            }
         },
         {
             "record": {
