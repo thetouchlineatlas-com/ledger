@@ -7,6 +7,747 @@
     "records": [
         {
             "record": {
+                "away": "al-riyadh",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "saudi-pro-league",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "ks-2627-0047",
+                "home": "al-faisaly",
+                "inputs": {
+                    "elo_away": 1325.1,
+                    "elo_home": 1286.6,
+                    "goals": {
+                        "lambda_raw": [
+                            1.578646,
+                            1.219377
+                        ],
+                        "league_total": 2.970924
+                    },
+                    "lambda_away": 1.282331,
+                    "lambda_home": 1.660147,
+                    "last_result_used": "2026-12-31",
+                    "market": {
+                        "books": 14,
+                        "captured_utc": "2027-01-01T14:05:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.447128,
+                        0.267884,
+                        0.284988
+                    ],
+                    "p_elo": [
+                        0.379422,
+                        0.285324,
+                        0.335254
+                    ],
+                    "p_market": [
+                        0.484921,
+                        0.248098,
+                        0.266981
+                    ],
+                    "p_stat": [
+                        0.420193,
+                        0.27233,
+                        0.307477
+                    ],
+                    "retained_mass": 0.999999999966,
+                    "rho": -0.083458,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9192,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T13:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T14:11:34Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5982,
+                    "draw_risk": false,
+                    "over_2_5": 0.5586,
+                    "p": [
+                        0.4202,
+                        0.2723,
+                        0.3075
+                    ],
+                    "p_display": [
+                        42,
+                        27.2,
+                        30.8
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1275,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0863,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0772,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0724,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0673,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "This is a relegation six-pointer: Al Faisaly are only 1 point above the drop zone, while Al Riyadh are level on points in 16th.",
+                                "Al Faisaly have scored 11 home goals but conceded 14, while Al Riyadh have yet to win away and have scored only 6 on the road.",
+                                "Team news is only from one source for both sides and lists no absences, so I am not applying any availability adjustment."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Al Faisaly are 1 point clear of the relegation zone and still need points, while Al Riyadh are in the zone/level with 15th, making this a must-win-or-better-than-that meeting for both.",
+                                "Al Faisaly are unbeaten-ish at home (2W 3D 3L, 11-14) and Al Riyadh are shaky away (0W 4D 4L, 6-15), supporting a home edge but not a rout.",
+                                "Both sides have only one source listing no absences, so no confirmed absent starters; treat adjustments as 1.0 rather than an unverified fit-squad edge."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.31,
+                                "draw": 0.27,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Al Faisaly sit 1 point above the relegation zone while Al Riyadh are 16th inside it, so both need the points and the away side has extra motivation to chase a result.",
+                                "Al Riyadh have no away wins in 8 league games (0W 4D 4L, 6-15 goals) and arrive on a run of heavy defeats, which weakens their threat here despite Faisaly's own mixed form.",
+                                "Al Faisaly had a full 15 days' rest with no matches in the 14 days before this, while Al Riyadh played only one match in that window — a modest rest edge for the home side."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.28,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Al Faisaly holds a one-point buffer over Al Riyadh, who are level on points but inside the relegation zone on goal difference, making the home points vital for both sides' survival.",
+                                "Al Riyadh has won just one of their last ten matches in all competitions, including a 0-4 loss to Al Hilal last week, and have failed to score in five of their last six, whereas Al Faisaly win their last league outing.",
+                                "Team news relies on a single source for both clubs which lists no absences, so no specific adjustments for missing regular starters are applied."
+                            ],
+                            "score": "1-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.28,
+                                "home": 0.45
+                            },
+                            "reason_types": [
+                                "schedule",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Al Faisaly has had no matches in the 14 days before this game, giving more rest than Al Riyadh which had one recent match.",
+                                "Al Riyadh is in the relegation zone on goal difference, requiring critical points to avoid dropping, while Al Faisaly is just above the zone.",
+                                "Al Riyadh has no away wins in 8 away games this season, limiting its offensive output on the road."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4247,
+                        0.2733,
+                        0.302
+                    ],
+                    "p_adj": [
+                        0.420193,
+                        0.27233,
+                        0.307477
+                    ],
+                    "p_llm": [
+                        0.44244,
+                        0.276891,
+                        0.280669
+                    ],
+                    "p_shadow": [
+                        0.424677,
+                        0.273317,
+                        0.302007
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "al-faisaly-vs-al-riyadh-2027-01-02"
+            },
+            "sha256": "e7ffb701ee71732514973c0c7591600c7e9ee02ae9888138eb2e9d860012abdb",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ks-2627-0047-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "lazio",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0069",
+                "home": "fiorentina",
+                "inputs": {
+                    "elo_away": 1661.6,
+                    "elo_home": 1464.4,
+                    "goals": {
+                        "lambda_raw": [
+                            1.165254,
+                            1.595541
+                        ],
+                        "league_total": 2.723431
+                    },
+                    "lambda_away": 1.62594,
+                    "lambda_home": 1.187455,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2027-01-01T14:05:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.279296,
+                        0.24652,
+                        0.474184
+                    ],
+                    "p_elo": [
+                        0.227764,
+                        0.270452,
+                        0.501783
+                    ],
+                    "p_market": [
+                        0.278201,
+                        0.247342,
+                        0.474457
+                    ],
+                    "p_stat": [
+                        0.250541,
+                        0.256647,
+                        0.492812
+                    ],
+                    "retained_mass": 0.999999999751,
+                    "rho": 0.007044,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T14:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T14:11:34Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5603,
+                    "draw_risk": false,
+                    "over_2_5": 0.5303,
+                    "p": [
+                        0.2505,
+                        0.2567,
+                        0.4928
+                    ],
+                    "p_display": [
+                        25,
+                        25.7,
+                        49.3
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1212,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1017,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0974,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.082,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0645,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.94,
+                            "m_home": 0.9,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.26,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Fiorentina are level with 18th on 12 points and need this more defensively, while Lazio lead by 5 points and can manage their title pace.",
+                                "Fiorentina lose regular midfielder Christ Inao Oulaï plus several single-source doubts, while Lazio miss two defenders with 7 starts each; Fiorentina's news is thinner and spread across more roles.",
+                                "Lazio are unbeaten away with 23-7 goals in 8 league road games, while Fiorentina have only 1 home win and conceded 17 at home."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.93,
+                            "m_home": 0.88,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.52,
+                                "draw": 0.21,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Lazio are 1st with 42 points and 5 clear of 2nd, while Fiorentina are 17th on 12 points level with the relegated/top-relegation place, so the match is survival-vs-title pressure.",
+                                "Fiorentina are missing regular midfielder Oulaï (8 league starts) plus Gonçalves and Valdepeñas, while Lazio are missing two regular defenders, Doekhi and Šutalo (7 starts each).",
+                                "Lazio are unbeaten away (7W 1D 0L, 23-7), while Fiorentina have just 1W-3D-4L at home with 11-17 scored/conceded and a run of recent league losses."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.93,
+                            "m_home": 0.85,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.68,
+                                "draw": 0.2,
+                                "home": 0.12
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Fiorentina lose suspended midfielder Oulaï (8 league starts) plus injured Gonçalves and Valdepeñas (5 starts each) and Parisi, cutting into a side already short of goals; Lazio are missing first-choice centre-backs Doekhi and Šutalo (7 star",
+                                "Lazio lead with 42 points from 16 and a 5-point cushion, while Fiorentina sit 17th, level on 12 points with the relegation place — a champions-versus-strugglers gap of 30 points.",
+                                "Serie A base rates this season favour away wins at 34% versus 46% home, and here the away side is the league's best with 7W 1D from 8 away games (23-7 goals)."
+                            ],
+                            "score": "0-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 1,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.7,
+                                "draw": 0.17,
+                                "home": 0.13
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Lazio are undefeated in Serie A with a 7-1-0 away record, while Fiorentina have lost 7 of their last 10 league starts.",
+                                "Lazio are chasing the title with a 5-point lead, whereas Fiorentina are level with the relegation zone, creating a significant motivation gap.",
+                                "Fiorentina are missing regular starter Christ Inao Oulaï (suspended) and midfielder Pedro Gonçalves (injury), reducing midfield depth."
+                            ],
+                            "score": "0-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.95,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.55,
+                                "draw": 0.25,
+                                "home": 0.2
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Fiorentina is 17th, level on points with the relegation zone needing critical points, while Lazio leads Serie A with a 5-point gap.",
+                                "Lazio has an elite away form this season, winning 7 of 8 away Serie A matches with only one draw.",
+                                "Fiorentina is missing a suspended regular midfielder plus several injured regular players, weakening their home squad."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.2319,
+                        0.2538,
+                        0.5144
+                    ],
+                    "p_adj": [
+                        0.244021,
+                        0.262043,
+                        0.493936
+                    ],
+                    "p_llm": [
+                        0.185771,
+                        0.219359,
+                        0.59487
+                    ],
+                    "p_shadow": [
+                        0.231854,
+                        0.25375,
+                        0.514396
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "fiorentina-vs-lazio-2027-01-02"
+            },
+            "sha256": "4b722134d4241670961564c116e8a00896bf7cf4ef9a5f4b257395f2fdb55975",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0069-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "venezia",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0070",
+                "home": "torino",
+                "inputs": {
+                    "elo_away": 1395.5,
+                    "elo_home": 1455.6,
+                    "goals": {
+                        "lambda_raw": [
+                            1.419388,
+                            0.935516
+                        ],
+                        "league_total": 2.723431
+                    },
+                    "lambda_away": 1.020418,
+                    "lambda_home": 1.548204,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2027-01-01T14:05:54Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.483238,
+                        0.267691,
+                        0.249072
+                    ],
+                    "p_elo": [
+                        0.483773,
+                        0.273908,
+                        0.242319
+                    ],
+                    "p_market": [
+                        0.420099,
+                        0.289343,
+                        0.290558
+                    ],
+                    "p_stat": [
+                        0.487535,
+                        0.269009,
+                        0.243456
+                    ],
+                    "retained_mass": 0.999999999873,
+                    "rho": 0.007044,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T14:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T14:11:34Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5069,
+                    "draw_risk": false,
+                    "over_2_5": 0.4685,
+                    "p": [
+                        0.4875,
+                        0.269,
+                        0.2435
+                    ],
+                    "p_display": [
+                        48.8,
+                        26.9,
+                        24.3
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1278,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1174,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0921,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0902,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0805,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.9,
+                            "m_home": 0.91,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.24,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Venezia are 1 point from safety and need this more than Torino, who are 7 points above the drop zone.",
+                                "Torino lose Mandragora, who started 11 league games and contributed 3 goals and 2 assists, while Venezia lose regular defender Juan Jesus and have several single-source doubts.",
+                                "Venezia have taken only 1 point from 7 away league games, scoring 3 goals, which offsets their urgent relegation needs."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.86,
+                            "m_home": 0.9,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.25,
+                                "home": 0.47
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Both sides are missing key players: Torino lacks Mandragora (3 goals, 14% of team goals) and Belghali, while Venezia is without suspended Juan Jesus and is doubtful for Yeboah, though several Venezia absences are single-source.",
+                                "Venezia is in the relegation zone only 1 point from safety and needs the points most, while Torino is 7 points clear of the drop but still on the edge of a crowded-table battle.",
+                                "Line tables point to Torino as stronger at home despite poor home records, and Venezia's away form is weak (0W 1D 6L, 3 goals in those games), so home advantage is meaningful but not decisive."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.87,
+                            "m_home": 0.9,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.25,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Torino lose Mandragora (11 league starts, 3 goals, 2 assists) and defender Belghali (8 starts), plus backup keeper Israel, cutting midfield creativity; Venezia are without starting centre-back Juan Jesus (suspended, 12 starts) and may miss ",
+                                "Venezia sit 19th, one point from safety with only 11 from 16, while Torino are 7 points clear of the drop — the visitors need the points more but have no away wins (0W 1D 6L, 3-14 goals), so desperation meets a fragile but not desperate hom",
+                                "Torino's last outing was a 1-0 home win over Cagliari and they drew 2-2 and 3-3 away at Genoa and Inter, showing more resilience than their 4 home wins suggest, while Venezia have scored only 3 away goals all season."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.23,
+                                "draw": 0.25,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Venezia is in the relegation zone with only 1 point between them and safety, creating a high-pressure environment where mistakes are costly.",
+                                "Venezia's defensive reliability is significantly reduced by the suspension of regular starter Juan Jesus and the injury to forward John Yeboah.",
+                                "Venezia's away form is dire with just one draw and six losses in seven attempts, conceding a total of 14 goals."
+                            ],
+                            "score": "1-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.28,
+                                "draw": 0.2,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Venezia is in the relegation zone, only 1 point from safety, making this match critical for their survival.",
+                                "Venezia's regular starting defender Juan Jesus is suspended, reducing their defensive stability.",
+                                "Venezia has not recorded a win in any of their 7 away matches this Serie A season."
+                            ],
+                            "score": "1-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4846,
+                        0.2702,
+                        0.2453
+                    ],
+                    "p_adj": [
+                        0.479186,
+                        0.278675,
+                        0.242139
+                    ],
+                    "p_llm": [
+                        0.504888,
+                        0.237839,
+                        0.257274
+                    ],
+                    "p_shadow": [
+                        0.484561,
+                        0.270173,
+                        0.245266
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "torino-vs-venezia-2027-01-02"
+            },
+            "sha256": "f20e70e79254bccbaf2761fd546e55758a476fd5e2a131832104b786d3472963",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0070-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "atletico-madrid",
                 "batch_id": "2026-12-29T0011Z-model-predict",
                 "competition": "la-liga",
@@ -247,7 +988,7 @@
                 "slug": "rayo-vallecano-vs-atletico-madrid-2027-01-02"
             },
             "sha256": "1a70040cfa77307d6d6e2fc779b7c68ef65fb1239afc273b280012bc0c022c91",
-            "commit": "pending",
+            "commit": "fd6d37dda1b1e866c02698ea4c97f33493507044",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0152-r1.json",
             "status": "pending",
             "result": null
@@ -494,7 +1235,7 @@
                 "slug": "brighton-vs-manchester-united-2027-01-02"
             },
             "sha256": "4bec8a58ac8ea973ea40b158838fd7b75bed225981436c15fd81e84a75d1a764",
-            "commit": "pending",
+            "commit": "fd6d37dda1b1e866c02698ea4c97f33493507044",
             "file": "https://thetouchlineatlas.com/ledger/pl-2627-0178-r1.json",
             "status": "pending",
             "result": null
@@ -741,7 +1482,7 @@
                 "slug": "eibar-vs-real-sociedad-ii-2027-01-02"
             },
             "sha256": "45faed2ba9159bdd7f012304fb230848f14876d201bbe2bd4bbf5723cd12e485",
-            "commit": "pending",
+            "commit": "fd6d37dda1b1e866c02698ea4c97f33493507044",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0070-r1.json",
             "status": "pending",
             "result": null
@@ -988,7 +1729,7 @@
                 "slug": "dundee-vs-dundee-united-2027-01-02"
             },
             "sha256": "cbfcc4232853735b67b475f9ca609b7a116a08ab07eb36db94e65971eb1bb15d",
-            "commit": "pending",
+            "commit": "fd6d37dda1b1e866c02698ea4c97f33493507044",
             "file": "https://thetouchlineatlas.com/ledger/sp-2627-0056-r1.json",
             "status": "pending",
             "result": null
