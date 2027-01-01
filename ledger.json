@@ -7,6 +7,994 @@
     "records": [
         {
             "record": {
+                "away": "atletico-madrid",
+                "batch_id": "2026-12-29T0011Z-model-predict",
+                "competition": "la-liga",
+                "cutoff_utc": "2026-12-29T00:11:05Z",
+                "data_status": "limited_context",
+                "fixture_id": "ll-2627-0152",
+                "home": "rayo-vallecano",
+                "inputs": {
+                    "elo_away": 1640.4,
+                    "elo_home": 1408,
+                    "goals": {
+                        "lambda_raw": [
+                            1.025312,
+                            1.591394
+                        ],
+                        "league_total": 2.856926
+                    },
+                    "lambda_away": 1.693617,
+                    "lambda_home": 1.091173,
+                    "last_result_used": "2026-12-21",
+                    "market": {
+                        "books": 19,
+                        "captured_utc": "2027-01-01T13:05:52Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.239014,
+                        0.261029,
+                        0.499956
+                    ],
+                    "p_elo": [
+                        0.199548,
+                        0.262187,
+                        0.538265
+                    ],
+                    "p_market": [
+                        0.192237,
+                        0.234086,
+                        0.573677
+                    ],
+                    "p_stat": [
+                        0.211981,
+                        0.256783,
+                        0.531236
+                    ],
+                    "retained_mass": 0.999999999955,
+                    "rho": -0.043682,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9417,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T13:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T13:08:59Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5476,
+                    "draw_risk": false,
+                    "over_2_5": 0.5259,
+                    "p": [
+                        0.212,
+                        0.2568,
+                        0.5312
+                    ],
+                    "p_display": [
+                        21.2,
+                        25.7,
+                        53.1
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.122,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1038,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.1007,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0923,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0684,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.9,
+                            "m_home": 0.96,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.27,
+                                "home": 0.28
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Atlético's attack is weakened by doubts over Álex Baena, who has 7 league goals and 4 assists, plus single-source doubts for Julián Álvarez and confirmed absence Ademola Lookman.",
+                                "Atlético have won 8 of 10 away league games with 20-9 goals, while Rayo are much stronger at home than on the road.",
+                                "Rayo are only 8 points above the relegation zone and need points, while Atlético are 13 points off the title and have a Copa del Rey game three days later."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.88,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.36,
+                                "draw": 0.27,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Atlético have Lookman out and Alvarez/Baena/Hancko doubtful, removing forward/creativity threat; Rayo only have doubtful regular-defender Lejeune.",
+                                "Rayo are 8 points clear of relegation and home, while Atlético remain chasing the top with 13 behind leaders but 20 games left.",
+                                "Rayo’s recent losses to Athletic and Villarreal (0-5, 0-2) despite a Málaga win contrast with Atlético’s strong away record (8W in 10)."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.92,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.25,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "One source lists Lookman (out, 9 starts) and another lists Baena (7 league goals, 18% of the team's) and Hancko (16 starts) doubtful, cutting Atlético's attacking and defensive output slightly despite Rayo also missing starter Lejeune.",
+                                "Atlético sit 3rd, 13 points behind the leaders and chasing a top-four finish, while Rayo are 11th and 8 points above relegation — the visitors need the points more.",
+                                "Away wins account for 33% of La Liga matches this season and Atlético have won 8 of 10 away games, tilting this fixture toward the visitors."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.45,
+                                "draw": 0.25,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Atlético Madrid faces significant defensive and midfield absences with Hancko, Baena, and Hjulmand all doubtful, reducing their defensive stability against Rayo's counter-attacks.",
+                                "Rayo Vallecano have suffered three losses in their last four league matches, including a 0-5 defeat to Athletic Club, indicating underlying fragility despite a decent home record.",
+                                "Atlético Madrid plays a Copa del Rey match in 3 days, which may lead to rotation or reduced intensity, but their overall squad depth and higher league standing (3rd vs 11th) favor them."
+                            ],
+                            "score": "0-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.55,
+                                "draw": 0.2,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Atlético Madrid’s regular forward Ademola Lookman is out with a calf injury, reducing their attacking options.",
+                                "Atlético Madrid has an outstanding away form this season, winning 8 of 10 La Liga away matches.",
+                                "The most recent league meeting between these sides was a 3-0 home win for Rayo Vallecano, though Atlético has since elevated their away performance."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.2331,
+                        0.2632,
+                        0.5037
+                    ],
+                    "p_adj": [
+                        0.219346,
+                        0.266169,
+                        0.514486
+                    ],
+                    "p_llm": [
+                        0.293756,
+                        0.248632,
+                        0.457611
+                    ],
+                    "p_shadow": [
+                        0.233083,
+                        0.263176,
+                        0.503741
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "rayo-vallecano-vs-atletico-madrid-2027-01-02"
+            },
+            "sha256": "1a70040cfa77307d6d6e2fc779b7c68ef65fb1239afc273b280012bc0c022c91",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ll-2627-0152-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "manchester-united",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0178",
+                "home": "brighton",
+                "inputs": {
+                    "elo_away": 1552.8,
+                    "elo_home": 1627,
+                    "goals": {
+                        "lambda_raw": [
+                            1.865034,
+                            1.15761
+                        ],
+                        "league_total": 2.836961
+                    },
+                    "lambda_away": 1.154825,
+                    "lambda_home": 1.860546,
+                    "last_result_used": "2026-12-30",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2027-01-01T13:05:52Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.528277,
+                        0.247602,
+                        0.224122
+                    ],
+                    "p_elo": [
+                        0.498606,
+                        0.271092,
+                        0.230302
+                    ],
+                    "p_market": [
+                        0.528708,
+                        0.235779,
+                        0.235513
+                    ],
+                    "p_stat": [
+                        0.515042,
+                        0.258514,
+                        0.226444
+                    ],
+                    "retained_mass": 0.999999999828,
+                    "rho": -0.102387,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T12:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T13:08:59Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5918,
+                    "draw_risk": false,
+                    "over_2_5": 0.576,
+                    "p": [
+                        0.515,
+                        0.2586,
+                        0.2264
+                    ],
+                    "p_display": [
+                        51.5,
+                        25.9,
+                        22.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1211,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0956,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0828,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0785,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.0624,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.88,
+                            "m_home": 0.94,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Brighton are 3rd and 7 points off the leaders, while Manchester United are only 4 points above the relegation zone, so the hosts need the points more.",
+                                "Brighton lose regular defender Lewis Dunk and possibly Kaoru Mitoma, while Manchester United are without regular defender Leny Yoro, suspended midfielder Andrey Santos and possibly main scorer Matheus Cunha; Mount is only one-source.",
+                                "Brighton’s 6-1-1 home record with 21-3 goals contrasts with Manchester United’s 0-3-6 away record and 8-19 goals, making a home win the clear outcome."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.85,
+                            "m_home": 0.9,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.19,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Brighton are missing Lewis Dunk (regular defender, 9 league starts) and Evan Ferguson, with Kaoru Mitoma doubtful and only one goal from Yalcouyé returning later than 2027-01-18; Manchester United are missing Leny Yoro (regular defender, 9 ",
+                                "Brighton are 7 points behind the leaders and need points to keep pace, while Manchester United are only 4 above the relegation line and must avoid another bad away run.",
+                                "Both sides came off 3 matches in the last 14 days, with Brighton playing again in 3 days and United in 5; United's away record (0W 3D 6L) against Brighton's home record (6W 1D 1L) is the matchup that stands out."
+                            ],
+                            "score": "2-0",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.22,
+                                "draw": 0.26,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Both sides are hit: Brighton lose regular-starter defender Dunk (9 starts) plus Mitoma a doubt up front, while United are missing regular starter Yoro (9 starts), suspended Andrey Santos (8 starts in midfield), Cunha a doubt and Ugarte out.",
+                                "Brighton's home record (6W 1D 1L, 21-3 goals) meets a United away record of 0W 3D 6L and 8-19 goals — the contrast in where each side collects points makes Brighton the clear favourite despite absentees.",
+                                "Brighton sit 3rd, 7 points off the lead and chasing a top-four/place, while United are 15th and only 4 points above the relegation zone — both need points but Brighton's surge versus United's 9 losses in 18 shapes the gap."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.92,
+                            "m_home": 0.98,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.17,
+                                "draw": 0.25,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "form",
+                                "team_news",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Manchester United have won only 1 of their last 5 league matches and have a dismal 0-3-6 away record this season, contrasting with Brighton's 6W-1D-1L home form.",
+                                "Manchester United lose key defenders Leny Yoro and doubtful Matheus Cunha, a regular starter who provides 12% of their goals and 2 assists, significantly weakening their defense and attack.",
+                                "Brighton are chasing a top-3 finish, while Manchester United are only 4 points above the relegation zone, meaning a loss could make their League survival fight significantly more difficult."
+                            ],
+                            "score": "2-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.2,
+                                "home": 0.65
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Manchester United’s regular forward Matheus Cunha is doubtful and regular midfielder Andrey Santos is suspended, reducing their attacking options.",
+                                "Brighton’s home record this season is far stronger than Manchester United’s winless away record.",
+                                "Brighton sits 3rd chasing European spots, while Manchester United is only 4 points above relegation fighting for survival."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.5361,
+                        0.2565,
+                        0.2075
+                    ],
+                    "p_adj": [
+                        0.515403,
+                        0.264021,
+                        0.220575
+                    ],
+                    "p_llm": [
+                        0.616241,
+                        0.224289,
+                        0.15947
+                    ],
+                    "p_shadow": [
+                        0.536073,
+                        0.256466,
+                        0.207461
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "brighton-vs-manchester-united-2027-01-02"
+            },
+            "sha256": "4bec8a58ac8ea973ea40b158838fd7b75bed225981436c15fd81e84a75d1a764",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0178-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "real-sociedad-ii",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "la-liga-2",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "s2-2627-0070",
+                "home": "eibar",
+                "inputs": {
+                    "elo_away": 1368.7,
+                    "elo_home": 1581.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.795595,
+                            0.814077
+                        ],
+                        "league_total": 2.510235
+                    },
+                    "lambda_away": 0.820688,
+                    "lambda_home": 1.810178,
+                    "last_result_used": "2026-12-21",
+                    "market": {
+                        "books": 20,
+                        "captured_utc": "2027-01-01T13:05:52Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.604138,
+                        0.232583,
+                        0.163279
+                    ],
+                    "p_elo": [
+                        0.635788,
+                        0.23197,
+                        0.132242
+                    ],
+                    "p_market": [
+                        0.57813,
+                        0.232567,
+                        0.189303
+                    ],
+                    "p_stat": [
+                        0.627362,
+                        0.229282,
+                        0.143356
+                    ],
+                    "retained_mass": 0.999999999884,
+                    "rho": -0.024206,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T13:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T13:08:59Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4692,
+                    "draw_risk": false,
+                    "over_2_5": 0.4918,
+                    "p": [
+                        0.6274,
+                        0.2292,
+                        0.1434
+                    ],
+                    "p_display": [
+                        62.7,
+                        22.9,
+                        14.4
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1323,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1222,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.1087,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1003,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.074,
+                            "score": "0-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.91,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.21,
+                                "draw": 0.26,
+                                "home": 0.53
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Real Sociedad II are without regular starting goalkeeper Aitor Fraga and midfielder Alex Lebarbier, both listed by one source, weakening their defence.",
+                                "Eibar are 1 point above the play-off cutoff and 7 off automatic promotion, while Real Sociedad II are 2 points from safety and need points more.",
+                                "La Liga 2 strongly favours home sides, with home wins in 46% of matches this season and 44% last season."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.85,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.23,
+                                "home": 0.64
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Real Sociedad II are missing Aitor Fraga, a regular goalkeeping starter (14 of 19 league games), plus one-goal midfielder Alex Lebarbier; both single-source suspensions.",
+                                "Eibar sit 4th and are in play-off position needing the points, while Real Sociedad II are 19th, only 2 points from safety, making every point significant for both.",
+                                "Eibar are strong at home (4W-4D-1L, 14-8) and have beaten Real Sociedad II in their last two league meetings while the visitors are poor away (2W-2D-5L, 11-17)."
+                            ],
+                            "score": "2-0",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "One source reports Real Sociedad II's first-choice goalkeeper Aitor Fraga suspended (started 14 of 19 league games) plus midfielder Lebarbier suspended, weakening a defence that has conceded 34 goals.",
+                                "Eibar sit 4th, only 1 point clear of 7th and chasing the play-off places, while Real Sociedad II are 19th in the relegation zone, 2 points from safety — the home side's push for promotion gives the edge.",
+                                "Eibar have won all four previous league meetings since 2021, including 2-1 and 1-0 results in the last two seasons."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.93,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Real Sociedad II is missing regular starting goalkeeper Aitor Fraga (14/19 starts) to suspension, lowering their defensive reliability.",
+                                "Real Sociedad II is in the relegation zone, 2 points from safety, making them desperate for points that Eibar can afford to take at home.",
+                                "Eibar has strong home form with 4 wins in 9 league games, while Real Sociedad II has only 2 away wins and lost 5 of their last 9 away fixtures."
+                            ],
+                            "score": "2-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Eibar is in La Liga 2's promotion play-off places and needs points to reduce its gap to automatic promotion",
+                                "Real Sociedad II is missing their regular starting goalkeeper Aitor Fraga, a suspended key player, from one source",
+                                "Eibar has a strong home record (4W 4D 1L) in La Liga 2 this season"
+                            ],
+                            "score": "2-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6264,
+                        0.2313,
+                        0.1423
+                    ],
+                    "p_adj": [
+                        0.637689,
+                        0.227624,
+                        0.134688
+                    ],
+                    "p_llm": [
+                        0.579272,
+                        0.244923,
+                        0.175805
+                    ],
+                    "p_shadow": [
+                        0.626433,
+                        0.231308,
+                        0.142259
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "eibar-vs-real-sociedad-ii-2027-01-02"
+            },
+            "sha256": "45faed2ba9159bdd7f012304fb230848f14876d201bbe2bd4bbf5723cd12e485",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/s2-2627-0070-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "dundee-united",
+                "batch_id": "2026-12-30T2206Z-model-predict",
+                "competition": "scottish-premiership",
+                "cutoff_utc": "2026-12-30T22:06:00Z",
+                "data_status": "limited_context",
+                "fixture_id": "sp-2627-0056",
+                "home": "dundee",
+                "inputs": {
+                    "elo_away": 1424.8,
+                    "elo_home": 1356.3,
+                    "goals": {
+                        "lambda_raw": [
+                            1.460507,
+                            1.425621
+                        ],
+                        "league_total": 2.943864
+                    },
+                    "lambda_away": 1.473701,
+                    "lambda_home": 1.509764,
+                    "last_result_used": "2026-12-30",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2027-01-01T13:05:52Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.386543,
+                        0.242524,
+                        0.370933
+                    ],
+                    "p_elo": [
+                        0.348451,
+                        0.285653,
+                        0.365895
+                    ],
+                    "p_market": [
+                        0.316226,
+                        0.265554,
+                        0.41822
+                    ],
+                    "p_stat": [
+                        0.367764,
+                        0.263055,
+                        0.36918
+                    ],
+                    "retained_mass": 0.999999999845,
+                    "rho": 0.025276,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9921,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T12:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T13:08:59Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6044,
+                    "draw_risk": false,
+                    "over_2_5": 0.5654,
+                    "p": [
+                        0.3678,
+                        0.263,
+                        0.3692
+                    ],
+                    "p_display": [
+                        36.8,
+                        26.3,
+                        36.9
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1213,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0821,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0804,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0766,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.075,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.94,
+                            "m_home": 0.88,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.25,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Dundee lose first-choice goalkeeper Owen Goodman and starting defender Owen Bevan, who started 13 league games and scored 12% of the team's league goals; several of the listed absences/doubts are from one source.",
+                                "Dundee are only 2 points above the relegation zone, so this derby carries more immediate pressure than it does for Dundee United, who are 8 points clear.",
+                                "Dundee have lost five of their last six league matches, while Dundee United have won three of their last five despite a heavy defeat to St Johnstone."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.85,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.21,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Dundee have their key goalkeeper and a regular defensive starter missing (single-source reports for both), while Dundee United are without a regular midfield scorer and have another midfielder doubtful.",
+                                "Dundee have lost most of their recent fixtures and their home side leaks 20 goals in 10 matches, whereas Dundee United's away record is solid at 5W-2D-3L and 17 scored.",
+                                "Dundee are only 2 points above relegation and must take points, but Dundee United's 8-point buffer and better away profile give the visitors the edge."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.95,
+                            "m_home": 0.85,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.24,
+                                "home": 0.29
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Dundee lose first-choice goalkeeper Owen Goodman (suspended, started 21 of 21) plus regular centre-back Owen Bevan (13 starts, 3 goals) — a much heavier blow than United's losses of Lyall Cameron (11 starts, 4 goals) and doubtful Zidane Iqb",
+                                "Dundee have lost 7 of their last 10 in all competitions including 0-3 at Rangers last time, while Dundee United won 3 of 5 over the same festive spell (Falkirk, Kilmarnock) and their away record is 5W 2D 3L with 17 scored, meaning United ar",
+                                "League base rates lean away (37% away wins vs 43% home this season, and last season 29% away vs 45% home), which combined with United's 4th-place position 6 points above Dundee supports an away edge."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.28,
+                                "home": 0.32
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Dundee's suspension of their first-choice goalkeeper (21 starts) and the injury to their defensive stabilizer alter the defensive baseline, justifying a slight reduction in expected goals.",
+                                "Dundee's recent form includes a 0-8 defeat and five losses in their last eight games, indicating fragility, whereas Dundee United has won four of their last six. Despite the home advantage, Dundee's poor form and Dundee United's higher leag",
+                                "The Scottish Premiership base rates show a high frequency of draws (27% last season) and a more balanced split between home and away wins than other leagues, supporting a prediction that includes a significant draw probability."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.23,
+                                "home": 0.37
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Dundee's regular starting goalkeeper is suspended, a key defensive absence for the home side",
+                                "Dundee has won two of their last three league matches against Dundee United",
+                                "Dundee is only 2 points above the relegation zone, needing vital points here"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.3484,
+                        0.2641,
+                        0.3876
+                    ],
+                    "p_adj": [
+                        0.352731,
+                        0.269657,
+                        0.377611
+                    ],
+                    "p_llm": [
+                        0.330032,
+                        0.241776,
+                        0.428191
+                    ],
+                    "p_shadow": [
+                        0.348373,
+                        0.264065,
+                        0.387562
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "dundee-vs-dundee-united-2027-01-02"
+            },
+            "sha256": "cbfcc4232853735b67b475f9ca609b7a116a08ab07eb36db94e65971eb1bb15d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sp-2627-0056-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "genoa",
                 "batch_id": "2026-12-26T0010Z-model-predict",
                 "competition": "serie-a",
@@ -247,7 +1235,7 @@
                 "slug": "cagliari-vs-genoa-2027-01-02"
             },
             "sha256": "fedd5de3296086ff569e5e15c7c6605b636d54a3936cacdd80ee290ffd64aa3c",
-            "commit": "pending",
+            "commit": "78f841742f802e22f614c6d7c5eb8bab54fbdf95",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0068-r1.json",
             "status": "pending",
             "result": null
