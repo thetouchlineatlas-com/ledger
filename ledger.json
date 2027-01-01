@@ -7,6 +7,500 @@
     "records": [
         {
             "record": {
+                "away": "al-khaleej",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "saudi-pro-league",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "ks-2627-0049",
+                "home": "al-qadsiah",
+                "inputs": {
+                    "elo_away": 1372.8,
+                    "elo_home": 1690.7,
+                    "goals": {
+                        "lambda_raw": [
+                            2.787329,
+                            0.879108
+                        ],
+                        "league_total": 2.970924
+                    },
+                    "lambda_away": 0.823582,
+                    "lambda_home": 2.611277,
+                    "last_result_used": "2026-12-31",
+                    "market": {
+                        "books": 13,
+                        "captured_utc": "2027-01-01T17:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.764847,
+                        0.14927,
+                        0.085883
+                    ],
+                    "p_elo": [
+                        0.722986,
+                        0.194911,
+                        0.082103
+                    ],
+                    "p_market": [
+                        0.758914,
+                        0.139176,
+                        0.10191
+                    ],
+                    "p_stat": [
+                        0.772348,
+                        0.155652,
+                        0.072
+                    ],
+                    "retained_mass": 0.999999999942,
+                    "rho": -0.083458,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9192,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T16:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T17:08:46Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.522,
+                    "draw_risk": false,
+                    "over_2_5": 0.6709,
+                    "p": [
+                        0.7723,
+                        0.1557,
+                        0.072
+                    ],
+                    "p_display": [
+                        77.2,
+                        15.6,
+                        7.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1131,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0984,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0931,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0811,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0807,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.19,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Al Khaleej lose regular midfielder Majed Kanabah to suspension, with the absence listed by one source, reducing their midfield options.",
+                                "Al Qadsiah are 6 points behind the leaders while Al Khaleej are only 3 above the relegation zone, so the hosts need the win more in the title chase.",
+                                "Al Qadsiah have scored 42 league goals and won 12 of 16, while Al Khaleej have conceded 31 and won only 3, making a home win the clearest outcome."
+                            ],
+                            "score": "3-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 1,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Al Khaleej are missing suspended regular midfield starter Majed Kanabah (11 of 16 league starts, one source), reducing their attacking/passing options at home-ish continental level.",
+                                "Al Qadsiah (3rd, 6 points behind leaders) are pressing for Champions League-style points, while Al Khaleej (12th, 3 points above relegation) need every point but are clearly the weaker side.",
+                                "Al Qadsiah have taken 3 of the last 4 meetings (including 2026-02-03 1-0 away), reinforcing a home edge over Al Khaleej."
+                            ],
+                            "score": "3-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.92,
+                            "m_home": 1,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.23,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "targets",
+                                "head_to_head",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Al Qadsiah sit 3rd, 6 points off the leaders, while Al Khaleej are only 3 points above the relegation zone — but the hosts' quality gap and top-three push make this the more one-sided target mismatch.",
+                                "Al Qadsiah have won three of the last four league meetings (1-0, 2-1, 1-0) with the fourth a draw, never losing to Al Khaleej in that span.",
+                                "Al Khaleej lose regular-starting midfielder Majed Kanabah (11 of 16 league starts, one source only), weakening a side that has conceded 31 goals and lost 1-5 in their last outing."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.2,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Al Khaleej is only 3 points above the relegation zone after 16 games, making this a high-stakes encounter where their poor away record (1W in 8) is a critical weakness against a top-3 contender.",
+                                "Al Qadsiah have won 5 of their last 6 competitive matches, including multiple high-scoring victories, indicating significant offensive momentum compared to Al Khaleej's recent 1-5 defeat.",
+                                "The league base rate for home wins is 43%, but Al Qadsiah's superior home record (73% win rate) and Al Khaleej's vulnerability away from home suggest a higher probability for the home side than the average."
+                            ],
+                            "score": "2-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.25,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Al Khaleej is missing regular starting midfielder Majed Kanabah due to suspension from one source",
+                                "Al Qadsiah has won 3 of the last 4 league meetings against Al Khaleej",
+                                "The Saudi Pro League has a 43% home win rate this season, aligning with home side strength"
+                            ],
+                            "score": "2-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.752,
+                        0.1665,
+                        0.0815
+                    ],
+                    "p_adj": [
+                        0.776897,
+                        0.153915,
+                        0.069188
+                    ],
+                    "p_llm": [
+                        0.631489,
+                        0.218126,
+                        0.150385
+                    ],
+                    "p_shadow": [
+                        0.751976,
+                        0.166497,
+                        0.081527
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "al-qadsiah-vs-al-khaleej-2027-01-02"
+            },
+            "sha256": "e0675f1aa1aedeedce8f2301c60554dec9761062d430e5e492ae3f49b066387e",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/ks-2627-0049-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "frosinone",
+                "batch_id": "2027-01-01T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2027-01-01T00:10:41Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0071",
+                "home": "roma",
+                "inputs": {
+                    "elo_away": 1471.5,
+                    "elo_home": 1690.8,
+                    "goals": {
+                        "lambda_raw": [
+                            2.610399,
+                            1.391722
+                        ],
+                        "league_total": 2.723431
+                    },
+                    "lambda_away": 1.210029,
+                    "lambda_home": 2.269606,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2027-01-01T17:05:57Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.636791,
+                        0.174807,
+                        0.188401
+                    ],
+                    "p_elo": [
+                        0.641664,
+                        0.229774,
+                        0.128562
+                    ],
+                    "p_market": [
+                        0.674663,
+                        0.164985,
+                        0.160352
+                    ],
+                    "p_stat": [
+                        0.649709,
+                        0.197734,
+                        0.152557
+                    ],
+                    "retained_mass": 0.999999999953,
+                    "rho": 0.007044,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-02T17:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-01T17:08:46Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6274,
+                    "draw_risk": false,
+                    "over_2_5": 0.6767,
+                    "p": [
+                        0.6497,
+                        0.1977,
+                        0.1526
+                    ],
+                    "p_display": [
+                        65,
+                        19.8,
+                        15.2
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "2-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1018,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0859,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0842,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.077,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0748,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.97,
+                            "m_home": 0.93,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.2,
+                                "draw": 0.22,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Roma lose two regular starting defenders in Molina and Mancini, while Frosinone's key absentee Anthony Oyono is also a regular starter but only from one source.",
+                                "Roma have lost three of their last five league matches and were beaten 3-0 by Juventus, while Frosinone also conceded six in their latest loss to Lazio.",
+                                "Serie A home wins are running at 46% this season, above last season's 39%, supporting Roma at the Olimpico."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.92,
+                            "m_home": 0.9,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.23,
+                                "home": 0.52
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Roma is missing two first-choice defenders (Molina, Mancini, ~9-10 league starts each) plus doubtful Dovbyk, weakening the home setup.",
+                                "Roma has lost three of its last four league-relevant results, while Frosinone is also poor away (2W 2D 3L, 12-16), including a 6-2 home loss.",
+                                "Roma sits 9 points behind the leaders with a Venezia match in 3 days; Frosinone is comfortable 15 above relegation but hosting no change in urgency, making points more valuable for Roma."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.93,
+                            "m_home": 0.92,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.24,
+                                "home": 0.57
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "head_to_head",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Roma miss two regular-starting defenders (Molina, 9 starts; Mancini, 10 starts) plus captain Pellegrini, while Frosinone lose only Oyono (14 starts) — the bigger hit is the home side's back line.",
+                                "Roma have won all four previous league meetings with Frosinone, keeping three clean sheets (4-0, 3-2, 2-0, 3-0).",
+                                "Serie A this season ends in a home win 46% of the time, and Roma's 6W-1D-1L home record (21-8 goals) tracks that base rate closely."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.98,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.16,
+                                "draw": 0.22,
+                                "home": 0.62
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "form"
+                            ],
+                            "reasons": [
+                                "AS Roma is missing both regular starting center-backs, Gianluca Mancini and Nahuel Molina, which undermines a defensive line that has conceded only 8 goals at home this season.",
+                                "AS Roma has lost three of their last five competitive matches, including 0-3 to Juventus and 1-2 to Lazio, indicating defensive instability that Frosinone may exploit.",
+                                "Frosinone's away record is poor (2 wins, 3 losses) and they have scored only 12 goals in 7 away games, suggesting they are unlikely to overcome Roma's home advantage despite their recent 2-6 loss to Lazio."
+                            ],
+                            "score": "2-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.2,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "AS Roma has won all four of their recent league matches against Frosinone.",
+                                "AS Roma is missing two confirmed regular starting defenders (Molina, Mancini) per two sources.",
+                                "AS Roma has a strong home record this season with 6 wins in 8 Serie A home games."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6245,
+                        0.2082,
+                        0.1674
+                    ],
+                    "p_adj": [
+                        0.637573,
+                        0.20426,
+                        0.158166
+                    ],
+                    "p_llm": [
+                        0.569528,
+                        0.22257,
+                        0.207902
+                    ],
+                    "p_shadow": [
+                        0.624469,
+                        0.208173,
+                        0.167358
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "roma-vs-frosinone-2027-01-02"
+            },
+            "sha256": "19acf01c9eefc89d267e92176e699aad928181bd1c39c6e24cb471258bff4180",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0071-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "marseille",
                 "batch_id": "2026-12-25T0010Z-model-predict",
                 "competition": "ligue-1",
@@ -247,7 +741,7 @@
                 "slug": "brest-vs-marseille-2027-01-02"
             },
             "sha256": "ebd983a25752fe396914ac7465faf4612ab258f87cb6fa42510e6cf9998c6284",
-            "commit": "pending",
+            "commit": "ddef92b23f9b4c42e78fbe3e6573708b04d9de27",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0164-r1.json",
             "status": "pending",
             "result": null
@@ -472,7 +966,7 @@
                 "slug": "levante-vs-valencia-2027-01-02"
             },
             "sha256": "54cae98aac54a5ecdccc087c6972314d989ce6a2783acbce9b546aaedc89ec9b",
-            "commit": "pending",
+            "commit": "ddef92b23f9b4c42e78fbe3e6573708b04d9de27",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0153-r1.json",
             "status": "pending",
             "result": null
@@ -719,7 +1213,7 @@
                 "slug": "girona-vs-cd-sabadell-2027-01-02"
             },
             "sha256": "8e6acfb89b0f89b242a99e15308a6bba137bdded0d3f30ff8a2d5a9ec5853547",
-            "commit": "pending",
+            "commit": "ddef92b23f9b4c42e78fbe3e6573708b04d9de27",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0071-r1.json",
             "status": "pending",
             "result": null
@@ -7616,8 +8110,12 @@
             "sha256": "2168d1e1e62dd12556cb8dcbc203b4e400555b83d0b6f0cce46288c0cb19da8a",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0135-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-2",
+                "correct": true,
+                "rps": 0.1343
+            }
         },
         {
             "record": {
@@ -7926,8 +8424,12 @@
             "sha256": "0b4aa023ce87b9da0eabc0d12d9896f7f815aa161c4c8d7cc68c9a509efae78d",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0136-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1283
+            }
         },
         {
             "record": {
@@ -8236,8 +8738,12 @@
             "sha256": "05b7cd3cdc0d26366c419f83b43e440d6b5420ce2b450d1c7c9a3fc3d5dd2423",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0137-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "7-1",
+                "correct": true,
+                "rps": 0.1033
+            }
         },
         {
             "record": {
@@ -8546,8 +9052,12 @@
             "sha256": "ac1e7cf41f7e394a39a117447101949645bad5b9e3687d00ac6cc3a56a96e398",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0138-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-0",
+                "correct": true,
+                "rps": 0.1089
+            }
         },
         {
             "record": {
@@ -8856,8 +9366,12 @@
             "sha256": "f09a522b5101dd33023b982f8465f522f97c76fd55e450e1e9b585ec09e6d08d",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0139-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.1097
+            }
         },
         {
             "record": {
@@ -9166,8 +9680,12 @@
             "sha256": "47b627d50ff937938bd48cbfd16a70b25bbe214f7292e812716b311e8e5d7d8c",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0140-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "3-1",
+                "correct": true,
+                "rps": 0.1433
+            }
         },
         {
             "record": {
@@ -9476,8 +9994,12 @@
             "sha256": "643c01dea9c1d332662a45b47429c806bd20d57a23d4d432358d6c43f548053f",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0141-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-1",
+                "correct": true,
+                "rps": 0.2653
+            }
         },
         {
             "record": {
@@ -9786,8 +10308,12 @@
             "sha256": "c2f8fa110b2182f987b7f7a1164bdb6b36ca19746d37dd7ebac89766428fc7ab",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0142-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-0",
+                "correct": true,
+                "rps": 0.1952
+            }
         },
         {
             "record": {
@@ -10096,8 +10622,12 @@
             "sha256": "8156e7202ac6180fc4a4d91cef12ca0a625006182d42fad7b985d32ec532ab30",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/ch-2627-0143-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-2",
+                "correct": false,
+                "rps": 0.4127
+            }
         },
         {
             "record": {
@@ -10406,8 +10936,12 @@
             "sha256": "f95329bd1d784c7b79e14d34f55b336bb6209300ed1427690ec6159a795256a5",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0155-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-3",
+                "correct": true,
+                "rps": 0.239
+            }
         },
         {
             "record": {
@@ -10716,8 +11250,12 @@
             "sha256": "093c0b417569177fe693dce3cfd5aed15c8799165ce96a2ac732d11bc18f2c88",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0156-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-2",
+                "correct": false,
+                "rps": 0.3131
+            }
         },
         {
             "record": {
@@ -11026,8 +11564,12 @@
             "sha256": "0a53c707eebda886e48f4e2de8590f05fa1ee9346a6333700e21559030e295b5",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0157-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "2-2",
+                "correct": false,
+                "rps": 0.1382
+            }
         },
         {
             "record": {
@@ -11336,8 +11878,12 @@
             "sha256": "5afda9c83c70d17540d6161b72adc8703f143044e75166f721e6a474ac797697",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0158-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "1-2",
+                "correct": true,
+                "rps": 0.1659
+            }
         },
         {
             "record": {
@@ -11644,8 +12190,12 @@
             "sha256": "8b2147b5a63ba1470d932b7048a674ef7fe3743e49394f38ee7a99248590573c",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0159-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-0",
+                "correct": false,
+                "rps": 0.3485
+            }
         },
         {
             "record": {
@@ -11954,8 +12504,12 @@
             "sha256": "0860f4383f0a8229b25e1cc1ac0b225e95ce23e62846289588e405cf348b254c",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0160-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "0-1",
+                "correct": false,
+                "rps": 0.4325
+            }
         },
         {
             "record": {
@@ -12264,8 +12818,12 @@
             "sha256": "5d256a4454e0fda3bc66a751d25fc289dca4b59632b3b8df0ce36060d6b5bf1d",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0161-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1353
+            }
         },
         {
             "record": {
@@ -12574,8 +13132,12 @@
             "sha256": "7bc345b977bce61891d30575c4fea2ff34e1e734a3f9b458962eba0b52bcf5ae",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0162-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "missed",
+            "result": {
+                "score_90": "1-1",
+                "correct": false,
+                "rps": 0.1203
+            }
         },
         {
             "record": {
@@ -12884,8 +13446,12 @@
             "sha256": "35e5f3fc33605862cbfa5ae84ac89b03f81dfd37d3e684688821821dfbe56306",
             "commit": "5f1470780ddc48cdb3baa87795be1b79b6f9fbf5",
             "file": "https://thetouchlineatlas.com/ledger/l1-2627-0163-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "0-2",
+                "correct": true,
+                "rps": 0.2263
+            }
         },
         {
             "record": {
