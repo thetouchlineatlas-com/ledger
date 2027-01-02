@@ -7,6 +7,994 @@
     "records": [
         {
             "record": {
+                "away": "lyon",
+                "batch_id": "2027-01-02T0010Z-model-predict",
+                "competition": "ligue-1",
+                "cutoff_utc": "2027-01-02T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "l1-2627-0172",
+                "home": "le-mans",
+                "inputs": {
+                    "elo_away": 1596.8,
+                    "elo_home": 1290.6,
+                    "goals": {
+                        "lambda_raw": [
+                            1.254395,
+                            1.525779
+                        ],
+                        "league_total": 2.842786
+                    },
+                    "lambda_away": 1.578899,
+                    "lambda_home": 1.298068,
+                    "last_result_used": "2026-12-13",
+                    "market": {
+                        "books": 22,
+                        "captured_utc": "2027-01-02T14:06:01Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.310899,
+                        0.255102,
+                        0.433999
+                    ],
+                    "p_elo": [
+                        0.148132,
+                        0.240709,
+                        0.611159
+                    ],
+                    "p_market": [
+                        0.241927,
+                        0.266482,
+                        0.491591
+                    ],
+                    "p_stat": [
+                        0.22046,
+                        0.254264,
+                        0.525277
+                    ],
+                    "retained_mass": 0.999999999823,
+                    "rho": -0.016476,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 1.0083,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-03T14:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-02T14:10:22Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5785,
+                    "draw_risk": false,
+                    "over_2_5": 0.5491,
+                    "p": [
+                        0.2205,
+                        0.2542,
+                        0.5253
+                    ],
+                    "p_display": [
+                        22.1,
+                        25.4,
+                        52.5
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "1-2",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1193,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.1093,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.1044,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0842,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0601,
+                            "score": "2-2"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.9,
+                            "m_home": 0.9,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.37,
+                                "draw": 0.28,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Both attacks are weakened: Le Mans lose Bourabaa, who has 3 league goals and 2 assists, while Lyon may miss Nuamah, their 20% goal contributor, plus several midfield regulars.",
+                                "Team news is unevenly sourced: some Le Mans injuries are single-source, while several Lyon absences have two sources.",
+                                "Ligue 1 base rates lean home, with home wins in 45% of matches this season, but Lyon's stronger table profile narrows the gap."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.88,
+                            "m_home": 0.92,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.32,
+                                "draw": 0.25,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Le Mans are missing Bourabaa (3 league goals, 18% of the team's) and several defenders, while Lyon are without Bidstrup, Šulc (3 assists) and Morton, with Nuamah (20% of goals) doubtful.",
+                                "Le Mans sit 4 points above the relegation zone with 20 games left, while Lyon are only 12 points off the leaders, keeping points directly valuable for both sides.",
+                                "Both sides have a cup match within 5-6 days; Le Mans have had no matches in the prior 14 days, Lyon one, so rest is broadly similar with no clear fresh-legs edge."
+                            ],
+                            "score": "1-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.27,
+                                "home": 0.26
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Both sides are hit hard: Le Mans lose Bourabaa (3 goals, 18% of team total) plus several defenders, while Lyon are missing regular starters Bidstrup and Šulc with Nuamah and Openda only doubtful — Lyon's midfield spine is notably weakened.",
+                                "Le Mans have had 15 rest days and no match in the 14 days before this one, giving them a fresher legs edge over Lyon, who played a Coupe de France tie on 2026-12-20.",
+                                "Lyon sit 4th and 12 points off the leaders but also 12 above relegation, so they need points to hold a Champions League place, while Le Mans are only 4 points above the drop and fighting for safety."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.92,
+                            "m_home": 0.95,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.5,
+                                "draw": 0.25,
+                                "home": 0.25
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Le Mans' injury crisis along the defensive line, with six defenders or regulars out or doubtful, significantly impairs their ability to defend.",
+                                "Lyon is currently unbeaten in three matches and has won two of their last three, showing improved resilience compared to Le Mans' chaotic recent form.",
+                                "As a Ligue 1 contender, Lyon carries higher stakes in European qualification than Le Mans, who is fighting to avoid the relegation zone."
+                            ],
+                            "score": "1-2",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.95,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.25,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Le Mans is 4 points above the relegation zone, needing home points to avoid dropping into the bottom three",
+                                "Lyon's regular forward Ernest Nuamah, who contributes 20% of their league goals, is doubtful for the match",
+                                "Le Mans has drawn against top Ligue 1 side Monaco recently, while Lyon has lost away to mid-table teams Brest and Marseille"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.2405,
+                        0.2638,
+                        0.4956
+                    ],
+                    "p_adj": [
+                        0.221664,
+                        0.262402,
+                        0.515935
+                    ],
+                    "p_llm": [
+                        0.325292,
+                        0.262928,
+                        0.41178
+                    ],
+                    "p_shadow": [
+                        0.240533,
+                        0.263819,
+                        0.495648
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": true
+                },
+                "slug": "le-mans-vs-lyon-2027-01-03"
+            },
+            "sha256": "6209834c0f4e272cb10b848e4bea0399dfd5c080d184e93c967e04d3fdc4cb2f",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/l1-2627-0172-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "newcastle-united",
+                "batch_id": "2027-01-01T2205Z-model-predict",
+                "competition": "premier-league",
+                "cutoff_utc": "2027-01-01T22:05:57Z",
+                "data_status": "limited_context",
+                "fixture_id": "pl-2627-0185",
+                "home": "chelsea",
+                "inputs": {
+                    "elo_away": 1571.4,
+                    "elo_home": 1587.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.785807,
+                            1.484674
+                        ],
+                        "league_total": 2.841459
+                    },
+                    "lambda_away": 1.432994,
+                    "lambda_home": 1.723646,
+                    "last_result_used": "2027-01-01",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2027-01-02T14:06:01Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.438785,
+                        0.249403,
+                        0.311812
+                    ],
+                    "p_elo": [
+                        0.43707,
+                        0.280883,
+                        0.282047
+                    ],
+                    "p_market": [
+                        0.543256,
+                        0.234736,
+                        0.222008
+                    ],
+                    "p_stat": [
+                        0.439209,
+                        0.264335,
+                        0.296456
+                    ],
+                    "retained_mass": 0.999999999939,
+                    "rho": -0.102444,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9917,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-03T14:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-02T14:10:22Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.638,
+                    "draw_risk": false,
+                    "over_2_5": 0.6077,
+                    "p": [
+                        0.4392,
+                        0.2643,
+                        0.2965
+                    ],
+                    "p_display": [
+                        43.9,
+                        26.4,
+                        29.7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1201,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0915,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.072,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0673,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0639,
+                            "score": "2-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.94,
+                            "m_home": 0.94,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.33,
+                                "draw": 0.27,
+                                "home": 0.4
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Newcastle lose regular starter Dan Burn to suspension, while Chelsea are without forward Emmanuel Emegha, who has 4 league goals.",
+                                "Chelsea have won their last two matches 3-1 and 4-0, but Newcastle also arrive with recent away wins at Ipswich and Brentford.",
+                                "The league base rate is close to a home-win majority, with home wins in 41% of matches this season and 43% last season."
+                            ],
+                            "score": "2-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.92,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.29,
+                                "draw": 0.27,
+                                "home": 0.44
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "schedule",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Chelsea are missing Emegha (4 league goals, ~11% of their output) and Hato (6 starts, 2 assists), while Newcastle have Burn suspended (11 starts) and Livramento out, so both sides have real pieces missing.",
+                                "Both sides have 4 rest days, but Chelsea play Crystal Palace in 3 days after this and have 3 matches in the last 14 days, so fatigue/rotation risk is slightly higher for Chelsea.",
+                                "Chelsea are 5-1-3 at home and have won 5 of their last 10, while Newcastle are 5-1-2 away with a 2-2 finish; Chelsea have a modest home edge, not a commanding one."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.9,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.28,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Chelsea are missing five players (Anselmino, Emegha, Hato, James, Palestra) — Hato (6 starts) and James are regular-ish defenders and Emegha has 4 of Chelsea's 37 goals, weakening both defence and attack, though doubts over Welbeck and Estê",
+                                "Newcastle lose Dan Burn (suspended, 11 of 18 league starts — a regular starter at centre-back) plus two Livramento entries from one source each; the Burn suspension is the clearer blow and trims Newcastle's expected goals slightly.",
+                                "Chelsea's last two games were 3-1 and 4-0 away wins after a poor run, while Newcastle drew 2-2 at home to Nottingham Forest and lost to Man City — both sides arrive with mixed but improving/plateauing form that keeps this close."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.95,
+                            "m_home": 0.98,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.27,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Newcastle's suspension for regular defender Dan Burn and absence of Tino Livramento reduce their defensive stability more than Chelsea's missing squad players.",
+                                "Chelsea's recent run includes three late-2026 wins, whereas Newcastle have lost and drawn in their last two matches, making a tight contest likely.",
+                                "Premier League matches are normally biased towards the home side, supporting a cautious home advantage for Chelsea at Stamford Bridge."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.95,
+                            "m_home": 0.99,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.3,
+                                "draw": 0.27,
+                                "home": 0.43
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Newcastle United’s regular starting defender Dan Burn is suspended, reducing their away defensive stability",
+                                "Chelsea has won three of their last four matches, supporting their home attacking threat",
+                                "The last five league meetings between the two sides have all been decided by one goal or fewer, indicating tight contests"
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.4332,
+                        0.27,
+                        0.2968
+                    ],
+                    "p_adj": [
+                        0.435508,
+                        0.269489,
+                        0.295003
+                    ],
+                    "p_llm": [
+                        0.424009,
+                        0.272119,
+                        0.303872
+                    ],
+                    "p_shadow": [
+                        0.433204,
+                        0.270026,
+                        0.29677
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "chelsea-vs-newcastle-united-2027-01-03"
+            },
+            "sha256": "1d7fab9a921f6c5508c85807ab09e61543608bc06fab88dbb3a7160aab0a3c2a",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/pl-2627-0185-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "lecce",
+                "batch_id": "2026-12-31T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2026-12-31T00:10:49Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0074",
+                "home": "como",
+                "inputs": {
+                    "elo_away": 1352.5,
+                    "elo_home": 1621.5,
+                    "goals": {
+                        "lambda_raw": [
+                            1.856631,
+                            0.603152
+                        ],
+                        "league_total": 2.723768
+                    },
+                    "lambda_away": 0.645781,
+                    "lambda_home": 1.987851,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2027-01-02T14:06:01Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.675855,
+                        0.210162,
+                        0.113983
+                    ],
+                    "p_elo": [
+                        0.684585,
+                        0.212424,
+                        0.102991
+                    ],
+                    "p_market": [
+                        0.773566,
+                        0.14342,
+                        0.083015
+                    ],
+                    "p_stat": [
+                        0.688037,
+                        0.207411,
+                        0.104553
+                    ],
+                    "retained_mass": 0.999999999949,
+                    "rho": 0.007066,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-03T14:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-02T14:10:22Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.4126,
+                    "draw_risk": false,
+                    "over_2_5": 0.4866,
+                    "p": [
+                        0.688,
+                        0.2074,
+                        0.1046
+                    ],
+                    "p_display": [
+                        68.8,
+                        20.7,
+                        10.5
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "1-0",
+                    "top_score_overall": "1-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1427,
+                            "score": "1-0"
+                        },
+                        {
+                            "p": 0.1412,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0964,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0935,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0912,
+                            "score": "2-1"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.95,
+                            "m_home": 0.98,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.13,
+                                "draw": 0.19,
+                                "home": 0.68
+                            },
+                            "reason_types": [
+                                "form",
+                                "targets",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Como have turned Giuseppe Sinigaglia into a strong home base with 6 wins and only 2 goals conceded in 7 league home games, while Lecce have lost 11 of 16 league matches.",
+                                "Lecce are only 1 point above the relegation zone, so they need this points more urgently, while Como are 9 points off the leaders and still chasing a top position.",
+                                "Lecce's attacking depth is hit by Pierotti being doubtful and Berisha out after scoring 7% of the team's league goals; several items are single-source, so the adjustment is modest."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.16,
+                                "home": 0.66
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Como need points just to stay in the top half (9 behind leaders), while Lecce are only 1 point above the relegation zone and need this to stay alive.",
+                                "Como are unbeaten at home (6W 1D, 12-2) and have been strong overall, while Lecce are winless-ish and struggling away (3W 1D 4L) with a 1-5 loss at Inter.",
+                                "Lecce lose several rotation/starter absences (Berisha out with a league goal, Pierotti/Ilić doubtful at ~5 and ~4 starts), with some single-source reports; Como's absences are mostly low-role, partly single-source forwards."
+                            ],
+                            "score": "2-0",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.88,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.19,
+                                "draw": 0.23,
+                                "home": 0.58
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Lecce lose Berisha (2 starts, 1 goal) and Gandelman plus doubt over Pierotti (5 starts) and Ilić (4 starts), cutting their midfield spine and only 15-goal attack's options.",
+                                "Lecce sit 1 point above the relegation zone while Como chase the leaders 9 points away, so both need points but Lecce's away trip to a 6W-1D home side is the harder ask.",
+                                "Como are unbeaten at home (6W 1D, 12-2) and won all four previous league meetings with Lecce by an aggregate 11-2."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.98,
+                            "m_home": 1,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.1,
+                                "draw": 0.18,
+                                "home": 0.72
+                            },
+                            "reason_types": [
+                                "targets",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Lecce is acutely vulnerable with only 1 point separating them from the relegation zone, increasing the pressure on an away side that has already lost 4 of their 8 trips.",
+                                "Como's home dominance is a decisive factor, having lost only once in 7 home matches this season while maintaining a very clean 2-goal concession record.",
+                                "Lecce's squad is shortened by the absences of Santiago Pierotti and Medon Berisha, while Como's missing players are all peripheral squad members with fewer than 2 league starts."
+                            ],
+                            "score": "2-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.18,
+                                "draw": 0.16,
+                                "home": 0.66
+                            },
+                            "reason_types": [
+                                "head_to_head",
+                                "form",
+                                "team_news"
+                            ],
+                            "reasons": [
+                                "Como has won all four of their most recent Serie A matches against Lecce.",
+                                "Como has a dominant home record this season with 6 wins and 1 draw from 7 matches, conceding only 2 goals at home.",
+                                "Lecce's midfielder Medon Berisha, who scored 7% of their league goals, is unavailable for the match."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.6843,
+                        0.204,
+                        0.1117
+                    ],
+                    "p_adj": [
+                        0.688048,
+                        0.20895,
+                        0.103003
+                    ],
+                    "p_llm": [
+                        0.663508,
+                        0.183727,
+                        0.152765
+                    ],
+                    "p_shadow": [
+                        0.684326,
+                        0.204017,
+                        0.111656
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "como-vs-lecce-2027-01-03"
+            },
+            "sha256": "36d74b9bbd4c4749a18a93a6b6ce7d9e6325ff961834d9a8ad5a6755143633c3",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0074-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "atalanta",
+                "batch_id": "2027-01-02T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2027-01-02T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0075",
+                "home": "udinese",
+                "inputs": {
+                    "elo_away": 1612,
+                    "elo_home": 1420.8,
+                    "goals": {
+                        "lambda_raw": [
+                            1.149335,
+                            1.73815
+                        ],
+                        "league_total": 2.723654
+                    },
+                    "lambda_away": 1.737669,
+                    "lambda_home": 1.149017,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 25,
+                        "captured_utc": "2027-01-02T14:06:01Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.252571,
+                        0.23504,
+                        0.512389
+                    ],
+                    "p_elo": [
+                        0.232824,
+                        0.271713,
+                        0.495463
+                    ],
+                    "p_market": [
+                        0.27629,
+                        0.258373,
+                        0.465338
+                    ],
+                    "p_stat": [
+                        0.240365,
+                        0.250755,
+                        0.508879
+                    ],
+                    "retained_mass": 0.999999999935,
+                    "rho": 0.0071,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-03T14:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-02T14:10:22Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.566,
+                    "draw_risk": false,
+                    "over_2_5": 0.5461,
+                    "p": [
+                        0.2404,
+                        0.2507,
+                        0.5089
+                    ],
+                    "p_display": [
+                        24,
+                        25.1,
+                        50.9
+                    ],
+                    "pick": "away",
+                    "source": "statistical",
+                    "tier": "medium",
+                    "top_score_in_pick": "0-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1179,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.097,
+                            "score": "0-1"
+                        },
+                        {
+                            "p": 0.0961,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0836,
+                            "score": "0-2"
+                        },
+                        {
+                            "p": 0.0617,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.94,
+                            "m_home": 0.94,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.48,
+                                "draw": 0.25,
+                                "home": 0.27
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Both sides lose regular starters: Udinese miss forward Keinan Davis, while Atalanta miss first-choice keeper Marco Carnesecchi; several other listed absences are single-source or bit-part players.",
+                                "Udinese have won only 1 of 8 home league games with 7-17 goals, while Atalanta come off five wins and two draws in their last seven across all competitions.",
+                                "Udinese are level on points with 17th and need points urgently, while Atalanta are 11 points above the relegation zone and can play with more margin."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.88,
+                            "m_home": 0.9,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.47,
+                                "draw": 0.23,
+                                "home": 0.3
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Udinese are missing Keinan Davis (regular forward, 9 league starts, 2 assists), while Atalanta are missing goalkeeper Marco Carnesecchi (regular starter, 11 starts) plus Hien and Ahanor; Raspadori is only expected back on matchday.",
+                                "Udinese are 18th on 12 points, level with 17th and in the relegation zone with 22 left, so this is a must-win, while Atalanta are 9th on 23 points, 11 above the relegation line.",
+                                "Udinese are poor at home (1W 1D 6L, 7-17), but took a recent 2-0 away win and Atalanta have won several recent league matches; head to head is also slightly Atalanta-friendly (2 Atalanta wins, 2 draws, 1 Udinese win in the last five)."
+                            ],
+                            "score": "1-2",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.89,
+                            "m_home": 0.93,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.52,
+                                "draw": 0.24,
+                                "home": 0.24
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Atalanta lose first-choice goalkeeper Carnesecchi (11 of 16 league starts) plus defender Hien, a bigger blow than Udinese's absent forward Davis (9 starts, 2 assists), trimming both sides' output.",
+                                "Udinese sit 18th on 12 points, level with 17th on goal difference, so they need the points more, but Atalanta's 11-point cushion over the relegation zone leaves them the safer side.",
+                                "This season's Serie A base rates favour away wins less than home (46% home, 34% away), yet Atalanta's away form (2W 2D 3L, 10 goals) against Udinese's home record (1W 1D 6L, 7-17) points to the visitors."
+                            ],
+                            "score": "1-2",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.85,
+                            "m_home": 0.98,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.43,
+                                "draw": 0.31,
+                                "home": 0.26
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Atalanta's expected goals are significantly reduced (0.85 multiplier) because regular starter goalkeeper Marco Carnesecchi is out, confirmed by two sources.",
+                                "Udinese is in the relegation zone and needs points to survive, creating a high-pressure home fixture against a mid-table side out of the drop zone.",
+                                "Atalanta has won or drawn their last five league matches, showing enough consistency to counter Udinese's poor recent league record of just three wins in sixteen games."
+                            ],
+                            "score": "1-1",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 1,
+                            "m_home": 0.9,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.4,
+                                "draw": 0.25,
+                                "home": 0.35
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Udinese is in the Serie A relegation zone (18th) needing points to avoid dropping further, increasing match urgency.",
+                                "Udinese is missing regular starting forward Keinan Davis (9 league starts), limiting their home attacking output.",
+                                "Recent league meetings show Atalanta has won more matches against Udinese than the home side."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.2527,
+                        0.2595,
+                        0.4878
+                    ],
+                    "p_adj": [
+                        0.245471,
+                        0.260104,
+                        0.494425
+                    ],
+                    "p_llm": [
+                        0.283174,
+                        0.25606,
+                        0.460766
+                    ],
+                    "p_shadow": [
+                        0.252744,
+                        0.259451,
+                        0.487805
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "udinese-vs-atalanta-2027-01-03"
+            },
+            "sha256": "70586fb72db4c966b618aa3d80e2d2040554bab2c4919656d213bd0f4b06f26d",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0075-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "sevilla",
                 "batch_id": "2027-01-02T0010Z-model-predict",
                 "competition": "la-liga",
@@ -247,7 +1235,7 @@
                 "slug": "villarreal-vs-sevilla-2027-01-03"
             },
             "sha256": "7ffbffe4d49a85e0556d27747110efe930acc3fa4e28ef3dbd22c75e058943ea",
-            "commit": "pending",
+            "commit": "ba67ae98a0586765f54ce23a05b9630c51d7ccce",
             "file": "https://thetouchlineatlas.com/ledger/ll-2627-0156-r1.json",
             "status": "pending",
             "result": null
@@ -494,7 +1482,7 @@
                 "slug": "cordoba-vs-fc-andorra-2027-01-03"
             },
             "sha256": "7595505aa5fc799cf466edc87bbd4070b17d5766746c563b04971c80c861cdcd",
-            "commit": "pending",
+            "commit": "ba67ae98a0586765f54ce23a05b9630c51d7ccce",
             "file": "https://thetouchlineatlas.com/ledger/s2-2627-0074-r1.json",
             "status": "pending",
             "result": null
@@ -6670,7 +7658,7 @@
             "sha256": "e5835b0b867a62cc5a67b01e2f3f3bdb7c7045ee4da222e946c6eff4830efbae",
             "commit": "2231590e2dfac885739b856dbab923dc2798f999",
             "file": "https://thetouchlineatlas.com/ledger/ks-2627-0048-r1.json",
-            "status": "pending",
+            "status": "voided",
             "result": null
         },
         {
@@ -11361,8 +12349,12 @@
             "sha256": "fedd5de3296086ff569e5e15c7c6605b636d54a3936cacdd80ee290ffd64aa3c",
             "commit": "78f841742f802e22f614c6d7c5eb8bab54fbdf95",
             "file": "https://thetouchlineatlas.com/ledger/sa-2627-0068-r1.json",
-            "status": "pending",
-            "result": null
+            "status": "correct",
+            "result": {
+                "score_90": "2-1",
+                "correct": true,
+                "rps": 0.2548
+            }
         },
         {
             "record": {
