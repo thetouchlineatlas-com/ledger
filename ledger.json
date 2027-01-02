@@ -7,6 +7,500 @@
     "records": [
         {
             "record": {
+                "away": "sassuolo",
+                "batch_id": "2027-01-02T0010Z-model-predict",
+                "competition": "serie-a",
+                "cutoff_utc": "2027-01-02T00:10:18Z",
+                "data_status": "limited_context",
+                "fixture_id": "sa-2627-0073",
+                "home": "inter-milan",
+                "inputs": {
+                    "elo_away": 1423.6,
+                    "elo_home": 1817,
+                    "goals": {
+                        "lambda_raw": [
+                            3.069113,
+                            1.031984
+                        ],
+                        "league_total": 2.723654
+                    },
+                    "lambda_away": 0.887963,
+                    "lambda_home": 2.640796,
+                    "last_result_used": "2026-12-20",
+                    "market": {
+                        "books": 24,
+                        "captured_utc": "2027-01-02T12:10:25Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.778318,
+                        0.127664,
+                        0.094018
+                    ],
+                    "p_elo": [
+                        0.7749,
+                        0.168113,
+                        0.056987
+                    ],
+                    "p_market": [
+                        0.789386,
+                        0.128706,
+                        0.081908
+                    ],
+                    "p_stat": [
+                        0.787739,
+                        0.142378,
+                        0.069884
+                    ],
+                    "retained_mass": 0.99999999993,
+                    "rho": 0.0071,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.975,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-03T11:30:00Z",
+                "late": false,
+                "locked_at": "2027-01-02T12:16:21Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.5405,
+                    "draw_risk": false,
+                    "over_2_5": 0.6917,
+                    "p": [
+                        0.7877,
+                        0.1424,
+                        0.0699
+                    ],
+                    "p_display": [
+                        78.8,
+                        14.2,
+                        7
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "high",
+                    "top_score_in_pick": "2-0",
+                    "top_score_overall": "2-0",
+                    "top_scores": [
+                        {
+                            "p": 0.1078,
+                            "score": "2-0"
+                        },
+                        {
+                            "p": 0.0957,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0949,
+                            "score": "3-0"
+                        },
+                        {
+                            "p": 0.0843,
+                            "score": "3-1"
+                        },
+                        {
+                            "p": 0.0822,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.9,
+                            "m_home": 0.97,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.12,
+                                "draw": 0.18,
+                                "home": 0.7
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Sassuolo are missing Berardi, who started 12 league games and has 2 goals, plus Adžić, who has 3 goals, while Inter only lose regular starter Dimarco.",
+                                "Inter are 5 points off the title with 22 left, while Sassuolo are only 3 points above relegation, so the visitors need points more but face a much stronger side.",
+                                "Inter have won 7 of 8 league home games with 26-10 goals, while Sassuolo have won 1 of 8 away and conceded 17."
+                            ],
+                            "score": "3-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.85,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.11,
+                                "draw": 0.15,
+                                "home": 0.74
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Sassuolo is missing suspended Berardi plus out Adžić/Leysen and a long-term Missori, losing key starters and ~14% of league goals via Adžić; Inter has only single-source Dimarco out.",
+                                "Inter is 7W 1D 0L at home with 26-10 goals while Sassuolo is 1W 1D 6L away with 8-17, a mismatch that should travel to this matchup.",
+                                "Inter trails leaders by 5 and Sassuolo sit 3 above relegation, so both may lean, but Inter's home edge should matter more."
+                            ],
+                            "score": "2-0",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.85,
+                            "m_home": 0.95,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.08,
+                                "draw": 0.16,
+                                "home": 0.76
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Sassuolo lose Berardi (suspended, 12 starts) plus Adžić and Leysen out and four more doubtful — a large share of their attacking and defensive output missing, while Inter are without only Dimarco.",
+                                "Sassuolo have lost 6 of 8 away games (8-17 goals) and Inter are unbeaten at home with 7 wins from 8 (26-10), so the away side's travel form points strongly to a home win.",
+                                "Inter, 2nd and 5 points off the lead, need the win to keep pressure on the leaders, while Sassuolo sit only 3 points above the relegation zone and cannot afford an open game here."
+                            ],
+                            "score": "2-0",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.92,
+                            "m_home": 0.98,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.05,
+                                "draw": 0.17,
+                                "home": 0.78
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Sassuolo is missing key attacker Domenico Berardi and midfielder Vasilije Adžić, along with defender Fedde Leysen, which significantly weakens their attacking output.",
+                                "Internazionale are unbeaten in their last 8 home league matches, keeping a strong clean sheet record at San Siro.",
+                                "Sassuolo are only 3 points above the relegation zone, making this match critical for their survival season."
+                            ],
+                            "score": "2-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.9,
+                            "m_home": 0.95,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.15,
+                                "draw": 0.2,
+                                "home": 0.65
+                            },
+                            "reason_types": [
+                                "targets",
+                                "team_news",
+                                "form"
+                            ],
+                            "reasons": [
+                                "Internazionale trails the Serie A leaders by 5 points, making this match key to closing the gap",
+                                "Sassuolo's regular starting forward Domenico Berardi is suspended, removing their top goal contributor",
+                                "Internazionale has won 7 of 8 home Serie A matches this season, showing dominant home performance"
+                            ],
+                            "score": "2-0",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "5/5",
+                    "ai_combined": [
+                        0.7766,
+                        0.1501,
+                        0.0733
+                    ],
+                    "p_adj": [
+                        0.787027,
+                        0.144615,
+                        0.068358
+                    ],
+                    "p_llm": [
+                        0.731003,
+                        0.172696,
+                        0.096302
+                    ],
+                    "p_shadow": [
+                        0.776625,
+                        0.15006,
+                        0.073315
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "inter-milan-vs-sassuolo-2027-01-03"
+            },
+            "sha256": "10b1f1a36cef13e1ba2b18427e7f4096ade6cee6c6f252d1d16eb4efb3c4cb26",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sa-2627-0073-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
+                "away": "celtic",
+                "batch_id": "2026-12-30T2206Z-model-predict",
+                "competition": "scottish-premiership",
+                "cutoff_utc": "2026-12-30T22:06:00Z",
+                "data_status": "limited_context",
+                "fixture_id": "sp-2627-0060",
+                "home": "rangers",
+                "inputs": {
+                    "elo_away": 1780.8,
+                    "elo_home": 1769.9,
+                    "goals": {
+                        "lambda_raw": [
+                            1.636926,
+                            1.537985
+                        ],
+                        "league_total": 2.943864
+                    },
+                    "lambda_away": 1.526328,
+                    "lambda_home": 1.624519,
+                    "last_result_used": "2026-12-30",
+                    "market": {
+                        "books": 18,
+                        "captured_utc": "2027-01-02T12:10:25Z",
+                        "method": "shin-median"
+                    },
+                    "p_dc": [
+                        0.406357,
+                        0.229694,
+                        0.363949
+                    ],
+                    "p_elo": [
+                        0.40845,
+                        0.283686,
+                        0.307863
+                    ],
+                    "p_market": [
+                        0.546029,
+                        0.233992,
+                        0.219979
+                    ],
+                    "p_stat": [
+                        0.409067,
+                        0.255357,
+                        0.335576
+                    ],
+                    "retained_mass": 0.999999999653,
+                    "rho": 0.025276,
+                    "small_sample": [],
+                    "weights": {
+                        "temperature": 0.9921,
+                        "w_dc": 0.5
+                    }
+                },
+                "kickoff_utc": "2027-01-03T12:00:00Z",
+                "late": false,
+                "locked_at": "2027-01-02T12:16:21Z",
+                "model_version": "v1.10-2026-12",
+                "published": {
+                    "btts": 0.6321,
+                    "draw_risk": false,
+                    "over_2_5": 0.6024,
+                    "p": [
+                        0.4091,
+                        0.2553,
+                        0.3356
+                    ],
+                    "p_display": [
+                        40.9,
+                        25.5,
+                        33.6
+                    ],
+                    "pick": "home",
+                    "source": "statistical",
+                    "tier": "low",
+                    "top_score_in_pick": "2-1",
+                    "top_score_overall": "1-1",
+                    "top_scores": [
+                        {
+                            "p": 0.1145,
+                            "score": "1-1"
+                        },
+                        {
+                            "p": 0.0869,
+                            "score": "2-1"
+                        },
+                        {
+                            "p": 0.0748,
+                            "score": "1-2"
+                        },
+                        {
+                            "p": 0.0728,
+                            "score": "2-2"
+                        },
+                        {
+                            "p": 0.0728,
+                            "score": "1-0"
+                        }
+                    ]
+                },
+                "revision": 1,
+                "shadow": {
+                    "agents": {
+                        "hunyuan": {
+                            "m_away": 0.88,
+                            "m_home": 0.96,
+                            "model": "tencent/hy4-flash",
+                            "p": {
+                                "away": 0.34,
+                                "draw": 0.24,
+                                "home": 0.42
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Celtic's attacking options are hit by Benjamin Nygren out with 6 league goals and 4 assists, plus several other forward or midfield doubts.",
+                                "This is a direct title six-pointer, with Rangers 4 points clear but Celtic still able to cut the gap to 1 with a win.",
+                                "Scottish Premiership home wins are running at 43% this season, slightly below last season's 45% but still the most common outcome."
+                            ],
+                            "score": "2-1",
+                            "served_by": "Pearl Research"
+                        },
+                        "inkling": {
+                            "m_away": 0.86,
+                            "m_home": 0.95,
+                            "model": "thinkingmachines/inkling-2-mini",
+                            "p": {
+                                "away": 0.27,
+                                "draw": 0.23,
+                                "home": 0.5
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "targets",
+                                "schedule"
+                            ],
+                            "reasons": [
+                                "Celtic are missing Benjamin Nygren (13 league starts, 6 goals ~13% of the attack) plus Baur out and several regular starters doubtful, while Rangers have Sterling and Cifuentes doubtful.",
+                                "Rangers lead by only 4 points, so this head-to-head is title/top-two critical for both sides.",
+                                "Both sides played 3 matches in the last 14 days and face Dundee United on 2027-01-09, compressing fatigue."
+                            ],
+                            "score": "2-1",
+                            "served_by": "DeepInfra"
+                        },
+                        "mimo": {
+                            "m_away": 0.85,
+                            "m_home": 0.94,
+                            "model": "xiaomi/mimo-v2.6-flash",
+                            "p": {
+                                "away": 0.39,
+                                "draw": 0.28,
+                                "home": 0.33
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "team_news",
+                                "base_rate"
+                            ],
+                            "reasons": [
+                                "Celtic lose confirmed starter Nygren (6 goals, 4 assists) plus Tounekti, Osmand and Baur, with McGregor, Donovan and Holm also flagged doubtful, cutting their attacking and midfield supply substantially.",
+                                "Rangers are missing confirmed starter Chermiti and doubtful first-choice defender Sterling/Souttar, a lighter blow given most of their absences are squad players or single-source doubts.",
+                                "This league's home/away split (43/20/37 this season) plus Rangers' perfect 9W-0D-1L home record and Celtic's 8W-0D-2L away run make a draw relatively common in an evenly matched Old Firm at Ibrox."
+                            ],
+                            "score": "1-1",
+                            "served_by": "Xiaomi"
+                        },
+                        "qwen": {
+                            "m_away": 0.85,
+                            "m_home": 0.98,
+                            "model": "qwen/qwen3.8-27b",
+                            "p": {
+                                "away": 0.24,
+                                "draw": 0.28,
+                                "home": 0.48
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "targets"
+                            ],
+                            "reasons": [
+                                "Celtic faces serious absences including confirmed out striker Benjamin Nygren (13% of team goals) and regular starters Mika Baur and Callum Osmand, significantly weakening their attack, while Rangers only have minor defensive doubts.",
+                                "Rangers' unbeaten run of 5 league matches since the previous Old Firm encounter provides a strong psychological edge and tactical stability at Ibrox.",
+                                "With only 4 points separating the two sides in the title race, Celtic must win to take the lead, which may force them into a more exposed, counter-attacking style that suits Rangers' defensive solidity."
+                            ],
+                            "score": "1-0",
+                            "served_by": "api.groq.com"
+                        },
+                        "seed": {
+                            "m_away": 0.95,
+                            "m_home": 1,
+                            "model": "bytedance-seed/seed-2.0-mini",
+                            "p": {
+                                "away": 0.25,
+                                "draw": 0.2,
+                                "home": 0.55
+                            },
+                            "reason_types": [
+                                "team_news",
+                                "form",
+                                "head_to_head"
+                            ],
+                            "reasons": [
+                                "Celtic's regular forward Benjamin Nygren, who scored 13% of their league goals this season, is out injured, weakening their attack",
+                                "Rangers have won all 10 of their most recent competitive matches, showing high momentum ahead of this fixture",
+                                "Rangers won the most recent league meeting against Celtic 1-0 in September, giving them recent match-up confidence"
+                            ],
+                            "score": "2-1",
+                            "served_by": "Seed"
+                        }
+                    },
+                    "agreement": "4/5",
+                    "ai_combined": [
+                        0.4295,
+                        0.2581,
+                        0.3124
+                    ],
+                    "p_adj": [
+                        0.422961,
+                        0.260764,
+                        0.316275
+                    ],
+                    "p_llm": [
+                        0.455626,
+                        0.247513,
+                        0.296861
+                    ],
+                    "p_shadow": [
+                        0.42945,
+                        0.258148,
+                        0.312402
+                    ],
+                    "protocol": "panel-v4-2026-12",
+                    "upset_watch": false
+                },
+                "slug": "rangers-vs-celtic-2027-01-03"
+            },
+            "sha256": "74383ec05aaf605ad007002c47508608cd30a642e996b5d0e8e40ffb9851a522",
+            "commit": "pending",
+            "file": "https://thetouchlineatlas.com/ledger/sp-2627-0060-r1.json",
+            "status": "pending",
+            "result": null
+        },
+        {
+            "record": {
                 "away": "perth-glory-fc",
                 "batch_id": "2027-01-02T0010Z-model-predict",
                 "competition": "a-league",
